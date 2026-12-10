@@ -1,0 +1,12 @@
+01_beat_align	0	1.456	1.456	0.1			
+04_deictic_h	1.456	2.456	1.0	0.4	me	The right hand, with the palm facing inward and fingers together, moves from the right shoulder area to tap the center of the chest.	This gesture is used to refer to oneself, indicating the speaker.
+01_beat_align	2.456	14.985	12.529	0.1			
+05_iconic_l	14.985	15.985	1.0	0.5	finished	A bimanual, symmetric gesture. Both hands, with open palms and spread fingers, start near the lower torso. They then flick outwards and slightly upwards to the sides, rotating so the palms end up facing forward.	This gesture signifies completion, meaning 'all done,' 'finished,' or 'over.' It's a conventional motion of pushing something away to indicate it is complete.
+01_beat_align	15.985	17.762	1.777	0.1			
+01_beat_align	18.762	18.88	0.118	0.1			
+01_beat_align	19.88	35.656	15.776	0.1			
+01_beat_align	36.656	55.049	18.393	0.1			
+01_beat_align	56.049	56.202	0.153	0.1			
+01_beat_align	57.139	65.303	8.164	0.1			
+06_iconic_m	65.303	66.303	1.0	0.6	told	The right hand, starting near the right shoulder with fingers loosely curled and palm facing left, moves forward and away from the body in a single, deliberate motion while the fingers extend.	This gesture metaphorically represents the act of presenting or transferring information from the speaker outwards to an audience, emphasizing the act of telling or explaining.
+01_beat_align	66.303	81	14.697	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	3.806	3.806	0.1			
+06_iconic_m	3.806	5.702	1.896	0.6	question	The right hand is raised to the side of the head, with the index finger extended upwards and the other fingers curled. The palm faces forward as the hand is held in this thoughtful position.	This gesture represents thinking, pondering, or considering a point, often used when someone has an idea or is contemplating a difficult question.
+01_beat_align	5.702	47.264	41.562	0.1			
+05_iconic_l	47.264	48.389	1.125	0.5	more	The left hand is raised to the left side of the chest, palm facing up. The fingers are brought together to meet the thumb, forming a pinched or 'O' shape. The hand makes a slight, repetitive tapping or bouncing motion in this position.	This gesture, often used for emphasis or to signify a quantity or a collection of items, here likely emphasizes the concept of 'more' by metaphorically gathering things together.
+01_beat_align	48.389	72.0	23.611	0.1			

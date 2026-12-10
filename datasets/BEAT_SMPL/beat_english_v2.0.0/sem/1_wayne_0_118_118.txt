@@ -1,0 +1,9 @@
+01_beat_align	0	4.702	4.702	0.1			
+09_metaphoric_m	4.702	5.598	0.896	0.9	smells	The right hand, with fingers slightly curled, moves in an upward arc from the side of the body to the area in front of the nose, with the palm facing inward.	The gesture mimes the action of smelling something, directly representing the concept of olfaction.
+01_beat_align	5.598	16.66	11.062	0.1			
+10_metaphoric_h	16.66	17.973	1.313	1.0	again	A symmetric two-handed gesture where both hands, starting near the hips with palms facing forward, move slightly upward and outward in a quick, sharp motion.	This gesture, a form of a shrug, indicates inability, negation, or uncertainty.
+01_beat_align	17.973	21.431	3.458	0.1			
+01_beat_align	24.202	31.098	6.896	0.1			
+09_metaphoric_m	31.098	32.16	1.062	0.9	listen	Both hands, with fingers slightly curled and palms facing inwards, are held in front of the lower chest. They make a small, symmetrical inward motion towards each other.	The gesture appears to be a filler or discourse marker, used while hesitating or introducing a concept. It metaphorically 'holds' or 'presents' an idea for consideration.
+01_beat_align	32.16	35.264	3.104	0.1			
+01_beat_align	35.869	47.0	11.131	0.1			

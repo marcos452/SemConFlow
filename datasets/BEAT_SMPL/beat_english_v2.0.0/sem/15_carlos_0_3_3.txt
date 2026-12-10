@@ -1,0 +1,20 @@
+01_beat_align	0	2.681	2.681	0.1			
+09_metaphoric_m	2.681	3.807	1.126	0.9	opinion	The right hand, held in a relaxed, open shape with the palm facing upwards, moves slightly up and forward from the right side of the chest in a small, presentational arc. The left hand remains at the side.	The gesture metaphorically presents or offers an idea or opinion for consideration, as if placing it on a table.
+01_beat_align	3.807	5.345	1.538	0.1			
+04_deictic_h	5.345	6.345	1.0	0.4	me	Both hands, with palms facing inward, move from a position slightly out from the body to tap the upper chest simultaneously.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	6.345	7.119	0.774	0.1			
+09_metaphoric_m	7.119	8.175	1.056	0.9	journalist	Both hands are held out in front of the lower torso, palms down, with fingers slightly curled. The hands and fingers then perform a rapid, alternating up-and-down wiggling motion, mimicking the action of typing on a keyboard.	This gesture iconically represents the act of typing, a primary activity associated with the profession of a journalist.
+06_iconic_m	8.156	9.156	1.0	0.6	know	The right hand, held in a relaxed posture near the right hip, makes a very small, quick upward and outward flick from the wrist. The left hand remains stationary at the side.	This gesture serves as a rhythmic beat to add slight emphasis to the word, punctuating the flow of speech without conveying a specific meaning on its own.
+01_beat_align	8.175	12.298	4.123	0.1			
+09_metaphoric_m	12.298	13.16	0.862	0.9	stealing	This is a one-handed gesture performed with the right hand. The hand, with fingers curled into a grasping shape and the palm facing inward, starts in front of the right hip and makes a quick, pulling motion back towards the body, as if snatching an object and putting it into a pocket. The left hand remains relaxed at the side.	The gesture visually represents the act of taking something surreptitiously, directly illustrating the concept of theft.
+01_beat_align	13.16	13.577	0.417	0.1			
+09_metaphoric_m	13.577	14.411	0.834	0.9	School	A two-handed gesture where the non-dominant hand is held flat with the palm facing up in front of the torso. The dominant hand, also flat but with the palm facing down, is positioned above the non-dominant hand and taps its palm twice.	This is the American Sign Language (ASL) sign for 'SCHOOL'. The gesture is thought to represent a teacher clapping their hands to get the attention of students.
+01_beat_align	14.411	25.764	11.353	0.1			
+09_metaphoric_m	25.764	26.389	0.625	0.9	shy	Both hands are brought up symmetrically to cover the mouth area, with palms facing inwards. The head simultaneously tilts down and to the side, and the shoulders are slightly hunched.	This gesture embodies the feeling of shyness, coyness, or embarrassment, suggesting a desire to hide or withdraw from attention.
+01_beat_align	26.389	41.347	14.958	0.1			
+09_metaphoric_m	41.347	42.325	0.978	0.9	possess	A two-handed, symmetrical gesture where both hands, with palms facing inward towards the body, move simultaneously from the sides in an arc to the center of the chest, as if pulling something towards oneself.	This gesture physically represents the act of bringing something into one's personal domain, thereby signifying ownership, having, or possessing it. It's a common gesture for 'mine' or 'I have'.
+01_beat_align	42.325	43.285	0.96	0.1			
+04_deictic_h	43.285	44.208	0.923	0.4	myself	The right hand, in a thumbs-up shape with the palm facing inward, moves from the right side of the body to tap the center of the chest. The left hand remains relatively still at the side.	To indicate or refer to oneself, the speaker.
+01_beat_align	44.208	47.806	3.598	0.1			
+09_metaphoric_m	47.806	49.306	1.5	0.9	career	The right hand, with fingers slightly curled and palm facing inwards near the right shoulder, sweeps downwards and slightly outwards to the right side while opening up. The left hand remains stationary at the side.	The gesture serves to add emphasis to the word 'career', marking it as a significant point in the utterance.
+01_beat_align	49.306	52.267	2.961	0.1			

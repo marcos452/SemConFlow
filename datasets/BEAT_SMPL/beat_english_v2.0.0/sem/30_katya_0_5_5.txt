@@ -1,0 +1,16 @@
+01_beat_align	0	27.452	27.452	0.1			
+04_deictic_h	27.452	30.076	2.624	0.4	away	The right hand, starting near the right shoulder with a slightly curled handshape, pushes forward and away from the body. As the hand moves, the fingers extend, with the palm facing forward. The left hand remains relatively still near the left shoulder.	The gesture signifies pushing something away, creating distance, or dismissal.
+01_beat_align	30.076	31.869	1.793	0.1			
+10_metaphoric_h	31.869	33.014	1.145	1.0	awful	The right hand, held up at shoulder height with the index finger extended upwards and palm facing forward, performs a short, sharp downward flick.	The gesture adds strong negative emphasis to the word 'awful', highlighting its intensity.
+01_beat_align	33.014	34.494	1.48	0.1			
+07_iconic_h	34.494	35.619	1.125	0.7	three	With both hands held in front of the chest, palms facing each other and fingers loosely spread, the speaker makes a symmetrical outward and slightly inward motion, as if arranging or sorting items in the space before them.	This gesture visually represents the act of arranging, sorting, or structuring things, which directly corresponds to the meaning of the word 'organize.' It implies putting things in order or into categories.
+01_beat_align	35.619	43.202	7.583	0.1			
+07_iconic_h	43.202	45.153	1.951	0.7	spaghetti	The user has specified the target word 'spaghetti', but the video clip does not contain any gestures. The figure remains completely static in a neutral A-pose for the entire duration of the clip. Both arms are held out to the sides, slightly bent at the elbow, with the hands at approximately hip level. The hands are in a relaxed, slightly open position.	As there is no gesture performed in the video, no meaning can be inferred. The figure is in a default, non-communicative pose.
+01_beat_align	45.153	61.118	15.965	0.1			
+10_metaphoric_h	61.118	62.306	1.188	1.0	how	Both hands are held symmetrically in front of the chest, palms facing up and slightly inward. The hands then move slightly upwards and outwards in a small, questioning motion.	This is a common interrogative gesture used to ask a question, in this case, seeking information about the method or manner of something. The upturned palms signify a request for information or an explanation.
+01_beat_align	62.306	62.785	0.479	0.1			
+04_deictic_h	62.785	64.952	2.167	0.4	my	The right hand, held in a 'shaka' sign with the thumb and pinky extended and the middle three fingers curled, is positioned near the right shoulder with the palm facing left. It makes a short, sharp movement outwards and slightly up. The left hand holds a similar, though less distinct, shape near the left shoulder.	This gesture is used as an emphatic beat to highlight the word 'my' and add rhythm to the speech. It does not represent the possessive meaning of the word itself.
+01_beat_align	64.952	67.244	2.292	0.1			
+01_beat_align	68.91	70.994	2.084	0.1			
+01_beat_align	72.389	79.806	7.417	0.1			
+04_deictic_h	79.806	81.369	1.563	0.4	these	Both hands, held in front of the upper chest with palms facing inward, move symmetrically toward the center of the body.	This is a self-referential gesture, indicating that the speaker is the one who has been helped. It personalizes the action and emphasizes the speaker as the recipient.

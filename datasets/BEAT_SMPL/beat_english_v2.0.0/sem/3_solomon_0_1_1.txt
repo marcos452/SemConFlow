@@ -1,0 +1,7 @@
+01_beat_align	0	1.556	1.556	0.1			
+01_beat_align	2.056	18.994	16.938	0.1			
+01_beat_align	20.298	21.619	1.321	0.1			
+01_beat_align	22.767	58.702	35.935	0.1			
+01_beat_align	59.223	60.66	1.437	0.1			
+10_metaphoric_h	17.494	18.827	1.333	1.0	listen	The right hand, with the index finger extended upwards and the palm facing left, performs a short, sharp upward beat motion near the right shoulder. The left hand remains relatively still near the left side of the chest.	The gesture serves to add emphasis to the word 'the', marking the rhythm of the speech and highlighting the information that will follow.
+01_beat_align	62.452	76.325	13.873	0.1			

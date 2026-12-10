@@ -1,0 +1,10 @@
+01_beat_align	0	0.192	0.192	0.1			
+01_beat_align	2.514	10.502	7.988	0.1			
+01_beat_align	11.869	25.881	14.012	0.1			
+10_metaphoric_h	25.881	26.881	1.0	1.0	only	The right hand is raised to chest level with the index finger extended upwards and the palm facing forward, while the other fingers are curled. The left hand remains at the side.	This gesture visually represents the number 'one', reinforcing the word 'only' to emphasize singularity or that there is just a single item or point being discussed.
+01_beat_align	26.881	30.411	3.53	0.1			
+09_metaphoric_m	30.411	31.411	1.0	0.9	packed	Both hands are raised to shoulder height, positioned out to the sides. The hands, with palms facing each other, are then brought inwards towards the center of the chest in a symmetrical gathering motion.	This gesture metaphorically represents the act of returning or bringing the focus back to a central point or topic, reinforcing the word "back".
+01_beat_align	31.411	48.615	17.204	0.1			
+07_iconic_h	48.615	49.615	1.0	0.7	down	Both hands, with palms facing downwards, move simultaneously in a short, sharp motion from chest height straight down to waist level.	The gesture illustrates the concept of downward movement or a lower position, reinforcing the verbal message by indicating a direction or location below the starting point.
+01_beat_align	49.615	56.956	7.341	0.1			
+01_beat_align	60.16	61	0.84	0.1			

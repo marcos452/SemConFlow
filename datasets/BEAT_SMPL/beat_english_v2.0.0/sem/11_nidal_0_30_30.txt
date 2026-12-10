@@ -1,0 +1,6 @@
+01_beat_align	0	29.447	29.447	0.1			
+09_metaphoric_m	29.447	30.447	1.0	0.9	feel	This is a bimanual, symmetrical gesture where both open hands, with palms facing the body, move inwards and upwards from in front of the lower torso to touch the upper chest.	The gesture indicates an internal state or emotion, referencing the self by touching the chest, which is culturally associated with feelings and the heart.
+01_beat_align	30.447	89.68	59.233	0.1			
+01_beat_align	90.68	95.381	4.701	0.1			
+09_metaphoric_m	95.381	96.035	0.654	0.9	pain	Both hands, shaped like claws with palms facing inwards, are brought towards the upper abdomen/lower chest area and clutch inwards, as if grabbing or tensing in response to a sensation.	The gesture visually represents the physical sensation of pain or discomfort, specifically located in the torso.
+01_beat_align	96.035	98.0	1.965	0.1			

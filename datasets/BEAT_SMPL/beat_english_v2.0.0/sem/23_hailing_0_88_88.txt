@@ -1,0 +1,34 @@
+01_beat_align	0	13.758	13.758	0.1			
+09_metaphoric_m	13.758	14.758	1.0	0.9	very	The right hand, held in what appears to be a precision grip or a small 'O' shape with the palm facing left, is positioned in front of the right shoulder. It performs a short, quick flick forward and back, synchronized with the word.	This gesture serves to add emphasis to the word, often highlighting a specific, precise, or small quality.
+01_beat_align	14.758	15.257	0.499	0.1			
+09_metaphoric_m	15.257	16.257	1.0	0.9	many	A two-handed symmetric gesture. Both hands, with palms facing upwards and fingers initially together, start in front of the lower torso. They then move outwards and slightly upwards as the fingers spread wide into a splayed shape.	The gesture visually represents a large quantity or a multitude of items, reinforcing the word 'many'.
+01_beat_align	16.257	17.246	0.989	0.1			
+09_metaphoric_m	17.246	18.246	1.0	0.9	almost	Both hands are held up in front of the chest, palms facing upwards and slightly towards each other, with fingers loosely curled. They move symmetrically and quickly towards each other, stopping just before the fingertips touch.	This gesture visually represents the concept of being very close to something but not quite reaching it, illustrating a small gap or a near-miss. It reinforces the idea of proximity without completion.
+01_beat_align	18.246	20.576	2.33	0.1			
+04_deictic_h	20.576	21.576	1.0	0.4	you	The gesture is performed with the right hand. With an open palm facing upwards and slightly towards the listener, the hand makes a small, deliberate pushing or presenting motion forward. The gesture is located to the right of the torso, around waist height. The left hand remains relatively still and closer to the body.	This gesture is used to point to or indicate the person being addressed, singling them out as the subject of the statement.
+01_beat_align	21.576	21.781	0.205	0.1			
+09_metaphoric_m	21.781	22.781	1.0	0.9	but	A bimanual, symmetrical gesture where both open hands, with palms facing forward and slightly up, move simultaneously from a central position near the waist outward and slightly upward to shoulder width.	This gesture is used to introduce a contrasting point or an alternative. The outward motion visually separates or sets aside the previous statement to make way for a new, often conflicting, idea.
+01_beat_align	22.781	23.179	0.398	0.1			
+06_iconic_m	23.179	24.179	1.0	0.6	happen	Both hands, with open palms facing upwards, start near the lower torso and move slightly outwards and upwards in a symmetrical, presentational motion.	The gesture represents an event unfolding or coming into being, as if presenting the occurrence in the space in front of the speaker.
+01_beat_align	24.179	24.683	0.504	0.1			
+04_deictic_h	24.683	25.683	1.0	0.4	me	The right hand, with fingers slightly curled and thumb extended, moves from the right side of the body towards the center of the chest, with the palm facing inward. The left hand remains relatively still by the side.	To indicate or refer to oneself.
+09_metaphoric_m	25.551	26.551	1.0	0.9	same	Both hands, in a 'Y' shape with the thumb and pinky extended, start near the center of the torso with palms facing forward. They then move horizontally outwards and away from each other in a symmetrical motion.	This is the American Sign Language (ASL) sign for 'same' or 'like', indicating similarity or equivalence.
+01_beat_align	25.683	26.818	1.135	0.1			
+06_iconic_m	26.818	27.818	1.0	0.6	says	The right hand, with fingers and thumb held together to form a 'talking mouth' shape, is positioned in front of the chest and performs a small, repetitive opening and closing motion. The left hand holds a similar, more static shape nearby.	This gesture iconically represents the act of speaking or quoting, mimicking a mouth talking.
+01_beat_align	27.818	28.82	1.002	0.1			
+09_metaphoric_m	28.82	29.82	1.0	0.9	ugly	The right hand, with the index finger bent into a hook shape and the palm facing inward, sweeps horizontally from right to left across the face, just below the nose. The left hand is held up near the left shoulder but remains static.	This is the American Sign Language (ASL) sign for 'ugly', visually representing a distorted or unattractive facial feature.
+01_beat_align	29.82	32.96	3.14	0.1			
+09_metaphoric_m	32.96	33.96	1.0	0.9	around	Both hands, with open palms facing inwards, move symmetrically from the sides towards the center in a semi-circular, enclosing motion in front of the lower torso.	The gesture visually represents the concept of surrounding or enclosing, signifying proximity and inclusion.
+01_beat_align	33.96	34.214	0.254	0.1			
+09_metaphoric_m	34.214	35.214	1.0	0.9	no	The primary gesture is a head shake from side to side. Concurrently, both hands are held out to the sides at waist level with palms facing up, remaining relatively stationary.	This is a conventional gesture used to express negation, disagreement, or refusal, directly reinforcing the spoken word.
+01_beat_align	35.214	43.547	8.333	0.1			
+09_metaphoric_m	43.547	44.827	1.28	0.9	safety	A two-handed gesture where both hands, with palms facing the body, start slightly apart in front of the chest and then move to cross over each other, with the right arm crossing over the left.	The gesture visually represents creating a barrier or shield, reinforcing the concept of protection and security.
+01_beat_align	44.827	47.669	2.842	0.1			
+09_metaphoric_m	47.669	48.669	1.0	0.9	constantly	The right hand, with a relaxed and slightly cupped shape, palm facing inwards, performs a small, repetitive circular motion in the lower right gesture space. The left hand remains relatively still by the side.	The gesture illustrates the idea of something happening repeatedly or continuously over time, emphasizing the ongoing nature of an action.
+01_beat_align	48.669	73.869	25.2	0.1			
+09_metaphoric_m	73.869	75.463	1.594	0.9	everything	Both hands, with palms facing up, move symmetrically outwards and slightly upwards from a starting position near the waist, as if to encompass a large area in front of the body.	The gesture visually represents a large, all-encompassing concept, reinforcing the idea of totality or including all things.
+01_beat_align	75.463	83.092	7.629	0.1			
+09_metaphoric_m	83.092	84.092	1.0	0.9	just	Both hands are held up in front of the upper chest, with palms facing each other in a relaxed, slightly open shape. They perform a very small, quick, almost twitch-like movement, slightly adjusting their position.	This gesture acts as a rhythmic beat to add slight emphasis to the word, highlighting it as a qualifier or a point of focus in the utterance. It doesn't carry a specific meaning on its own but marks the rhythm of speech.
+01_beat_align	84.092	84.201	0.109	0.1			
+need_cut	84.938	90.946	6.008	0.0			
+01_beat_align	85.201	87.0	1.799	0.1			

@@ -1,0 +1,9 @@
+01_beat_align	0	4.381	4.381	0.1			
+07_iconic_h	4.381	5.381	1.0	0.7	swimming	The gesture is performed with both hands moving in an alternating, symmetrical pattern. Starting from in front of the shoulders with open hands and palms facing forward and down, each arm extends forward and then sweeps out to the side and down in a large arc, mimicking the arm strokes of a swimming motion.	The gesture depicts the action of swimming, specifically the front crawl stroke.
+01_beat_align	5.381	13.438	8.057	0.1			
+08_metaphoric_l	13.438	14.438	1.0	0.8	continue	The right hand, with a slightly cupped shape and palm facing inward, is brought up to the side of the head. Simultaneously, the head tilts back and the upper body leans back and to the left. The left arm is held loosely down and slightly forward.	This gesture, resembling a facepalm, expresses exasperation, frustration, or disbelief, suggesting a negative emotional state associated with the need to continue.
+01_beat_align	14.438	16.035	1.597	0.1			
+02_deictic_l	16.035	17.16	1.125	0.2	however	The right hand is raised to head level, positioned to the right of the head. The index finger is extended and points upwards, while the other fingers are curled towards the palm. The palm faces forward. The hand is held in a static position during the word.	This gesture is used for emphasis, as if making a specific point or highlighting a single idea or possibility.
+01_beat_align	17.16	28.597	11.437	0.1			
+01_beat_align	29.411	38.909	9.498	0.1			
+01_beat_align	40.909	61	20.091	0.1			

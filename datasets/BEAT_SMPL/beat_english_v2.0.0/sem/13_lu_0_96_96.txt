@@ -1,0 +1,13 @@
+01_beat_align	0	4.744	4.744	0.1			
+04_deictic_h	4.744	5.848	1.104	0.4	my	The right hand, with a flat palm facing inward towards the body, moves from the right and makes contact with the center of the chest.	This gesture indicates self-reference or possession, signifying 'me' or 'mine'.
+01_beat_align	5.848	23.98	18.132	0.1			
+07_iconic_h	23.98	24.98	1.0	0.7	open	A symmetric two-handed gesture where both hands, with palms facing up and slightly inward, start near the center of the chest and move outwards and slightly downwards, as if opening a book or presenting something.	The gesture visually represents the act of opening or revealing something, reinforcing the verbal message.
+01_beat_align	24.98	34.639	9.659	0.1			
+04_deictic_h	34.639	35.764	1.125	0.4	my	The right hand, with a flat palm facing inward towards the body, moves from a position slightly to the right and in front of the torso to tap the center of the chest. The left hand remains relatively still at the side.	This gesture is a common way to indicate self-reference or possession, pointing to the speaker to mean 'me' or 'mine'.
+01_beat_align	35.764	35.973	0.209	0.1			
+04_deictic_h	35.973	37.639	1.666	0.4	you	The right hand, held up at chest level with the index finger extended and the other fingers curled, points forward towards the listener. The palm is oriented downwards.	This is a pointing gesture used to indicate the person being addressed, singling them out as the subject of the question.
+01_beat_align	37.639	41.228	3.589	0.1			
+04_deictic_h	41.228	42.119	0.891	0.4	you	The right hand is raised to shoulder height with the palm facing forward towards the listener. The fingers are held together in a relaxed, open shape. The hand then makes a short, deliberate pushing or pointing motion forward from the wrist. The left hand remains stationary near the chest.	The gesture directly indicates the person being addressed, emphasizing that they are the subject of the statement.
+01_beat_align	42.119	42.946	0.827	0.1			
+09_metaphoric_m	42.946	43.946	1.0	0.9	surprise	Both hands are raised symmetrically to shoulder level and held out to the sides. The arms are bent at the elbows, with the palms facing forward and fingers spread open.	This gesture is a conventional expression of surprise, shock, or astonishment. It can convey a sense of being startled or reacting to something unexpected.
+01_beat_align	43.946	50.0	6.054	0.1			

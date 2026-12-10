@@ -1,0 +1,4 @@
+01_beat_align	0	15.889	15.889	0.1			
+01_beat_align	16.889	25.552	8.663	0.1			
+09_metaphoric_m	25.552	26.552	1.0	0.9	but	A two-handed, symmetric gesture where the hands are clasped together in front of the lower abdomen. A small, quick movement is made where the clasped hands are slightly pulled apart and then brought back together in a rhythmic beat.	This gesture acts as a beat to add emphasis to the word, marking a point of contrast or a shift in the discourse.
+01_beat_align	26.552	88.0	61.448	0.1			

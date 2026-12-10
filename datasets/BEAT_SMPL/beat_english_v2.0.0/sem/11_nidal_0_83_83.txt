@@ -1,0 +1,4 @@
+01_beat_align	0	11.67	11.67	0.1			
+01_beat_align	12.285	45.785	33.5	0.1			
+06_iconic_m	45.785	46.584	0.799	0.6	place	Both hands, with palms facing downwards, move simultaneously downwards and slightly outwards from in front of the waist, mimicking the action of setting something down.	The gesture illustrates the physical act of placing an object onto a surface, reinforcing the literal meaning of the word.
+01_beat_align	46.584	58.0	11.416	0.1			

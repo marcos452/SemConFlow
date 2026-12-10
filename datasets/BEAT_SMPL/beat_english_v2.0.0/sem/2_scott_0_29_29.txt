@@ -1,0 +1,14 @@
+01_beat_align	0	7.994	7.994	0.1			
+01_beat_align	11.119	26.66	15.541	0.1			
+01_beat_align	28.839	30.035	1.196	0.1			
+05_iconic_l	30.035	31.67	1.635	0.5	blooming	The right hand, held in front of the right chest with the palm facing up, moves slightly upward and outward while opening its fingers. The left hand remains by the side.	The gesture metaphorically presents or offers the concept of life, emphasizing its presence or the act of sustaining it.
+01_beat_align	31.67	32.285	0.615	0.1			
+08_metaphoric_l	32.285	34.16	1.875	0.8	keep	Both hands are raised symmetrically to chest level. The hands are in a relaxed, slightly cupped shape with the palms facing each other, as if holding a delicate, invisible object.	This gesture metaphorically represents holding, possessing, or cherishing something, aligning with the concept of keeping or retaining it.
+01_beat_align	34.16	34.264	0.104	0.1			
+01_beat_align	36.276	39.639	3.363	0.1			
+01_beat_align	41.586	49.535	7.949	0.1			
+01_beat_align	50.879	65.806	14.927	0.1			
+05_iconic_l	65.806	66.827	1.021	0.5	I	The speaker gestures with their right hand, which is held in a relaxed, slightly open shape with the palm facing left. The hand moves in a short, sweeping arc from the right side of the chest towards the center.	This gesture typically refers to a group of people or a general 'them'. Its association with the word 'I' is highly unusual, as a gesture for 'I' usually involves pointing to oneself. This may be an error in the prompt, as the gesture in the video aligns with the spoken word 'guys', not 'I'.
+01_beat_align	66.827	68.369	1.542	0.1			
+05_iconic_l	68.369	69.514	1.145	0.5	give	Both hands, with palms facing up and fingers slightly cupped, move symmetrically from near the chest forward and slightly outward into the space in front of the torso.	To offer, present, or provide something, whether a physical object or an abstract concept.
+01_beat_align	69.514	72.0	2.486	0.1			

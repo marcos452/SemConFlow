@@ -1,0 +1,11 @@
+01_beat_align	0	7.971	7.971	0.1			
+09_metaphoric_m	7.971	8.598	0.627	0.9	Most	Both hands, with palms facing up, start close together in front of the lower torso and sweep outwards and slightly upwards in a symmetrical arc.	The gesture visually represents a large quantity or the majority of something, encompassing a wide area to signify 'most'.
+01_beat_align	8.598	8.947	0.349	0.1			
+06_iconic_m	8.947	9.947	1.0	0.6	first	The right hand is raised to chest level in front of the right shoulder, with the index finger extended upwards and the other fingers curled into a fist. The palm faces forward. The left hand remains in a neutral position at the side.	The gesture visually represents the number one, emphasizing that this is the first point in a sequence or list.
+01_beat_align	9.947	24.098	14.151	0.1			
+09_metaphoric_m	24.098	24.869	0.771	0.9	focus	Both hands, with palms facing each other, move symmetrically inward from a wider position to meet in front of the chest, as if to hold or define a space.	The gesture visually represents the act of concentrating or bringing attention to a single point, reinforcing the concept of focusing.
+01_beat_align	24.869	25.127	0.258	0.1			
+03_deictic_m	25.127	26.119	0.992	0.3	my	This is a right-handed gesture. The right hand, with a relaxed and slightly open shape and the palm facing inward, moves upward from the side to touch the center of the chest. The left hand remains stationary at the side.	This gesture indicates self-reference, corresponding directly to the pronoun 'my' to signify possession or personal connection.
+01_beat_align	26.119	30.375	4.256	0.1			
+03_deictic_m	30.375	30.931	0.556	0.3	I	The right hand, with a slightly open palm facing inward, moves from the side towards the center of the chest.	This is a deictic gesture used to refer to oneself, the speaker.
+01_beat_align	30.931	50.0	19.069	0.1			

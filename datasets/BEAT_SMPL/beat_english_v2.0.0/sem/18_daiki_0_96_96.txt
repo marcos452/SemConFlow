@@ -1,0 +1,3 @@
+01_beat_align	0	15.931	15.931	0.1			
+08_metaphoric_l	15.931	17.776	1.845	0.8	working	Both hands are held up in front of the chest, palms facing each other with fingers loosely curled. They perform a small, alternating circular or rubbing motion, as if grinding or manipulating something between them.	The gesture visually represents an ongoing process, something being actively worked on, or 'the gears turning'. It emphasizes that an action or thought process is currently in progress.
+01_beat_align	17.776	63.0	45.224	0.1			

@@ -1,0 +1,27 @@
+01_beat_align	0	6.91	6.91	0.1			
+01_beat_align	9.452	13.598	4.146	0.1			
+01_beat_align	15.931	17.098	1.167	0.1			
+06_iconic_m	17.098	19.138	2.04	0.6	around	The right hand, with the index finger extended upwards and other fingers curled, makes a small, counter-clockwise circular motion in front of the upper chest. The left hand remains relatively still near the left shoulder.	The circular motion directly illustrates the concept of moving 'around' something, reinforcing the idea of a journey that encompasses a wide area, as in 'around the world'.
+01_beat_align	19.138	20.406	1.268	0.1			
+01_beat_align	21.577	23.243	1.666	0.1			
+01_beat_align	24.764	29.285	4.521	0.1			
+01_beat_align	30.577	30.908	0.331	0.1			
+09_metaphoric_m	30.908	31.908	1.0	0.9	completely	Both hands, with fingers spread and slightly curled, start at shoulder height and width and move inwards towards the center of the chest in a quick, symmetric motion.	The gesture emphasizes the all-encompassing or total nature of the word, as if gathering everything together to signify completeness.
+01_beat_align	31.908	32.973	1.065	0.1			
+01_beat_align	35.369	40.639	5.27	0.1			
+08_metaphoric_l	40.639	41.763	1.124	0.8	enjoyment	Both hands are raised symmetrically, with fingers slightly curled and palms facing inwards, to frame the sides of the head near the cheeks and ears.	This gesture expresses a deep, almost overwhelming sense of pleasure or satisfaction, as if savoring the feeling.
+01_beat_align	41.763	47.556	5.793	0.1			
+01_beat_align	48.702	56.455	7.753	0.1			
+01_beat_align	58.577	59.591	1.014	0.1			
+habit	59.591	60.181	0.59	0.0	11	The right hand, with the index finger extended and other fingers curled, moves forward from the chest in a pointing motion. The left hand remains stationary, held in front of the chest.	To indicate the addressee or the person being spoken to.
+01_beat_align	60.181	62.903	2.722	0.1			
+07_iconic_h	62.903	63.903	1.0	0.7	jumping	This is a full-body gesture. The figure bends its knees, then straightens them quickly to propel the entire body upwards off the ground. After a brief moment in the air, the figure lands back on the ground, bending its knees to absorb the impact. The arms are held slightly out to the sides and move in coordination with the body for balance.	The gesture literally enacts the physical action of jumping.
+01_beat_align	63.903	67.552	3.649	0.1			
+01_beat_align	68.744	69.348	0.604	0.1			
+02_deictic_l	69.348	70.084	0.736	0.2	himself	The speaker uses their right hand, with the index finger extended upwards and other fingers curled, to point towards and tap their own chest.	This is a self-referential deictic gesture, pointing to the self to emphasize the reflexive pronoun 'himself'.
+01_beat_align	70.084	78.31	8.226	0.1			
+01_beat_align	79.31	81.245	1.935	0.1			
+06_iconic_m	81.245	82.245	1.0	0.6	running	Both arms move in a symmetrical, alternating motion. The hands are loosely closed with palms facing inwards towards the body. The arms, bent at the elbows, swing back and forth at the sides of the torso, mimicking the arm motion of running, synchronized with the leg movements.	The gesture visually represents the physical act of running.
+01_beat_align	82.245	85.622	3.377	0.1			
+03_deictic_m	85.622	86.622	1.0	0.3	himself	Both hands, with palms facing inward towards the body, move from a slightly open position to touch the center of the chest.	The gesture points to the self, indicating the person being referred to.
+01_beat_align	86.622	100.702	14.08	0.1			

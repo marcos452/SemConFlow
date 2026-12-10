@@ -1,0 +1,12 @@
+01_beat_align	0	0.729	0.729	0.1			
+07_iconic_h	0.729	1.729	1.0	0.7	one	The right hand is raised in front of the right side of the chest, with the index finger extended upwards and the other fingers curled into the palm. The palm faces towards the left. The left hand is held stationary near the left chest.	This gesture is a conventional sign representing the number one, used for counting or indicating a single item.
+01_beat_align	1.729	5.494	3.765	0.1			
+01_beat_align	6.494	6.619	0.125	0.1			
+07_iconic_h	6.619	7.936	1.317	0.7	packed	A two-handed symmetrical gesture where both hands, with fingers spread and slightly curved in a claw-like shape and palms facing each other, move inwards from shoulder-width apart at chest level, as if compressing something or defining a tight space.	The gesture visually represents the idea of many items or people being squeezed or compressed into a confined area.
+01_beat_align	7.936	15.327	7.391	0.1			
+01_beat_align	16.805	23.356	6.551	0.1			
+07_iconic_h	23.356	24.356	1.0	0.7	destroy	With both hands raised to shoulder height and held out to the sides, palms facing inwards and slightly up in an open, claw-like shape, the hands then move outwards and slightly downwards in a symmetrical, dismissive or scattering motion.	The gesture visually represents the act of breaking something apart or scattering its pieces, thus destroying it.
+01_beat_align	24.356	33.921	9.565	0.1			
+07_iconic_h	33.921	34.921	1.0	0.7	throws	The right hand, held in a C-shape as if grasping an object at shoulder height, moves forward and slightly down while opening up, mimicking the action of throwing something. The left hand is held in a similar static position.	The gesture directly illustrates the physical act of throwing an object.
+01_beat_align	34.921	51.645	16.724	0.1			
+01_beat_align	53.556	59	5.444	0.1			

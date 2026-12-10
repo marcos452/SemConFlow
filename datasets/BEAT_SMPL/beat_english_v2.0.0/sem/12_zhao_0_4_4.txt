@@ -1,0 +1,15 @@
+01_beat_align	0	10.526	10.526	0.1			
+09_metaphoric_m	10.526	11.889	1.363	0.9	better	A two-handed gesture where both hands are raised to chest level. The hands are open with fingers spread, and the palms face forward. The hands move slightly outward and upward in an expansive motion.	This gesture metaphorically represents something large, grand, or impressive, emphasizing the positive and awe-inspiring quality of the music being described.
+01_beat_align	11.889	18.202	6.313	0.1			
+09_metaphoric_m	18.202	19.811	1.609	0.9	amazing	This is a two-handed symmetrical gesture. Both hands, with a relaxed and slightly open shape, start near the sides of the head with palms facing inwards. They then move downwards and outwards in a smooth arc, ending at chest level with palms facing downwards and slightly outwards.	This gesture emphasizes the word 'amazing' by metaphorically representing a concept or feeling that is expansive or 'mind-blowing'. The hands moving away from the head can signify something that is impressive, overwhelming, or a big idea.
+01_beat_align	19.811	22.051	2.24	0.1			
+01_beat_align	23.051	23.866	0.815	0.1			
+01_beat_align	24.866	33.226	8.36	0.1			
+09_metaphoric_m	33.226	34.226	1.0	0.9	thing	A symmetric two-handed gesture where both open hands, with palms facing the body, are brought inwards to cross over the center of the chest, as if giving a self-hug or placing hands over the heart.	This gesture metaphorically represents the abstract concept of love or affection by indicating the heart, which is culturally associated with deep emotions.
+01_beat_align	34.226	56.182	21.956	0.1			
+09_metaphoric_m	56.182	57.452	1.27	0.9	love	A two-handed gesture where both open hands are crossed over the chest in the heart area, with palms facing the body. The hands are held in a static position.	This gesture metaphorically represents the concept of 'love' or affection by placing the hands over the heart, which is culturally associated with these emotions.
+01_beat_align	57.452	60.672	3.22	0.1			
+06_iconic_m	60.672	61.681	1.009	0.6	between	The right hand, with fingers slightly curled and palm facing inwards, moves from the right side of the body towards the center of the chest in a gentle, pulling motion. The left hand remains relatively still at the side.	This gesture metaphorically represents bringing a memory or thought towards oneself, indicating the act of recalling or being reminded of something.
+01_beat_align	61.681	66.639	4.958	0.1			
+09_metaphoric_m	66.639	67.931	1.292	0.9	Reminds	This is a two-handed gesture. Both hands start open with palms facing each other in the space in front of the lower chest. They then move towards each other and close into fists, with the fingers interlocking as if crushing an object between them.	The gesture literally depicts the action of crushing something, adding emphasis and a visual representation to the word.
+01_beat_align	67.931	76.0	8.069	0.1			

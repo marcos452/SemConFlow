@@ -1,0 +1,5 @@
+01_beat_align	0	23.202	23.202	0.1			
+01_beat_align	24.445	29.41	4.965	0.1			
+01_beat_align	31.264	33.473	2.209	0.1			
+09_metaphoric_m	33.473	34.738	1.265	0.9	seamlessly	Both hands, with palms facing downwards, start near the center of the body at chest level and move outwards and slightly downwards in a smooth, symmetric, arcing motion.	The gesture illustrates the concept of a smooth, flowing, and uninterrupted process, visually representing the idea of something happening without breaks or hitches.
+01_beat_align	34.738	63.0	28.262	0.1			

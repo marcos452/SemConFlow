@@ -1,0 +1,14 @@
+01_beat_align	0	9.556	9.556	0.1			
+01_beat_align	11.202	17.889	6.687	0.1			
+01_beat_align	18.764	22.285	3.521	0.1			
+01_beat_align	23.327	27.827	4.5	0.1			
+02_deictic_l	27.827	29.264	1.437	0.2	spaghetti	The right hand, with fingers slightly curled as if holding a utensil, is brought up to the right side of the mouth. It then performs a small, repetitive twirling motion, with the palm facing inward.	The gesture mimes the action of twirling spaghetti on a fork to eat it.
+01_beat_align	29.264	32.535	3.271	0.1			
+03_deictic_m	32.535	33.452	0.917	0.3	around	Both hands, held in a relaxed, slightly cupped shape with palms facing each other, perform a small, simultaneous circular sweep outwards and back in, in front of the upper torso.	This gesture visually depicts the concept of being in a general area or vicinity, outlining a space to represent the idea of 'around'.
+01_beat_align	33.452	37.556	4.104	0.1			
+01_beat_align	38.639	39.014	0.375	0.1			
+01_beat_align	40.244	47.744	7.5	0.1			
+01_beat_align	49.264	51.181	1.917	0.1			
+01_beat_align	51.889	52.139	0.25	0.1			
+01_beat_align	53.494	55.556	2.062	0.1			
+01_beat_align	56.952	77.0	20.048	0.1			

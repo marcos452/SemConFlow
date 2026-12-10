@@ -1,0 +1,6 @@
+01_beat_align	0	18.764	18.764	0.1			
+09_metaphoric_m	18.764	20.056	1.292	0.9	important	The right hand is raised to shoulder level, forming a fist with the index finger extended and pointing upwards. The palm faces towards the left. The hand then makes a short, sharp downward movement, emphasizing the word.	This gesture is used for emphasis, highlighting the significance of the point being made. It's akin to underlining a word while speaking.
+01_beat_align	20.056	40.827	20.771	0.1			
+01_beat_align	41.264	61.994	20.73	0.1			
+09_metaphoric_m	61.994	62.369	0.375	0.9	help	A two-handed gesture performed in front of the chest. The non-dominant left hand is held flat with the palm facing up. The dominant right hand, shaped into a fist with the thumb extended upwards, rests on the palm of the left hand and then moves slightly upwards.	This is the American Sign Language (ASL) sign for 'help', symbolizing one hand supporting or lifting the other.
+01_beat_align	62.369	69.0	6.631	0.1			

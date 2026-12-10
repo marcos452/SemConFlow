@@ -1,0 +1,5 @@
+01_beat_align	0	19.702	19.702	0.1			
+01_beat_align	20.723	37.538	16.815	0.1			
+04_deictic_h	37.538	38.264	0.726	0.4	me	A bimanual, symmetrical gesture where both hands, in a relaxed, open shape with palms facing the body, move inwards to touch or indicate the center of the chest.	This gesture is used to refer to oneself, the speaker.
+01_beat_align	38.264	39.327	1.063	0.1			
+01_beat_align	40.389	85.0	44.611	0.1			

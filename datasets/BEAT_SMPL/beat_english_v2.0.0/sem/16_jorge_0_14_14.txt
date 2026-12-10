@@ -1,0 +1,6 @@
+01_beat_align	0	13.431	13.431	0.1			
+01_beat_align	14.494	27.285	12.791	0.1			
+04_deictic_h	27.285	29.202	1.917	0.4	me	Both hands, with open palms facing inward, move symmetrically from a position slightly away from the body to touch the upper chest.	This gesture is a self-referential pointer, indicating the speaker.
+01_beat_align	29.202	33.327	4.125	0.1			
+04_deictic_h	33.327	34.154	0.827	0.4	my	A symmetric two-handed gesture where both open hands, with palms facing the body, are brought inward to touch the center of the chest.	This is a self-referential gesture used to indicate possession or to emphasize that the subject being discussed pertains to the speaker themselves.
+01_beat_align	34.154	60.0	25.846	0.1			

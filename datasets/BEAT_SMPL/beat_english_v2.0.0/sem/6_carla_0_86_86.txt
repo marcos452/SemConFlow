@@ -1,0 +1,16 @@
+01_beat_align	0	11.285	11.285	0.1			
+04_deictic_h	11.285	12.16	0.875	0.4	I	The right hand, with the index finger extended and pointing upwards, moves to tap the center of the chest. The palm faces inward. The left hand remains relaxed at the side.	The gesture indicates the speaker themself, reinforcing the pronoun 'I'.
+01_beat_align	12.16	13.66	1.5	0.1			
+06_iconic_m	13.66	15.598	1.938	0.6	out	The speaker brings both hands up near the chest, palms facing up and slightly inward with fingers loosely curled. They then perform a short, quick movement, pushing both hands forward and outward away from the body.	The gesture visually represents the act of putting something forth, releasing, or presenting it to an audience.
+01_beat_align	15.598	16.452	0.854	0.1			
+10_metaphoric_h	16.452	17.556	1.104	1.0	confused	With both hands, the speaker raises them symmetrically to shoulder height, positioned out to the sides. The hands are open with fingers spread, and the palms face upwards and slightly forwards.	The gesture expresses a state of not knowing, uncertainty, or confusion, physically embodying the question 'what can I do?' or 'I don't understand'.
+01_beat_align	17.556	20.223	2.667	0.1			
+04_deictic_h	20.223	21.098	0.875	0.4	I	The right hand, with the thumb extended and fingers slightly curled, moves from the right side of the body to tap or point at the center of the chest. The palm faces the body.	This is a self-referential gesture, pointing to the speaker to emphasize the pronoun 'I'.
+01_beat_align	21.098	21.889	0.791	0.1			
+01_beat_align	23.452	24.098	0.646	0.1			
+09_metaphoric_m	24.098	25.202	1.104	0.9	pretty	The right hand, held up at shoulder height to the right of the body with a relaxed, open shape and the palm facing left, makes a small, quick side-to-side shaking motion from the wrist. The left hand remains relatively still by the side.	This gesture serves to add emphasis to the word 'pretty', marking it as a significant descriptor in the sentence. It functions as a rhythmic beat to highlight the word.
+01_beat_align	25.202	26.827	1.625	0.1			
+04_deictic_h	26.827	28.531	1.704	0.4	I	Both hands, with fingers together and palms facing the body, move inwards to touch or point towards the center of the chest.	The gesture indicates self-reference, pointing to the speaker as the subject of the statement.
+01_beat_align	28.531	37.869	9.338	0.1			
+10_metaphoric_h	37.869	38.827	0.958	1.0	no	A symmetrical two-handed gesture where both hands, with open palms facing forward and slightly upward, are held out to the sides at chest level and make a small, quick outward pushing motion away from the body.	This gesture reinforces the negation expressed by the word 'no', suggesting a dismissal, rejection, or warding off of an idea or situation.
+01_beat_align	38.827	50	11.173	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	18.723	18.723	0.1			
+04_deictic_h	18.723	19.66	0.937	0.4	us	Both hands, with palms facing inwards towards the body, move symmetrically from the sides towards the center of the chest.	The gesture indicates a collective group that includes the speaker, signifying 'we' or 'us'.
+01_beat_align	19.66	64.098	44.438	0.1			
+06_iconic_m	64.098	64.869	0.771	0.6	map	A two-handed symmetric gesture. Both hands, with palms facing up, start close together in front of the chest and move horizontally apart to about shoulder-width, as if unfolding a map.	The gesture represents the action of opening or unfolding a physical map to view it.
+01_beat_align	64.869	82.0	17.131	0.1			

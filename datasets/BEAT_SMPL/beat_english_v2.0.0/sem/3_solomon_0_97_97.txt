@@ -1,0 +1,19 @@
+01_beat_align	0	9.803	9.803	0.1			
+01_beat_align	11.452	14.26	2.808	0.1			
+06_iconic_m	14.26	15.26	1.0	0.6	went	The right hand, starting from a clasped position in front of the waist, moves forward and slightly to the right in a short, arc-like pointing motion. The hand shape appears to be an extended index finger with the palm facing down.	The gesture indicates movement away from the speaker, pointing towards a destination, thereby illustrating the action of 'going'.
+01_beat_align	15.26	17.889	2.629	0.1			
+09_metaphoric_m	17.889	19.181	1.292	0.9	never	The left hand, with a flat palm and fingers together, is oriented palm-down in front of the torso. It performs a single, quick, horizontal slicing motion from left to right across the body. The right hand remains relatively still, held open with the palm facing up.	This is a conventional emblematic gesture for negation or refusal. The sharp, cutting motion emphasizes the absolute finality of the word 'never', as if cutting off a possibility.
+01_beat_align	19.181	29.838	10.657	0.1			
+06_iconic_m	29.838	31.077	1.239	0.6	surprised	The left hand, starting near the left shoulder, moves slightly forward and upward while quickly opening from a relaxed state to a spread-fingered, open palm facing forward. The right hand remains relatively still.	This gesture visually represents the feeling of surprise or being taken aback, as if to say 'whoa' or to physically ward off the surprising information.
+01_beat_align	31.077	44.035	12.958	0.1			
+09_metaphoric_m	44.035	45.185	1.15	0.9	while	Both hands, held open with palms facing upwards, move symmetrically in a slight upward and outward motion away from the body at chest level.	The gesture serves to emphasize the duration mentioned, presenting the concept of 'a while' as a period of time.
+01_beat_align	45.185	50.077	4.892	0.1			
+07_iconic_h	50.077	51.713	1.636	0.7	walking	Both hands, with fingers slightly curled and palms facing each other, are held in front of the lower torso. They perform a small, alternating back-and-forth motion, mimicking the arm swing of walking.	The gesture visually represents the physical act of walking.
+01_beat_align	51.713	53.97	2.257	0.1			
+06_iconic_m	53.97	54.97	1.0	0.6	met	With both hands open and palms facing each other, the hands move symmetrically inward from the sides to meet in front of the chest.	The gesture visually represents two separate entities coming together, directly illustrating the concept of meeting or encountering.
+01_beat_align	54.97	57.415	2.445	0.1			
+07_iconic_h	57.415	58.415	1.0	0.7	two	The left hand is raised to head height in front of the body, with the palm facing forward. The index and middle fingers are extended upwards, forming a 'V' shape, while the other fingers are curled down.	The gesture represents the number two, used for counting or enumeration.
+01_beat_align	58.415	61.244	2.829	0.1			
+06_iconic_m	61.244	62.536	1.292	0.6	surprised	Both hands, with open palms facing upwards and forwards, rise simultaneously from the waist area upwards and outwards to about chest height.	This gesture visually represents the feeling of surprise or astonishment, often conveying a sense of 'what can you do?' or being taken aback.
+01_beat_align	62.536	63.787	1.251	0.1			
+06_iconic_m	63.787	64.973	1.186	0.6	world	Both hands, starting close together in front of the lower torso with palms facing each other, move symmetrically outwards and slightly upwards in a large arc, as if outlining the shape of a sphere.	This gesture visually represents the shape of the world or a globe, illustrating the object being named.

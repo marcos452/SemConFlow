@@ -1,0 +1,40 @@
+01_beat_align	0	5.535	5.535	0.1			
+04_deictic_h	5.535	6.66	1.125	0.4	I	The right hand, with the index finger extended upwards and the other fingers curled in, is brought towards the center of the chest, pointing at the speaker's own body. The left hand is held slightly out to the side with the palm facing forward.	This gesture is a self-referential point, indicating the speaker themselves, corresponding to the pronoun 'I' or 'me'.
+01_beat_align	6.66	8.139	1.479	0.1			
+07_iconic_h	8.139	9.556	1.417	0.7	competing	This is a bimanual, symmetric gesture. Both hands are held up in front of the chest, with palms facing each other and fingers slightly curled and spread. The hands move from a wider position inwards towards the center, with the fingers wiggling slightly, as if to represent two entities coming together or interacting.	The gesture visually represents two or more entities or groups coming together and interacting, which directly illustrates the concept of competition or clashing.
+01_beat_align	9.556	12.702	3.146	0.1			
+06_iconic_m	12.702	13.369	0.667	0.6	look	The right hand is raised to eye level, with the index and middle fingers extended in a 'V' shape and the palm facing forward. The hand then moves forward and slightly to the right, away from the face. The left hand remains relatively still near the chest.	This gesture directs the listener's attention towards something, literally meaning 'look at this' or 'see this'. The two fingers often iconically represent the eyes.
+01_beat_align	13.369	14.327	0.958	0.1			
+07_iconic_h	14.327	14.764	0.437	0.7	you	The right hand, with the index finger extended in a pointing shape, moves forward from the chest area towards the listener. The left hand remains relatively still at the side.	To indicate or single out the person being addressed.
+04_deictic_h	13.639	14.139	0.5	0.4	feel	The right hand, with fingers slightly spread and the middle finger extended more than the others, moves upward to touch the center of the upper chest. The palm is oriented towards the body.	This gesture indicates an internal sensation or emotion, locating the abstract concept of 'feeling' within the self, specifically in the chest or heart area.
+01_beat_align	14.764	16.369	1.605	0.1			
+08_metaphoric_l	16.369	17.681	1.312	0.8	connection	Both hands, initially apart at chest level with palms facing each other, move inwards to meet at the center of the body. The fingers interlock as the hands clasp together in front of the chest.	The gesture visually represents the act of two separate things joining or linking together to form a single unit.
+01_beat_align	17.681	19.577	1.896	0.1			
+01_beat_align	20.827	26.681	5.854	0.1			
+01_beat_align	28.16	31.389	3.229	0.1			
+05_iconic_l	31.389	32.619	1.23	0.5	find	The right hand, positioned near the right shoulder, forms a thumbs-up shape with the palm facing inwards. It performs a short, quick upward movement.	This is a conventional thumbs-up gesture, used to signify approval, agreement, or a positive outcome. It serves as an affirmative emphasis on the word.
+01_beat_align	32.619	33.452	0.833	0.1			
+04_deictic_h	33.452	34.202	0.75	0.4	me	The right hand, with the index finger extended and the other fingers curled, moves from a raised position at the side to point directly at the center of the chest. The palm faces inward towards the body.	This is a self-referential gesture, indicating the speaker ('I' or 'me').
+01_beat_align	34.202	36.889	2.687	0.1			
+07_iconic_h	34.285	35.827	1.542	0.7	fills	Both hands, with palms facing up, start in front of the chest and move slightly up and out in a gentle, receiving motion.	The gesture visually represents the concept of being filled, suggesting an acceptance or embracing of something that is entering and occupying the personal space.
+01_beat_align	37.494	38.014	0.52	0.1			
+08_metaphoric_l	38.014	39.577	1.563	0.8	energy	The right hand, formed into a fist with the palm facing inward, performs a short, sharp upward and forward tensing motion near the right shoulder. The left hand remains relatively still near the left chest.	The gesture metaphorically represents a surge of power, strength, or vitality, visually embodying the abstract concept of being filled with energy.
+01_beat_align	39.577	42.952	3.375	0.1			
+06_iconic_m	42.952	43.869	0.917	0.6	have	Both hands, with open palms facing upwards and towards the body, move symmetrically inwards from the sides to the center of the chest.	The gesture signifies possession or ownership by bringing something towards the self.
+01_beat_align	43.869	47.994	4.125	0.1			
+06_iconic_m	47.994	49.014	1.02	0.6	get	The right hand, positioned in front of the right side of the torso with the palm facing up, performs a quick grasping motion by closing the fingers into a C-shape. The left hand remains relatively still at the side.	The grasping motion represents the act of acquiring or taking something, in this context metaphorically representing the concept of requiring or 'taking' time.
+01_beat_align	49.014	50.065	1.051	0.1			
+10_metaphoric_h	50.065	50.785	0.72	1.0	just	A two-handed, symmetrical gesture. Both hands are raised to shoulder height with the index fingers extended upwards and the other fingers curled into a fist. The palms face each other. The hands then perform a short, quick upward and outward flick.	This gesture is used for emphasis, highlighting the word "just" to draw attention to a specific point or to signal a moment of clarification.
+01_beat_align	50.785	50.91	0.125	0.1			
+05_iconic_l	50.91	51.994	1.084	0.5	staying	A quick, one-handed gesture is performed with the right hand. Starting near the right shoulder with a relaxed, slightly open handshape, the hand makes a short, sharp upward flick.	This gesture serves as a beat to add emphasis to the accompanying word, highlighting it as a specific point or qualifier.
+01_beat_align	51.994	54.66	2.666	0.1			
+09_metaphoric_m	54.66	56.16	1.5	0.9	comfortable	Both hands move symmetrically inwards to clasp together in front of the chest.	This gesture metaphorically represents a feeling of ease, contentment, and self-containment.
+01_beat_align	56.16	61.431	5.271	0.1			
+10_metaphoric_h	61.431	63.042	1.611	1.0	balance	Both hands are held symmetrically in front of the upper abdomen, with palms facing upwards and inwards. They perform a slight, oscillating up-and-down motion in unison, as if weighing two objects.	This gesture visually represents the concept of balance, equilibrium, or weighing options, similar to the movement of a scale.
+01_beat_align	63.042	67.285	4.243	0.1			
+01_beat_align	69.691	70.494	0.803	0.1			
+07_iconic_h	70.494	71.827	1.333	0.7	try	A symmetrical two-handed gesture where both hands, with palms facing upwards, start low and to the sides of the body. They then move upwards and inwards in a smooth, scooping motion, coming to rest in front of the upper chest.	This gesture metaphorically represents bringing something forward, presenting an idea, or gathering concepts together for consideration.
+10_metaphoric_h	71.452	72.702	1.25	1.0	something	A two-handed symmetrical gesture where both hands, with open palms facing upwards and fingers slightly curled, move outwards and upwards from the center of the body.	The gesture presents an abstract idea or an unspecified object for consideration, as if offering it to the listener.
+01_beat_align	71.827	75.66	3.833	0.1			
+07_iconic_h	75.66	77.181	1.521	0.7	keep	Both hands, with fingers spread and slightly curled in a claw-like shape, are held up in front of the upper chest, palms facing each other. They move symmetrically inwards towards the center of the chest, as if gathering or holding something.	To retain, hold, or possess something, bringing it close to oneself for safekeeping.
+01_beat_align	77.181	86.0	8.819	0.1			

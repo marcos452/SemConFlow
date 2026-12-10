@@ -1,0 +1,10 @@
+01_beat_align	0	2.014	2.014	0.1			
+07_iconic_h	2.014	3.369	1.355	0.7	happy	The figure remains in a static, neutral position with no discernible arm or hand movement. The arms are held down at the sides.	No gesture is performed, so no specific meaning can be inferred.
+01_beat_align	3.369	9.244	5.875	0.1			
+01_beat_align	10.889	26.827	15.938	0.1			
+01_beat_align	29.035	40.827	11.792	0.1			
+07_iconic_h	40.827	43.043	2.216	0.7	reading	The right hand is raised to chest height on the right side of the body, with the palm oriented forward. The fingers are slightly spread and curled, and they perform a rapid, subtle wiggling motion. The left hand is held stationary near the center of the chest.	This gesture is used to emphasize the word "things" and to visually represent the idea of a list, a variety, or an unspecified collection of items. It often precedes an enumeration of examples.
+01_beat_align	43.043	48.639	5.596	0.1			
+01_beat_align	50.014	71.639	21.625	0.1			
+01_beat_align	73.119	76.285	3.166	0.1			
+04_deictic_h	76.285	81.702	5.417	0.4	me	Both hands, with open palms facing upwards and slightly inwards, are held out in front of the body at waist level. They move slightly upwards and outwards in a small, expansive, symmetrical gesture.	This gesture emphasizes the speaker ('me') as the subject of the phrase, presenting the idea of 'going places with me' for consideration.

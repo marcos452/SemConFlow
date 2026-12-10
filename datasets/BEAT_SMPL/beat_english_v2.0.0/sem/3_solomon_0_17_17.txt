@@ -1,0 +1,34 @@
+01_beat_align	0	9.442	9.442	0.1			
+08_metaphoric_l	9.442	10.442	1.0	0.8	Maybe	A bimanual, symmetrical gesture where both hands are raised to shoulder height with palms facing up, accompanied by a slight shrug of the shoulders.	This gesture is a conventional emblem for uncertainty, questioning, or indicating a lack of knowledge, directly reinforcing the meaning of the word "maybe."
+01_beat_align	10.442	12.769	2.327	0.1			
+07_iconic_h	12.769	13.769	1.0	0.7	come	The right hand is raised to shoulder height with the palm facing inwards towards the body. The fingers are repeatedly curled inwards in a beckoning motion, inviting someone to approach. The left hand remains resting at the side.	This is a conventional gesture used to summon or ask someone to approach or move closer.
+01_beat_align	13.769	14.259	0.49	0.1			
+03_deictic_m	14.259	15.259	1.0	0.3	we	The right hand, starting from a position near the right shoulder, sweeps horizontally across the chest to the left side. The left hand remains stationary near the hip.	This gesture is used to refer to a group that includes the speaker, signifying 'us' or 'we'. The sweeping motion encompasses the speaker and implies the inclusion of others.
+01_beat_align	15.259	16.075	0.816	0.1			
+09_metaphoric_m	16.075	17.075	1.0	0.9	direct	A one-handed gesture is made with the right hand. The hand is raised to shoulder level with the palm facing forward and the fingers held straight and together, pointing upwards. The hand is held statically in this position.	This gesture is commonly used to mean "stop" or "halt." In this context, it serves as a command or a directive, emphasizing the instruction being given.
+01_beat_align	17.075	18.046	0.971	0.1			
+07_iconic_h	18.046	19.046	1.0	0.7	comes	A one-handed gesture is performed with the right hand. The hand, with the palm facing upwards and fingers slightly curled, starts near the right shoulder and moves inward towards the chest in a short, beckoning motion.	This gesture iconically represents the action of 'coming' towards the speaker, as if beckoning or inviting someone to approach.
+01_beat_align	19.046	20.241	1.195	0.1			
+06_iconic_m	20.241	21.241	1.0	0.6	wow	The right hand, with fingers spread and palm facing forward, moves quickly from near the right side of the face in an outward and slightly downward arc, ending in front of the right shoulder. The left hand remains relaxed at the side.	Expresses surprise, astonishment, or being impressed, as if being physically pushed back by the information or sight.
+01_beat_align	21.241	21.358	0.117	0.1			
+07_iconic_h	21.358	22.358	1.0	0.7	fat	A symmetrical two-handed gesture. Both hands, in a claw-like shape with palms facing each other, start in front of the chest. They then move outwards and slightly downwards in a curved path, as if outlining the shape of a large, round belly.	The gesture visually represents a large physical size, specifically a large stomach or body, to illustrate the concept of being 'fat'.
+01_beat_align	22.358	22.595	0.237	0.1			
+07_iconic_h	22.595	23.595	1.0	0.7	no	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing forward. The hand then wags from side to side. The left hand is held stationary near the left shoulder.	A conventional gesture of negation, prohibition, or disagreement, meaning 'no' or 'don't'.
+01_beat_align	23.595	23.755	0.16	0.1			
+04_deictic_h	23.755	24.755	1.0	0.4	you	The right hand, with the index finger extended and palm facing down, points forward in a short, deliberate motion. The left hand is held stationary near the chest.	To indicate the person being addressed.
+01_beat_align	24.755	24.868	0.113	0.1			
+07_iconic_h	24.868	25.868	1.0	0.7	hurt	Both hands, shaped like claws with palms facing the body, are brought to the center of the chest and make a small, inward clutching motion towards the heart area.	This gesture metaphorically represents feeling emotional pain or distress, as if one has been physically struck in the heart.
+01_beat_align	25.868	27.952	2.084	0.1			
+01_beat_align	29.637	34.421	4.784	0.1			
+01_beat_align	35.421	36.862	1.441	0.1			
+01_beat_align	37.862	46.66	8.798	0.1			
+01_beat_align	47.66	50.039	2.379	0.1			
+01_beat_align	51.039	54.713	3.674	0.1			
+03_deictic_m	54.713	55.713	1.0	0.3	children	The speaker performs a gesture with their right hand. With a flat hand and palm facing downwards, they make a short, downward patting motion in the space to their right, at about waist height. The left hand remains inactive by their side.	This gesture is used to indicate the height of children, visually representing their shorter stature compared to adults.
+01_beat_align	55.713	57.043	1.33	0.1			
+03_deictic_m	57.043	58.043	1.0	0.3	okay	The right hand is raised to shoulder height, forming the 'A-OK' sign with the thumb and index finger touching to create a circle and the other fingers extended. The palm faces forward. The left hand remains relatively still by the side.	The gesture signifies agreement, acceptance, or that everything is fine, directly corresponding to the spoken word 'okay'.
+01_beat_align	58.043	70.167	12.124	0.1			
+06_iconic_m	70.167	71.167	1.0	0.6	no	This is a head gesture. The head shakes from side to side, turning first to the right and then to the left. The hands remain stationary, with the right hand on the hip and the left hand by the side.	This is a conventional gesture used to express negation, disagreement, or refusal, directly reinforcing the spoken word.
+01_beat_align	71.167	76.414	5.247	0.1			
+06_iconic_m	76.414	77.414	1.0	0.6	fat	With both hands starting at the hips, the person makes a symmetrical, outward arcing motion in front of the lower torso, as if outlining the shape of a large belly. The palms are oriented towards the body.	The gesture visually represents the size and shape of a large stomach to illustrate the concept of being 'fat'.
+01_beat_align	77.414	87	9.586	0.1			

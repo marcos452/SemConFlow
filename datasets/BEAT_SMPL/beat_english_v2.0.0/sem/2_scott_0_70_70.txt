@@ -1,0 +1,30 @@
+01_beat_align	0	5.452	5.452	0.1			
+05_iconic_l	5.452	7.139	1.687	0.5	pay	The right hand, held in a flat, palm-up shape, moves slightly forward and upward from the hip area. The left hand remains stationary at the side.	This gesture iconically represents the act of giving or receiving payment, as if handing over money.
+01_beat_align	7.139	8.306	1.167	0.1			
+03_deictic_m	8.306	9.702	1.396	0.3	Orlando	The right hand, with a relaxed and slightly open shape and palm facing down, makes a small, quick downward arc from the right shoulder area. The left hand remains relatively still by the side.	This gesture serves to add rhythmic emphasis to the word 'Orlando', marking it as an important piece of information in the narrative.
+01_beat_align	9.702	14.535	4.833	0.1			
+05_iconic_l	14.535	15.785	1.25	0.5	one	The speaker raises their right hand to shoulder level, extending the index finger upwards while the other fingers are curled into the palm. The palm faces forward.	This gesture visually represents the number 'one', used for enumeration or to emphasize a single item.
+01_beat_align	15.785	19.181	3.396	0.1			
+03_deictic_m	19.181	20.556	1.375	0.3	this	The right hand is raised to the side of the head, with the index finger extended and pointing upwards. The palm faces inwards. The hand makes a short, sharp upward flick.	The gesture points towards the speaker's head, metaphorically indicating 'this idea' or 'this concept' that is being introduced.
+01_beat_align	20.556	24.514	3.958	0.1			
+01_beat_align	26.264	27.619	1.355	0.1			
+05_iconic_l	27.619	28.994	1.375	0.5	try	The right hand is raised to the side of the head, with the index finger extended upwards and the other fingers closed into a fist. The palm is oriented towards the left. The hand makes a slight upward movement as it holds this position.	This gesture, commonly associated with having an idea or making a point, is used here to emphasize the word 'try'. It suggests that the act of trying is a specific, considered idea or proposal.
+01_beat_align	28.994	29.139	0.145	0.1			
+01_beat_align	29.764	30.077	0.313	0.1			
+03_deictic_m	30.077	31.494	1.417	0.3	park	The right hand, with the palm facing down, makes a short, downward patting or sweeping motion in front of the right side of the chest. The left hand is held stationary near the center of the chest.	The gesture depicts a flat, expansive area, representing the physical space of the park.
+01_beat_align	31.494	31.639	0.145	0.1			
+05_iconic_l	31.639	33.169	1.53	0.5	try	Both hands, with palms facing up and fingers loosely together, start in front of the lower chest. They then move slightly upwards and outwards in a small, symmetrical opening motion, as if presenting or offering something.	The gesture visually represents offering or presenting the 'things' to be tried, inviting consideration.
+01_beat_align	33.169	35.431	2.262	0.1			
+01_beat_align	37.555	37.681	0.126	0.1			
+06_iconic_m	37.681	39.639	1.958	0.6	behind	The speaker performs a two-handed gesture. The right hand, with an open palm and spread fingers, starts in front of the chest and sweeps backward and to the right, ending beside the torso. The left hand remains relatively stationary in front of the left side of the chest, also with an open palm.	The gesture visually represents the spatial concept of being in a location to the rear or 'behind the scenes', illustrating the unseen workings of something.
+01_beat_align	39.639	39.972	0.333	0.1			
+07_iconic_h	39.972	40.972	1.0	0.7	scared	Both hands are raised symmetrically to shoulder height in front of the body, with palms facing forward and fingers spread in a tense, claw-like shape. The arms are bent at the elbows, and the overall posture is slightly crouched and defensive.	The gesture conveys a state of fear, shock, or being startled. It acts as a defensive or protective posture, as if warding off a perceived threat.
+01_beat_align	40.972	46.702	5.73	0.1			
+02_deictic_l	46.702	47.764	1.062	0.2	my	The right hand, with a flat palm facing inward, moves to tap the center of the chest. The left hand remains resting at the side.	The gesture indicates self-reference, emphasizing possession or personal connection to the idea being expressed.
+01_beat_align	47.764	49.931	2.167	0.1			
+09_metaphoric_m	49.931	51.904	1.973	0.9	later	The right hand, with the index finger extended and other fingers curled, is raised to shoulder height and then flicked backwards over the right shoulder.	This gesture metaphorically represents the past, using the space behind the speaker to signify 'before now' or 'ago'. There is a slight mismatch with the spoken word 'later', which refers to the future, but the gesture itself is a common convention for referring to past events.
+01_beat_align	51.904	54.139	2.235	0.1			
+06_iconic_m	54.139	55.514	1.375	0.6	Back	A right-handed gesture where the hand, in a relaxed, slightly open shape with the palm facing inwards, starts near the right shoulder and moves backward in a short, distinct arc.	The gesture physically represents the concept of moving backward, in this context referring to going back in time.
+01_beat_align	55.514	55.634	0.12	0.1			
+01_beat_align	58.139	58.827	0.688	0.1			
+06_iconic_m	58.827	61.178	2.351	0.6	exciting	A symmetrical two-handed gesture where both arms are raised high and wide, reaching about head level. The hands are open with palms facing forward, and the arms expand outwards from the body, creating a large, open posture.	This expansive gesture metaphorically represents the large scale and intensity of the feeling of excitement, conveying enthusiasm and a strong positive emotion.

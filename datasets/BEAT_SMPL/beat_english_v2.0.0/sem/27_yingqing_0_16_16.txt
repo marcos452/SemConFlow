@@ -1,0 +1,23 @@
+01_beat_align	0	15.202	15.202	0.1			
+09_metaphoric_m	15.202	16.202	1.0	0.9	no	The primary gesture is a side-to-side headshake. The hands are held stationary and are not involved in the gesture.	This is a conventional gesture indicating negation, denial, or refusal.
+01_beat_align	16.202	17.535	1.333	0.1			
+09_metaphoric_m	17.535	18.452	0.917	0.9	no	The right hand is raised to head level with an open palm facing forward, and it shakes from side to side. The left hand is also raised but remains relatively still.	A conventional gesture of negation, refusal, or disagreement.
+01_beat_align	18.452	21.285	2.833	0.1			
+01_beat_align	24.431	26.994	2.563	0.1			
+01_beat_align	28.66	29.785	1.125	0.1			
+07_iconic_h	29.785	30.535	0.75	0.7	suitcase	The right hand forms a fist, as if gripping a handle, with the palm facing the body. The hand is positioned down by the right hip and makes a slight, repetitive up-and-down bouncing motion.	The gesture depicts the action of carrying a suitcase by its handle, with the bouncing motion suggesting the weight of the object as one walks.
+01_beat_align	30.535	30.827	0.292	0.1			
+01_beat_align	32.119	37.408	5.289	0.1			
+07_iconic_h	37.408	38.408	1.0	0.7	phone	The right hand forms a 'call me' gesture, with the thumb and pinky extended and the other fingers curled. It is raised to the side of the head, with the thumb pointing towards the mouth and the pinky towards the ear. The left hand remains down at the side.	This gesture represents a telephone or the act of making a phone call.
+01_beat_align	38.408	44.098	5.69	0.1			
+03_deictic_m	44.098	44.827	0.729	0.3	next	Both hands are raised to chest level, open with palms facing forward. They then push forward slightly in a symmetrical, presenting motion.	This gesture is used to introduce or bring forward the next topic or point in a discussion, metaphorically 'presenting' it to the audience.
+01_beat_align	44.827	45.192	0.365	0.1			
+07_iconic_h	45.192	45.869	0.677	0.7	breakfast	A two-handed symmetric gesture where both hands, in a cupped or C-shape with palms facing the body, move from the chest area up towards the mouth, mimicking the action of bringing food or a drink to the mouth.	The gesture pantomimes the act of eating or drinking, directly representing the concept of having a meal, in this case, breakfast.
+01_beat_align	45.869	58.115	12.246	0.1			
+07_iconic_h	58.115	58.785	0.67	0.7	touch	The right hand is raised to head level with the index finger extended upwards and the other fingers curled. It performs a small, deliberate pointing or tapping motion upwards and slightly to the left. The left hand remains relaxed at the side.	The gesture indicates or points to a specific location or object, signifying the place to be touched or the act of touching itself.
+01_beat_align	58.785	61.223	2.438	0.1			
+01_beat_align	62.494	62.827	0.333	0.1			
+01_beat_align	64.889	75.264	10.375	0.1			
+01_beat_align	78.889	81.847	2.958	0.1			
+03_deictic_m	81.847	83.077	1.23	0.3	temple	The right hand, formed into a fist with the palm facing inwards, starts near the right shoulder and makes a short, forward thrusting motion towards the front. The left hand remains relaxed at the side.	The gesture indicates a forward direction, pointing towards the location being discussed (the temple).
+01_beat_align	83.077	89.25	6.173	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	20.66	20.66	0.1			
+06_iconic_m	20.66	21.544	0.884	0.6	scrap	The right hand, with fingers slightly curled and palm facing down, starts in front of the right side of the body. It then moves sharply downwards and slightly to the right while closing into a fist, as if grabbing and discarding something.	To discard or get rid of something, visually representing the act of throwing something away or into a scrap pile.
+01_beat_align	21.544	43.249	21.705	0.1			
+09_metaphoric_m	43.249	44.249	1.0	0.9	again	The speaker performs a small, quick flick with their right hand. The hand, in a relaxed open shape with the palm facing up, moves slightly forward and upward from a resting position near the right hip.	This gesture adds emphasis to the word it accompanies, marking the rhythm of the speech.
+01_beat_align	44.249	45.0	0.751	0.1			

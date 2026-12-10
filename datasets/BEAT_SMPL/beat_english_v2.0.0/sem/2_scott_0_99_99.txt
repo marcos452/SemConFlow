@@ -1,0 +1,17 @@
+01_beat_align	0	8.84	8.84	0.1			
+03_deictic_m	8.84	9.84	1.0	0.3	I	The right hand, with fingers held together, moves from a raised position near the right shoulder to tap or point at the center of the chest. The palm is oriented towards the body, and the left hand remains inactive by the side.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	9.84	11.089	1.249	0.1			
+01_beat_align	12.089	13.994	1.905	0.1			
+09_metaphoric_m	13.994	14.994	1.0	0.9	However	The right hand, with a relaxed, open palm facing upwards, moves slightly up and forward from the waist area in a small, presentational gesture. The left hand remains still at the side.	The gesture introduces a contrasting point or a new piece of information, as if presenting an alternative idea for consideration.
+01_beat_align	14.994	18.202	3.208	0.1			
+08_metaphoric_l	18.202	19.613	1.411	0.8	public	With both hands open and palms facing forward, the speaker pushes them outwards and slightly upwards from the chest area in a symmetric motion.	The gesture visually represents the concept of 'public' by indicating a broad, open space or a collective group of people, suggesting something is for everyone or out in the open.
+01_beat_align	19.613	22.979	3.366	0.1			
+06_iconic_m	22.979	23.979	1.0	0.6	drink	The right hand, shaped as if holding a cup with the thumb extended, is raised to the mouth area. The hand then tilts backward, simulating the action of drinking from the container. The left hand remains stationary at the side.	The gesture represents the action of drinking something from a cup or glass.
+01_beat_align	23.979	29.369	5.39	0.1			
+07_iconic_h	29.369	33.41	4.041	0.7	shuffling	The entire body sways from side to side, with the head and torso slumped forward. The feet take small, dragging steps, and the arms, with relaxed hands, hang limply at the sides, swinging slightly with the body's motion.	The gesture directly illustrates the physical act of shuffling, mimicking a slow, tired, or zombie-like walk to match the speaker's narrative.
+01_beat_align	33.41	34.139	0.729	0.1			
+09_metaphoric_m	34.139	35.721	1.582	0.9	extremely	A one-handed gesture is made with the left hand. With an open palm facing forward and fingers spread, the hand moves in a small, fluid, outward and upward arc at waist level to emphasize the word.	The gesture serves to amplify or add emphasis to the word 'extremely,' suggesting a high degree or intensity.
+01_beat_align	35.721	38.264	2.543	0.1			
+01_beat_align	40.21	43.619	3.409	0.1			
+09_metaphoric_m	43.619	44.764	1.145	0.9	many	Both hands, with open palms facing upwards and fingers spread, move symmetrically outwards and slightly upwards from the chest area, as if to encompass a large space.	The gesture visually represents a large quantity or a wide expanse, reinforcing the idea of a large number.
+01_beat_align	44.764	47.0	2.236	0.1			

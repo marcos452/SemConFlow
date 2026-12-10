@@ -1,0 +1,6 @@
+01_beat_align	0	3.216	3.216	0.1			
+01_beat_align	4.216	19.395	15.179	0.1			
+04_deictic_h	19.395	20.395	1.0	0.4	One	The right hand, with a relaxed and slightly open shape, moves from the right side of the chest outwards and slightly downwards to the side. The left hand remains relatively stationary near the left side of the chest.	To indicate removal, exclusion, or movement away from a central point or the self.
+01_beat_align	20.395	55.056	34.661	0.1			
+09_metaphoric_m	20.52	21.52	1.0	0.9	hot	Both hands are raised to the sides of the head, with palms facing inwards and fingers spread. The hands then perform a quick, repetitive fanning or fluttering motion away from the head.	This gesture mimes the action of fanning oneself to cool down, visually representing the sensation of being hot or overheated.
+01_beat_align	56.452	71.0	14.548	0.1			

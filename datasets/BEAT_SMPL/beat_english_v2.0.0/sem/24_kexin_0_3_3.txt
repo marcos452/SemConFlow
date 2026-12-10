@@ -1,0 +1,30 @@
+01_beat_align	0	1.139	1.139	0.1			
+03_deictic_m	1.139	2.41	1.271	0.3	my	The right hand, shaped as a flat hand with the palm facing the body, moves from a resting position at the side upwards and inwards to touch the center of the chest. The left hand remains inactive at the side.	This gesture is a form of self-reference, pointing to the speaker to emphasize possession or that the following statement is a personal opinion.
+01_beat_align	2.41	3.547	1.137	0.1			
+03_deictic_m	3.547	4.547	1.0	0.3	me	The right hand, with the index finger extended, moves from a position slightly in front of the body to point directly at the center of the chest. The left hand remains relatively still near the chest.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	4.547	4.66	0.113	0.1			
+05_iconic_l	4.66	5.639	0.979	0.5	became	Both hands, with palms facing up and fingers together, start close to the center of the chest. They then move symmetrically outwards and slightly upwards in a smooth, presenting motion.	The gesture visually represents a transformation or the presentation of a new state or result, aligning with the concept of 'becoming'.
+01_beat_align	5.639	21.963	16.324	0.1			
+05_iconic_l	21.963	22.963	1.0	0.5	talking	The right hand is raised to shoulder height in front of the body, with an open palm facing forward and fingers slightly spread. It performs a small, repetitive back-and-forth motion. The left hand remains in a neutral position at the side.	This gesture accompanies speech to add emphasis, regulate conversational flow, or simply as a natural part of expressive communication. It signifies the act of speaking or explaining.
+01_beat_align	22.963	23.077	0.114	0.1			
+06_iconic_m	23.077	24.306	1.229	0.6	know	The right hand, with a flat shape and palm facing up, makes a short, quick upward and forward movement from the right side of the chest.	The gesture emphasizes the speaker's certainty or the act of presenting a known fact.
+01_beat_align	24.306	28.081	3.775	0.1			
+05_iconic_l	28.081	29.202	1.121	0.5	communication	Both hands are held in front of the mouth in a 'C' shape, with palms facing each other. The hands then move alternately forward and backward in a reciprocating motion.	This is the American Sign Language (ASL) sign for 'communication' or 'communicate', representing the back-and-forth exchange of information between two parties.
+01_beat_align	29.202	34.262	5.06	0.1			
+03_deictic_m	34.262	35.262	1.0	0.3	myself	The right hand, formed into a fist with the thumb on top, moves inward to tap the center of the chest. The left hand remains relaxed at the side.	To refer to oneself, the speaker.
+01_beat_align	35.262	36.973	1.711	0.1			
+05_iconic_l	36.973	37.973	1.0	0.5	become	A symmetrical bimanual gesture where both open hands, with palms facing up, start low near the hips and move in an upward and outward arc away from the body, ending around chest level.	This gesture metaphorically represents a process of transformation, emergence, or development, as if something is unfolding or coming into being.
+08_metaphoric_l	37.994	39.358	1.364	0.8	Other	The speaker performs a right-handed gesture. With the index finger extended and other fingers curled, the hand, palm facing inward, sweeps from the right side of the body across the chest to the left.	The gesture indicates a separate or alternative category, entity, or concept, distinct from what was previously mentioned.
+01_beat_align	37.973	41.639	3.666	0.1			
+06_iconic_m	41.639	42.927	1.288	0.6	feel	The right hand, with a relaxed shape, moves upward and inward to touch the upper chest, with the palm facing the body. The left hand remains inactive by the side.	This gesture points to the chest/heart area, metaphorically representing the self as the source of internal emotions or sensations. It emphasizes a personal, internal experience.
+01_beat_align	42.927	46.806	3.879	0.1			
+08_metaphoric_l	46.806	48.256	1.45	0.8	same	A two-handed symmetric gesture where both hands, in a 'Y' shape (thumb and pinky extended), start apart in front of the torso with palms facing forward. The hands then move horizontally towards each other until they meet at the midline.	This is the American Sign Language (ASL) sign for 'same' or 'alike', indicating similarity or identity.
+01_beat_align	48.256	49.139	0.883	0.1			
+05_iconic_l	49.139	50.089	0.95	0.5	use	A bimanual, symmetrical gesture where both hands, with palms facing upwards, move forward and slightly outward from the body at waist level in a presenting motion.	The gesture represents offering or making something available for application or use.
+01_beat_align	50.089	50.555	0.466	0.1			
+09_metaphoric_m	50.555	51.555	1.0	0.9	different	The right hand, with the index finger extended and other fingers curled, starts in front of the chest with the palm facing inwards. It then moves in a short arc outwards and to the right, away from the body. The left hand remains stationary at the side.	The gesture visually separates or pushes something aside, signifying the concept of being 'different', 'separate', or 'other'.
+01_beat_align	51.555	53.639	2.084	0.1			
+05_iconic_l	53.639	55.091	1.452	0.5	shifted	The right hand, with fingers curled in a grasping shape and palm facing left, makes a quick, short horizontal movement from the right side of the body towards the left. The left hand remains at the side.	The gesture illustrates the action of moving or displacing something from one position to another, directly representing the concept of shifting.
+01_beat_align	55.091	60.589	5.498	0.1			
+09_metaphoric_m	60.589	61.589	1.0	0.9	different	A one-handed gesture is performed with the right hand. Starting near the center of the torso with the index finger extended and the palm oriented downwards, the hand sweeps outwards to the right, away from the body.	This gesture visually represents separation or distinction, pushing one concept away from another to illustrate that they are not the same.
+01_beat_align	61.589	77.0	15.411	0.1			

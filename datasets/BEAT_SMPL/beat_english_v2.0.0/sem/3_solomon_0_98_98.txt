@@ -1,0 +1,11 @@
+01_beat_align	0	18.479	18.479	0.1			
+09_metaphoric_m	18.479	19.994	1.515	0.9	all	Both hands, with fingers spread and palms facing up, start near the shoulders and sweep outwards and slightly downwards in a symmetrical, expansive motion.	The gesture emphasizes inclusiveness or a large quantity, visually representing the concept of 'everyone' or 'everything'.
+01_beat_align	19.994	23.237	3.243	0.1			
+07_iconic_h	23.237	25.286	2.049	0.7	ride	The right hand, formed into a fist as if gripping handlebars with the palm facing inwards, moves in a short arc from the right side of the chest towards the center of the body. The left hand remains relatively still by the side.	The gesture imitates the action of holding onto handlebars, representing the act of riding something like a bicycle, motorcycle, or an amusement park ride.
+01_beat_align	25.286	34.36	9.074	0.1			
+04_deictic_h	34.36	35.36	1.0	0.4	that	The right hand, held in a relaxed, slightly open shape with the palm facing downwards and to the left, makes a small, quick movement forward and to the left, starting from the right side of the body.	The gesture serves to point to or indicate a specific object, person, or concept being referred to, directing the listener's attention.
+01_beat_align	35.36	35.789	0.429	0.1			
+09_metaphoric_m	35.789	37.264	1.475	0.9	together	A two-handed symmetrical gesture where both hands, with palms facing each other, move horizontally inward from shoulder-width apart to meet in front of the chest.	This gesture visually represents the concept of bringing separate elements into a single unit or group, directly illustrating the idea of unity or combination.
+01_beat_align	37.264	37.687	0.423	0.1			
+06_iconic_m	37.687	39.139	1.452	0.6	huge	A bimanual, symmetrical gesture where both open hands, with palms facing each other, start near the center of the torso and move outwards and slightly upwards, as if outlining the shape of a large, wide object.	The gesture visually represents and emphasizes the concept of something being very large in size or scale.
+01_beat_align	39.139	50.0	10.861	0.1			

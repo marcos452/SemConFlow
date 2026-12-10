@@ -1,0 +1,14 @@
+01_beat_align	0	3.178	3.178	0.1			
+06_iconic_m	3.178	4.178	1.0	0.6	asked	Both hands are brought together in front of the chest with palms facing each other and fingers curved. The hands then interlock or link fingers together.	The gesture visually represents the concept of connection, unity, or a bond, symbolizing the close relationship between friends.
+01_beat_align	4.178	27.889	23.711	0.1			
+06_iconic_m	27.889	29.481	1.592	0.6	shocked	Both hands are raised symmetrically to shoulder height, positioned on either side of the head. The palms face forward with fingers spread apart.	This gesture expresses a strong sense of surprise, shock, or astonishment, as if being taken aback by an unexpected event.
+01_beat_align	29.481	31.076	1.595	0.1			
+09_metaphoric_m	31.076	32.076	1.0	0.9	plan	A symmetric two-handed gesture where both hands are raised to chest height in front of the body. The palms face each other, and the fingers are spread and pointing upwards. The hands are held steady in this position.	This gesture metaphorically outlines a conceptual space, representing the 'plan' as a defined idea or framework being held or presented.
+01_beat_align	32.076	33.941	1.865	0.1			
+01_beat_align	34.941	39.024	4.083	0.1			
+09_metaphoric_m	39.024	41.264	2.24	0.9	how	A symmetric, two-handed gesture where both open hands, with palms facing upwards, move slightly up and out from the sides of the body at waist level. This is accompanied by a slight shrug of the shoulders.	This gesture expresses questioning, surprise, or bewilderment, seeking an explanation for something unknown or unexpected.
+01_beat_align	41.264	48.031	6.767	0.1			
+04_deictic_h	48.031	49.031	1.0	0.4	me	With both hands open and palms facing inward, the person symmetrically taps their upper chest once.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	49.031	52.424	3.393	0.1			
+09_metaphoric_m	52.424	53.785	1.361	0.9	completely	Both hands are raised to shoulder height with the palms facing forward and fingers spread. They then move symmetrically outwards and slightly downwards in a small, quick, expansive motion.	This gesture emphasizes the idea of totality, wholeness, or encompassing everything, reinforcing the meaning of the word "completely".
+01_beat_align	53.785	55.0	1.215	0.1			

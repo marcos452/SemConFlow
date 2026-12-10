@@ -1,0 +1,10 @@
+01_beat_align	0	12.264	12.264	0.1			
+01_beat_align	14.355	16.494	2.139	0.1			
+01_beat_align	18.062	24.223	6.161	0.1			
+05_iconic_l	24.223	25.369	1.146	0.5	standing	The figure adopts a static, upright pose. Both arms are slightly bent with hands held near the waist, and the legs are straight, supporting the body in a neutral standing position.	The gesture is a literal, physical representation of the state of standing.
+01_beat_align	25.369	33.202	7.833	0.1			
+01_beat_align	35.098	64.431	29.333	0.1			
+05_iconic_l	64.431	68.508	4.077	0.5	gose	Both hands, held at waist level with palms facing upwards, move symmetrically outwards and slightly forwards in a small, presenting motion.	The gesture adds emphasis to the verb 'goes', highlighting the action of movement or travel.
+01_beat_align	68.508	70.056	1.548	0.1			
+09_metaphoric_m	70.056	71.715	1.659	0.9	very	Both hands, held with palms facing upwards and slightly inwards, start close together in front of the lower abdomen. They then move in a short, quick, symmetrical arc outwards and slightly upwards.	The gesture adds emphasis to the word 'very,' conveying sincerity and the great extent of the speaker's happiness. The open, upward-facing palms suggest genuineness and an offering of help.
+01_beat_align	71.715	82.0	10.285	0.1			

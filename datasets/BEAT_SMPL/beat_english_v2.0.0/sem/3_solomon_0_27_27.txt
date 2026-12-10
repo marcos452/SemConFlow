@@ -1,0 +1,18 @@
+01_beat_align	0	29.827	29.827	0.1			
+01_beat_align	31.509	36.219	4.71	0.1			
+01_beat_align	37.765	46.232	8.467	0.1			
+09_metaphoric_m	46.232	47.232	1.0	0.9	past	The right hand, with a relatively flat or open shape, starts near the right shoulder and moves backward over the shoulder in a single, distinct motion, as if tossing something behind. The left hand remains inactive at the side.	This gesture spatially represents the temporal concept of the past, indicating something that has already happened or is 'behind' the speaker in time.
+01_beat_align	47.232	47.779	0.547	0.1			
+09_metaphoric_m	47.779	49.223	1.444	0.9	different	The right hand is raised to shoulder height with an open palm, fingers spread, and palm facing forward. As the word is spoken, the hand makes a small, quick waving motion to the right. The left hand remains inactive by the side.	This gesture appears to be a form of emphasis on the word, possibly indicating separation or distinction, akin to setting something aside.
+01_beat_align	49.223	50.374	1.151	0.1			
+06_iconic_m	50.374	51.374	1.0	0.6	Arc	The left hand, with a relaxed and slightly cupped shape and palm facing down, sweeps in a smooth downward arc from the left side of the body to the right, in front of the torso. The right hand remains stationary on the hip.	The gesture visually represents the concept of a 'character arc,' outlining the path of a character's journey or development over time.
+01_beat_align	51.374	65.327	13.953	0.1			
+01_beat_align	66.952	71.41	4.458	0.1			
+06_iconic_m	71.41	72.522	1.112	0.6	closed	Both hands, with palms facing each other, move symmetrically inward from a separated position in front of the chest, coming together at the centerline.	The gesture visually represents the action of bringing two separate parts together to shut or end something, such as closing a book or a container.
+01_beat_align	72.522	76.494	3.972	0.1			
+06_iconic_m	76.494	77.244	0.75	0.6	open	This is a two-handed symmetrical gesture where both open hands, with palms facing up and forward, move outwards and slightly upwards from the center of the chest.	The gesture illustrates the concept of opening, presenting, or revealing something.
+01_beat_align	77.244	77.931	0.687	0.1			
+06_iconic_m	77.931	78.541	0.61	0.6	think	The right hand is raised to the side of the head, with the index finger pointing towards the temple. The palm faces inwards as the hand makes contact with the head.	To indicate the process of thinking, pondering, or using one's brain.
+01_beat_align	78.541	82.994	4.453	0.1			
+06_iconic_m	82.994	84.136	1.142	0.6	flop	A one-handed gesture performed with the right hand. Starting from a slightly raised position at waist level, the hand, held in a relaxed, limp shape, quickly drops downwards from the wrist to hang by the side of the body.	This gesture visually represents the concept of failure, collapse, or lack of success, mimicking the action of something falling flat.
+01_beat_align	84.136	88	3.864	0.1			

@@ -1,0 +1,9 @@
+01_beat_align	0	2.454	2.454	0.1			
+04_deictic_h	2.454	3.202	0.748	0.4	my	The right hand, with a flat palm facing the body, is placed on the upper chest. The left hand remains relatively still in a similar position.	This is a deictic gesture pointing to the self, indicating possession or personal reference.
+01_beat_align	3.202	7.431	4.229	0.1			
+07_iconic_h	7.431	7.952	0.521	0.7	joined	A two-handed symmetrical gesture where both hands, with palms facing each other, move inwards from the sides at chest level to meet and clasp together in the center of the body.	To represent the act of two or more things coming together, uniting, or connecting.
+01_beat_align	7.952	17.294	9.342	0.1			
+03_deictic_m	17.294	18.294	1.0	0.3	door	A right-handed gesture is performed. The right hand, shaped as if gripping a doorknob, starts in front of the right side of the chest. It then makes a twisting motion to the right and pulls back, mimicking the action of turning a doorknob and opening a door. The left hand remains relatively still.	To open a door by turning a knob and pulling it.
+01_beat_align	18.294	37.598	19.304	0.1			
+04_deictic_h	37.598	38.323	0.725	0.4	them	A symmetric, two-handed gesture. Both hands, with palms facing upwards, start near the lower chest and move slightly outwards and forwards in a small, presenting or shrugging motion.	The gesture refers to a third-person plural entity ('them'), indicating or presenting this group as the subject of the statement. It can also carry a sense of resignation or dismissal, as in 'what can you do about them?'.
+01_beat_align	38.323	40.0	1.677	0.1			

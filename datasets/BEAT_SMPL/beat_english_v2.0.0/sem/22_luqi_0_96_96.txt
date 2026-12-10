@@ -1,0 +1,23 @@
+01_beat_align	0	2.701	2.701	0.1			
+06_iconic_m	2.701	3.264	0.563	0.6	asked	Both hands are raised symmetrically to chest level in front of the body. The palms are oriented upwards in a slightly cupped or open shape.	This gesture commonly signifies questioning, pleading, or making a request, visually representing the act of asking for something or for an answer.
+01_beat_align	3.264	9.647	6.383	0.1			
+05_iconic_l	9.647	10.452	0.805	0.5	jointed	Both hands move towards the center of the body at chest level, with palms facing each other. The index fingers of both hands then hook or interlock together.	To represent the concept of being connected or linked together, like a joint.
+01_beat_align	10.452	14.698	4.246	0.1			
+03_deictic_m	14.698	15.181	0.483	0.3	I	The left hand, with the index finger extended and other fingers curled into a fist, moves from the side to point at and tap the center of the chest. The palm is oriented towards the body.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	15.181	21.39	6.209	0.1			
+05_iconic_l	21.39	21.994	0.604	0.5	ran	This is a two-handed, symmetrical gesture. Both hands are formed into loose fists and held at the sides of the body. The arms then swing back and forth in an alternating motion, mimicking the arm movements associated with running.	The gesture visually represents the physical act of running.
+01_beat_align	21.994	22.972	0.978	0.1			
+01_beat_align	24.869	25.431	0.562	0.1			
+01_beat_align	27.744	28.677	0.933	0.1			
+08_metaphoric_l	28.677	29.677	1.0	0.8	when	The right hand is raised to shoulder height, with the index finger pointing upwards and the palm facing forward. The hand makes a small, quick upward flicking motion.	This gesture is used to add emphasis to the word being spoken, marking it as an important part of the question.
+01_beat_align	29.677	30.608	0.931	0.1			
+05_iconic_l	30.608	31.389	0.781	0.5	shocked	Both hands, open with fingers spread and palms facing forward, are quickly raised to the sides of the head in a symmetrical motion.	This gesture is a conventional representation of shock, surprise, or alarm, often used to express being startled or overwhelmed by information.
+01_beat_align	31.389	34.101	2.712	0.1			
+08_metaphoric_l	34.101	34.619	0.518	0.8	plan	The right hand, with a flat palm facing downwards, makes a smooth, horizontal sweeping motion from right to left across the front of the body at waist level, while the left hand remains relatively still.	The gesture metaphorically represents laying out a foundation or creating a stable base, suggesting the structured and organized nature of a plan.
+01_beat_align	34.619	37.108	2.489	0.1			
+01_beat_align	38.014	45.48	7.466	0.1			
+06_iconic_m	45.48	47.139	1.659	0.6	I asked	The speaker brings their right hand, with fingers together and pointing up, palm facing inward, to tap their own chest.	This gesture is a self-referential deictic, pointing to the speaker to emphasize that 'I' am the one who performed the action of asking.
+01_beat_align	47.139	53.353	6.214	0.1			
+05_iconic_l	53.353	54.389	1.036	0.5	surprise	The right hand, with the index finger extended in a pointing shape and the palm facing inwards, moves forward and slightly to the left from the waist area in a short, jabbing motion. The left hand remains relatively still by the side.	This is a pointing gesture, used to indicate or single out a person, object, or location in the immediate environment.
+01_beat_align	54.389	58.702	4.313	0.1			
+07_iconic_h	58.702	60.222	1.52	0.7	speechless	The left hand, with a relaxed and slightly open shape, is raised from the side of the body up to the left side of the chest, with the palm facing inwards. The right hand remains at the side.	This gesture of placing a hand over the heart area often conveys sincerity, deep emotion, or being touched by something. It can signify being so moved or surprised that one is at a loss for words.

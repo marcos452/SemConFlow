@@ -1,0 +1,29 @@
+01_beat_align	0	11.414	11.414	0.1			
+09_metaphoric_m	11.414	12.414	1.0	0.9	limited	A bimanual, symmetrical gesture where both hands, held flat with palms facing each other, start at shoulder-width apart in front of the chest and move horizontally inward towards each other, stopping a short distance apart.	This gesture visually represents a small quantity, a constraint, or a confined space, directly illustrating the concept of being limited.
+01_beat_align	12.414	15.648	3.234	0.1			
+06_iconic_m	15.648	16.648	1.0	0.6	straight	The right hand, held in a flat shape with the palm facing down, moves forward and slightly downward in a straight line, starting from near the right side of the head. The left hand remains relatively still near the waist.	This gesture visually depicts a straight line or path, directly illustrating the concept of 'straight' as in moving forward directly or following a straight course.
+01_beat_align	16.648	20.923	4.275	0.1			
+07_iconic_h	20.923	22.035	1.112	0.7	smell	The right hand, with fingers slightly curled and palm facing inwards, is brought up in front of the nose and makes a small, repeated waving motion, as if wafting a scent. The left hand rests on the stomach.	This gesture imitates the physical act of smelling something by wafting its scent towards the nose.
+01_beat_align	22.035	31.496	9.461	0.1			
+07_iconic_h	31.496	32.496	1.0	0.7	map	The speaker points forward and to the left with their right index finger, as if indicating a location on a surface in front of them. The left hand is held up near the head with the index finger pointing up.	The gesture indicates a specific location or area, reinforcing the idea of looking at or interacting with a map.
+01_beat_align	32.496	33.707	1.211	0.1			
+03_deictic_m	33.707	34.707	1.0	0.3	around	Using both hands in a relaxed, open shape in front of the lower torso, the speaker makes a small, sweeping gesture. The right hand moves in a semi-circular arc from left to right, while the left hand performs a smaller, mirrored motion, together outlining a space.	This gesture illustrates the concept of being in the vicinity or surrounding a particular area.
+01_beat_align	34.707	38.701	3.994	0.1			
+06_iconic_m	38.701	39.701	1.0	0.6	nothing	A symmetric, two-handed gesture where both hands, with palms facing up, move from near the hips outwards and slightly upwards in a shrugging motion, ending apart at waist level.	This gesture visually represents emptiness or a lack of something, often used to signify 'nothing', 'I don't know', or resignation.
+01_beat_align	39.701	41.16	1.459	0.1			
+01_beat_align	41.957	42.25	0.293	0.1			
+03_deictic_m	42.25	43.25	1.0	0.3	from	The right hand, held in a relaxed, open shape with the palm facing inwards, starts near the right shoulder and moves forward and away from the body. The left hand remains stationary at the side.	This gesture visually represents the concept of originating or moving away from a starting point, with the speaker's body acting as that point of origin.
+01_beat_align	43.25	45.535	2.285	0.1			
+01_beat_align	47.119	48.082	0.963	0.1			
+06_iconic_m	48.082	48.827	0.745	0.6	ended	The right hand, held in a chopping shape with the palm facing downwards, makes a single, sharp, downward slicing motion from chest height to waist height. The left hand remains relatively still by the side.	This gesture metaphorically 'cuts off' or concludes the topic, reinforcing the idea of finality and that something is finished.
+01_beat_align	48.827	59.757	10.93	0.1			
+07_iconic_h	59.757	60.757	1.0	0.7	largest	A two-handed symmetrical gesture where both hands, starting near the hips, move outwards and slightly upwards away from the body, as if outlining the sides of a large, round object in front of the torso.	This gesture visually represents the concept of a large size or scale, reinforcing the meaning of the word 'largest'.
+01_beat_align	60.757	64.62	3.863	0.1			
+03_deictic_m	64.62	65.62	1.0	0.3	under	The right hand, with the palm facing down, moves in a smooth arc from the right side of the body downwards and to the left, passing beneath the stationary left hand which is held in front of the chest.	To indicate a position below or beneath something else, using the left hand as a reference point for the 'something else'.
+01_beat_align	65.62	69.494	3.874	0.1			
+03_deictic_m	69.494	70.899	1.405	0.3	another	The right hand is raised to shoulder level on the right side of the body. The index and middle fingers are extended to form a 'V' shape, with the palm facing forward. The hand performs a quick, slight twist to the right.	The gesture, representing the number two, is used to introduce or enumerate a second item or point, reinforcing the word 'another'.
+01_beat_align	70.899	71.951	1.052	0.1			
+06_iconic_m	71.951	72.951	1.0	0.6	room	The right hand, with the palm facing downwards, makes a large, sweeping horizontal arc from the right side of the body to the left. The left hand remains relatively still at the side.	This gesture outlines the boundaries of a large, enclosed area, visually representing the concept of a room.
+01_beat_align	72.951	78.494	5.543	0.1			
+07_iconic_h	78.494	79.494	1.0	0.7	biggest	The speaker uses both hands in a symmetrical gesture. Starting with C-shaped hands in front of the chest with palms facing each other, they move both hands horizontally outwards and away from each other, outlining a large space.	The gesture visually represents and emphasizes the concept of large size, scale, or magnitude.
+01_beat_align	79.494	81	1.506	0.1			

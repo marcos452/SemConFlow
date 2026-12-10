@@ -1,0 +1,46 @@
+01_beat_align	0	0.869	0.869	0.1			
+04_deictic_h	0.869	3.014	2.145	0.4	I	The right hand, with a relaxed, slightly open shape, moves up from a resting position to tap the upper right side of the chest.	This is a self-referential gesture, pointing to the speaker to emphasize that they are the subject of the statement.
+01_beat_align	3.014	3.431	0.417	0.1			
+07_iconic_h	3.431	4.244	0.813	0.7	one	The right hand is raised to shoulder height in front of the right shoulder, with the index finger extended upwards and the palm facing inwards. The hand performs a small, quick downward flick.	The gesture represents the number one, used for counting or enumerating.
+01_beat_align	4.244	11.619	7.375	0.1			
+10_metaphoric_h	11.619	12.952	1.333	1.0	best	A symmetric two-handed gesture where both hands are raised to shoulder height, positioned on either side of the head. Both index fingers point upwards with the other fingers curled, and the palms face forward.	This gesture visually represents the concept of being 'number one' or at the 'top', thereby emphasizing the superlative quality of the word 'best'.
+01_beat_align	12.952	14.014	1.062	0.1			
+04_deictic_h	14.014	14.994	0.98	0.4	planet	Both hands, with fingers curved as if holding a large ball and palms facing each other, move symmetrically outwards and slightly downwards in front of the chest, tracing the shape of a large sphere.	The gesture illustrates the large, spherical shape of a planet.
+01_beat_align	14.994	16.244	1.25	0.1			
+03_deictic_m	16.244	16.764	0.52	0.3	into	The right hand, with the index finger extended and other fingers curled, starts at shoulder height to the right. It then moves forward and slightly downward in a short arc, as if pointing towards a destination or entry point. The left hand remains inactive at the side.	The gesture indicates directionality, specifically pointing towards a location or object that is being entered.
+01_beat_align	16.764	18.149	1.385	0.1			
+01_beat_align	18.806	19.917	1.111	0.1			
+07_iconic_h	19.917	20.744	0.827	0.7	first	The right hand is raised to the side of the head, with the index finger extended upwards and the other fingers curled into the palm, which faces forward. The hand is held statically in this position.	This gesture represents the number one, used to enumerate the first point in a list.
+01_beat_align	20.744	24.452	3.708	0.1			
+10_metaphoric_h	25.785	26.827	1.042	1.0	cold	A two-handed symmetric gesture where the arms are crossed over the chest, with each hand gripping the opposite upper arm. The upper body then performs a slight shivering motion.	The gesture pantomimes the physical sensation of being cold and shivering to generate warmth.
+01_beat_align	25.806	27.369	1.563	0.1			
+07_iconic_h	27.369	28.077	0.708	0.7	five	The left hand is raised to chest height with the palm facing forward. All five fingers are extended and spread apart, pointing upwards.	The gesture visually represents the number five, with each finger corresponding to one unit.
+01_beat_align	28.077	28.785	0.708	0.1			
+07_iconic_h	28.785	30.119	1.334	0.7	second	The left hand is raised to shoulder height with the palm facing forward. The index and middle fingers are extended upwards in a 'V' shape, while the thumb holds down the other two fingers. The hand is held stationary.	The gesture represents the number two, corresponding to the word 'second' in an enumeration or list.
+01_beat_align	30.119	33.035	2.916	0.1			
+07_iconic_h	33.035	33.744	0.709	0.7	five	The right hand is raised to shoulder height in front of the body, with the palm facing forward and all five fingers spread and extended. The left hand remains at the side.	The gesture visually represents the quantity or number five.
+01_beat_align	33.744	38.785	5.041	0.1			
+09_metaphoric_m	38.785	39.889	1.104	0.9	slice	The right hand, held in a flat, blade-like shape with fingers extended and together, performs a series of short, downward chopping motions. The gesture moves diagonally from the upper right side of the body down and across to the left, mimicking the action of slicing. The left hand remains stationary near the left hip.	The gesture illustrates the action of cutting something into multiple pieces or slices.
+01_beat_align	39.889	41.931	2.042	0.1			
+07_iconic_h	41.931	42.785	0.854	0.7	left	A one-handed gesture is performed with the left hand. The hand moves from a starting position near the left hip outwards to the left side of the body. The right hand remains stationary near the right hip.	This gesture indicates the direction 'left', reinforcing the spoken word.
+01_beat_align	42.785	44.306	1.521	0.1			
+07_iconic_h	44.306	45.327	1.021	0.7	expanded	A symmetric two-handed gesture where both hands, in a relaxed open shape with palms facing each other, start close together in front of the chest and move outwards and slightly upwards, away from the body's midline.	To illustrate something increasing in size, scope, or volume.
+01_beat_align	45.327	45.639	0.312	0.1			
+10_metaphoric_h	45.639	46.931	1.292	1.0	chain	Both hands, with index fingers and thumbs forming C-shapes, are held in front of the chest with palms facing each other. They move towards each other and interlock, mimicking the links of a chain.	The gesture visually represents the concept of a chain by showing how individual links connect, signifying linkage or a sequence.
+04_deictic_h	46.952	48.035	1.083	0.4	in	The speaker uses both hands symmetrically. With index fingers extended and pointing upwards and slightly outwards, palms facing each other, the hands are held at chest level. They perform a slight, rhythmic up-and-down movement in time with the speech.	This gesture serves to add emphasis to the word and maintain the rhythm of the utterance, rather than conveying a specific meaning related to the word 'in'.
+01_beat_align	46.931	49.535	2.604	0.1			
+09_metaphoric_m	49.535	50.577	1.042	0.9	win	A one-handed gesture is performed with the left hand. Starting from a relaxed position near the hip, the left hand, with an open palm facing upwards, sweeps up and out to the side, ending around shoulder height. The right hand remains stationary at the side.	The gesture serves to emphasize the word 'win', presenting it as a key concept or a positive outcome.
+01_beat_align	50.577	52.139	1.562	0.1			
+10_metaphoric_h	52.139	53.836	1.697	1.0	amazing	Both hands, with fingers spread, start together in front of the upper chest, palms facing inwards. They then move outwards and slightly downwards in a symmetrical, expansive arc.	This expansive gesture emphasizes the greatness, scale, or wonder of the 'things' being described, conveying a sense of awe or excitement.
+01_beat_align	53.836	56.035	2.199	0.1			
+10_metaphoric_h	56.869	58.143	1.274	1.0	throughout	A bimanual, symmetrical gesture where both open hands, with palms facing forward, sweep outwards and slightly downwards from a starting position in the upper chest area, extending to the sides.	This gesture metaphorically represents the concept of something extending over a wide area or for a long duration, visually reinforcing the meaning of 'throughout' as encompassing an entire space or time.
+01_beat_align	56.827	60.514	3.687	0.1			
+07_iconic_h	60.514	62.292	1.778	0.7	forty	A unimanual gesture is performed with the left hand. The hand is raised to head height with the palm facing forward. The four fingers are extended and held together while the thumb is tucked across the palm. The hand then makes a short, horizontal chopping motion from left to right.	This is the American Sign Language (ASL) sign for the number 'forty', directly representing the quantity being spoken.
+01_beat_align	62.292	62.535	0.243	0.1			
+01_beat_align	63.41	65.056	1.646	0.1			
+01_beat_align	65.931	66.255	0.324	0.1			
+02_deictic_l	66.255	67.255	1.0	0.2	city	A one-handed gesture is performed with the left hand. The hand, in a slightly cupped or C-shape with the palm facing upwards, starts near the left hip and moves upwards and outwards in a smooth arc, as if tracing the shape of a large dome or an encompassing area to the left.	This gesture outlines a large, contained space, likely representing the physical boundary or the large, encompassing nature of a city.
+01_beat_align	67.255	68.181	0.926	0.1			
+04_deictic_h	68.181	69.202	1.021	0.4	in	A one-handed gesture is performed with the left hand. The hand, in a relaxed open shape with the palm facing up, sweeps inward from the left side of the body towards the center of the torso.	This gesture physically represents the concept of containment or being inside a location, reinforcing the meaning of the word 'in'.
+01_beat_align	69.202	69.889	0.687	0.1			
+09_metaphoric_m	69.889	71.225	1.336	0.9	same	This is a bimanual, symmetrical gesture. Both hands, with palms facing up, start out to the sides of the body and move horizontally inwards in a smooth arc, coming to rest close together in front of the lower chest.	The gesture visually represents the concept of bringing two separate items or ideas together to show they are identical, unified, or belong to the same category.

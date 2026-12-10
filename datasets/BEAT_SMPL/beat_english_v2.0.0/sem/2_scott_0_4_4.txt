@@ -1,0 +1,18 @@
+01_beat_align	0	2.556	2.556	0.1			
+01_beat_align	4.136	4.306	0.17	0.1			
+06_iconic_m	4.306	5.306	1.0	0.6	Titanic	A symmetric gesture where both arms extend outwards and slightly upwards from the body. The hands are open with palms facing forward.	The gesture illustrates the concept of something being very large, grand, or expansive, which is a key characteristic associated with the Titanic.
+01_beat_align	5.306	10.41	5.104	0.1			
+01_beat_align	11.202	18.994	7.792	0.1			
+01_beat_align	20.181	23.035	2.854	0.1			
+01_beat_align	24.764	30.035	5.271	0.1			
+08_metaphoric_l	30.035	31.369	1.334	0.8	loved	Both hands, with fingers slightly curled and palms facing inwards, move symmetrically from a position slightly out from the chest towards the center of the chest, as if embracing or pulling something towards the self.	The gesture of pulling both hands towards the chest metaphorically represents receiving, accepting, and holding onto the abstract concept of love, signifying affection and cherishing.
+01_beat_align	31.369	36.91	5.541	0.1			
+01_beat_align	37.619	37.931	0.312	0.1			
+02_deictic_l	37.931	39.328	1.397	0.2	treasure	Both hands, with fingers together and slightly cupped, are held in front of the upper chest with palms facing inwards. They move symmetrically inwards towards the center of the chest, as if holding or bringing something close to the body.	The gesture represents holding something precious and dear close to oneself, emphasizing the value and personal importance of the thing being treasured.
+01_beat_align	39.328	40.764	1.436	0.1			
+01_beat_align	42.056	43.139	1.083	0.1			
+01_beat_align	43.931	57.181	13.25	0.1			
+01_beat_align	58.244	58.535	0.291	0.1			
+01_beat_align	59.577	61.181	1.604	0.1			
+01_beat_align	62.369	64.306	1.937	0.1			
+01_beat_align	65.077	67.0	1.923	0.1			

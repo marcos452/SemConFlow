@@ -1,0 +1,13 @@
+01_beat_align	0	1.57	1.57	0.1			
+07_iconic_h	1.57	2.889	1.319	0.7	running	Both hands are raised to chest level, formed into loose fists with palms facing inwards towards each other. They then perform a small, alternating back-and-forth motion, mimicking the arm swing of a person running.	The gesture visually depicts the action of running.
+01_beat_align	2.889	8.618	5.729	0.1			
+01_beat_align	9.91	21.972	12.062	0.1			
+07_iconic_h	21.972	23.514	1.542	0.7	running	Both hands, formed into loose fists with palms facing inward, are held up in front of the chest. They move back and forth in a short, alternating, reciprocating motion, mimicking the arm swing of a person running.	The gesture visually depicts the physical action of running.
+01_beat_align	23.514	27.465	3.951	0.1			
+01_beat_align	28.465	28.606	0.141	0.1			
+01_beat_align	29.606	31.219	1.613	0.1			
+01_beat_align	32.219	34.452	2.233	0.1			
+07_iconic_h	34.452	35.869	1.417	0.7	running	This is a full-body gesture where the arms, bent at the elbows, swing alternately forward and backward alongside the torso. Simultaneously, the legs move in a reciprocal striding motion, bending at the knees and hips to simulate the action of running.	The gesture pantomimes the physical act of running, illustrating the concept through direct imitation of the body's movement.
+01_beat_align	35.869	40.168	4.299	0.1			
+09_metaphoric_m	40.168	41.41	1.242	0.9	highly	A symmetric gesture where both hands, in a thumbs-up shape with palms facing inwards, are held at chest level and then move upwards in a short, sharp motion.	This gesture, a double thumbs-up with an upward accent, strongly emphasizes a positive recommendation or high approval, reinforcing the word 'highly'.
+01_beat_align	41.41	43.0	1.59	0.1			

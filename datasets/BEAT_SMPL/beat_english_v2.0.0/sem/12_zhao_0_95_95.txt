@@ -1,0 +1,23 @@
+01_beat_align	0	3.182	3.182	0.1			
+07_iconic_h	3.182	4.436	1.254	0.7	small	A two-handed symmetrical gesture where both hands, shaped as if pinching something, are brought close together in front of the chest with palms facing each other. The movement emphasizes a small distance between the hands.	The gesture visually represents a small size or quantity, directly illustrating the concept of 'small'.
+01_beat_align	4.436	7.284	2.848	0.1			
+04_deictic_h	7.284	8.284	1.0	0.4	my	Both hands, with palms facing inward towards the body, move symmetrically from a slightly open position to touch the upper chest.	This gesture indicates self-reference or possession, pointing to the speaker to emphasize that the following noun ('room') belongs to them.
+01_beat_align	8.284	8.794	0.51	0.1			
+01_beat_align	9.794	9.896	0.102	0.1			
+06_iconic_m	9.896	11.181	1.285	0.6	ran	The right hand, in a loose fist with the palm facing medially, starts in front of the right side of the chest and makes a short, quick forward and slightly leftward motion. The left hand remains relatively still in front of the body.	The gesture illustrates the action of moving forward, corresponding to the act of running or moving into a situation.
+01_beat_align	11.181	15.399	4.218	0.1			
+06_iconic_m	15.399	16.399	1.0	0.6	surprised	A bimanual, symmetrical gesture where both open hands are quickly raised from the sides of the body to shoulder height. The palms face forward as the arms move up and slightly out, with the elbows bent.	This gesture is a conventional expression of surprise, shock, or being startled. It conveys a sudden, unexpected emotional reaction.
+01_beat_align	16.399	18.091	1.692	0.1			
+09_metaphoric_m	18.091	19.091	1.0	0.9	wow	A bimanual and symmetrical gesture where both arms are raised outwards and upwards to shoulder level, with the elbows slightly bent and the palms open and facing forward.	This gesture amplifies the verbal expression of surprise, amazement, or being impressed. The open and expansive movement conveys a sense of awe or astonishment.
+01_beat_align	19.091	20.123	1.032	0.1			
+01_beat_align	21.702	29.176	7.474	0.1			
+09_metaphoric_m	29.176	30.306	1.13	0.9	happy	The right hand is raised to shoulder level, to the right of the head, with an open palm facing forward in a static, presentational pose. The left arm remains down by the side.	This is a conventional gesture of greeting, indicating friendliness and pleasure in meeting someone.
+07_iconic_h	28.207	29.207	1.0	0.7	together	This is a two-handed, symmetrical gesture. Both hands, with fingers spread and palms facing inward, move horizontally from the sides toward the center of the body, meeting in front of the chest.	The gesture visually represents the concept of bringing separate elements into a single unit, signifying unity, combination, or coming together.
+01_beat_align	30.306	35.556	5.25	0.1			
+01_beat_align	37.202	38.067	0.865	0.1			
+09_metaphoric_m	38.067	39.067	1.0	0.9	together	A bimanual, symmetrical gesture where both hands, with palms facing each other, start apart in front of the chest and move horizontally inward to meet at the midline.	The gesture visually represents the concept of joining, combining, or uniting separate elements into a single group or entity.
+01_beat_align	39.067	47.91	8.843	0.1			
+06_iconic_m	47.91	49.412	1.502	0.6	find	Both hands, with open palms facing downwards, move downwards and slightly outwards from chest height in a symmetric motion, ending with the arms nearly straight.	This gesture emphasizes the act of discovery or presentation, as if revealing or placing the found object (the gym) in front of the listener.
+01_beat_align	49.412	55.107	5.695	0.1			
+10_metaphoric_h	55.107	56.107	1.0	1.0	time	The left hand is raised to chest level, with the index finger extended. The index finger then taps the left wrist area. The right arm remains relaxed at the side.	This gesture mimes the action of looking at or tapping a wristwatch, and is conventionally used to ask for or refer to the time.
+01_beat_align	56.107	60.0	3.893	0.1			

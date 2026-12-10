@@ -1,0 +1,13 @@
+01_beat_align	0	0.85	0.85	0.1			
+04_deictic_h	0.85	1.85	1.0	0.4	my	The speaker raises their left hand, which is flat with fingers together, and places it on the center of their chest with the palm facing inward. The right hand remains stationary at their side.	This is a deictic gesture indicating self-reference, pointing to oneself to emphasize possession or personal identity associated with the word 'my'.
+01_beat_align	1.85	20.131	18.281	0.1			
+03_deictic_m	20.131	21.131	1.0	0.3	body	Both hands, with palms facing inwards towards the torso, move symmetrically upwards from the waist to the chest, outlining the shape of the body.	To indicate one's own physical body by tracing its outline.
+01_beat_align	21.131	41.301	20.17	0.1			
+04_deictic_h	41.301	41.994	0.693	0.4	me	The right hand, with a flat or slightly cupped palm facing inward, moves from a position slightly to the right of the body to tap the center of the chest.	This gesture is used to refer to oneself, the speaker.
+01_beat_align	41.994	62.37	20.376	0.1			
+04_deictic_h	62.37	63.37	1.0	0.4	me	The right hand, with a flat or slightly cupped palm facing inward, moves to tap or rest on the upper chest. The left hand remains relaxed at the side.	This gesture is a self-referential point, indicating the speaker.
+01_beat_align	63.37	75.073	11.703	0.1			
+04_deictic_h	75.073	76.073	1.0	0.4	my	The right hand, with a flat palm facing inward and fingers pointing up, is placed on the upper right side of the chest. The left hand remains relaxed at the side.	This gesture indicates self-reference or possession, signifying 'me' or 'mine'.
+01_beat_align	76.073	86.063	9.99	0.1			
+04_deictic_h	86.063	87.063	1.0	0.4	me	The right hand, with the palm open and facing the body, moves from the right side to tap the center of the chest.	This gesture is used for self-reference, indicating the speaker.
+01_beat_align	87.063	107.008	19.945	0.1			

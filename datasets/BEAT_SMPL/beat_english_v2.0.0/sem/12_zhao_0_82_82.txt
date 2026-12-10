@@ -1,0 +1,19 @@
+01_beat_align	0	3.169	3.169	0.1			
+04_deictic_h	3.169	4.169	1.0	0.4	I	The right hand, with a flat palm facing inward, moves to touch the center of the chest. The left hand remains resting at the side.	This gesture is a self-referential point, indicating the speaker.
+01_beat_align	4.169	22.442	18.273	0.1			
+08_metaphoric_l	22.442	23.442	1.0	0.8	us	The right hand, in a flat or B-hand shape with the palm facing the body, makes a small sweeping arc from the right shoulder towards the center of the chest. The left hand remains resting at the side.	The gesture delineates a space that includes the speaker and others, referring to the group 'us'.
+01_beat_align	23.442	28.702	5.26	0.1			
+06_iconic_m	28.702	30.005	1.303	0.6	GPS	The right hand is raised to the level of the face. With the fingers slightly curled and the palm facing left, the hand makes a small, repeated wafting motion in front of where the nose would be. The left hand remains relatively still at waist level.	This gesture mimes the action of wafting a scent towards the nose to smell it, indicating the concept of smelling or an odor.
+01_beat_align	30.005	40.392	10.387	0.1			
+01_beat_align	41.764	50.431	8.667	0.1			
+06_iconic_m	50.431	51.771	1.34	0.6	find	Both hands are raised symmetrically to shoulder height, with open palms facing upwards and fingers spread. The arms are bent at the elbows, and the hands move slightly upwards and outwards in a presenting or shrugging motion.	The gesture seems to present or offer up the information of what is found, possibly with a sense of questioning or rhetorical emphasis, as in 'and what do they find?'.
+01_beat_align	51.771	55.036	3.265	0.1			
+06_iconic_m	55.036	56.036	1.0	0.6	way	A right-handed gesture where the hand, with a relaxed and open shape and palm facing up, starts near the center of the torso and sweeps horizontally outwards to the right.	This gesture indicates a path, direction, or manner of doing something, essentially tracing the 'way'.
+01_beat_align	56.036	60.41	4.374	0.1			
+01_beat_align	61.883	70.615	8.732	0.1			
+06_iconic_m	70.615	71.615	1.0	0.6	cannot	This is a bimanual, symmetric gesture. Both hands, open with palms facing up, start near the shoulders and move outwards and slightly downwards to the sides of the body.	The gesture emphasizes inability, uncertainty, or resignation, as if to say 'what can be done?' or 'it's out of my hands'.
+01_beat_align	71.615	73.768	2.153	0.1			
+04_deictic_h	73.768	74.768	1.0	0.4	we	The right hand, with a flat shape and palm facing inward, briefly taps the right side of the upper chest. The left hand remains down at the side.	The gesture points to the speaker, indicating their inclusion in the group 'we'. It is a self-referential gesture.
+01_beat_align	74.768	85.202	10.434	0.1			
+07_iconic_h	85.202	86.619	1.417	0.7	walking	This is a full-body motion representing a walking gait. The arms are bimanual and move symmetrically but in alternation. They swing forward and backward from the shoulders, alongside the torso, with hands in a relaxed, neutral shape. The arm movement is coordinated with the opposite leg stepping forward, creating a rhythmic, full-body movement.	The gesture is a direct, physical representation of the act of walking.
+01_beat_align	86.619	91.0	4.381	0.1			

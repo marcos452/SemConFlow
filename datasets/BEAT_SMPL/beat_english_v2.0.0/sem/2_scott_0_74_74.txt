@@ -1,0 +1,19 @@
+01_beat_align	0	1.931	1.931	0.1			
+05_iconic_l	1.931	4.702	2.771	0.5	think	The right hand, with the index finger extended and other fingers loosely curled, moves up to tap the right temple. The left hand remains raised with an open palm facing forward.	The gesture of pointing to the temple conventionally signifies the act of thinking, having an idea, or referencing the mind.
+01_beat_align	4.702	16.431	11.729	0.1			
+05_iconic_l	16.431	17.431	1.0	0.5	angry	Both hands, with fingers curled into a claw-like shape and palms facing the body, are brought up from the sides to clutch the upper abdomen/lower chest area.	This gesture represents a strong, visceral emotion, suggesting that the anger is deeply felt, almost like a physical pain in the gut, or an attempt to contain an overwhelming feeling.
+01_beat_align	17.431	18.035	0.604	0.1			
+06_iconic_m	18.035	19.035	1.0	0.6	think	The right hand, with the index finger slightly extended and other fingers curled, moves up to tap or touch the right temple. The left hand remains relatively still in front of the body.	This gesture indicates the act of thinking, pondering, or having a thought by pointing to the head, the perceived location of the mind.
+01_beat_align	19.035	20.689	1.654	0.1			
+05_iconic_l	20.689	21.689	1.0	0.5	understand	The right hand is raised to the right temple, with the index finger extended upwards and the palm facing inwards. The index finger then makes a small, quick flicking or curling motion.	This gesture points to the head, the location of the mind, to signify a mental process like thinking, having an idea, or comprehension.
+01_beat_align	21.689	24.285	2.596	0.1			
+03_deictic_m	24.285	26.042	1.757	0.3	another	The right hand, held open with the palm facing upwards, sweeps forward and to the left in a smooth arc, moving from the right side of the body into the central gesture space. The left hand remains down by the side.	The gesture visually introduces a new or different entity, reinforcing the idea of 'another' one being added to the context.
+01_beat_align	26.042	36.785	10.743	0.1			
+03_deictic_m	36.785	38.546	1.761	0.3	I	The right hand, with the index finger extended and pointing upwards, moves slightly up and towards the center of the chest. The palm faces inward. The left hand hangs loosely at the side.	The gesture indicates self-reference, pointing to the speaker to emphasize 'I' or 'me'.
+01_beat_align	38.546	41.681	3.135	0.1			
+06_iconic_m	41.681	43.131	1.45	0.6	discussion	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing inwards. The hand makes a small, repetitive up-and-down motion.	This gesture is used to emphasize the importance or necessity of the concept being discussed, in this case, the need for a 'discussion'. The raised index finger often signifies making a specific point.
+01_beat_align	43.131	45.91	2.779	0.1			
+08_metaphoric_l	45.91	47.577	1.667	0.8	anymore	A symmetric two-handed gesture. Both hands are open with fingers spread, held up at chest level with palms facing forward. They push forward and slightly outward in a stopping or dismissive motion.	This gesture metaphorically pushes away or stops something, reinforcing the idea of cessation or refusal implied by the word "anymore." It signifies a desire to end a situation or action.
+01_beat_align	47.577	48.285	0.708	0.1			
+07_iconic_h	48.285	49.494	1.209	0.7	boundary	The right hand is raised above the head with an open palm facing forward, while the left hand remains down by the side. The hand is held in this raised position.	This gesture serves to add emphasis to the spoken word.
+01_beat_align	49.494	65.0	15.506	0.1			

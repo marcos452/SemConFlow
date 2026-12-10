@@ -1,0 +1,18 @@
+01_beat_align	0	7.286	7.286	0.1			
+08_metaphoric_l	7.286	7.973	0.687	0.8	new	Both hands, with palms facing upwards, start close together in front of the lower chest and move outwards and slightly upwards in a symmetrical arc.	The gesture visually represents the introduction or unveiling of something new, as if presenting a new idea or object.
+01_beat_align	7.973	13.638	5.665	0.1			
+02_deictic_l	13.638	14.638	1.0	0.2	London	Starting with hands clasped or very close together in front of the lower chest, the speaker separates them, moving both hands symmetrically outwards and slightly upwards in a small arc. The palms face upwards and inwards, and the hands come to a rest about shoulder-width apart, as if outlining the bottom of a large, round shape.	This gesture appears to outline a large, encompassing shape, likely representing the scale or scope of the city of London as a significant place or entity.
+01_beat_align	14.638	18.098	3.46	0.1			
+05_iconic_l	18.098	18.931	0.833	0.5	go	Both hands, held open with palms facing forward, start at chest level and push forward and slightly outward in a symmetric motion.	A directive to move forward, proceed, or go away from the speaker.
+01_beat_align	18.931	19.463	0.532	0.1			
+05_iconic_l	19.463	20.098	0.635	0.5	find	The speaker starts with both hands crossed at the wrists in front of the chest, with palms facing inward and fingers slightly curled. They then move both hands symmetrically outward and slightly downward in a sweeping motion.	This gesture metaphorically represents the act of searching for, discovering, or revealing something, reinforcing the concept of finding or uncovering information.
+01_beat_align	20.098	24.522	4.424	0.1			
+06_iconic_m	24.522	25.223	0.701	0.6	interesting	With the arms crossed over the chest, the right hand is positioned at the chin. The fingers of the right hand gently stroke the chin in a contemplative manner while the head is slightly tilted.	This gesture typically signifies thoughtfulness, contemplation, or evaluation. It suggests the speaker is considering something and finds it intriguing or worthy of thought.
+01_beat_align	25.223	32.882	7.659	0.1			
+09_metaphoric_m	32.882	34.889	2.007	0.9	energetic	Both hands, held in loose fists with palms facing inward at chest level, make a short, sharp, downward tensing motion.	The gesture physically represents strength, power, or a burst of energy, metaphorically linking the physical act of tensing with the abstract concept of being energetic.
+01_beat_align	34.889	54.884	19.995	0.1			
+06_iconic_m	54.884	55.884	1.0	0.6	all	Both hands are clasped together in front of the body at chest level. They then perform a short, downward movement, ending around the waist level.	The gesture illustrates the direction 'down', reinforcing the verbal message.
+01_beat_align	55.884	61.886	6.002	0.1			
+01_beat_align	62.886	63.928	1.042	0.1			
+07_iconic_h	63.928	65.139	1.211	0.7	me	A one-handed gesture is performed with the right hand. Starting near the right shoulder with a relaxed, open hand shape and the palm facing left, the hand is pushed forward and slightly to the right. The left hand remains relatively still near the left shoulder.	The gesture indicates or refers to a third party or a group of people, distinguishing them from the speaker.
+01_beat_align	65.139	73.0	7.861	0.1			

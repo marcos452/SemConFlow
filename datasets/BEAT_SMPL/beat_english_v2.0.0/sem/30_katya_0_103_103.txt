@@ -1,0 +1,5 @@
+01_beat_align	0	33.431	33.431	0.1			
+01_beat_align	35.342	56.244	20.902	0.1			
+01_beat_align	58.475	68.994	10.519	0.1			
+01_beat_align	70.431	82.681	12.25	0.1			
+08_metaphoric_l	82.681	85.197	2.516	0.8	next	Both hands, with index fingers extended and pointing towards the body, move symmetrically inwards to point at the center of the chest.	The gesture is a self-referential point, indicating that the speaker is the one who will be 'next'.

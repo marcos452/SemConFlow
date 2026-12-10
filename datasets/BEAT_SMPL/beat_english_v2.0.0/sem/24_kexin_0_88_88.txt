@@ -1,0 +1,7 @@
+01_beat_align	0	17.21	17.21	0.1			
+04_deictic_h	17.21	18.21	1.0	0.4	you	A one-handed gesture is performed with the right hand. Starting from a position near the chest, the right hand, with the index finger extended in a pointing shape, moves forward and slightly to the right, pointing towards the presumed location of the addressee. The left hand remains relatively still near the chest.	This gesture is used to single out or refer to the person being addressed.
+01_beat_align	18.21	24.034	5.824	0.1			
+04_deictic_h	24.034	25.034	1.0	0.4	me	The right hand, with a flat or slightly cupped palm facing inward towards the body, moves from the right side to tap the center of the chest. The left hand remains resting at the side.	This is a deictic gesture used for self-reference, indicating the speaker ('I' or 'me').
+01_beat_align	25.034	32.084	7.05	0.1			
+09_metaphoric_m	32.084	33.084	1.0	0.9	around	The right hand, in a relaxed, open shape with the palm facing inwards, makes a sweeping horizontal arc from the right side of the body to the left, in front of the torso. The left hand remains relatively still by the side.	The gesture delineates the space surrounding the speaker, indicating the presence of people in the immediate vicinity.
+01_beat_align	33.084	89.0	55.916	0.1			

@@ -1,0 +1,11 @@
+01_beat_align	0	4.266	4.266	0.1			
+08_metaphoric_l	4.266	4.994	0.728	0.8	anger	The right hand, positioned near the right shoulder, clenches into a fist and performs a short, sharp, downward shaking motion, ending around chest level. The left hand remains relatively still by the side.	This gesture is a physical embodiment of the feeling of anger, frustration, or intense emotion, as if one is physically grasping or striking out at the feeling.
+01_beat_align	4.994	8.633	3.639	0.1			
+06_iconic_m	8.633	9.633	1.0	0.6	Driving	With both hands held up in front of the chest as if gripping a steering wheel, the user makes alternating circular motions to simulate turning the wheel.	The gesture mimes the action of steering a car, indicating the act of driving.
+01_beat_align	9.633	25.706	16.073	0.1			
+03_deictic_m	25.706	26.514	0.808	0.3	Nobody	A symmetrical gesture where both hands, with palms facing upwards, move from near the waist outwards and slightly upwards in a shrugging motion, accompanied by the shoulders rising slightly.	The gesture reinforces the word 'nobody' by expressing negation, absence, or a lack of knowledge, as in 'I don't know' or 'there is no one'.
+01_beat_align	26.514	27.353	0.839	0.1			
+04_deictic_h	27.353	28.077	0.724	0.4	you	The right hand, with the index finger extended in a pointing gesture, moves forward from near the right side of the head towards the listener. The palm is oriented downwards and slightly to the left.	To indicate or single out the person being addressed.
+01_beat_align	28.077	31.41	3.333	0.1			
+04_deictic_h	31.41	32.348	0.938	0.4	I	The right hand, with the index finger likely extended, moves from a slightly lowered position up to tap or point at the center of the chest. The left hand remains relatively still near the left side of the chest.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	32.348	42.535	10.187	0.1			

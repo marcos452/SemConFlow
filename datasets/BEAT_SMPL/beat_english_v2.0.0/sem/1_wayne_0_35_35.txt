@@ -1,0 +1,6 @@
+01_beat_align	0	13.139	13.139	0.1			
+09_metaphoric_m	13.139	14.077	0.938	0.9	never	The right hand is held up in front of the right side of the chest, with the index finger extended and pointing upwards while the other fingers are curled. The hand performs a quick side-to-side wagging or shaking motion. The left hand remains relatively still near the center of the chest.	This is a conventional gesture of negation, prohibition, or disagreement, used to emphasize the word 'never'.
+01_beat_align	14.077	26.764	12.687	0.1			
+01_beat_align	27.66	30.285	2.625	0.1			
+01_beat_align	31.202	36.139	4.937	0.1			
+01_beat_align	37.431	61.0	23.569	0.1			

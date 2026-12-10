@@ -1,0 +1,5 @@
+01_beat_align	0	3.343	3.343	0.1			
+04_deictic_h	3.343	4.244	0.901	0.4	my	The right hand, with a flat palm and fingers together, moves towards the body and makes contact with the center of the chest.	Indicates possession or self-reference, pointing to the speaker to mean 'me' or 'my'.
+01_beat_align	4.244	13.903	9.659	0.1			
+04_deictic_h	13.903	14.452	0.549	0.4	you	The right hand, with the index finger extended in a pointing shape, moves forward from the chest area, directing the point towards the listener. The left hand remains relatively still near the chest.	To indicate or single out the person being addressed (the listener).
+01_beat_align	14.452	46.0	31.548	0.1			

@@ -1,0 +1,18 @@
+01_beat_align	0	3.898	3.898	0.1			
+09_metaphoric_m	3.898	4.723	0.825	0.9	crowded	A two-handed symmetric gesture where both hands, with fingers spread and slightly curled, are brought together in front of the chest, palms facing each other. The fingers wiggle and interlace as the hands converge, visually representing many individual elements coming together in a tight space.	To represent a dense group of people or things packed together in a limited area.
+01_beat_align	4.723	7.138	2.415	0.1			
+03_deictic_m	7.138	8.138	1.0	0.3	club	The right hand, shaped as if gripping a handle, is held in front of the right side of the chest. It performs a short, downward swinging motion, mimicking the use of a club.	This gesture visually represents the object 'club' by demonstrating the action associated with it, such as swinging a golf club or a weapon.
+01_beat_align	8.138	12.264	4.126	0.1			
+04_deictic_h	12.264	12.764	0.5	0.4	me	The right hand, with the palm open and facing the chest, moves from a position slightly away from the body to tap the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	12.764	14.742	1.978	0.1			
+09_metaphoric_m	14.742	15.742	1.0	0.9	too	Both hands are held in front of the chest, palms facing each other. They then move symmetrically outwards and slightly downwards in a quick, dismissive or spreading motion.	This gesture emphasizes the word, often indicating excess or pushing something away, as in 'too much'.
+01_beat_align	15.742	17.668	1.926	0.1			
+01_beat_align	18.668	25.701	7.033	0.1			
+10_metaphoric_h	25.701	26.701	1.0	1.0	all	A two-handed symmetrical gesture where both hands, with palms facing upwards, start near the waist and sweep outwards and slightly upwards in a broad, inclusive arc.	This gesture visually represents the concept of totality or inclusiveness, encompassing everything within the space defined by the hands' movement.
+01_beat_align	26.701	33.201	6.5	0.1			
+03_deictic_m	33.201	34.201	1.0	0.3	uncomfortable	This is a bimanual, symmetric gesture. Both hands, located at the sides of the body near the hips, simultaneously clench into loose fists. The movement is a short, tense action, with the hands moving slightly inwards and upwards as they clench.	The gesture of clenching the fists physically represents an internal feeling of tension, stress, or discomfort, directly illustrating the spoken word.
+01_beat_align	34.201	40.948	6.747	0.1			
+03_deictic_m	40.948	41.948	1.0	0.3	too hot	The speaker brings their open right hand up to their mouth, palm facing inwards, and performs a small, repetitive fanning or waving motion away from their face. The left hand remains stationary at their side.	This gesture iconically represents the act of fanning one's mouth to cool it down, indicating that something (likely food or drink) is uncomfortably hot in temperature.
+01_beat_align	41.948	42.416	0.468	0.1			
+03_deictic_m	42.416	43.416	1.0	0.3	cold	This is a two-handed, symmetric gesture where both arms are brought across the chest in a self-hugging motion, while the entire body performs a slight shivering or trembling movement.	The gesture pantomimes the physical reaction to feeling cold, indicating a low temperature or the sensation of being cold.
+01_beat_align	43.416	46.0	2.584	0.1			

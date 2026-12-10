@@ -1,0 +1,9 @@
+01_beat_align	0	2.92	2.92	0.1			
+09_metaphoric_m	2.92	3.92	1.0	0.9	two	The speaker performs the gesture with their right hand. Starting from a loose fist, they extend their index and middle fingers to form the number '2'. The hand is held in front of the right chest, with the palm facing inward and the fingers pointing upwards. The left hand remains relatively still in a relaxed, slightly cupped position.	The gesture represents the number two, used for counting or enumeration.
+01_beat_align	3.92	6.123	2.203	0.1			
+04_deictic_h	6.123	7.123	1.0	0.4	next	With both hands clasped in front of the lower torso, the right hand performs a subtle, short, forward flicking motion away from the body. The left hand remains relatively stationary.	This gesture indicates moving on to the subsequent item, topic, or point in a sequence, essentially pointing forward in the discourse.
+01_beat_align	7.123	12.744	5.621	0.1			
+09_metaphoric_m	12.744	14.014	1.27	0.9	beaten	A right-handed gesture where the hand, in a loose C-shape with the palm facing inward, is brought to the chin and then moves quickly forward and down, away from the mouth.	This gesture, which typically represents speech, might metaphorically signify confessing or yielding information, as if one has been 'beaten' in an argument and is forced to speak or admit defeat.
+01_beat_align	14.014	17.175	3.161	0.1			
+01_beat_align	18.175	33.31	15.135	0.1			
+01_beat_align	35.431	44.0	8.569	0.1			

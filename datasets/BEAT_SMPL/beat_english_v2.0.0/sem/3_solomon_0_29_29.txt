@@ -1,0 +1,13 @@
+01_beat_align	0	18.064	18.064	0.1			
+04_deictic_h	18.064	19.064	1.0	0.4	l	Both hands are brought together and clasped in front of the upper chest, with fingers interlocked and pointing upwards. The hands are held close to the body.	This is a self-referential gesture, indicating the speaker themselves. It can also convey sincerity or contemplation.
+01_beat_align	19.064	46.66	27.596	0.1			
+06_iconic_m	46.66	47.943	1.283	0.6	grow	The right hand, with a relaxed, slightly open shape and palm facing upwards, rises smoothly from near the waist to chest height. The left hand remains still by the side.	To illustrate an increase in size, height, or quantity, as in something growing upwards.
+01_beat_align	47.943	52.488	4.545	0.1			
+09_metaphoric_m	52.488	53.488	1.0	0.9	so	A bimanual, symmetrical gesture where both hands, with palms facing up, start together in front of the lower chest and move outwards and slightly downwards to the sides of the body in an open, expansive motion.	This gesture acts as a discourse marker, presenting or introducing a new topic, idea, or consequence, as if laying out the information for the audience.
+01_beat_align	53.488	68.869	15.381	0.1			
+04_deictic_h	68.869	70.062	1.193	0.4	that	Both hands, with open palms facing upwards and outwards, move symmetrically away from the center of the lower torso in a smooth, outward and slightly upward motion.	The gesture serves to present or indicate the subject being discussed, directing the listener's attention towards it.
+01_beat_align	70.062	74.244	4.182	0.1			
+06_iconic_m	74.244	75.675	1.431	0.6	sunflower	This is a two-handed gesture. The left hand is held up with fingers spread, palm facing forward, representing the petals. Simultaneously, the right hand, with the index finger extended, moves in a small circular motion in front of and to the right of the left hand, outlining the shape of the flower's head. The entire gesture takes place in the upper right gesture space.	The gesture visually depicts a sunflower, with one hand forming the petals and the other tracing the outline of the flower's head.
+01_beat_align	75.675	77.011	1.336	0.1			
+09_metaphoric_m	77.011	78.011	1.0	0.9	more	This is a bimanual, symmetrical gesture. Both hands, with a relaxed, open C-shape and palms facing each other, start close together in front of the chest and then move horizontally apart.	The gesture visually represents an increase in size, quantity, or volume, reinforcing the concept of 'more'.
+01_beat_align	78.011	82	3.989	0.1			

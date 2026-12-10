@@ -1,0 +1,6 @@
+01_beat_align	0	21.389	21.389	0.1			
+06_iconic_m	21.389	23.874	2.485	0.6	jumped	Both hands, with palms facing upwards and fingers slightly spread, move simultaneously upwards and outwards from waist level to shoulder level in a quick shrugging motion.	This is a conventional shrug gesture, used here to express surprise or a lack of control over the situation, emphasizing the sudden and unexpected nature of the action.
+01_beat_align	23.874	28.452	4.578	0.1			
+02_deictic_l	28.452	29.639	1.187	0.2	here	Both hands, held with palms facing down in front of the upper chest, move simultaneously in a short, sharp downward motion.	To indicate the immediate location or present moment being discussed, grounding the concept in the space directly in front of the speaker.
+01_beat_align	29.639	62.369	32.73	0.1			
+01_beat_align	63.66	82.0	18.34	0.1			

@@ -1,0 +1,14 @@
+01_beat_align	0	1.931	1.931	0.1			
+09_metaphoric_m	1.931	3.189	1.258	0.9	hate	A bimanual, symmetric gesture where both hands, starting near the upper chest with palms facing down and forward, are pushed sharply outwards and downwards away from the body, as if forcefully dismissing or rejecting something.	This gesture of pushing something away physically represents the abstract feeling of rejection or aversion, strongly reinforcing the negative sentiment of the word 'hate'.
+01_beat_align	3.189	6.911	3.722	0.1			
+09_metaphoric_m	6.911	8.423	1.512	0.9	many	Both hands, with open palms and spread fingers, move symmetrically outwards and slightly upwards from the center of the body at chest level, as if presenting a large quantity.	The expansive gesture visually represents a large quantity, abundance, or a wide scope, emphasizing the idea of 'a lot'.
+01_beat_align	8.423	8.601	0.178	0.1			
+06_iconic_m	8.601	10.077	1.476	0.6	paced	The right hand, with an open, slightly cupped palm facing upwards, performs a short, sharp, upward scooping motion in front of the right side of the torso.	This gesture visually mimics the action of gathering or putting things into a container, directly illustrating the concept of being 'packed' together.
+01_beat_align	10.077	12.055	1.978	0.1			
+09_metaphoric_m	12.055	13.501	1.446	0.9	crazy	With both hands raised symmetrically to the sides of the head, palms facing forward and fingers spread, the person makes small, rapid, circular wiggling motions.	This gesture conventionally signifies that someone or something is 'crazy,' 'insane,' or not thinking clearly, metaphorically representing a jumbled or malfunctioning mind.
+01_beat_align	13.501	35.62	22.119	0.1			
+07_iconic_h	35.62	36.91	1.29	0.7	throws	The right hand, in what appears to be a cupped shape, starts near the right side of the body and swings forward and upward in an arc, mimicking an underhand throwing motion. The left hand remains relatively still near the chest.	The gesture illustrates the physical act of propelling an object forward.
+01_beat_align	36.91	38.599	1.689	0.1			
+06_iconic_m	38.599	39.599	1.0	0.6	millions	A right-handed gesture where the hand, with the index finger extended, is held at chest height and performs a short, quick flick to the right. The left hand is held stationary in a similar position.	The gesture serves to add emphasis to the word 'millions', highlighting the large quantity being discussed.
+01_beat_align	39.599	58.145	18.546	0.1			
+01_beat_align	59.827	61.0	1.173	0.1			

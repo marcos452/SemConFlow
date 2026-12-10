@@ -1,0 +1,7 @@
+01_beat_align	0	6.661	6.661	0.1			
+01_beat_align	7.661	8.439	0.778	0.1			
+01_beat_align	9.439	24.327	14.888	0.1			
+04_deictic_h	24.327	25.18	0.853	0.4	me	Both hands, with palms facing inward, move symmetrically from a slightly outstretched position to touch the center of the chest.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	25.18	35.426	10.246	0.1			
+03_deictic_m	35.426	36.426	1.0	0.3	rise	This is a right-handed gesture. The right hand, with fingers held together, starts in front of the chest, palm facing left. It then moves vertically upwards to approximately head height, tracing an upward path. The left hand remains stationary at the side.	The gesture visually depicts the action of something moving upwards, directly illustrating the concept of rising or increasing in elevation.
+01_beat_align	36.426	50.0	13.574	0.1			

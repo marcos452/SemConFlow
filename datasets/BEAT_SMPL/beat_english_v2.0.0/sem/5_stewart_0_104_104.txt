@@ -1,0 +1,4 @@
+01_beat_align	0	9.563	9.563	0.1			
+09_metaphoric_m	9.563	10.16	0.597	0.9	maybe	Both hands are held up in front of the chest with palms facing upwards. They move up and down in an alternating, seesaw-like motion, as if weighing two options.	The gesture visually represents the act of weighing two possibilities, conveying uncertainty or indecision, which aligns with the word 'maybe'.
+01_beat_align	10.16	19.898	9.738	0.1			
+01_beat_align	20.898	68	47.102	0.1			

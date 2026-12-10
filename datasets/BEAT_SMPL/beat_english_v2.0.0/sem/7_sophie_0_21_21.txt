@@ -1,0 +1,6 @@
+01_beat_align	0	41.785	41.785	0.1			
+01_beat_align	44.285	59.921	15.636	0.1			
+07_iconic_h	59.921	60.921	1.0	0.7	2	A two-handed gesture where both hands are raised to shoulder height, palms facing forward. The hands are formed into a tense, claw-like shape with curled fingers. The right hand performs a slight wiggling or trembling motion with the fingers, while the left hand holds a similar, more static pose.	This gesture is a conventional representation of something monstrous, scary, or malevolent, mimicking the claws of a monster or a villainous character.
+01_beat_align	60.921	64.518	3.597	0.1			
+09_metaphoric_m	64.518	65.518	1.0	0.9	fun	This is a two-handed symmetrical gesture. Starting with the hands held close together in front of the lower chest, both open hands, with palms facing upwards, move quickly outwards and slightly upwards in an expansive motion.	The gesture expresses positive emotion and enthusiasm, metaphorically representing the concept of 'fun' as something open, expansive, and enjoyable.
+01_beat_align	65.518	68	2.482	0.1			

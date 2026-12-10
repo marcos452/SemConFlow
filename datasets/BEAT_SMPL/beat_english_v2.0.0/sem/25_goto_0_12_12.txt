@@ -1,0 +1,5 @@
+01_beat_align	0	1.126	1.126	0.1			
+04_deictic_h	1.126	1.952	0.826	0.4	my	The right hand, with a flat palm facing inward towards the body, is placed on the upper chest.	This gesture indicates self-reference or possession, signifying that something belongs to or is about the speaker.
+01_beat_align	1.952	10.278	8.326	0.1			
+04_deictic_h	10.278	10.952	0.674	0.4	I	The right hand, with fingers slightly curled, moves up from a resting position at the side to the center of the chest. The palm is oriented towards the body.	This is a deictic gesture of self-reference, pointing to the speaker to emphasize the pronoun 'I'.
+01_beat_align	10.952	116.308	105.356	0.1			

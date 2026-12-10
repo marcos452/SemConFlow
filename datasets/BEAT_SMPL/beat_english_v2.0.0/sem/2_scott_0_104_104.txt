@@ -1,0 +1,7 @@
+01_beat_align	0	14.609	14.609	0.1			
+07_iconic_h	14.609	15.609	1.0	0.7	suddenly	The figure performs a bimanual, symmetrical gesture. Both hands, which are open with fingers slightly spread, start low and in front of the torso. They then move in a quick, sharp arc outwards and slightly upwards to the sides of the body, ending around chest height with palms facing forward.	This gesture metaphorically represents an abrupt or surprising event, as if something has just burst onto the scene. The quick, expansive motion emphasizes the suddenness and unexpectedness of the action being described.
+01_beat_align	15.609	29.587	13.978	0.1			
+04_deictic_h	29.587	30.587	1.0	0.4	$20	A symmetric, bimanual gesture where both hands are held up at shoulder level. The index and middle fingers are extended upwards in a 'V' shape, with the palms facing forward.	The gesture represents the number '2', which is the first digit of the number '20' being spoken. It is the American Sign Language sign for the number 2, often used to signify '20' in context.
+01_beat_align	30.587	52.226	21.639	0.1			
+04_deictic_h	52.226	53.202	0.976	0.4	I	Both hands, with fingers slightly spread, move symmetrically from a raised position out to the sides, inwards towards the center of the chest. The palms face the body throughout the movement.	The gesture indicates self-reference, pointing to the speaker themselves.
+01_beat_align	53.202	60.0	6.798	0.1			

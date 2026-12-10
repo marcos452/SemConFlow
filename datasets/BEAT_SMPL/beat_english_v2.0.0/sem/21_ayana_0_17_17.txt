@@ -1,0 +1,36 @@
+01_beat_align	0	1.869	1.869	0.1			
+06_iconic_m	1.869	3.91	2.041	0.6	no	The right hand is raised to chest level with the index finger extended and the palm facing down. The hand then performs a quick side-to-side wagging motion. The left hand rests on the hip.	This gesture is a conventional emblem for negation, refusal, or prohibition, reinforcing the spoken word.
+01_beat_align	3.91	4.035	0.125	0.1			
+06_iconic_m	4.035	6.514	2.479	0.6	people	The left hand is raised to shoulder height with the index finger extended upwards and the palm facing forward. The hand makes a short, quick upward and outward flick.	This gesture is used for emphasis, singling out the word 'people' as the subject of the statement. It points to the abstract concept of people in general.
+01_beat_align	6.514	8.327	1.813	0.1			
+08_metaphoric_l	8.327	10.327	2.0	0.8	culture	Both hands, held in front of the upper chest with palms facing inwards, perform a small, simultaneous circular or scooping motion, as if outlining or holding a space directly in front of the body.	The gesture metaphorically represents the abstract concept of 'culture' as a contained, personal entity or a foundational part of one's identity.
+01_beat_align	10.327	10.889	0.562	0.1			
+02_deictic_l	10.889	11.639	0.75	0.2	I	The right hand, with the index finger extended and pointing upwards, moves from near the right shoulder to tap or point towards the center of the chest. The left hand remains relatively still near the left shoulder.	The gesture indicates the speaker, reinforcing the pronoun 'I'.
+01_beat_align	11.639	11.869	0.23	0.1			
+01_beat_align	14.056	16.535	2.479	0.1			
+09_metaphoric_m	16.535	19.619	3.084	0.9	wow	A two-handed symmetrical gesture where both arms, with open palms facing forward, move from a raised position near the shoulders outwards and slightly downwards to the sides of the body.	This gesture amplifies the exclamation 'wow', expressing surprise, astonishment, or being impressed. The expansive movement can signify the large scale or magnitude of what is being observed.
+06_iconic_m	19.514	20.785	1.271	0.6	no	The right hand, with the index finger extended forward, performs a quick side-to-side wagging motion at waist level. The left hand remains still at the side.	This is a conventional gesture of negation or prohibition, reinforcing the negative sentiment.
+01_beat_align	19.619	20.66	1.041	0.1			
+03_deictic_m	20.66	21.16	0.5	0.3	who	The right hand is raised to about waist height, with the palm facing up and fingers slightly cupped. The hand makes a small, upward flicking motion, while the left hand remains relaxed at the side.	This is a common gesture used when asking a question, signifying inquiry, uncertainty, or a request for information. The open, upturned palm metaphorically represents a request to be 'filled' with an answer.
+01_beat_align	21.16	21.514	0.354	0.1			
+09_metaphoric_m	21.514	23.994	2.48	0.9	hurt	The right hand, formed into a fist with the palm facing inward, moves to the center of the chest and makes a short, sharp, inward motion, as if striking the heart area. The left hand remains down by the side.	This gesture metaphorically represents emotional pain or feeling hurt, physically locating the abstract feeling in the chest or heart.
+01_beat_align	23.994	24.535	0.541	0.1			
+01_beat_align	27.022	34.119	7.097	0.1			
+01_beat_align	36.153	36.285	0.132	0.1			
+06_iconic_m	36.285	37.764	1.479	0.6	not	A symmetric, two-handed gesture where both hands, with palms facing upwards and fingers spread, are held out to the sides at waist level and move slightly upwards and outwards in a shrugging motion.	The gesture visually represents uncertainty or the presentation of two alternatives (in this case, 'truth or not'), akin to a shrug.
+01_beat_align	37.764	44.035	6.271	0.1			
+06_iconic_m	44.035	49.681	5.646	0.6	real	The right hand, held in a relaxed open shape with the palm facing down, makes a sharp downward motion from shoulder height to waist level.	This gesture adds emphasis to the negation, as if dismissing or striking down the idea being discussed, reinforcing the finality of the statement.
+01_beat_align	49.681	49.91	0.229	0.1			
+07_iconic_h	49.91	51.726	1.816	0.7	not	The left hand, positioned at waist level, quickly clenches into a fist while moving slightly inwards towards the body. The palm is oriented towards the body. The right hand remains relatively still at the side.	The gesture adds strong emphasis and finality to the negation, reinforcing the word 'not' with a sense of certainty and dismissal.
+01_beat_align	51.726	58.035	6.309	0.1			
+06_iconic_m	58.035	60.848	2.813	0.6	all	Both hands, with open palms facing upwards and slightly inwards, sweep outwards from the center of the body in a broad, symmetrical, and inclusive gesture.	The gesture visually represents the concept of 'all' or 'everyone' by encompassing a wide area, signifying inclusivity and totality.
+01_beat_align	60.848	64.931	4.083	0.1			
+05_iconic_l	64.931	67.264	2.333	0.5	extremely	Both hands, with palms facing upwards, move simultaneously outwards and slightly upwards from a starting position near the lower chest in a short, expansive motion.	The gesture serves to emphasize the adverb 'extremely,' adding weight and significance to the high degree of quality being described.
+01_beat_align	67.264	69.014	1.75	0.1			
+06_iconic_m	69.014	71.26	2.246	0.6	but	A sharp, downward chopping motion is made with the right hand. The hand is held flat with fingers together, palm facing left, and moves quickly from chest level down and slightly to the right.	This gesture acts as a form of negation or dismissal, metaphorically 'cutting off' or ending a thought. It emphasizes finality and rejection of a previous idea, which is a common function of the word 'but'.
+01_beat_align	71.26	76.244	4.984	0.1			
+06_iconic_m	76.244	79.014	2.77	0.6	fat	Both hands, with palms facing inward towards the body, start at the waist and move outwards in a symmetrical, arcing motion, outlining the shape of a larger waist or hips.	The gesture visually depicts a larger or wider body shape, directly illustrating the concept of being 'fat'.
+07_iconic_h	79.056	81.494	2.438	0.7	10times	Both hands are raised symmetrically to shoulder height, positioned slightly out to the sides. The palms face forward with all fingers spread wide, holding the pose statically.	The gesture visually represents the number ten by showing all ten fingers, emphasizing the quantity mentioned.
+01_beat_align	79.014	82.702	3.688	0.1			
+09_metaphoric_m	82.702	84.077	1.375	0.9	great	A right-handed gesture where the hand is raised to shoulder level with the palm facing forward. The index finger points upward and the thumb is extended, while the other fingers are curled. The hand then makes a short, sharp upward movement.	The gesture emphasizes the positive quality of the word 'great', signifying excellence, being 'number one', or providing strong affirmation.
+01_beat_align	84.077	86.0	1.923	0.1			

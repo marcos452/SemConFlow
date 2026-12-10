@@ -1,0 +1,5 @@
+01_beat_align	0	35.587	35.587	0.1			
+04_deictic_h	35.587	36.587	1.0	0.4	my	The right hand, with a flat palm facing inward, moves from the right side of the chest to touch the center of the chest. The left hand is held in a similar position near the left side of the chest but remains relatively still.	This is a self-referential gesture, indicating the speaker and emphasizing possession or personal connection, corresponding with the word 'my'.
+01_beat_align	36.587	40.252	3.665	0.1			
+04_deictic_h	40.252	41.252	1.0	0.4	my	The right hand, with a flat palm facing inward, moves from the right side of the upper chest to the center of the chest, making contact with the body.	This gesture indicates possession or self-reference, signifying 'belonging to me'.
+01_beat_align	41.252	68	26.748	0.1			

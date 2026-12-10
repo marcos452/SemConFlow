@@ -1,0 +1,17 @@
+01_beat_align	0	0.785	0.785	0.1			
+01_beat_align	2.565	5.994	3.429	0.1			
+09_metaphoric_m	5.994	7.422	1.428	0.9	not	The speaker holds both hands together in front of the upper abdomen. The right hand performs a quick, small side-to-side shaking motion while the left hand remains relatively still.	This is a conventional gesture for negation, reinforcing the verbal 'not' to mean 'no' or to negate the preceding idea.
+01_beat_align	7.422	7.91	0.488	0.1			
+09_metaphoric_m	7.91	9.16	1.25	0.9	However	The right hand is held up to the side of the head at temple level, with the index finger extended and pointing upwards and the palm facing forward. As the word is spoken, the hand performs a very slight, quick flick. The left hand remains inactive by the side.	The gesture is used to introduce and emphasize a new or contrasting point, as if raising an idea for consideration.
+01_beat_align	9.16	10.306	1.146	0.1			
+01_beat_align	12.347	23.66	11.313	0.1			
+08_metaphoric_l	23.66	25.327	1.667	0.8	obviously	Both hands are brought together in front of the chest, palms facing each other with fingers pointing upwards. They then perform a repetitive, alternating back-and-forth rubbing or wringing motion.	The gesture illustrates the concept of persistent pestering, annoyance, or friction, reinforcing the meaning of the word 'harassing'.
+01_beat_align	25.327	39.452	14.125	0.1			
+08_metaphoric_l	39.452	41.427	1.975	0.8	until	Both hands, with fingers slightly curled and palms facing downwards and inwards, perform a short, sharp, symmetrical downward and inward motion from chest height.	This gesture emphasizes the word, metaphorically setting a boundary or a limit in time, marking the point at which the subsequent action occurs.
+01_beat_align	41.427	45.949	4.522	0.1			
+06_iconic_m	45.949	46.949	1.0	0.6	alas	The left hand, with a relaxed palm facing inward, moves up to the side of the head, touching the forehead or temple area. The right hand remains stationary at the side.	This gesture is a conventional expression of regret, disappointment, frustration, or sadness, reinforcing the meaning of the word.
+01_beat_align	46.949	47.66	0.711	0.1			
+09_metaphoric_m	47.66	48.869	1.209	0.9	not	The right hand, with the index finger extended upwards and palm facing forward, performs a quick side-to-side shaking or wagging motion across the upper chest area. The left hand remains relatively still, open, and slightly raised.	This is a conventional gesture for negation, reinforcing the verbal 'not'. It signifies 'no' or disagreement.
+01_beat_align	48.869	50.619	1.75	0.1			
+03_deictic_m	50.619	52.056	1.437	0.3	these	The right hand, with the palm facing down, makes a short, sharp downward and outward sweeping motion away from the body, starting from around chest height. The left hand remains stationary at the side.	This gesture indicates dismissal, rejection, or disapproval of the group being referred to ('these kids').
+01_beat_align	52.056	56.0	3.944	0.1			

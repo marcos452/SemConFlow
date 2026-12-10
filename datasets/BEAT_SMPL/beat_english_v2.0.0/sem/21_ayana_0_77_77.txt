@@ -1,0 +1,8 @@
+01_beat_align	0	4.251	4.251	0.1			
+07_iconic_h	4.251	5.251	1.0	0.7	smoking	The right hand is raised towards the mouth, with the index and middle fingers extended together as if holding a small object, while the other fingers are curled. The hand moves from in front of the chin up to the lips, with the palm facing inwards. The left hand remains inactive at the side.	The gesture mimes the action of bringing a cigarette to the lips to take a puff, representing the act of smoking.
+01_beat_align	5.251	9.37	4.119	0.1			
+01_beat_align	10.37	27.093	16.723	0.1			
+01_beat_align	28.093	30.375	2.282	0.1			
+01_beat_align	31.931	32.241	0.31	0.1			
+01_beat_align	33.241	41.917	8.676	0.1			
+01_beat_align	42.917	44.0	1.083	0.1			

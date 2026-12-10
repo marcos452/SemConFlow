@@ -1,0 +1,5 @@
+01_beat_align	0	25.907	25.907	0.1			
+04_deictic_h	25.907	26.514	0.607	0.4	my	The right hand, with a flat or open shape and palm facing the body, is brought up to touch the center of the chest. The left hand remains inactive at the side.	This is a self-referential gesture, indicating possession or identifying the speaker themselves.
+01_beat_align	26.514	34.418	7.904	0.1			
+09_metaphoric_m	34.418	35.418	1.0	0.9	glad	Both hands, with open palms facing inwards towards the body, move symmetrically upwards from the lower abdomen to the chest level.	This gesture of bringing the hands to the chest often signifies a heartfelt emotion, sincerity, or relief. In this context, it emphasizes the feeling of being genuinely glad.
+01_beat_align	35.418	51	15.582	0.1			

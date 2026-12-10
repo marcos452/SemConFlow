@@ -1,0 +1,10 @@
+01_beat_align	0	10.135	10.135	0.1			
+07_iconic_h	10.135	12.119	1.984	0.7	chewing	The right hand, formed into a loose, claw-like shape with the palm facing left, is brought up to the right side of the mouth. It then performs a small, repetitive circular motion, mimicking the action of chewing.	The gesture visually represents the act of chewing food.
+01_beat_align	12.119	20.639	8.52	0.1			
+06_iconic_m	20.639	21.639	1.0	0.6	smell	Both hands, slightly cupped with palms facing inward, are brought up to the nose. The head tilts back slightly, mimicking the action of inhaling a scent, before the hands are lowered.	This gesture directly represents the act of smelling something, often to savor or identify a scent.
+01_beat_align	21.639	26.687	5.048	0.1			
+10_metaphoric_h	26.687	27.687	1.0	1.0	really	The speaker performs a bimanual, symmetrical gesture, raising both open hands from their sides to about waist height. The palms are oriented upwards and slightly forward.	This gesture is used for emphasis, underscoring the sincerity and significance of the word "really." The upward-facing palms can suggest presenting something as a fact or an offering.
+04_deictic_h	27.731	28.731	1.0	0.4	me	Both hands, with palms facing inward towards the body, move from a position slightly in front of the chest to make contact with the upper chest.	This gesture points to the speaker, indicating the self, corresponding to the word 'me' or 'I'.
+01_beat_align	27.687	29.153	1.466	0.1			
+01_beat_align	31.389	32.764	1.375	0.1			
+01_beat_align	34.889	40	5.111	0.1			

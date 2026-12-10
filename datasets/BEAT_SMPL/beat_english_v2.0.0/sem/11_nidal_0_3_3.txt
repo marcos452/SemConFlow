@@ -1,0 +1,7 @@
+01_beat_align	0	46.057	46.057	0.1			
+09_metaphoric_m	46.057	46.785	0.728	0.9	feel	Both hands are placed flat against the upper chest, with palms facing the body. They then make a short, simultaneous upward movement along the chest.	This gesture indicates an internal state, emotion, or sensation, metaphorically locating the abstract concept of 'feeling' within the speaker's own body, specifically the chest or heart area.
+01_beat_align	46.785	64.035	17.25	0.1			
+03_deictic_m	64.035	64.966	0.931	0.3	center	This is a bimanual, symmetrical gesture. Both hands, with palms facing each other, start apart at the sides of the chest and move horizontally inward to meet at the center of the chest.	This gesture visually represents a central point or the act of converging on a center.
+01_beat_align	64.966	67.479	2.513	0.1			
+03_deictic_m	67.479	68.223	0.744	0.3	left	The left hand, with a relatively open or pointing handshape, moves from a starting position near the center of the chest horizontally out to the left side. The right hand remains relatively still near the right shoulder.	To indicate the direction 'left'.
+01_beat_align	68.223	89.0	20.777	0.1			

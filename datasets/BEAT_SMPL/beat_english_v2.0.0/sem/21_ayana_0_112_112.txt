@@ -1,0 +1,7 @@
+01_beat_align	0	26.59	26.59	0.1			
+08_metaphoric_l	26.59	27.59	1.0	0.8	pressed	A symmetrical two-handed gesture. Both hands are held up at chest level, slightly in front of the body, with palms oriented downwards. They then move downwards and slightly forwards in a short, sharp motion, as if pressing down on an invisible surface.	This gesture directly illustrates the physical action of pressing something down, reinforcing the literal meaning of the word.
+01_beat_align	27.59	39.619	12.029	0.1			
+07_iconic_h	39.619	40.994	1.375	0.7	sleeping	The speaker brings both hands together with palms touching and places them next to the right side of their head. Simultaneously, they tilt their head to the right, as if resting it on their hands like a pillow.	The gesture mimes the action of sleeping, with the hands representing a pillow.
+01_beat_align	40.994	53.704	12.71	0.1			
+10_metaphoric_h	53.704	54.889	1.185	1.0	hot	The right hand, with fingers spread in a fanning shape and palm facing the head, makes a rapid back-and-forth waving motion near the right side of the face.	The gesture mimes the action of fanning oneself, indicating a feeling of being warm or hot.
+01_beat_align	54.889	63.0	8.111	0.1			

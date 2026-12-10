@@ -1,0 +1,17 @@
+01_beat_align	0	1.989	1.989	0.1			
+04_deictic_h	1.989	2.556	0.567	0.4	I	The right hand moves from a resting position at the side, inwards and slightly upwards, to point towards the center of the chest. The left hand remains stationary at the side.	This is a self-referential gesture used to indicate the speaker.
+01_beat_align	2.556	9.077	6.521	0.1			
+01_beat_align	12.494	17.764	5.27	0.1			
+01_beat_align	18.702	29.761	11.059	0.1			
+01_beat_align	30.761	46.206	15.445	0.1			
+01_beat_align	46.764	50.819	4.055	0.1			
+04_deictic_h	50.819	51.181	0.362	0.4	I	The right hand moves from a neutral position at the side of the body inwards to the center of the chest in a pointing motion.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	51.181	52.246	1.065	0.1			
+04_deictic_h	52.246	52.41	0.164	0.4	I	The left hand, with what appears to be an extended index finger, moves from a resting position at the side towards the center of the chest, pointing at the speaker's own body.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	52.41	58.735	6.325	0.1			
+06_iconic_m	58.735	59.735	1.0	0.6	attention	The right hand is raised to the side of the head, with the palm facing forward and fingers held together in a slightly cupped shape. The hand is held in a static pose to present itself to the viewer.	This gesture is a conventional way to draw or call for attention, signaling a desire to be noticed or to speak.
+01_beat_align	59.735	64.764	5.029	0.1			
+04_deictic_h	64.764	65.952	1.188	0.4	myself	Both hands, with palms facing inward towards the body, move simultaneously to tap the center of the chest.	To indicate or refer to oneself.
+01_beat_align	65.952	67.255	1.303	0.1			
+04_deictic_h	67.255	68.098	0.843	0.4	my	A symmetrical two-handed gesture where both open hands, with palms facing the body, move inwards from the sides to touch the upper chest.	Indicates self-reference or possession, pointing to the speaker themselves.
+01_beat_align	68.098	70.619	2.521	0.1			

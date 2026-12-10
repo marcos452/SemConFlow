@@ -1,0 +1,18 @@
+01_beat_align	0	2.948	2.948	0.1			
+06_iconic_m	2.948	3.948	1.0	0.6	last	The right hand, held in a loose fist with the palm facing inwards, performs a short, sharp downward flick from the right shoulder area. The left hand remains stationary at the side.	The gesture emphasizes the word 'last', adding a sense of finality or definitiveness.
+01_beat_align	3.948	10.741	6.793	0.1			
+07_iconic_h	10.741	11.741	1.0	0.7	went	The right hand, with the index finger extended, starts near the right side of the chest and moves forward and to the right in a pointing motion.	The gesture points to a location, indicating the destination of the travel mentioned. It signifies going 'over there' or 'to that place'.
+01_beat_align	11.741	14.119	2.378	0.1			
+09_metaphoric_m	14.119	15.884	1.765	0.9	vacation	A two-handed symmetric gesture where both hands, in a relaxed, open shape with palms facing up, move downwards and slightly outwards from the chest area to rest near the hips.	The gesture metaphorically represents setting something aside or taking a break, aligning with the concept of a vacation as a period of rest from work or school.
+01_beat_align	15.884	34.945	19.061	0.1			
+01_beat_align	35.945	44.418	8.473	0.1			
+07_iconic_h	44.418	45.702	1.284	0.7	next	The right hand, held in a flat shape with the palm facing up, moves forward and to the right away from the body in a presenting motion. The left hand remains relatively still in front of the chest.	To indicate progression or moving forward to the subsequent topic or item.
+01_beat_align	45.702	54.394	8.692	0.1			
+07_iconic_h	54.394	55.827	1.433	0.7	next	Both hands are held close together in front of the chest, with palms facing each other and fingers pointing upwards. The hands then move forward and slightly apart in a small, quick, presenting motion.	To introduce or present the following item or concept, signifying a transition or progression forward.
+01_beat_align	55.827	57.168	1.341	0.1			
+01_beat_align	58.494	58.722	0.228	0.1			
+09_metaphoric_m	58.722	60.296	1.574	0.9	other	Both hands, with open palms facing each other, start close together in front of the chest and move outwards horizontally, away from the body's centerline.	This gesture metaphorically represents a large quantity or a long duration by outlining a large space. In this context, it signifies a 'long' period of time.
+01_beat_align	60.296	79.236	18.94	0.1			
+01_beat_align	80.236	84.237	4.001	0.1			
+09_metaphoric_m	84.237	85.237	1.0	0.9	we	The right hand, with the index finger extended, starts near the right shoulder. It then sweeps in a horizontal arc across the chest towards the left shoulder, with the palm oriented towards the body. The left hand remains relaxed at the side.	This gesture is used to refer to a group that includes the speaker and at least one other person, signifying 'us' or 'we'. The sweep from one side to the other encompasses the group.
+01_beat_align	85.237	86	0.763	0.1			

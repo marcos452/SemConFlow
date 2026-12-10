@@ -1,0 +1,9 @@
+01_beat_align	0	4.119	4.119	0.1			
+01_beat_align	5.269	6.109	0.84	0.1			
+01_beat_align	7.109	11.592	4.483	0.1			
+04_deictic_h	11.592	12.056	0.464	0.4	my	The left hand, with a flat shape and palm facing inward, moves to touch the center of the chest. The right hand remains relaxed at the side.	This gesture indicates self-reference or possession, pointing to the speaker.
+01_beat_align	12.056	19.896	7.84	0.1			
+04_deictic_h	19.896	20.369	0.473	0.4	I	The right hand, with fingers slightly curled and palm facing the body, moves from a neutral position at the side to tap or point towards the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	20.369	21.494	1.125	0.1			
+07_iconic_h	21.494	22.14	0.646	0.7	even	A one-handed gesture is performed with the left hand. Starting with a relaxed, open hand shape in front of the stomach, palm facing inwards, the hand moves slightly downwards and forwards away from the body, with the palm rotating to face slightly upwards.	This gesture serves to add emphasis to the word, marking it as a point of focus in the discourse. It helps structure the flow of the sentence.
+01_beat_align	22.14	30	7.86	0.1			

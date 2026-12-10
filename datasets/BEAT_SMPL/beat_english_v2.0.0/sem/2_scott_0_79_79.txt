@@ -1,0 +1,15 @@
+01_beat_align	0	2.869	2.869	0.1			
+01_beat_align	7.035	12.014	4.979	0.1			
+01_beat_align	13.16	13.619	0.459	0.1			
+06_iconic_m	13.619	15.619	2.0	0.6	decided	Both hands are raised symmetrically to shoulder height, positioned out to the sides of the body. The hands are open with slightly curled fingers, palms facing forward, and are held steady with a slight tensing motion to add emphasis.	This gesture adds emphasis and conviction to the statement, presenting the decision as a firm and established fact. It can also convey a sense of finality or even exasperation leading to the decision.
+01_beat_align	15.619	17.035	1.416	0.1			
+07_iconic_h	17.035	19.012	1.977	0.7	politely	Both hands are brought up towards the chest area, with palms facing inwards. They then move in a small, symmetric, and gentle downward and outward arc.	This gesture conveys sincerity, gentleness, and respect, often used to soften a statement or make a humble request, which aligns with the concept of being polite.
+01_beat_align	19.012	20.681	1.669	0.1			
+09_metaphoric_m	20.681	22.306	1.625	0.9	Uh-huh	A symmetric, two-handed gesture where both arms, initially bent and held near the upper abdomen, extend outwards and slightly downwards to the sides of the body. This is accompanied by a slight downward nod of the head.	This gesture, combining a head nod with an opening of the arms, indicates agreement, confirmation, or understanding of what has been said.
+01_beat_align	22.306	25.848	3.542	0.1			
+06_iconic_m	25.848	27.484	1.636	0.6	getting	The right hand, in a C-shape with the palm facing inwards, moves from in front of the right shoulder towards the chest in a grasping motion.	The gesture visually represents the act of acquiring, receiving, or obtaining something, reinforcing the word 'get'.
+01_beat_align	27.484	27.66	0.176	0.1			
+03_deictic_m	27.66	29.659	1.999	0.3	out	The right hand, held in a relaxed open shape with the palm facing upwards, starts near the center of the torso and makes a quick, sharp flicking motion outwards and to the right, away from the body. The left hand remains stationary near the waist.	The gesture physically represents the act of leaving or escaping, emphasizing the desire to exit a location.
+01_beat_align	29.659	30.389	0.73	0.1			
+05_iconic_l	30.389	32.211	1.822	0.5	deal	A one-handed gesture is performed with the right hand. Starting with the hand raised near the head with an open palm, the arm sweeps downward and slightly forward to about waist level. The left hand remains down by the side.	The gesture serves to emphasize the word 'deal', adding a sense of finality or decisiveness to the action of handling a situation.
+01_beat_align	32.211	32.639	0.428	0.1			

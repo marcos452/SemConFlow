@@ -1,0 +1,30 @@
+01_beat_align	0	1.907	1.907	0.1			
+01_beat_align	2.907	7.509	4.602	0.1			
+01_beat_align	9.16	11.161	2.001	0.1			
+01_beat_align	12.277	13.814	1.537	0.1			
+03_deictic_m	13.814	14.814	1.0	0.3	woman	The right hand, in an open-B handshape with the thumb extended, starts with the thumb touching the chin. It then moves in a downward arc to the center of the chest. The left hand is held stationary near the chest.	This is the American Sign Language (ASL) sign for 'woman'. The gesture's origin is often attributed to tracing the string of a bonnet, historically worn by women. The chin area is typically used for signs related to females in ASL.
+01_beat_align	14.814	21.606	6.792	0.1			
+07_iconic_h	21.606	22.606	1.0	0.7	talking	Both hands are raised symmetrically in front of the upper chest, with open palms facing each other. They perform a small, rhythmic up-and-down and slightly back-and-forth motion in time with the speech.	This gesture serves to add emphasis and regulate the rhythm of speech, often used when explaining or elaborating on a topic.
+01_beat_align	22.606	27.468	4.862	0.1			
+06_iconic_m	27.468	28.468	1.0	0.6	follow	With both hands held in front of the chest with palms facing inwards, the right hand moves forward, and the left hand immediately traces the same path from a position slightly behind the right, creating a visual of one object following another.	The gesture visually represents the action of one entity coming after or trailing another, directly illustrating the concept of 'following'.
+01_beat_align	28.468	32.604	4.136	0.1			
+01_beat_align	33.604	37.627	4.023	0.1			
+01_beat_align	38.627	39.415	0.788	0.1			
+01_beat_align	40.415	41.007	0.592	0.1			
+09_metaphoric_m	41.007	41.744	0.737	0.9	Once	The speaker raises their right hand to their right shoulder, with the index finger extended upwards and the palm facing left. The hand then performs a small, quick upward and downward motion.	The gesture visually represents the number 'one' or the concept of a single instance, directly illustrating the word 'once'.
+01_beat_align	41.744	41.998	0.254	0.1			
+06_iconic_m	41.998	42.827	0.829	0.6	disgust	Both hands are used symmetrically. They start near the upper chest with open palms facing forward and fingers spread. They then push outwards and slightly downwards, away from the body, in a sharp, repelling motion, as if pushing something unpleasant away. The upper body also recoils slightly.	The gesture signifies repulsion, a strong dislike, or disgust, physically demonstrating the desire to push away or create distance from something unpleasant or offensive.
+01_beat_align	42.827	48.334	5.507	0.1			
+03_deictic_m	48.334	49.334	1.0	0.3	high	The right hand, with a relaxed, open palm facing forward, moves straight up from shoulder level to a position above the head. The left hand remains relatively still at chest level.	To indicate a high level, position, or quantity.
+01_beat_align	49.334	54.026	4.692	0.1			
+01_beat_align	55.026	56.484	1.458	0.1			
+06_iconic_m	56.484	57.484	1.0	0.6	become	Both hands, held open with fingers spread, start close together in front of the chest with palms facing each other. They then move symmetrically outwards and slightly upwards, rotating so the palms face outwards, away from the body.	The gesture visually represents a process of transformation, emergence, or something coming into being, aligning with the concept of 'becoming'.
+01_beat_align	57.484	58.411	0.927	0.1			
+03_deictic_m	58.411	59.411	1.0	0.3	everyone	Both hands, with palms facing upwards, start close together in front of the lower chest and sweep outwards and slightly upwards in a symmetrical arc.	The gesture encompasses a wide area, indicating a collective group of people or inclusivity.
+01_beat_align	59.411	60.66	1.249	0.1			
+09_metaphoric_m	60.66	61.427	0.767	0.9	lie	The right hand, with a relatively flat shape and palm facing inward, moves up to cover the mouth area.	This gesture of covering the mouth is a classic non-verbal cue often subconsciously associated with deception or withholding information, as if to physically stop the falsehood from escaping.
+01_beat_align	61.427	63.674	2.247	0.1			
+09_metaphoric_m	63.674	64.674	1.0	0.9	technology	A symmetrical two-handed gesture where both hands, with palms facing upwards and fingers slightly curled, start near the waist and move upwards and outwards in a smooth, expansive arc.	This gesture metaphorically presents or offers the abstract concept of 'technology' as something broad and encompassing, holding it up for consideration or appreciation.
+01_beat_align	64.674	65.578	0.904	0.1			
+09_metaphoric_m	65.578	66.702	1.124	0.9	basically	Both hands, starting near the waist, move symmetrically upwards and outwards in a small arc, with palms appearing to face downwards or slightly forwards.	This gesture metaphorically 'lays out' or presents a foundational concept or a simplified explanation, emphasizing the core idea being introduced.
+01_beat_align	66.702	68.106	1.404	0.1			

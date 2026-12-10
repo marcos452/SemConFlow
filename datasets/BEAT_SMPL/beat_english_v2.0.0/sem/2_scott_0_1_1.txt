@@ -1,0 +1,13 @@
+01_beat_align	0	3.119	3.119	0.1			
+01_beat_align	4.785	6.514	1.729	0.1			
+06_iconic_m	6.514	7.389	0.875	0.6	tired	A symmetrical, two-handed gesture where both hands, in a relaxed, slightly open shape with palms facing inwards, drop limply from shoulder height down to the sides of the body.	This gesture visually represents a loss of energy or a feeling of being drained, directly illustrating the state of being tired or exhausted.
+01_beat_align	7.389	7.744	0.355	0.1			
+01_beat_align	8.369	13.494	5.125	0.1			
+01_beat_align	15.358	20.369	5.011	0.1			
+01_beat_align	21.181	21.389	0.208	0.1			
+01_beat_align	22.494	24.16	1.666	0.1			
+09_metaphoric_m	24.16	25.181	1.021	0.9	Okay	The right hand is raised to chest height with the palm facing forward and slightly upward. The fingers are relaxed and slightly spread as the hand makes a small, gentle upward and outward motion.	This gesture signifies acknowledgement, agreement, or the start of a new point or statement. It's an affirmative and introductory gesture.
+01_beat_align	25.181	29.389	4.208	0.1			
+01_beat_align	30.494	35.16	4.666	0.1			
+01_beat_align	36.181	43.202	7.021	0.1			
+01_beat_align	44.844	63.908	19.064	0.1			

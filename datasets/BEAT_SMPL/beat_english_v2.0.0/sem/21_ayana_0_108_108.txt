@@ -1,0 +1,5 @@
+01_beat_align	0	19.261	19.261	0.1			
+06_iconic_m	19.261	20.261	1.0	0.6	broken	A two-handed, symmetrical gesture performed in front of the chest. Both hands, shaped as if gripping a small object like a stick, start close together with palms facing each other. They then move sharply apart and slightly downwards, mimicking the action of snapping the object in half.	The gesture visually represents the act of breaking something, signifying that an object is fractured or no longer whole.
+01_beat_align	20.261	31.636	11.375	0.1			
+01_beat_align	32.636	51.115	18.479	0.1			
+01_beat_align	52.14	59.0	6.86	0.1			

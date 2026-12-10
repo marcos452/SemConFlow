@@ -1,0 +1,5 @@
+01_beat_align	0	13.869	13.869	0.1			
+07_iconic_h	13.869	14.869	1.0	0.7	huge	Both hands are raised up and out to the sides at shoulder level. The hands are open with fingers spread, and the palms face forward, creating a large, encompassing space between them.	This gesture visually represents a large size, quantity, or scale, outlining the boundaries of something vast to emphasize its magnitude.
+01_beat_align	14.869	41.494	26.625	0.1			
+07_iconic_h	41.494	42.889	1.395	0.7	scream	Both hands are raised symmetrically to the sides of the head, with palms facing forward and fingers spread wide. The hands are held in this raised position.	The gesture visually represents a state of shock, fear, or being overwhelmed, amplifying the emotional intensity of the word 'scream'.
+01_beat_align	42.889	57.0	14.111	0.1			

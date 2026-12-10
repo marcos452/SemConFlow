@@ -1,0 +1,28 @@
+01_beat_align	0	13.934	13.934	0.1			
+03_deictic_m	13.934	14.934	1.0	0.3	dead	Both hands, open with palms facing down, start at shoulder height and move downwards and slightly outwards to waist level.	To signify something has ended, collapsed, or is completely gone.
+01_beat_align	14.934	16.41	1.476	0.1			
+06_iconic_m	16.41	17.41	1.0	0.6	12	This is a symmetrical two-handed gesture. Both hands, shaped into fists with palms facing inwards, are held near the upper chest. They then move downwards and slightly outwards in a short, sharp, tensing motion.	The gesture conveys a sense of emphasis, exertion, or power, as if bracing or pulling something apart forcefully.
+01_beat_align	17.41	19.793	2.383	0.1			
+03_deictic_m	19.793	20.793	1.0	0.3	after	A two-handed gesture where both hands are initially held in front of the chest, one behind the other, with palms facing inwards and fingers pointing up. The front hand then moves forward and away from the back hand.	This gesture metaphorically represents the concept of 'after' or 'following' in a sequence, with the forward movement indicating a later point in time.
+01_beat_align	20.793	23.685	2.892	0.1			
+01_beat_align	24.685	25.209	0.524	0.1			
+06_iconic_m	25.209	26.229	1.02	0.6	my	The right hand, with an open palm and fingers together facing the body, moves from the right side to make contact with the center of the chest. The left hand remains relatively still at the side.	This gesture indicates possession or self-reference, signifying 'belonging to me'.
+01_beat_align	26.229	28.724	2.495	0.1			
+06_iconic_m	28.724	29.724	1.0	0.6	Hold	The right hand, formed into a C-shape with the palm facing inwards, moves slightly forward to a position in front of the right chest and then stops, holding the shape as if grasping an object.	The gesture represents the physical act of grasping or holding an object.
+01_beat_align	29.724	30.984	1.26	0.1			
+03_deictic_m	31.728	32.431	0.703	0.3	said	Both hands, with palms facing each other in a slightly cupped shape, are held in front of the chest. They then move slightly apart in a small, outward motion.	The gesture indicates a non-specific person or entity, reinforcing the word 'somebody'.
+01_beat_align	31.639	33.03	1.391	0.1			
+01_beat_align	34.03	35.672	1.642	0.1			
+06_iconic_m	35.672	36.672	1.0	0.6	me	The right hand, with a flat palm and fingers together, moves from the side to tap or touch the center of the chest.	To indicate oneself as the subject or object of the utterance.
+01_beat_align	36.672	42.257	5.585	0.1			
+01_beat_align	43.257	48.825	5.568	0.1			
+01_beat_align	49.825	51.972	2.147	0.1			
+01_beat_align	52.972	53.52	0.548	0.1			
+06_iconic_m	53.52	54.306	0.786	0.6	there	The right hand, with the index finger extended and palm facing down, moves forward and to the right from a starting position near the chest, pointing towards a location away from the speaker. The left hand remains relatively still near the chest.	The gesture indicates a specific location or direction, directing the listener's attention to a place away from the speaker.
+01_beat_align	54.306	54.825	0.519	0.1			
+01_beat_align	55.68	56.306	0.626	0.1			
+03_deictic_m	56.306	56.764	0.458	0.3	my	Both hands, with palms facing inward toward the body, move simultaneously to touch the center of the chest.	This gesture is a form of self-pointing, used to indicate possession or to refer to oneself.
+01_beat_align	56.764	64.715	7.951	0.1			
+06_iconic_m	64.715	65.715	1.0	0.6	closer	Both hands, with palms facing each other and fingers slightly curled, start apart at chest level and move symmetrically inward towards the center of the body.	This gesture visually represents the concept of reducing distance or bringing two or more things nearer to each other.
+01_beat_align	65.715	70.121	4.406	0.1			
+01_beat_align	71.121	73.0	1.879	0.1			

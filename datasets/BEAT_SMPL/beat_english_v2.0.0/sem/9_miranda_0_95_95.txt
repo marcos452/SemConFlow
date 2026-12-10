@@ -1,0 +1,5 @@
+01_beat_align	0	14.19	14.19	0.1			
+09_metaphoric_m	14.19	15.19	1.0	0.9	Wow	A symmetric two-handed gesture where both hands, open with fingers spread and palms facing forward, move outwards and slightly upwards from shoulder level.	The gesture expresses surprise, amazement, or excitement, visually amplifying the exclamation 'Wow'.
+01_beat_align	15.19	27.396	12.206	0.1			
+07_iconic_h	27.396	28.66	1.264	0.7	hug	A two-handed symmetrical gesture where both open hands, with palms facing inwards, move from the sides of the upper torso towards the center of the chest, crossing over each other in a self-embracing motion.	The gesture visually represents the act of hugging, signifying an embrace or affection.
+01_beat_align	28.66	49	20.34	0.1			

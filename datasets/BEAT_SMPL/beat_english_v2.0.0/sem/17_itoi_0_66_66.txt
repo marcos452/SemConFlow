@@ -1,0 +1,5 @@
+01_beat_align	0	9.824	9.824	0.1			
+06_iconic_m	9.824	10.824	1.0	0.6	entire	A two-handed symmetric gesture. Both hands, with fingers spread and slightly curled, start close together in front of the upper torso. They then sweep outwards and downwards in a large, encompassing arc, as if outlining a large, round object, ending wide apart at waist level.	This gesture visually represents the concept of wholeness, completeness, or a large quantity, reinforcing the meaning of the word 'entire' by outlining a large, all-encompassing space.
+01_beat_align	10.824	30.971	20.147	0.1			
+06_iconic_m	30.971	33.41	2.439	0.6	fastens	Both hands, with open palms facing each other, move symmetrically downwards and inwards from shoulder height to the waist, as if pulling and tightening straps.	The gesture mimes the action of fastening a seatbelt or harness, representing the act of securing something.
+01_beat_align	33.41	63.0	29.59	0.1			

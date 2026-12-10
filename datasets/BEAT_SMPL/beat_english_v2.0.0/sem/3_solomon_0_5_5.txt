@@ -1,0 +1,20 @@
+01_beat_align	0	7.657	7.657	0.1			
+04_deictic_h	7.657	8.657	1.0	0.4	my	The right hand, with a flat shape and palm facing the body, is placed on the upper right side of the chest. The left hand remains relaxed at the side.	This gesture indicates self-reference or possession, signifying 'me' or 'mine'.
+01_beat_align	8.657	13.411	4.754	0.1			
+07_iconic_h	13.411	14.411	1.0	0.7	1	The right hand is raised above the shoulder to the right of the head, with the index finger extended and pointing upwards and slightly away from the body. The palm faces forward. The left hand rests near the waist.	This gesture is likely used for emphasis, to indicate the number 'one', or to introduce the first point in a list.
+01_beat_align	14.411	19.601	5.19	0.1			
+09_metaphoric_m	19.601	20.601	1.0	0.9	awful	Both hands are brought together and clasped in front of the lower torso, near the pelvis, with fingers interlocked. The pose is held statically.	This gesture often signifies discomfort, unease, nervousness, or a negative emotional state. It can be a self-protective or self-soothing posture, reflecting the feeling associated with something being 'awful'.
+01_beat_align	20.601	23.256	2.655	0.1			
+07_iconic_h	23.256	24.556	1.3	0.7	three	The right hand is raised to the right shoulder level. The hand forms the number three, with the thumb, index, and middle fingers extended upwards and the ring and pinky fingers curled into the palm. The palm is oriented towards the left. The hand is held stationary during the utterance.	The gesture represents the number three, used for counting or enumeration.
+01_beat_align	24.556	24.756	0.2	0.1			
+06_iconic_m	24.756	25.756	1.0	0.6	thinner	With palms facing each other and fingers in a C-shape, both hands start close together in front of the chest and then move apart horizontally.	The gesture visually depicts the quality of being thin by outlining the narrow width of an object.
+01_beat_align	25.756	26.582	0.826	0.1			
+06_iconic_m	26.582	27.582	1.0	0.6	high	The right hand is raised to the side of the head, with the thumb and index finger touching to form a circle and the other fingers extended upwards. The palm faces forward. The left hand remains resting at the side.	This gesture, often known as the 'A-ok' sign, is used here to metaphorically represent a high standard, excellence, or perfection. Its elevated position reinforces the literal meaning of the word 'high'.
+01_beat_align	27.582	38.85	11.268	0.1			
+01_beat_align	39.85	40.492	0.642	0.1			
+06_iconic_m	40.492	41.492	1.0	0.6	Prepare	This is a unimanual gesture performed with the right hand. The speaker brings their open right hand, with the palm facing inward, to rest on their upper chest. The left hand remains relaxed at their side.	The gesture of placing a hand on the chest can signify a personal commitment, a sense of readiness, or an internal state of preparation. It connects the abstract concept of preparing to the self.
+01_beat_align	41.492	62.058	20.566	0.1			
+01_beat_align	63.058	79.41	16.352	0.1			
+01_beat_align	80.41	82.1	1.69	0.1			
+09_metaphoric_m	82.1	83.1	1.0	0.9	process	An asymmetric gesture where both hands are involved. The right hand, in a tense, claw-like shape with the palm facing the body, is brought up to clutch the upper chest. Simultaneously, the left hand, also in a claw or grasping shape, is held against the lower abdomen.	This gesture of clutching one's own body, particularly the chest and stomach, visually represents internal turmoil, pain, or difficulty, embodying the feeling of a struggle.
+01_beat_align	83.1	85.0	1.9	0.1			

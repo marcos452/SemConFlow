@@ -1,0 +1,8 @@
+01_beat_align	0	20.174	20.174	0.1			
+07_iconic_h	20.174	21.174	1.0	0.7	childhood	The right hand, held flat with the palm facing down, makes a small, downward patting motion at about waist height. The left hand remains relaxed at the side.	The gesture indicates a low height, representing a child, and is used here to refer to the period of being a child.
+01_beat_align	21.174	23.915	2.741	0.1			
+01_beat_align	24.915	44.795	19.88	0.1			
+09_metaphoric_m	44.795	46.264	1.469	0.9	happy	The right hand forms a thumbs-up gesture, with the palm facing inwards, and is held up in front of the right shoulder. The left hand remains at the side.	This is a conventional thumbs-up gesture, signifying positivity, approval, or that something is good. It visually represents the state of being happy.
+01_beat_align	46.264	55.597	9.333	0.1			
+07_iconic_h	55.597	56.597	1.0	0.7	educate	Both hands, with fingers pointing up and palms facing forward, start near the temples and move forward and slightly outward in a short, symmetrical motion.	This gesture is the American Sign Language (ASL) sign for "educate" or "education." It metaphorically represents taking knowledge from the head and giving it out to others.
+01_beat_align	56.597	60.0	3.403	0.1			

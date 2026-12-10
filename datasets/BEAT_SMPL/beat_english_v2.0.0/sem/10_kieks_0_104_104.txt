@@ -1,0 +1,7 @@
+01_beat_align	0	28.809	28.809	0.1			
+06_iconic_m	28.809	29.809	1.0	0.6	had	The right hand, with an open palm facing inwards towards the head, starts slightly in front of the right shoulder and moves backward in a short arc over the shoulder.	This is a conventional gesture indicating the past tense. The space behind the speaker metaphorically represents time that has already passed.
+01_beat_align	29.809	51.536	21.727	0.1			
+08_metaphoric_l	51.536	52.536	1.0	0.8	forget	This is a bimanual, symmetrical gesture. Both hands are open with palms facing upwards, positioned at shoulder height. The hands move outwards and slightly upwards as the shoulders shrug.	This gesture, commonly known as a shrug, indicates uncertainty, lack of knowledge, or inability to recall information, essentially meaning "I don't know" or "I have forgotten."
+01_beat_align	52.536	54.308	1.772	0.1			
+06_iconic_m	54.308	55.308	1.0	0.6	twenty	The right hand, held up near the right shoulder with the palm facing left, forms a pinch shape with the index finger and thumb. The hand then performs a quick, repetitive flicking motion forward and upward, as if rubbing coins or bills together. The left hand remains relatively still in a relaxed, open position.	This is a conventional gesture used to signify money, cost, or payment.
+01_beat_align	55.308	66.0	10.692	0.1			

@@ -1,0 +1,15 @@
+01_beat_align	0	2.243	2.243	0.1			
+07_iconic_h	2.243	3.555	1.312	0.7	One	The right hand is raised to shoulder level with the index finger extended upwards and the palm facing forward. The other fingers are curled towards the palm. The left hand remains resting on the hip.	This gesture is a conventional representation of the number one, used to enumerate or emphasize the first point being made.
+01_beat_align	3.555	38.7	35.145	0.1			
+06_iconic_m	38.7	40.262	1.562	0.6	gave	Both hands, with open palms facing upwards, move forward and slightly outward from the lower torso in a presenting or offering motion.	The gesture visually represents the act of giving or offering something to another person, reinforcing the verbal statement.
+01_beat_align	40.262	42.273	2.011	0.1			
+09_metaphoric_m	42.273	43.619	1.346	0.9	all	A symmetric two-handed gesture where both hands are raised to shoulder height with open palms and spread fingers facing forward. The hands then move slightly outwards and upwards.	The gesture emphasizes finality or completeness, visually reinforcing the idea of having nothing more to offer or say, as if showing empty hands.
+01_beat_align	43.619	58.056	14.437	0.1			
+06_iconic_m	58.056	59.387	1.331	0.6	told	A symmetric two-handed gesture. Both hands, with what appears to be an index finger extended or a flat hand shape, start in front of the chest, palms facing each other. They then move forward and slightly outward in a short, definitive motion.	The gesture metaphorically represents the act of presenting or transferring information to someone, emphasizing the act of communication itself.
+01_beat_align	59.387	59.581	0.194	0.1			
+06_iconic_m	59.581	60.581	1.0	0.6	go	The right hand, with the index finger extended in a pointing gesture and the palm facing inwards, starts near the right shoulder and moves forward and slightly upward in a quick, decisive motion. The left hand remains relatively still near the chest.	To move forward, proceed, or start an action, indicating the direction of movement.
+01_beat_align	60.581	64.55	3.969	0.1			
+06_iconic_m	64.55	66.161	1.611	0.6	forget	The right hand, with an open palm facing forward, sweeps from near the right shoulder outward and to the side in a dismissive motion. The left hand remains on the hip.	The gesture metaphorically pushes away or dismisses an idea, reinforcing the verbal command to 'forget that'.
+01_beat_align	66.161	70.853	4.692	0.1			
+06_iconic_m	70.853	72.389	1.536	0.6	closely	Both hands, shaped as if holding binoculars or a magnifying glass, are brought up symmetrically to the eyes. The palms face each other, and the hands are held stationary in this position, mimicking the action of looking intently at something.	The gesture represents the act of looking at something with intense focus or scrutiny, emphasizing careful examination.
+01_beat_align	72.389	83.0	10.611	0.1			

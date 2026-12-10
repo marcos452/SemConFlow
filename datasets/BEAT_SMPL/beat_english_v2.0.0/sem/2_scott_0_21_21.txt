@@ -1,0 +1,8 @@
+01_beat_align	0	10.889	10.889	0.1			
+05_iconic_l	10.889	12.668	1.779	0.5	getting	Both hands are lowered symmetrically from a raised position near the shoulders, with palms initially facing forward, down to a relaxed position at the sides of the body.	The downward motion could metaphorically represent 'getting down' to something, or perhaps 'getting over' something, signifying a transition or resignation.
+01_beat_align	12.668	21.785	9.117	0.1			
+07_iconic_h	21.785	23.285	1.5	0.7	destination	Both hands are raised symmetrically to shoulder height and held out to the sides. The fingers are spread wide, and the palms face forward, holding the pose to emphasize the word.	The gesture visually represents the shape of a star, with the spread fingers mimicking the star's points, thereby illustrating the word being spoken.
+01_beat_align	23.285	27.139	3.854	0.1			
+01_beat_align	29.306	39.994	10.688	0.1			
+01_beat_align	42.14	49.244	7.104	0.1			
+01_beat_align	51.714	64.0	12.286	0.1			

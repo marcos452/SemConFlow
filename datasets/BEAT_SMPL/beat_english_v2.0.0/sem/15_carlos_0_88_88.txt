@@ -1,0 +1,6 @@
+01_beat_align	0	26.119	26.119	0.1			
+03_deictic_m	26.119	26.952	0.833	0.3	me	The right hand, with a flat palm facing upwards, moves from in front of the right side of the chest inwards towards the center of the chest. The left hand remains relatively still near the chest.	The gesture indicates the speaker, referring to 'me' or 'myself'.
+01_beat_align	26.952	75.836	48.884	0.1			
+01_beat_align	77.91	81.276	3.366	0.1			
+06_iconic_m	81.276	82.41	1.134	0.6	putting	A right-handed gesture is performed. The right hand, with a relaxed, slightly open shape and palm facing down, moves forward and slightly downward from the right side of the torso into the space in front of the body. The left hand remains still at the side.	This gesture mimes the action of placing an object onto a surface, directly illustrating the verb 'putting'.
+01_beat_align	82.41	90	7.59	0.1			

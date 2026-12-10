@@ -1,0 +1,15 @@
+01_beat_align	0	2.994	2.994	0.1			
+06_iconic_m	2.994	4.625	1.631	0.6	down	Both hands, held in a relaxed, open posture with palms facing downwards, move simultaneously in a short, downward motion from chest level.	The gesture literally illustrates the direction 'down', reinforcing the spoken word.
+01_beat_align	4.625	7.389	2.764	0.1			
+09_metaphoric_m	7.389	8.535	1.146	0.9	Nah	A bimanual, symmetrical gesture where both open hands, with palms facing forward, start together in front of the chest and then move apart horizontally in a quick, pushing-away motion.	This gesture amplifies the negation in the word 'Nah'. The outward, pushing motion signifies rejection, dismissal, or setting an idea aside.
+01_beat_align	8.535	16.785	8.25	0.1			
+01_beat_align	20.664	21.619	0.955	0.1			
+01_beat_align	24.202	24.327	0.125	0.1			
+06_iconic_m	24.327	26.264	1.937	0.6	huge	Both hands, with open palms facing each other, start close together in front of the chest and move outwards and slightly downwards in a symmetrical arc, as if outlining a large, round object.	The gesture visually represents something large or expansive, emphasizing the magnitude or intensity of the speaker's fandom.
+01_beat_align	26.264	30.035	3.771	0.1			
+01_beat_align	33.494	37.994	4.5	0.1			
+01_beat_align	38.785	38.994	0.209	0.1			
+06_iconic_m	38.994	40.798	1.804	0.6	travel	Both hands, with open palms facing each other and slightly curled fingers, start in front of the upper abdomen. They then move forward and slightly outward in a small, arcing motion.	The forward motion of the hands metaphorically represents the act of moving from one place to another, signifying a journey or progression.
+01_beat_align	40.798	46.994	6.196	0.1			
+01_beat_align	48.202	56.723	8.521	0.1			
+01_beat_align	58.66	68.0	9.34	0.1			

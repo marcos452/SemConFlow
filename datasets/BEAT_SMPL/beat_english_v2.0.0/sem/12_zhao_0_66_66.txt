@@ -1,0 +1,8 @@
+01_beat_align	0	1.714	1.714	0.1			
+01_beat_align	2.714	8.764	6.05	0.1			
+01_beat_align	11.66	20.957	9.297	0.1			
+09_metaphoric_m	20.957	21.957	1.0	0.9	free	A bimanual, symmetric gesture where the arms, initially crossed at the wrists in front of the chest, sweep outwards and slightly downwards to the sides, ending with open hands and palms facing forward.	This gesture visually represents the concept of liberation, breaking constraints, or being released. The expansive movement from a closed to an open posture embodies the idea of freedom.
+01_beat_align	21.957	36.987	15.03	0.1			
+01_beat_align	38.827	40.016	1.189	0.1			
+04_deictic_h	40.016	41.016	1.0	0.4	we	A right-handed gesture where the hand starts near the right shoulder and sweeps in an arc across the upper chest towards the left shoulder. The palm appears to be oriented towards the body.	This gesture is used to indicate a group that includes the speaker, signifying 'us' or the collective 'we'. The sweeping motion delineates the group being referred to.
+01_beat_align	41.016	67	25.984	0.1			

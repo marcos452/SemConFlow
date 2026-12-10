@@ -1,0 +1,9 @@
+01_beat_align	0	12.503	12.503	0.1			
+06_iconic_m	12.503	13.503	1.0	0.6	respect	Both hands, held open with palms facing upwards, start near the upper abdomen and move simultaneously upwards and slightly outwards in a presenting motion.	This gesture is used to present or introduce the concept being discussed, in this case, the 'employees', signifying them as the topic of conversation.
+01_beat_align	13.503	32.756	19.253	0.1			
+07_iconic_h	32.756	33.756	1.0	0.7	jumping	The entire body, including both arms, performs a repetitive up-and-down bouncing motion. The hands are held in front of the chest with palms facing inwards, and they move in sync with the body's vertical movement, mimicking the action of jumping.	This gesture directly illustrates the physical act of jumping.
+01_beat_align	33.756	34.637	0.881	0.1			
+07_iconic_h	34.637	35.637	1.0	0.7	not	The right hand, held open with the palm facing forward at chest level, makes a quick horizontal swipe from right to left. The left hand is also raised but remains relatively still.	This gesture is a common emblem for negation, denial, or refusal, reinforcing the verbal 'not'.
+01_beat_align	35.637	39.853	4.216	0.1			
+07_iconic_h	39.853	40.66	0.807	0.7	bring	With both hands performing a symmetrical action, the figure starts with open, upward-facing palms held in front of the upper chest. The hands then move forward and slightly downward in a smooth, presenting motion.	The gesture visually represents the act of bringing something forward, presenting an idea, or offering an object.
+01_beat_align	40.66	54.0	13.34	0.1			

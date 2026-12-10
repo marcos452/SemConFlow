@@ -1,0 +1,12 @@
+01_beat_align	0	4.014	4.014	0.1			
+09_metaphoric_m	4.014	5.056	1.042	0.9	spend	This is a two-handed symmetrical gesture. The hands start close together in front of the chest, with palms facing inwards and slightly upwards. They then move outwards and slightly downwards, away from the body, while opening up with fingers spread, ending with palms facing up.	The gesture visually represents the act of giving something away or releasing it, which in this context signifies the outflow of money associated with spending.
+01_beat_align	5.056	7.306	2.25	0.1			
+01_beat_align	7.889	19.41	11.521	0.1			
+10_metaphoric_h	19.41	20.494	1.084	1.0	beyond	With both hands, the figure makes a symmetrical, expansive gesture. Starting with relaxed, open hands near the chest, palms facing upwards, both hands move outwards and forwards, away from the body.	The gesture visually represents the concept of moving past a certain point or extending into a space that is further away, reinforcing the idea of 'beyond'.
+01_beat_align	20.494	23.264	2.77	0.1			
+01_beat_align	25.619	37.433	11.814	0.1			
+09_metaphoric_m	37.433	38.16	0.727	0.9	asked	A symmetrical two-handed gesture where both hands, with open palms facing upwards, are raised slightly and moved outwards to the sides at waist level.	This gesture, a form of a shrug, signifies questioning, seeking an answer, or expressing a lack of knowledge.
+01_beat_align	38.16	49.389	11.229	0.1			
+10_metaphoric_h	49.389	50.827	1.438	1.0	everything	A symmetric two-handed gesture where both open hands, with palms facing upwards, move outwards and slightly up from the chest/shoulder area in a broad, encompassing motion.	The gesture visually represents the concept of totality or inclusiveness, encompassing a wide, abstract space to signify 'all things'.
+01_beat_align	50.827	53.369	2.542	0.1			
+01_beat_align	58.139	62.0	3.861	0.1			

@@ -1,0 +1,11 @@
+01_beat_align	0	9.556	9.556	0.1			
+07_iconic_h	9.556	10.535	0.979	0.7	I	The right hand, with the index finger extended and pointing upwards while other fingers are curled, moves to tap or point at the center of the chest. The palm is oriented towards the body.	This is a self-referential gesture, used to indicate the speaker.
+01_beat_align	10.535	13.04	2.505	0.1			
+10_metaphoric_h	13.04	14.04	1.0	1.0	after	The right hand, with a flat or slightly cupped palm facing inwards, moves forward and slightly to the left, away from the body. The movement suggests one object following another in a sequence. The left hand remains relatively still at the side.	This gesture visually represents the concept of sequence or following something in time, which directly corresponds to the meaning of the word 'after'.
+01_beat_align	14.04	18.899	4.859	0.1			
+01_beat_align	19.899	32.504	12.605	0.1			
+07_iconic_h	32.504	33.504	1.0	0.7	give	This is a one-handed gesture performed with the right hand. Starting near the chest, the hand, with a slightly cupped shape and palm facing upwards, moves forward and slightly to the right in an arc, as if presenting an object. The left hand remains relatively still near the chest.	This gesture iconically represents the act of giving, offering, or presenting something to another person.
+01_beat_align	33.504	45.439	11.935	0.1			
+01_beat_align	47.91	61.153	13.243	0.1			
+10_metaphoric_h	61.153	62.66	1.507	1.0	because	The right hand, with the palm facing upwards and fingers slightly spread, moves slightly outwards and upwards from the right side of the body at waist level. The left hand remains relatively still in a similar cupped position.	This gesture is used to present or offer a reason or explanation, emphasizing the causal link being introduced.
+01_beat_align	62.66	87.0	24.34	0.1			

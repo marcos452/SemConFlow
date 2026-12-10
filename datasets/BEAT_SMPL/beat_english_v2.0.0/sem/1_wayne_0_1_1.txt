@@ -1,0 +1,18 @@
+01_beat_align	0	3.092	3.092	0.1			
+05_iconic_l	3.092	4.093	1.001	0.5	rilaxing	Both hands, with relaxed, slightly open palms facing upwards, move symmetrically outwards and slightly upwards from the sides of the body in a gentle, flowing motion.	The gesture visually represents the concept of releasing tension or embracing a state of ease and openness, reinforcing the idea of relaxation.
+01_beat_align	4.093	11.119	7.026	0.1			
+10_metaphoric_h	11.119	11.431	0.312	1.0	good	The right hand, forming a thumbs-up shape with the palm facing inward, moves slightly forward and to the right from the center of the chest, while the left hand remains relatively still.	This is a conventional thumbs-up gesture, signifying approval, agreement, or the quality of being 'good'.
+01_beat_align	11.431	20.974	9.543	0.1			
+08_metaphoric_l	20.974	22.994	2.02	0.8	excellent	A symmetrical two-handed gesture where both hands, with palms facing each other, start close together in front of the lower torso and move outwards and slightly upwards in a smooth, opening arc, ending wider than the torso.	The gesture emphasizes the positive and comprehensive quality of the subject, as if presenting something admirable or complete.
+01_beat_align	22.994	25.639	2.645	0.1			
+08_metaphoric_l	25.639	26.525	0.886	0.8	okay	Both hands, with open palms facing forward and slightly upward, start near the chest and move symmetrically outward in an arc, as the arms extend.	This gesture signifies presenting or offering an idea or situation as acceptable, complete, or a matter of fact.
+01_beat_align	26.525	37.221	10.696	0.1			
+01_beat_align	37.931	45.727	7.796	0.1			
+08_metaphoric_l	45.727	46.535	0.808	0.8	always	Both hands, with fingers slightly curled, are brought together in front of the upper chest, with palms facing inwards. The gesture points towards the speaker's own body.	This gesture indicates the speaker themselves, reinforcing the first-person pronoun 'I'.
+01_beat_align	46.535	57.327	10.792	0.1			
+07_iconic_h	57.327	59.077	1.75	0.7	sleep	A bimanual symmetric gesture where both hands, with palms together and fingers extended, are brought up to the side of the head. The head then tilts to rest on the hands, mimicking the posture of sleeping with one's head on a pillow.	This gesture visually represents the act of sleeping.
+01_beat_align	59.077	64.014	4.937	0.1			
+03_deictic_m	64.014	65.119	1.105	0.3	me	A symmetric two-handed gesture where both hands, with fingers slightly curled, move inwards to tap the upper chest. The palms face the body.	The gesture indicates self-reference, pointing to the speaker to emphasize that they are the subject of the utterance.
+01_beat_align	65.119	65.376	0.257	0.1			
+06_iconic_m	65.376	66.376	1.0	0.6	express	This is a two-handed symmetrical gesture. Both hands, with open palms facing upwards and outwards, start near the chest and move forward and away from the body in a smooth, expressive motion.	The gesture visually represents the act of bringing something (an idea, a feeling, a thought) out from oneself and presenting it to others, directly illustrating the meaning of 'to express'.
+01_beat_align	66.376	67.881	1.505	0.1			

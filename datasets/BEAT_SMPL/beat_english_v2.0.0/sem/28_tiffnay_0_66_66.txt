@@ -1,0 +1,6 @@
+01_beat_align	0	12.694	12.694	0.1			
+10_metaphoric_h	12.694	13.66	0.966	1.0	free	A bimanual, symmetrical gesture where both open hands, with palms facing forward, sweep outwards and slightly upwards from the center of the body to the sides, ending with the arms extended at approximately shoulder level.	This expansive and open gesture metaphorically represents the concept of freedom, release from constraints, or liberation.
+01_beat_align	13.66	18.456	4.796	0.1			
+01_beat_align	19.456	30.332	10.876	0.1			
+01_beat_align	31.369	33.48	2.111	0.1			
+01_beat_align	47.389	74.927	27.538	0.1			

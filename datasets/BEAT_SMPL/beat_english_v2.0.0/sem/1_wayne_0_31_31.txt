@@ -1,0 +1,18 @@
+01_beat_align	0	1.369	1.369	0.1			
+06_iconic_m	1.369	2.571	1.202	0.6	festival	Both hands, with fingers spread and curved in a claw-like shape, start close together in front of the upper chest with palms facing each other. They then move symmetrically outwards and slightly upwards in a quick, expansive, semi-circular motion.	The expansive, bursting motion suggests something large, exciting, and celebratory, like fireworks or a grand event, conveying the scale and energy of a festival.
+01_beat_align	2.571	4.298	1.727	0.1			
+01_beat_align	5.298	7.056	1.758	0.1			
+01_beat_align	9.699	17.606	7.907	0.1			
+01_beat_align	18.606	29.119	10.513	0.1			
+01_beat_align	30.619	34.692	4.073	0.1			
+01_beat_align	37.577	38.098	0.521	0.1			
+06_iconic_m	38.098	39.537	1.439	0.6	big	This is a bimanual, symmetrical gesture. Both hands, with fingers spread in a C-shape and palms facing each other, start near the upper chest. They then move outwards and slightly downwards in an arc, away from the body, as if outlining the sides of a large object.	The gesture visually represents the concept of 'large' or 'great in size/scope'. By outlining a large space, the speaker emphasizes the magnitude of their fandom.
+01_beat_align	39.537	40.473	0.936	0.1			
+01_beat_align	41.718	44.431	2.713	0.1			
+08_metaphoric_l	44.431	44.962	0.531	0.8	fun	A bimanual, symmetrical gesture where both hands, in a loosely closed or claw-like shape with palms facing the body, move inwards and slightly upwards to touch or hover near the upper chest.	The gesture internalizes the concept of 'fun,' indicating a personal feeling of enjoyment, pleasure, or something being heartwarming.
+01_beat_align	44.962	55.034	10.072	0.1			
+08_metaphoric_l	55.034	56.806	1.772	0.8	around	Both hands, with palms facing up and slightly inward, move symmetrically outward from the chest in a smooth, arcing motion.	The gesture indicates a general, non-specific area or presence, encompassing the idea of 'being in the vicinity' or referring to a group of things.
+01_beat_align	56.806	65.24	8.434	0.1			
+06_iconic_m	65.24	66.098	0.858	0.6	pretend	A two-handed symmetric gesture where both hands are raised to chest level in front of the body. The palms face forward with fingers slightly curled, and both hands perform a small, simultaneous wiggling or shaking motion from the wrists.	This gesture is often used to signify something that is not real, imaginary, or make-believe, fitting the concept of 'pretending' by visually representing something insubstantial or shimmering.
+01_beat_align	66.098	67.973	1.875	0.1			
+01_beat_align	69.306	73.0	3.694	0.1			

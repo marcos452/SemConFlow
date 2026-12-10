@@ -1,0 +1,20 @@
+01_beat_align	0	2.785	2.785	0.1			
+01_beat_align	5.658	13.369	7.711	0.1			
+08_metaphoric_l	13.369	14.535	1.166	0.8	pressuring	Both hands, held with palms facing down in front of the chest, make a short, sharp, simultaneous downward pressing motion.	This gesture metaphorically represents the act of applying force or influence from above, physically illustrating the concept of 'pressuring' someone or something.
+01_beat_align	14.535	15.723	1.188	0.1			
+10_metaphoric_h	15.723	16.369	0.646	1.0	nothing	A bimanual, symmetrical gesture where both hands, with palms facing up and fingers spread, move outwards and slightly upwards from the waist in a shrugging motion. The shoulders also rise slightly.	The gesture emphasizes the verbal statement, signifying absence, lack, or 'I don't know'. It's a conventional shrug indicating negation or a lack of information/possession.
+01_beat_align	16.369	17.994	1.625	0.1			
+04_deictic_h	17.994	18.66	0.666	0.4	me	The right hand, with the index finger extended and other fingers curled in, moves from the right side of the body to point directly at the center of the speaker's chest. The palm faces inward.	This gesture indicates the speaker, referring to oneself.
+01_beat_align	18.66	22.702	4.042	0.1			
+01_beat_align	24.66	28.556	3.896	0.1			
+01_beat_align	31.056	32.619	1.563	0.1			
+04_deictic_h	32.619	33.431	0.812	0.4	I	The right hand is raised to the chest, with the index finger extended to point towards the center of the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	33.431	41.098	7.667	0.1			
+08_metaphoric_l	41.098	42.056	0.958	0.8	complaining	Both hands are raised symmetrically to about chest or shoulder height, held out to the sides of the body. The palms are oriented upwards, and the hands are open. The arms are bent at the elbows, and the posture is held, suggesting a questioning or pleading motion.	This gesture often signifies exasperation, helplessness, or a rhetorical question like 'What can I do?' or 'Why is this happening?'. It's a gesture of appeal or pleading, commonly used when someone is complaining about a situation they feel is unfair or out of their control.
+01_beat_align	42.056	44.827	2.771	0.1			
+01_beat_align	46.452	53.535	7.083	0.1			
+10_metaphoric_h	53.535	54.16	0.625	1.0	everything	With both hands moving symmetrically, the speaker makes a large, sweeping gesture. The hands start close together in front of the chest with palms facing upwards and then move outwards and slightly downwards in a broad arc, as if to encompass a large area.	The gesture visually represents the concept of totality, inclusiveness, or the entirety of a subject, reinforcing the word 'everything'.
+06_iconic_m	54.098	55.035	0.937	0.6	little	Both hands are raised to shoulder height in front of the body, with palms facing each other. The index finger and thumb of each hand are pinched together, while the other fingers are curled. The hands then move slightly closer to each other.	To indicate a small amount or size.
+01_beat_align	54.16	55.452	1.292	0.1			
+09_metaphoric_m	55.452	56.327	0.875	0.9	aside	A two-handed symmetrical gesture. Both hands, with fingers spread and palms facing forward, start near the center of the chest and then move outwards to their respective sides, as if pushing something away.	This gesture literally illustrates the action of setting something to the side, signifying its separation from the current focus or its dismissal.
+01_beat_align	56.327	61	4.673	0.1			

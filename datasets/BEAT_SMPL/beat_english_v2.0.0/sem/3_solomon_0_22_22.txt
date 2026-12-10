@@ -1,0 +1,21 @@
+01_beat_align	0	1.389	1.389	0.1			
+06_iconic_m	1.389	2.104	0.715	0.6	pick	A two-handed gesture. The left hand is held stationary against the upper left chest. The right hand, with fingers forming a pincer shape, moves to the left hand's location and performs a small, quick plucking motion away from the body.	The gesture literally illustrates the action of picking or plucking a small object from a surface, in this case, one's own body or clothing.
+01_beat_align	2.104	11.702	9.598	0.1			
+03_deictic_m	11.702	12.77	1.068	0.3	everything	The right hand, with an open palm facing upwards, makes a broad, sweeping arc from the right side of the body towards the center, as if to encompass a large area. The left hand is held lower with the palm also facing up, but is less active.	The gesture signifies inclusiveness, totality, or a large, all-encompassing concept, reinforcing the word 'everything'.
+01_beat_align	12.77	15.673	2.903	0.1			
+09_metaphoric_m	15.673	16.673	1.0	0.9	bad	The right hand, held in a relatively flat shape with the palm facing down, starts near the right side of the chest and performs a quick downward and outward flicking motion, as if pushing something away. The left hand remains stationary at the side.	This gesture signifies dismissal or negativity, representing the concept of something being 'bad' or unwanted by metaphorically pushing it away.
+01_beat_align	16.673	28.951	12.278	0.1			
+01_beat_align	29.951	32.965	3.014	0.1			
+06_iconic_m	32.965	33.965	1.0	0.6	past	A right-handed gesture where the hand, held flat with the palm facing backward, starts near the right shoulder and sweeps back over the shoulder, indicating a location behind the body. The left hand remains stationary near the chest.	This gesture spatially represents the concept of time, with the area behind the speaker signifying events that have already occurred or are 'in the past'.
+01_beat_align	33.965	39.672	5.707	0.1			
+09_metaphoric_m	39.672	40.672	1.0	0.9	back	The right hand, held open with the palm facing forward, starts near the right side of the head and moves backward in a sweeping motion.	The gesture indicates the direction 'backward' or 'behind,' reinforcing the spoken word. It can refer to a physical location or metaphorically to a previous time or state.
+01_beat_align	40.672	40.962	0.29	0.1			
+06_iconic_m	40.962	41.962	1.0	0.6	Without	A bimanual, symmetrical gesture where both open hands, with palms facing outwards, start in front of the chest and move outwards and downwards in a pushing-away motion.	The gesture visually represents the concept of absence, lack, or exclusion by pushing something away or showing empty hands, reinforcing the idea of 'not having'.
+01_beat_align	41.962	51.161	9.199	0.1			
+07_iconic_h	51.161	51.933	0.772	0.7	think	The speaker raises their right hand to the side of their head, pointing their index finger towards their temple with the palm facing inwards. The left hand remains resting on the hip.	The gesture indicates the act of thinking or contemplation by pointing to the head, the location associated with the mind.
+01_beat_align	51.933	52.122	0.189	0.1			
+08_metaphoric_l	52.122	53.264	1.142	0.8	amazing	With both hands moving symmetrically, the speaker raises them to shoulder height on either side of the body. The hands are shaped with the index fingers pointing straight up and the other fingers curled into a fist, with the palms facing forward. The hands move upwards and outwards to this position.	This gesture emphasizes the superlative quality of the word 'amazing,' using the upward-pointing fingers to signify something is 'number one' or of the highest quality.
+01_beat_align	53.264	54.284	1.02	0.1			
+06_iconic_m	54.284	55.284	1.0	0.6	recommend	A one-handed gesture is performed with the right hand. The hand, held open with the palm facing upwards, starts near the right side of the chest and moves forward and slightly to the right in a smooth, presenting or offering motion. The left hand remains relatively still near the chest.	This gesture metaphorically represents the act of offering or presenting a suggestion or idea for consideration, as if handing over a physical object.
+01_beat_align	55.284	62.667	7.383	0.1			
+01_beat_align	63.667	80	16.333	0.1			

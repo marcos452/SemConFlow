@@ -1,0 +1,42 @@
+01_beat_align	0	0.639	0.639	0.1			
+04_deictic_h	0.639	1.577	0.938	0.4	my	The right hand, with the palm facing inward towards the body, moves slightly up and to the right to tap or touch the chest area. The left hand remains relatively stationary, clasped below the right hand.	This gesture indicates self-reference or possession, pointing to the speaker themselves to emphasize ownership or personal connection.
+01_beat_align	1.577	4.494	2.917	0.1			
+01_beat_align	5.389	8.535	3.146	0.1			
+01_beat_align	9.619	11.889	2.27	0.1			
+07_iconic_h	11.889	13.452	1.563	0.7	crowds	Both hands, with open palms facing downwards and slightly outwards, start close together in front of the waist and move symmetrically outwards and slightly down.	The gesture visually represents a large, dispersed group of people, illustrating the concept of a crowd spreading out over an area.
+01_beat_align	13.452	15.014	1.562	0.1			
+09_metaphoric_m	15.014	15.556	0.542	0.9	best	A unilateral gesture is performed with the left hand. The hand forms a thumbs-up shape with the palm oriented towards the body. It moves upward to the left shoulder area and holds the position.	This is a conventional thumbs-up gesture, used here to emphasize the superlative quality of being the 'best', signifying excellence or strong approval.
+01_beat_align	15.556	18.139	2.583	0.1			
+07_iconic_h	18.139	19.035	0.896	0.7	think	This is a bimanual, symmetric gesture. Both hands are raised to the sides of the head, near the temples. The hands are held in a relaxed, open shape with slightly curled fingers, and the palms are oriented inwards towards the head. The hands make small, repetitive circular or tapping motions in this position.	This gesture metaphorically represents the act of thinking or cogitating by pointing to the head, the physical location associated with the mind and thought processes.
+01_beat_align	19.035	20.264	1.229	0.1			
+08_metaphoric_l	20.264	20.785	0.521	0.8	before	A one-handed gesture is performed with the left hand. The hand, shaped like a loose fist with the thumb pointing up, starts in front of the left shoulder and makes a quick, arcing motion back over the shoulder, as if tossing something behind.	This gesture metaphorically represents the past or a time that has already occurred, placing it 'behind' the speaker.
+01_beat_align	20.785	20.889	0.104	0.1			
+04_deictic_h	20.889	21.452	0.563	0.4	this	The speaker uses both hands symmetrically. The hands are held open with palms facing upwards and slightly towards each other, positioned in front of the lower chest. There is a slight, subtle upward and outward flick of both hands simultaneously.	The gesture serves to present or indicate the topic currently being discussed, as if holding it out for the listener to consider.
+01_beat_align	21.452	21.681	0.229	0.1			
+07_iconic_h	21.681	22.181	0.5	0.7	change	A two-handed gesture performed in front of the chest. The hands are positioned as if holding a small object, like a remote control or a phone. The right hand, positioned on top, makes a small, quick upward flick with the thumb, while the left hand, supporting from below, makes a slight corresponding downward and outward movement.	The gesture mimes the action of pressing a button or using a thumb on a small device (like a remote or phone) to enact a change, such as changing a channel or a setting.
+01_beat_align	22.181	24.202	2.021	0.1			
+10_metaphoric_h	24.202	24.959	0.757	1.0	good	The right hand forms a thumbs-up gesture, with the thumb pointing upwards and the fingers curled into a fist. The hand is held in front of the right side of the chest, with the palm facing inwards towards the body, while the left hand remains in a neutral position.	The gesture is a conventional sign for approval, agreement, or indicating that something is positive or 'good'.
+01_beat_align	24.959	33.452	8.493	0.1			
+04_deictic_h	33.452	34.556	1.104	0.4	my head	A two-handed symmetric gesture where both hands, with open palms and slightly spread fingers, move inwards from shoulder level to frame the sides of the head. The palms end up facing each other on either side of the head.	The gesture indicates the location of the speaker's head.
+01_beat_align	34.556	36.764	2.208	0.1			
+01_beat_align	37.931	38.264	0.333	0.1			
+01_beat_align	40.077	40.931	0.854	0.1			
+10_metaphoric_h	40.931	42.202	1.271	1.0	entire	A symmetric gesture where both hands, open with palms facing forward, start near the center of the chest and sweep outwards and slightly upwards, away from each other.	The gesture emphasizes the concept of completeness, wholeness, or a large scope, visually representing the idea of 'entire'.
+01_beat_align	42.202	44.618	2.416	0.1			
+10_metaphoric_h	44.618	45.389	0.771	1.0	short	A two-handed, asymmetrical shrugging gesture is performed. Both hands, with palms facing upwards, are raised from around waist level to chest level. The right hand's movement is slightly more pronounced and higher than the left's.	This gesture typically conveys uncertainty, questioning, or a sense of not knowing, as in asking a rhetorical question or expressing doubt.
+01_beat_align	45.389	45.752	0.363	0.1			
+10_metaphoric_h	45.752	46.752	1.0	1.0	every	The right hand, in what appears to be a fist or a closed hand shape with the palm facing left, starts near the right shoulder and makes a short, sharp downward and outward arc. The left hand remains relatively still near the waist.	This gesture adds emphasis to the word, reinforcing the idea of inclusiveness or completeness implied by 'every'.
+01_beat_align	46.752	53.702	6.95	0.1			
+01_beat_align	54.994	55.264	0.27	0.1			
+10_metaphoric_h	55.264	55.994	0.73	1.0	however	Both hands are raised to chest level with palms facing inwards. They then move symmetrically outwards and slightly downwards, away from the body.	This gesture often signifies a contrast, concession, or the introduction of an opposing or alternative idea, metaphorically pushing aside the previous point to make way for a new one.
+01_beat_align	55.994	57.056	1.062	0.1			
+10_metaphoric_h	57.056	57.91	0.854	1.0	more	A one-handed gesture is performed with the right hand. The hand is shaped as if loosely grasping an object, with the palm facing upwards. It starts near the waist and makes a short, upward scooping or flicking motion. The left hand remains relaxed at the side.	The gesture visually represents gathering or adding to a quantity, reinforcing the concept of 'more'.
+01_beat_align	57.91	59.181	1.271	0.1			
+01_beat_align	60.556	60.794	0.238	0.1			
+10_metaphoric_h	60.794	61.66	0.866	1.0	all	A right-handed gesture where the hand, with a relaxed or slightly open shape and palm facing inwards, makes a large, sweeping horizontal arc from the right side of the body across the chest to the left. The left hand remains inactive by the side.	This sweeping gesture visually represents the concept of totality or inclusiveness, encompassing everything within the space it defines.
+01_beat_align	61.66	61.869	0.209	0.1			
+09_metaphoric_m	61.869	62.514	0.645	0.9	terrible	Both hands, with fingers spread and slightly curled and palms facing upwards, move simultaneously in a short, sharp motion upwards and outwards from the waist.	This gesture emphasizes a strong negative feeling, such as disgust, frustration, or exasperation, effectively conveying that something is very bad or 'terrible'.
+01_beat_align	62.514	65.139	2.625	0.1			
+07_iconic_h	65.139	66.014	0.875	0.7	exercising	The left hand, shaped as if gripping a weight, performs a bicep curl motion. It starts near the waist and moves upward in an arc towards the left shoulder, while the right hand rests on the hip.	The gesture depicts the action of lifting weights, representing the general concept of working out or physical exercise.
+01_beat_align	66.014	66.16	0.146	0.1			
+10_metaphoric_h	66.16	66.952	0.792	1.0	more	A two-handed symmetrical gesture where both hands form a pinched or 'O' shape with the fingertips touching the thumb. Starting apart in front of the lower chest with palms facing up, the hands move towards each other and the fingertips tap together at the center.	This is the conventional sign for "more" in American Sign Language (ASL), indicating an increase in quantity or a request for an additional amount.

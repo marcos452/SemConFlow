@@ -1,0 +1,11 @@
+01_beat_align	0	3.658	3.658	0.1			
+07_iconic_h	3.658	4.658	1.0	0.7	One	The right hand, starting from a clasped position at the waist, performs a quick upward and outward flicking motion to the right side of the body, ending around shoulder height. The hand is shaped as if pointing with the index finger. The left hand remains stationary at the waist.	The gesture enumerates the number 'one' or indicates the first item in a list, serving to emphasize a single point.
+01_beat_align	4.658	8.156	3.498	0.1			
+01_beat_align	9.764	21.556	11.792	0.1			
+01_beat_align	23.001	40.764	17.763	0.1			
+07_iconic_h	40.764	42.166	1.402	0.7	bashed	A one-handed gesture performed with the right hand. The hand, likely in a fist shape, is raised to the right of the head. It then moves sharply forward and downward in an arcing motion, simulating the act of striking something.	This gesture visually represents the physical act of hitting or striking something forcefully, directly illustrating the meaning of the word "bashed."
+01_beat_align	42.166	43.368	1.202	0.1			
+01_beat_align	44.537	51.306	6.769	0.1			
+01_beat_align	52.805	53.315	0.51	0.1			
+09_metaphoric_m	53.315	54.431	1.116	0.9	scars	The right hand, with fingers slightly spread and curved and the palm facing inward, makes a short downward tracing motion across the right side of the face. The left hand is held stationary in a similar position on the left side of the face.	The gesture visually represents the concept of scars by tracing their location and shape on the face.
+01_beat_align	54.431	59.0	4.569	0.1			

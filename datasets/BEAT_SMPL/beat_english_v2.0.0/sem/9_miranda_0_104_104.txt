@@ -1,0 +1,9 @@
+01_beat_align	0	4.789	4.789	0.1			
+habit	4.789	5.789	1.0	0.0	11	The right hand, with the thumb extended upwards and fingers curled as if holding a gas pump handle, moves from the right side of the body towards the center near the hip, mimicking the action of inserting a nozzle into a gas tank. The left hand remains at the side.	This gesture represents the action of pumping gasoline into a vehicle.
+01_beat_align	5.789	17.784	11.995	0.1			
+01_beat_align	18.784	26.301	7.517	0.1			
+07_iconic_h	26.301	27.301	1.0	0.7	gave	The right hand, with the palm facing upwards in a slightly cupped shape, moves forward and slightly to the right, away from the body. The left hand remains relatively still at the side.	This gesture visually represents the act of giving or offering something to another person, illustrating the transfer of an object.
+01_beat_align	27.301	38.371	11.07	0.1			
+01_beat_align	39.371	45.917	6.546	0.1			
+07_iconic_h	45.917	46.619	0.702	0.7	forget	The right hand, with fingers slightly spread and curved, moves up to the forehead. The palm faces the head as the hand sweeps across the forehead from left to right and then moves away, mimicking the action of wiping something away. The left hand remains stationary at the side.	The gesture represents clearing the mind or wiping away a thought, symbolizing the act of forgetting.
+01_beat_align	46.619	58	11.381	0.1			

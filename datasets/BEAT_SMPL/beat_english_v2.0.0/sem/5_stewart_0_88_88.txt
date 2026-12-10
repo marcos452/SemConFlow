@@ -1,0 +1,14 @@
+01_beat_align	0	18.218	18.218	0.1			
+07_iconic_h	18.218	19.218	1.0	0.7	around	Both hands, held with palms facing up and slightly inward at waist level, move simultaneously in a small, outward arc away from the body, as if to encompass the surrounding area.	This gesture visually represents the concept of being surrounded or in the vicinity of something, indicating the space immediately around the speaker.
+01_beat_align	19.218	35.274	16.056	0.1			
+03_deictic_m	35.274	36.274	1.0	0.3	smartest	The right hand, with the index finger extended and other fingers curled, moves up to the right side of the head and points at the temple. The left hand remains down at the side.	This gesture points to the head, the location of the brain, to metaphorically represent intelligence, thinking, or having a good idea.
+01_beat_align	36.274	36.63	0.356	0.1			
+03_deictic_m	36.63	37.63	1.0	0.3	prettiest	This is a two-handed, symmetrical gesture. Both hands, with palms facing inwards, start near the upper chest and move downwards in a smooth, stroking motion along the sides of the torso, as if outlining the shape of the body.	The gesture outlines the speaker's own body, visually representing or emphasizing the concept of physical beauty or an attractive form, in this case, being the 'prettiest'.
+01_beat_align	37.63	40.79	3.16	0.1			
+06_iconic_m	40.79	41.79	1.0	0.6	turning	Both hands are held up in front of the chest, with palms facing each other and fingers slightly curled. They perform a symmetrical, circular motion, rotating around each other as if turning a wheel or a crank.	This gesture directly illustrates the physical action of rotating or turning an object.
+06_iconic_m	41.775	42.775	1.0	0.6	around	Both hands, with palms facing each other, start close together in front of the chest. They then move outwards and circle back towards each other in a symmetrical, enclosing motion, as if delineating a group or space.	To indicate a group of people or the surrounding area.
+01_beat_align	41.79	55.474	13.684	0.1			
+03_deictic_m	55.474	56.474	1.0	0.3	complaining	Both hands, with open palms facing up, are raised outwards and upwards to about shoulder height, accompanied by a shrug of the shoulders.	This gesture expresses a sense of helplessness, resignation, or a rhetorical question, as if asking 'What can be done?'. It conveys frustration or exasperation with a situation that is being complained about.
+01_beat_align	56.474	57.795	1.321	0.1			
+06_iconic_m	57.795	58.795	1.0	0.6	on	Both hands are held up at chest level, palms facing each other with fingers slightly curled. They perform a small, quick, downward bouncing motion in unison.	The gesture adds rhythmic emphasis to the spoken word.
+01_beat_align	58.795	77	18.205	0.1			

@@ -1,0 +1,13 @@
+01_beat_align	0	6.665	6.665	0.1			
+07_iconic_h	6.665	7.494	0.829	0.7	first	The speaker raises their left hand to about waist level in front of their body. The hand, in what appears to be a pointing or indexical shape, moves slightly forward and upward in a short, deliberate motion.	This gesture is used to introduce or emphasize the first item in a list or sequence, pointing to an abstract concept of 'the first thing'.
+01_beat_align	7.494	14.122	6.628	0.1			
+09_metaphoric_m	14.122	15.142	1.02	0.9	However	The right hand, held in a relaxed open shape with the palm facing upwards and forwards at waist level, makes a small, quick flick upwards and outwards to the side.	This gesture acts as a beat, marking the transition in the discourse and emphasizing the contrasting point introduced by the word "however". It can be seen as subtly setting aside the previous statement.
+01_beat_align	15.142	31.946	16.804	0.1			
+10_metaphoric_h	31.946	32.946	1.0	1.0	all	This is a two-handed symmetrical gesture. Both arms, with hands open and palms facing forward, sweep upwards and outwards from the sides of the body in a broad, inclusive arc, ending at about shoulder height.	This gesture is used to indicate inclusivity, totality, or the concept of 'everything' or 'everyone' by encompassing a large space.
+01_beat_align	32.946	35.423	2.477	0.1			
+10_metaphoric_h	35.423	36.244	0.821	1.0	oh	A bimanual, symmetrical gesture where both hands, in a relaxed, open posture with palms facing forward, are quickly flicked slightly upwards and outwards from the sides of the body, accompanied by a slight shrug of the shoulders.	This gesture, accompanying 'oh', often signifies mild surprise, realization, or a sense of resignation, similar to expressing 'oh, well' or 'what can you do?'.
+01_beat_align	36.244	45.11	8.866	0.1			
+04_deictic_h	45.11	46.11	1.0	0.4	everyone	A symmetric two-handed gesture where both hands, with palms facing up, start near the center of the body at waist height and sweep outwards in a broad, semi-circular arc.	This gesture is inclusive, visually encompassing a group of people to signify 'all' or the entire group being addressed.
+01_beat_align	46.11	58.514	12.404	0.1			
+10_metaphoric_h	58.514	59.514	1.0	1.0	Nah	Both hands are raised to shoulder height, slightly out to the sides, with palms facing forward and fingers spread. They perform a symmetric, slight pushing or waving motion away from the body.	This gesture reinforces the verbal negation, signifying rejection, dismissal, or a desire to keep something away.
+01_beat_align	59.514	63.704	4.19	0.1			

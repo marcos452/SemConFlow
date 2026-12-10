@@ -1,0 +1,14 @@
+01_beat_align	0	9.4	9.4	0.1			
+09_metaphoric_m	9.4	10.4	1.0	0.9	truly	The right hand is raised to shoulder level with the index finger extended upwards and the other fingers curled into the palm. The palm faces forward. The hand is held in this position to add emphasis.	This gesture is used to emphasize the word, underscoring the sincerity and importance of the statement being made, as if making a key point.
+01_beat_align	10.4	10.982	0.582	0.1			
+09_metaphoric_m	10.982	12.244	1.262	0.9	masterpiece	A bimanual, symmetrical gesture where both open hands, with palms facing up, sweep upwards and outwards from the center of the body in a broad, expansive arc, ending at about shoulder height and width.	This gesture metaphorically represents the grandeur, scale, and significance of the object being described, presenting it as something large, all-encompassing, and impressive.
+01_beat_align	12.244	20.56	8.316	0.1			
+01_beat_align	21.56	33.499	11.939	0.1			
+09_metaphoric_m	33.499	34.556	1.057	0.9	together	Both hands, with palms facing each other and fingers slightly curled, start apart at chest level and move horizontally inward to meet at the center of the body.	The gesture visually represents the act of joining or combining separate elements into a single unit, emphasizing unity or a collective.
+01_beat_align	34.556	50.724	16.168	0.1			
+09_metaphoric_m	50.724	52.549	1.825	0.9	multilayered	The speaker uses both hands symmetrically. With palms facing each other and fingers extended, they bring their hands together in a series of short, distinct steps, starting from a wider position at chest level and moving inwards. This creates the visual effect of stacking multiple invisible layers between the hands.	The gesture visually represents the concept of having multiple layers or strata, with each step of the hands' movement signifying a different layer.
+01_beat_align	52.549	63.139	10.59	0.1			
+01_beat_align	64.452	75.864	11.412	0.1			
+07_iconic_h	75.864	76.864	1.0	0.7	no	The right hand, with the index finger extended and other fingers curled, is held up at shoulder level and performs a quick, repeated side-to-side wagging motion in front of the upper chest. The left hand remains relatively still in a relaxed, open position.	This is a conventional gesture of negation, prohibition, or disagreement, reinforcing the verbal 'no'.
+01_beat_align	76.864	79.636	2.772	0.1			
+01_beat_align	80.952	82.0	1.048	0.1			

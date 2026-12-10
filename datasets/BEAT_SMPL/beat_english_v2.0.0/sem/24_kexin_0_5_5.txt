@@ -1,0 +1,42 @@
+01_beat_align	0	2.264	2.264	0.1			
+02_deictic_l	2.264	3.713	1.449	0.2	I	The speaker performs a right-handed gesture, moving their hand from their side up towards their chest and pointing at their own body.	This is a deictic gesture used for self-reference, indicating the speaker themselves.
+01_beat_align	3.713	5.602	1.889	0.1			
+02_deictic_l	5.602	6.602	1.0	0.2	my	Both hands, with open palms facing inward, are placed symmetrically on the upper chest.	This gesture indicates self-reference or possession, referring to the speaker.
+01_beat_align	6.602	13.183	6.581	0.1			
+03_deictic_m	13.183	14.183	1.0	0.3	away	Both hands, with palms facing forward, start near the chest and push forward and slightly outward, away from the body in a symmetrical motion.	This gesture physically represents the act of pushing something away, indicating dismissal, rejection, or creating distance.
+01_beat_align	14.183	26.035	11.852	0.1			
+03_deictic_m	26.035	27.035	1.0	0.3	I	The right hand, with what appears to be a pointing or open handshape, moves from the right side of the body to tap the center of the chest. The palm is oriented towards the body.	This is a deictic gesture used to refer to oneself, reinforcing the first-person pronoun.
+01_beat_align	27.035	27.879	0.844	0.1			
+02_deictic_l	27.879	28.879	1.0	0.2	me	Both hands, with fingers together and pointing inward, move symmetrically from a position just in front of the chest to tap the center of the chest.	To indicate the self or the speaker.
+01_beat_align	28.879	33.963	5.084	0.1			
+02_deictic_l	33.963	34.744	0.781	0.2	my	A one-handed gesture is performed with the right hand. The hand, in a flat shape with fingers together, moves from a lower resting position upwards and inwards to make contact with the center of the chest. The palm is oriented towards the body.	This gesture indicates self-reference or possession, pointing to the speaker to emphasize 'me' or 'mine'.
+01_beat_align	34.744	34.956	0.212	0.1			
+01_beat_align	36.16	36.649	0.489	0.1			
+03_deictic_m	36.649	37.91	1.261	0.3	I	The right hand, with the thumb extended from a fist, moves up and points towards the right side of the chest. The left hand remains relaxed at the side.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	37.91	39.211	1.301	0.1			
+03_deictic_m	39.211	40.41	1.199	0.3	myself	The right hand, formed into a fist with the thumb side pointing up, moves inward to tap the center of the chest. The left hand remains relaxed at the side.	To indicate oneself, the speaker.
+01_beat_align	40.41	40.702	0.292	0.1			
+05_iconic_l	40.702	41.702	1.0	0.5	Prepare	Both hands are held symmetrically in front of the chest, palms facing each other with fingers slightly curled. The hands start close together and then move slightly apart.	The gesture suggests gathering or setting up, indicating a state of readiness or getting ready to begin an action.
+01_beat_align	41.702	42.604	0.902	0.1			
+06_iconic_m	42.604	43.827	1.223	0.6	wear	A two-handed, symmetric gesture where both hands, with fingers slightly curved and palms facing the body, move inwards towards the upper chest from the sides, mimicking the action of putting on or adjusting a piece of clothing.	To put on or have an item of clothing on one's body.
+01_beat_align	43.827	57.734	13.907	0.1			
+05_iconic_l	57.734	58.734	1.0	0.5	go	The right hand, starting near the right side of the torso, makes a short, quick, downward and forward jabbing motion. The left hand remains stationary at the side.	This gesture serves to emphasize the command to start or proceed, adding a sense of immediacy and force to the word.
+01_beat_align	58.734	61.759	3.025	0.1			
+05_iconic_l	61.759	62.759	1.0	0.5	went	The right hand, with fingers extended forward, moves from a position near the chest forward and slightly to the right, away from the body. The left hand remains relatively stationary near the chest.	This gesture visually represents the action of moving forward or traveling away from the current location, directly illustrating the concept of 'going'.
+01_beat_align	62.759	63.272	0.513	0.1			
+08_metaphoric_l	63.272	63.973	0.701	0.8	but	Both hands, with palms facing upwards, start close together in front of the lower torso and then move symmetrically outwards and slightly upwards in a quick, spreading motion.	The gesture emphasizes a contrast or introduces an opposing idea, physically representing the act of setting one point aside to introduce another.
+01_beat_align	63.973	66.91	2.937	0.1			
+08_metaphoric_l	66.91	68.489	1.579	0.8	next	The right hand, with the index finger extended, moves from in front of the chest forward and to the right in a pointing motion. The left hand remains clasped in front of the body.	The gesture points forward, indicating progression or moving on to the subsequent item or topic in a sequence.
+01_beat_align	68.489	72.827	4.338	0.1			
+06_iconic_m	72.827	74.16	1.333	0.6	myself	Both hands, with fingers seemingly closed and pointing towards each other, move inwards to tap the center of the chest simultaneously.	The gesture points to the speaker, emphasizing self-reference ('me' or 'I').
+01_beat_align	74.16	76.931	2.771	0.1			
+05_iconic_l	76.931	78.327	1.396	0.5	intended	Both hands, with index fingers pointing up and thumbs touching, start together in front of the chest. They then move horizontally and symmetrically outwards to the sides, breaking the connection between them.	The gesture of breaking the hands apart from a connected state visually represents the concept of separation, breaking free, or becoming separate entities, which directly illustrates the meaning of 'independent'.
+01_beat_align	78.327	82.533	4.206	0.1			
+02_deictic_l	82.533	83.533	1.0	0.2	I	The right hand, shaped as if pointing with the index finger, moves from a slightly lowered position up and inwards to tap or point at the center of the chest. The left hand remains relatively still, held near the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	83.533	84.576	1.043	0.1			
+03_deictic_m	84.576	85.576	1.0	0.3	my	A single-handed gesture where the right hand, with a flat palm facing the body, is placed on the center of the chest and makes a small, deliberate tap. The left hand remains nearby but is passive.	This gesture indicates self-reference or possession, signifying 'me' or 'mine'.
+01_beat_align	85.576	86.285	0.709	0.1			
+02_deictic_l	86.285	87.423	1.138	0.2	me	The right hand, with a flat or slightly cupped shape and palm facing inward, moves to tap the center of the chest. The left hand is already resting in a similar position on the chest, and the right hand taps on or just above it.	This gesture is a form of self-reference, indicating the speaker themselves.
+01_beat_align	87.423	88.41	0.987	0.1			
+05_iconic_l	88.41	90.355	1.945	0.5	process	Both hands, with fingers slightly curled and palms facing each other, start apart in front of the lower chest and move inwards to interlock or overlap at the center.	The gesture of bringing the hands together and interlocking the fingers visually represents the idea of multiple parts, steps, or elements combining or intertwining, which is central to the concept of a process.
+01_beat_align	90.355	92.0	1.645	0.1			

@@ -1,0 +1,16 @@
+01_beat_align	0	7.784	7.784	0.1			
+05_iconic_l	7.784	9.056	1.272	0.5	lost	A two-handed, symmetrical shrug is performed. Both open hands, with palms facing upwards, are raised from the sides to about shoulder height and width. The shoulders are simultaneously raised in a shrugging motion.	This gesture signifies uncertainty, confusion, or a lack of knowledge, visually representing the state of being lost and not knowing what to do.
+01_beat_align	9.056	9.818	0.762	0.1			
+01_beat_align	12.172	32.406	20.234	0.1			
+06_iconic_m	32.406	33.406	1.0	0.6	face	The speaker raises their right hand, with the index finger extended, from their waist up towards their face. The hand stops in front of their face, with the index finger pointing at it.	The gesture indicates the location of the speaker's own face, reinforcing the spoken word.
+01_beat_align	33.406	35.487	2.081	0.1			
+09_metaphoric_m	35.487	36.487	1.0	0.9	worse	An asymmetrical two-handed gesture. The left hand is held up in front of the left side of the chest, palm facing inwards. The right hand, with a flat palm facing down, sweeps across the chest from left to right in a dismissive or brushing-away motion.	This gesture metaphorically brushes something aside, reinforcing the negative quality of the word 'worse' and indicating dismissal or rejection.
+01_beat_align	36.487	46.469	9.982	0.1			
+06_iconic_m	46.469	47.469	1.0	0.6	lost	A unimanual gesture is performed with the left hand. Starting near the left hip, the hand, which is open with fingers spread and palm facing upwards, moves outwards and slightly upwards in a smooth arc away from the body.	This open-hand, palm-up gesture signifies absence, uncertainty, or a lack of something. In this context, it visually represents the concept of something being 'lost' or gone, as if asking 'where is it?' or showing that one's hands are empty.
+01_beat_align	47.469	52.16	4.691	0.1			
+09_metaphoric_m	52.16	53.944	1.784	0.9	thankfully	Both hands are clasped together with fingers interlaced in front of the lower chest. As the word is spoken, the clasped hands make a short, sharp downward motion.	This gesture strongly emphasizes a feeling of relief and gratitude, often associated with prayer or expressing a heartfelt 'thank goodness'.
+01_beat_align	53.944	62.223	8.279	0.1			
+06_iconic_m	62.223	63.431	1.208	0.6	relax	Both hands, initially held near the upper chest with palms facing inwards, move simultaneously downwards and outwards in a smooth, arcing motion. As they move, the hands open and relax, ending at the sides of the body around waist level with palms facing forwards/downwards.	The gesture metaphorically represents the act of releasing tension and letting go, with the downward and outward motion signifying a decrease in stress and a return to a calm state.
+01_beat_align	63.431	64.327	0.896	0.1			
+09_metaphoric_m	64.327	65.898	1.571	0.9	everyone	A symmetric two-handed gesture where both hands, with open palms facing upwards, start near the shoulders and sweep outwards and slightly downwards in an inclusive arc.	The gesture visually represents a large, inclusive group, encompassing all the people being addressed.
+01_beat_align	65.898	69.0	3.102	0.1			

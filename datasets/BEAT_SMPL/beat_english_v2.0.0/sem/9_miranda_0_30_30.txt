@@ -1,0 +1,8 @@
+01_beat_align	0	12.702	12.702	0.1			
+08_metaphoric_l	16.051	18.806	2.755	0.8	why	Both hands, open with palms facing up, move outwards and slightly upwards from the sides of the body in a shrugging gesture.	This gesture emphasizes the question, expressing confusion, a lack of understanding, or a demand for a reason.
+01_beat_align	16.014	31.392	15.378	0.1			
+04_deictic_h	31.392	32.392	1.0	0.4	I	The right hand moves from a resting position at the side inwards to the center of the chest, pointing towards the self. The left hand remains stationary.	To refer to oneself, the speaker.
+01_beat_align	32.392	45.91	13.518	0.1			
+01_beat_align	47.128	47.532	0.404	0.1			
+04_deictic_h	47.532	48.077	0.545	0.4	I	The right hand, with the index finger extended and pointing upwards while the other fingers are curled, moves slightly to point towards the center of the chest. The left hand remains resting at the side.	The gesture indicates the speaker, referring to themselves.
+01_beat_align	48.077	62	13.923	0.1			

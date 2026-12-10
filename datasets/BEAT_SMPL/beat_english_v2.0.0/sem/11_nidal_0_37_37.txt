@@ -1,0 +1,13 @@
+01_beat_align	0	3.186	3.186	0.1			
+01_beat_align	3.952	11.556	7.604	0.1			
+01_beat_align	12.619	13.329	0.71	0.1			
+06_iconic_m	13.329	14.329	1.0	0.6	planet	Both hands, with open palms facing each other, start in front of the chest and move outwards in a large, symmetrical arc, as if outlining the shape of a large sphere.	The gesture depicts a large, spherical object, representing the shape of a planet.
+01_beat_align	14.329	18.7	4.371	0.1			
+01_beat_align	19.7	25.405	5.705	0.1			
+01_beat_align	26.405	28.388	1.983	0.1			
+09_metaphoric_m	28.388	29.535	1.147	0.9	under	The left hand is held stationary in front of the chest, palm down, creating a horizontal plane. The right hand, also with a flat shape and palm down, moves in a short downward arc from above the left hand to a position beneath it.	The gesture illustrates the spatial relationship of one object being located beneath another, directly representing the concept of 'under'.
+01_beat_align	29.535	29.995	0.46	0.1			
+06_iconic_m	29.995	31.056	1.061	0.6	second	The right hand is raised to shoulder height, with the index and middle fingers extended upwards in a 'V' shape. The palm is oriented inwards, towards the body's center. The hand is held in this position with a slight upward movement.	This gesture iconically represents the number two, corresponding to the word 'second' as part of an enumerated list.
+01_beat_align	31.056	33.431	2.375	0.1			
+09_metaphoric_m	33.431	34.608	1.177	0.9	good	Both hands, with fingers spread in a claw-like shape and palms facing each other, move symmetrically outwards and slightly upwards from the chest area.	The gesture emphasizes the positive quality of the word 'good', adding a sense of enthusiasm or significance.
+01_beat_align	34.608	74.0	39.392	0.1			

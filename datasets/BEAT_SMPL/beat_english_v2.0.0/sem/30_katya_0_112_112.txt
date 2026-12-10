@@ -1,0 +1,29 @@
+01_beat_align	0	4.007	4.007	0.1			
+06_iconic_m	4.007	5.007	1.0	0.6	crowded	A two-handed symmetric gesture. Both hands, with fingers spread, start at the sides of the body and move horizontally inward towards the center of the chest. As they meet, the fingers bunch together, as if being compressed into a smaller space.	The gesture visually represents many individual elements (the fingers) being forced together into a confined area, illustrating the concept of being packed or crowded.
+01_beat_align	5.007	6.4	1.393	0.1			
+09_metaphoric_m	6.4	7.4	1.0	0.9	crazy	A symmetric two-handed gesture where both hands, with fingers spread and slightly curled, move outwards and upwards from the chest area, ending with palms facing up and out to the sides at shoulder height.	This gesture metaphorically represents a state of being out of control, chaotic, or happening to a great extent, amplifying the meaning of the word "crazy."
+01_beat_align	7.4	9.66	2.26	0.1			
+03_deictic_m	9.66	10.172	0.512	0.3	club	Both hands move towards the center of the chest to form a grip, with the right hand slightly above the left, as if holding a vertical, cylindrical object like a club or bat. The hands then make a small preparatory movement to the right.	The gesture pantomimes the action of holding a club, as one would in a sport like golf or baseball, to represent the object itself.
+01_beat_align	10.172	13.201	3.029	0.1			
+09_metaphoric_m	13.201	14.201	1.0	0.9	insane	Both hands are raised symmetrically to the sides of the head at temple level. The palms face upwards and slightly inwards, with fingers spread. The hands then perform a small, repetitive wiggling or circular motion.	This is a conventional gesture used to signify that someone or something is 'crazy,' 'insane,' or not thinking logically. The location next to the head points to the mind, and the motion suggests a scrambled or malfunctioning thought process.
+01_beat_align	14.201	16.796	2.595	0.1			
+09_metaphoric_m	16.796	17.796	1.0	0.9	uncomfortable	Both hands are raised to the upper chest level with palms facing inwards and fingers slightly spread. They perform a small, symmetric, repetitive wringing or fluttering motion, moving slightly in and out from the chest.	This gesture physically represents a feeling of unease, anxiety, or awkwardness, as if the person is physically unsettled or fidgeting due to discomfort.
+01_beat_align	17.796	24.437	6.641	0.1			
+09_metaphoric_m	24.437	25.437	1.0	0.9	noisy	Both hands, starting near the center of the chest, sweep outwards and slightly downwards in a large, symmetrical arc, outlining a broad space in front of the body.	To indicate a large, all-encompassing space or area, representing the concept of one's surroundings or 'environment'.
+01_beat_align	25.437	25.631	0.194	0.1			
+01_beat_align	26.631	27.635	1.004	0.1			
+10_metaphoric_h	27.635	28.635	1.0	1.0	feeling	Both hands are raised symmetrically, with palms facing inward and fingers slightly spread. They move towards the upper chest and make contact with it.	This gesture points to the self and is commonly used to express personal emotions, internal states, or something heartfelt. It locates the abstract concept of 'feeling' within the body, specifically the chest/heart area.
+01_beat_align	28.635	33.754	5.119	0.1			
+04_deictic_h	33.754	34.754	1.0	0.4	situation	Both hands are raised to chest level, held apart with palms facing each other. The hands are in a slightly cupped shape with fingers pointing upwards. They then move symmetrically inward towards the center of the chest, as if outlining a large, contained space or structure.	This gesture metaphorically represents the abstract concept of an 'institution' as a physical container or building, giving it a sense of structure, place, and established form.
+01_beat_align	34.754	35.596	0.842	0.1			
+01_beat_align	36.596	37.34	0.744	0.1			
+10_metaphoric_h	37.34	38.34	1.0	1.0	all	A two-handed gesture where both open hands, with palms facing forward and slightly upward, are raised from waist level outward and slightly upward in a shrugging or presenting motion.	This gesture typically signifies openness, uncertainty, or resignation, similar to a shrug indicating 'I don't know' or 'it is what it is'.
+01_beat_align	38.34	42.397	4.057	0.1			
+09_metaphoric_m	42.397	43.397	1.0	0.9	very	A right-handed gesture where the hand, in a relaxed open shape with the palm facing inwards, makes a short, quick, emphatic push forward and slightly upward in front of the right waist. The left hand remains stationary at the side.	The gesture serves to add emphasis or intensity to the word 'very', highlighting the degree of the quality being described.
+01_beat_align	43.397	45.223	1.826	0.1			
+01_beat_align	47.269	49.454	2.185	0.1			
+01_beat_align	50.454	51.613	1.159	0.1			
+06_iconic_m	51.613	52.613	1.0	0.6	drop	The right hand, held in an open-palm shape with fingers spread, starts at shoulder height with the palm facing forward. It then moves sharply downwards to about waist level.	The gesture visually represents the action of dropping or letting something fall.
+01_beat_align	52.613	65.095	12.482	0.1			
+09_metaphoric_m	65.095	66.095	1.0	0.9	extremely	Both hands, with fingers spread and palms facing forward, move symmetrically outwards and slightly upwards from the chest area in a quick, expansive motion.	The gesture emphasizes the word 'extremely' by visually representing a large or expansive quantity, adding intensity and magnitude to the statement.
+01_beat_align	66.095	71.0	4.905	0.1			

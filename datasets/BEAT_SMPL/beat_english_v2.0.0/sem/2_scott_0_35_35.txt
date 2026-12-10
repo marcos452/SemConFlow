@@ -1,0 +1,24 @@
+01_beat_align	0	0.702	0.702	0.1			
+01_beat_align	3.118	3.619	0.501	0.1			
+06_iconic_m	3.619	5.139	1.52	0.6	moved	The speaker uses their right hand, held in a relaxed posture with the palm facing inwards, to make a sweeping motion from the right side of their chest across their body to the left. The left hand remains relatively still near the left chest.	The gesture illustrates the act of moving or relocating from one place to another, representing the transition mentioned.
+01_beat_align	5.139	6.994	1.855	0.1			
+01_beat_align	8.889	11.514	2.625	0.1			
+08_metaphoric_l	11.514	13.295	1.781	0.8	trying	Both hands are held symmetrically in front of the lower abdomen, with palms facing up and slightly inward. The fingers are slightly curled and spread. The hands make small, simultaneous wiggling or rotating motions from the wrists.	The gesture illustrates a sense of struggle, difficulty, or grappling with a problem, as if trying to physically grasp or manipulate something intangible.
+01_beat_align	13.295	14.702	1.407	0.1			
+09_metaphoric_m	14.702	16.213	1.511	0.9	never	Both hands, held in front of the upper chest with palms facing each other, move symmetrically and quickly outwards and slightly downwards in a dismissive or pushing-away motion.	This gesture emphasizes negation, dismissal, or refusal, as if pushing an idea or possibility away.
+01_beat_align	16.213	20.306	4.093	0.1			
+08_metaphoric_l	20.306	24.548	4.242	0.8	never	The left hand is raised to shoulder height with an open palm facing forward. It then performs a quick, sweeping motion from left to right, as if waving something away.	This gesture is a strong form of negation or refusal, emphasizing the finality of the word "never." It metaphorically pushes away or dismisses the idea being discussed.
+01_beat_align	24.548	27.41	2.862	0.1			
+06_iconic_m	27.41	29.386	1.976	0.6	move	The right hand, with a relaxed and slightly open shape and palm facing upwards, sweeps horizontally from the right side of the body across to the left. The left hand remains stationary at the side.	The gesture illustrates the act of changing physical location or relocating from one place to another.
+01_beat_align	29.386	31.952	2.566	0.1			
+01_beat_align	33.556	34.369	0.813	0.1			
+06_iconic_m	34.369	35.869	1.5	0.6	cook	The right hand, held with the palm facing up in front of the body at waist level, makes a small, quick flipping or shaking motion. The left hand remains relatively still at the side.	This gesture imitates the action of cooking with a frying pan, such as flipping food or shaking the pan over a heat source.
+01_beat_align	35.869	37.431	1.562	0.1			
+06_iconic_m	37.431	41.327	3.896	0.6	having	A symmetric two-handed gesture where both hands, with palms facing up, move outwards and slightly upwards from the sides of the body, as if holding or presenting two large items.	The gesture visually represents the act of holding or carrying something, in this case, the suitcases mentioned in the speech, emphasizing the burden or possession of these items.
+01_beat_align	41.327	42.119	0.792	0.1			
+09_metaphoric_m	42.119	42.806	0.687	0.9	not	The right hand, held flat with the palm facing forward, performs a quick, sharp, horizontal swipe from right to left in front of the neck and chin area.	This is a conventional gesture for negation, reinforcing the word 'not' to mean 'no' or to express denial or refusal.
+01_beat_align	42.806	43.244	0.438	0.1			
+06_iconic_m	43.244	44.599	1.355	0.6	bring	The right hand, with a relaxed shape and palm facing downwards, starts high and moves down in a pulling or gathering motion towards the body's center. The left hand remains relatively still at a lower position.	The gesture illustrates the action of pulling or gathering something towards the speaker, emphasizing the act of causing movement.
+01_beat_align	44.599	45.556	0.957	0.1			
+08_metaphoric_l	45.556	47.426	1.87	0.8	very	The right hand, held in a loose, slightly cupped shape with the palm facing inwards, performs a short, quick, upward and outward flicking motion away from the right shoulder.	The gesture adds emphasis to the word 'very', highlighting the intensity or high degree of the quality being described (in this case, the heat).
+01_beat_align	47.426	65.0	17.574	0.1			

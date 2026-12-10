@@ -1,0 +1,11 @@
+01_beat_align	0	2.021	2.021	0.1			
+01_beat_align	3.021	8.327	5.306	0.1			
+07_iconic_h	8.327	9.142	0.815	0.7	walking	A two-handed, symmetric gesture is performed in front of the torso. With the fingers of both hands extended and pointing forward, palms facing each other, the hands move in an alternating forward and backward motion, mimicking the movement of legs.	This gesture visually represents the physical act of walking.
+01_beat_align	9.142	9.786	0.644	0.1			
+10_metaphoric_h	9.786	12.452	2.666	1.0	huge	Both hands, with open palms and spread fingers facing each other, start in front of the chest and move symmetrically outwards and slightly upwards in a large, expansive arc, as if outlining a very large object.	The gesture visually represents the concept of largeness or great size, emphasizing the vastness of the tourist area being described.
+01_beat_align	12.452	33.535	21.083	0.1			
+01_beat_align	34.556	39.758	5.202	0.1			
+06_iconic_m	39.758	40.994	1.236	0.6	started	Both hands, with palms facing each other in a relaxed, slightly open shape, are held in front of the lower chest. They make a small, simultaneous upward and outward flicking motion.	The gesture emphasizes the initiation or beginning of an action or narrative, marking the start of the subsequent clause.
+01_beat_align	40.994	47.439	6.445	0.1			
+06_iconic_m	47.439	49.264	1.825	0.6	five	The right hand is raised to shoulder level with the palm facing forward and all five fingers extended and spread apart, presenting the number to the viewer.	The gesture visually represents and emphasizes the number five.
+01_beat_align	49.264	56.0	6.736	0.1			

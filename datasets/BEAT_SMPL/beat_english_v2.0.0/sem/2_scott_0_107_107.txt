@@ -1,0 +1,3 @@
+01_beat_align	0	33.056	33.056	0.1			
+07_iconic_h	33.056	34.752	1.696	0.7	sake	The right hand, with a relaxed and slightly open shape, moves upward to touch the forehead, with the palm facing inward. The left arm remains stationary at the side.	This gesture, commonly known as a facepalm, expresses feelings of frustration, exasperation, worry, or regret.
+01_beat_align	34.752	41.0	6.248	0.1			

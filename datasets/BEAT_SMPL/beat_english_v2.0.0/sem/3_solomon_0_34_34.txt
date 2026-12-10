@@ -1,0 +1,38 @@
+01_beat_align	0	2.41	2.41	0.1			
+10_metaphoric_h	2.41	3.431	1.021	1.0	world	Both hands, with fingers spread and palms facing forward, move simultaneously outwards and slightly downwards from shoulder height in a symmetrical, expansive arc.	The expansive, symmetrical gesture visually represents something large, all-encompassing, or global, reinforcing the concept of 'the world'.
+01_beat_align	3.431	5.952	2.521	0.1			
+07_iconic_h	5.952	6.744	0.792	0.7	show	A two-handed, symmetrical gesture where both hands, with palms facing up, start together in front of the chest and then move outwards and slightly downwards, opening up to present something in the space before the speaker.	To present, reveal, or make something visible or known to the audience.
+06_iconic_m	6.577	7.264	0.687	0.6	helping	Both hands, with palms facing up, move symmetrically upwards and slightly forward from the lower torso area.	The gesture visually represents the act of offering support or assistance, as if lifting something or someone up.
+01_beat_align	6.744	8.514	1.77	0.1			
+09_metaphoric_m	8.514	9.116	0.602	0.9	however	The right hand, held open with fingers spread and palm facing forward at chest height, makes a short, quick downward and outward flick. The left hand remains still at the side.	This gesture emphasizes the contrast or counterpoint introduced by the word 'however,' serving to set apart the following statement from what was previously said.
+01_beat_align	9.116	14.556	5.44	0.1			
+10_metaphoric_h	14.556	16.285	1.729	1.0	everything	Both hands, with palms facing up, start together in front of the chest and then sweep outwards and slightly downwards in a broad, symmetrical arc.	The gesture visually represents the concept of totality or all-inclusiveness, encompassing a wide conceptual space.
+01_beat_align	16.285	16.452	0.167	0.1			
+07_iconic_h	16.452	17.639	1.187	0.7	disappeared	A right-handed gesture is performed. The right hand, open with fingers spread and palm facing forward, is held up at shoulder level. It then makes a small, quick flicking motion downwards and to the right, as if making something vanish. The left hand remains down by the side.	This gesture visually represents the act of something vanishing or ceasing to exist, like a puff of smoke, directly illustrating the meaning of the word "disappeared."
+01_beat_align	17.639	17.952	0.313	0.1			
+01_beat_align	18.66	21.181	2.521	0.1			
+09_metaphoric_m	21.181	21.994	0.813	0.9	interface	A two-handed symmetric gesture where both open hands, with palms facing forward, push forward and slightly outward from the body. The movement originates from near the waist and ends in the space in front of the chest.	The gesture metaphorically represents the concept of an 'interface' as a surface or boundary being presented or established between the user and a system.
+01_beat_align	21.994	22.827	0.833	0.1			
+07_iconic_h	22.827	23.639	0.812	0.7	one	The right hand is raised to shoulder level, forming the number 'one' by extending the index finger upwards while the other fingers are curled, with the palm facing forward. The left hand remains at the side.	The gesture represents the number one, used for counting or enumeration.
+01_beat_align	23.639	24.702	1.063	0.1			
+07_iconic_h	24.702	25.181	0.479	0.7	not	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing forward. The hand then shakes from side to side.	This gesture is a conventional sign for negation, reinforcing the spoken word 'not'. It signifies 'no' or disapproval.
+01_beat_align	25.181	26.16	0.979	0.1			
+01_beat_align	27.014	29.014	2.0	0.1			
+01_beat_align	31.014	33.005	1.991	0.1			
+04_deictic_h	33.005	33.556	0.551	0.4	in	Both hands, with fingers slightly curled and palms facing each other, are held in front of the chest and move slightly inwards towards the center.	The gesture visually represents the concept of containment or being inside a space, reinforcing the meaning of the word 'in'.
+01_beat_align	33.556	36.889	3.333	0.1			
+01_beat_align	37.764	41.139	3.375	0.1			
+01_beat_align	42.139	42.556	0.417	0.1			
+01_beat_align	43.223	43.91	0.687	0.1			
+07_iconic_h	43.91	45.244	1.334	0.7	connection	Both hands are brought together in front of the chest, and the fingers of both hands interlock or clasp together, with the palms facing each other.	The interlocking of the fingers visually represents the idea of joining, linking, or forming a connection between two or more entities.
+01_beat_align	45.244	60.056	14.812	0.1			
+07_iconic_h	60.056	61.035	0.979	0.7	scrolling	The right hand is raised to about head height, with the index finger extended upwards and the other fingers curled in. The palm faces towards the left. The index finger then makes a repeated, short, downward flicking motion. The left hand remains relaxed and stationary at the side.	The gesture imitates the physical action of scrolling down a list or page on a touchscreen device, such as a smartphone or tablet.
+04_deictic_h	60.816	61.952	1.136	0.4	up and down	The right hand, with an open palm facing forward, moves from shoulder height up to head height and then back down, tracing a vertical path. The left hand is held stationary near the hip with the palm facing up.	This gesture visually represents the vertical movement described by the words 'up and down', illustrating the path of motion.
+01_beat_align	61.035	62.03	0.995	0.1			
+04_deictic_h	62.03	62.431	0.401	0.4	up	A one-handed gesture is performed with the right hand. Starting from a position in front of the right shoulder, the hand, with the index finger extended and pointing upwards, makes a short, quick upward flick. The left hand remains relatively still near the chest.	The gesture indicates the direction 'up' by pointing upwards, reinforcing the spoken word.
+01_beat_align	62.431	63.889	1.458	0.1			
+01_beat_align	64.952	73.139	8.187	0.1			
+07_iconic_h	73.139	74.077	0.938	0.7	raised	The right hand, in a neutral posture with the palm facing inward, moves upward from the hip to shoulder height. The left hand remains stationary on the hip.	The gesture visually represents the action of lifting or elevating something upwards, directly illustrating the word's meaning.
+01_beat_align	74.077	83.514	9.437	0.1			
+08_metaphoric_l	83.514	84.827	1.313	0.8	before	Both hands, with palms facing forward and fingers slightly spread, push forward and slightly outward from the chest in a symmetrical motion.	This gesture serves to emphasize the word, presenting the concept of a previous time or event for consideration.
+01_beat_align	84.827	86.0	1.173	0.1			

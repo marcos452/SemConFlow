@@ -1,0 +1,8 @@
+01_beat_align	0	15.952	15.952	0.1			
+01_beat_align	16.994	39.931	22.937	0.1			
+01_beat_align	40.973	62.556	21.583	0.1			
+01_beat_align	63.202	67.178	3.976	0.1			
+01_beat_align	68.16	68.364	0.204	0.1			
+09_metaphoric_m	68.364	69.364	1.0	0.9	share	The right hand, with a slightly open palm facing upwards, moves from the right side of the body in a short, outward arc towards the center, as if offering or presenting something. The left hand remains relatively still near the left hip.	This gesture visually represents the act of giving or offering something, directly illustrating the concept of sharing.
+01_beat_align	69.364	76.16	6.796	0.1			
+01_beat_align	77.285	86.0	8.715	0.1			

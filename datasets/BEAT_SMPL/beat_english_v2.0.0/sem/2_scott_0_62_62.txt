@@ -1,0 +1,28 @@
+01_beat_align	0	7.014	7.014	0.1			
+03_deictic_m	7.014	8.825	1.811	0.3	move	The right hand, initially raised to shoulder height with the index finger pointing up and away from the body, sweeps down in a smooth arc to rest near the right hip. The left hand remains stationary at the side.	This gesture serves as a beat to add emphasis and rhythm to the spoken phrase. It marks the beginning of the statement but does not carry a specific lexical meaning on its own.
+01_beat_align	8.825	10.619	1.794	0.1			
+05_iconic_l	10.619	11.932	1.313	0.5	America	A two-handed gesture where the fingers are interlocked with palms facing down. The hands then move together in a horizontal circular motion in front of the chest.	This is the American Sign Language (ASL) sign for 'America', often said to represent the interlocking logs of a cabin or the concept of a 'melting pot'.
+01_beat_align	11.932	14.994	3.062	0.1			
+06_iconic_m	14.994	17.764	2.77	0.6	PCR	A two-handed gesture where both hands, held open with palms facing each other, start near the hips and simultaneously sweep inwards and forwards in opposing arcs in front of the torso. The right hand moves from right to center, and the left hand moves from left to center.	The gesture visually represents the opposing actions of 'entering' and 'exiting', with each hand depicting one of the movements across a boundary.
+01_beat_align	17.764	20.327	2.563	0.1			
+01_beat_align	22.41	22.785	0.375	0.1			
+05_iconic_l	22.785	25.014	2.229	0.5	provided	Both hands, with fingers slightly spread and palms facing the body, move towards the center of the chest and cross over each other at the wrists, forming a barrier-like shape.	This gesture visually represents the act of shielding or creating a defensive barrier, directly illustrating the concept of protection.
+01_beat_align	25.014	32.077	7.063	0.1			
+03_deictic_m	32.077	33.702	1.625	0.3	protect	The right arm is raised and bent, holding the hand near the right side of the head with the palm facing inwards, creating a shielding posture. The left arm is held lower in a more neutral, slightly bent position.	This gesture signifies defense, shielding, or guarding against a potential threat.
+01_beat_align	33.702	35.431	1.729	0.1			
+06_iconic_m	37.869	39.119	1.25	0.6	free	The right hand, with the palm facing upwards and inwards, moves in an upward arc from a low position at the side of the body towards the right shoulder/chest area. The left hand remains relatively still at the side.	This gesture iconically represents the act of arrival or returning, as if beckoning or pulling something/someone towards the speaker's location.
+01_beat_align	37.798	42.014	4.216	0.1			
+01_beat_align	43.535	43.806	0.271	0.1			
+06_iconic_m	43.806	45.577	1.771	0.6	go	The figure performs a full-body walking motion, moving from right to left. The legs alternate in a stepping motion, while the arms, with relaxed hands, swing in opposition to the legs at the sides of the body.	This gesture is a literal depiction of the act of walking or moving forward, directly representing the concept of 'going' from one place to another.
+01_beat_align	45.577	48.452	2.875	0.1			
+06_iconic_m	48.452	49.389	0.937	0.6	weight	Both hands, with palms facing down and fingers slightly spread, move downwards simultaneously from chest height to waist height. The movement is symmetrical and has a sense of pressure or heaviness.	This gesture iconically represents the concept of heaviness or a burden, as if physically pressing down on something or being weighed down.
+01_beat_align	49.389	49.556	0.167	0.1			
+09_metaphoric_m	49.556	50.974	1.418	0.9	go	A two-handed gesture. The right hand is held up at shoulder height, forming a circle with the thumb and index finger, with the other three fingers extended upwards. The left hand is also held at shoulder height, with an open palm facing forward. Both hands remain relatively static.	This gesture combines the 'OK' sign, which can signify readiness or approval, with an open-palm gesture. In the context of 'go,' it likely conveys a sense of being 'all set' or giving the 'all clear' to proceed, as in 'Everything is ready, let's go.'
+01_beat_align	50.974	57.327	6.353	0.1			
+01_beat_align	58.639	59.681	1.042	0.1			
+08_metaphoric_l	59.681	60.41	0.729	0.8	happy	A bimanual, symmetrical gesture is performed. Both hands, with an open shape and palms facing upwards, move outwards and slightly upwards from in front of the torso to the sides of the body.	This expansive, open gesture physically represents the abstract feeling of happiness, suggesting contentment, joy, and an open-hearted state.
+01_beat_align	60.41	60.869	0.459	0.1			
+08_metaphoric_l	60.869	61.889	1.02	0.8	safe	A bimanual symmetric gesture where both hands, with palms facing the body, move inwards to cross at the wrists in front of the chest, forming an 'X' shape.	This gesture is a conventional sign for being 'safe' or 'secure', often used in sports like baseball. It visually represents a state of being protected or out of danger.
+01_beat_align	61.889	63.64	1.751	0.1			
+09_metaphoric_m	63.64	64.744	1.104	0.9	but	The right hand, with the index finger extended, moves forward and slightly to the left from a starting position near the right shoulder in a quick, sharp, emphatic motion. The palm is oriented downwards. The left hand remains relatively still near the chest.	The gesture emphasizes the contrast or exception introduced by the word 'but'. It acts as a discourse marker, signaling a shift in the argument or narrative.
+01_beat_align	64.744	68.0	3.256	0.1			

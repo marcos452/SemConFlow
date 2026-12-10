@@ -1,0 +1,10 @@
+01_beat_align	0	12.906	12.906	0.1			
+09_metaphoric_m	12.906	13.906	1.0	0.9	prosperity	Both hands, with palms facing up, start close together in front of the lower torso and move outwards and slightly upwards in a symmetrical, presenting motion.	The gesture metaphorically represents receiving or presenting abundance and good fortune, aligning with the concept of prosperity.
+01_beat_align	13.906	15.552	1.646	0.1			
+01_beat_align	16.306	20.067	3.761	0.1			
+01_beat_align	21.067	24.692	3.625	0.1			
+06_iconic_m	24.692	25.692	1.0	0.6	look	This is a two-handed, symmetrical gesture. Both hands, with the index finger and thumb forming a circle, are brought up to the eyes, mimicking the action of looking through binoculars.	The gesture emphasizes the act of looking, suggesting a need to observe, focus, or pay close visual attention to something.
+01_beat_align	25.692	28.529	2.837	0.1			
+01_beat_align	29.529	53.853	24.324	0.1			
+07_iconic_h	53.853	54.869	1.016	0.7	sunflower	A symmetric two-handed gesture. Starting with both hands held in front of the chest, palms facing each other and fingers together, the hands move outwards and slightly upwards while the fingers spread wide, mimicking the shape of a large, open flower.	This gesture visually represents a flower opening its petals, specifically a large one like a sunflower.
+01_beat_align	54.869	62	7.131	0.1			

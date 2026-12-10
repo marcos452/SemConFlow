@@ -1,0 +1,25 @@
+01_beat_align	0	4.514	4.514	0.1			
+02_deictic_l	4.514	5.181	0.667	0.2	I	The right hand, with what appears to be a pointing or open handshape, moves from the speaker's right side inward to tap or indicate the center of the chest.	This is a self-referential gesture, used to indicate the speaker themselves.
+01_beat_align	5.181	7.244	2.063	0.1			
+07_iconic_h	7.244	8.514	1.27	0.7	biggest	The speaker uses both hands in a symmetrical motion. Starting with open hands, palms facing forward in front of the shoulders, the hands move outwards and slightly upwards, away from each other, as if outlining a large shape.	The gesture visually represents the concept of largeness or great size, emphasizing the scale of the subject being discussed.
+01_beat_align	8.514	11.994	3.48	0.1			
+07_iconic_h	11.994	12.785	0.791	0.7	go	With both hands moving symmetrically, the speaker starts with open palms facing upwards near the center of the body and moves them outwards and slightly upwards in a short, quick motion.	The gesture indicates a direction away from the speaker, encouraging or directing someone or something to proceed or move forward.
+01_beat_align	12.785	17.389	4.604	0.1			
+04_deictic_h	17.389	17.994	0.605	0.4	I	The left hand, with the palm facing the body and fingers pointing upwards, moves from the side towards the center of the chest in a pointing motion.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	17.994	18.827	0.833	0.1			
+01_beat_align	19.806	21.16	1.354	0.1			
+07_iconic_h	21.16	21.994	0.834	0.7	campus	The right hand, formed into a C-shape with the palm facing inwards, starts near the right side of the head and moves slightly downwards and forwards. The left hand holds a similar but lower and static position.	The gesture outlines a large, encompassing area, representing the physical space of the campus.
+01_beat_align	21.994	24.827	2.833	0.1			
+10_metaphoric_h	24.827	26.16	1.333	1.0	long	A symmetric two-handed gesture where both hands, with open palms facing forward, start roughly at shoulder width and move horizontally away from each other, increasing the space between them.	This gesture visually represents a great length or a large horizontal distance, directly illustrating the concept of 'long'.
+01_beat_align	26.16	28.181	2.021	0.1			
+07_iconic_h	28.181	29.389	1.208	0.7	wandering	The right hand is held up to the right of the head with the palm facing forward and fingers loosely spread. It moves slowly and smoothly from side to side in a meandering, horizontal path, while the left hand remains inactive at the side.	The gesture visually represents the act of moving without a clear direction or purpose, mimicking a meandering or aimless path.
+03_deictic_m	29.452	30.181	0.729	0.3	buildings	A one-handed gesture is performed with the left hand. The hand is open with the palm facing upwards, and it sweeps in a smooth arc from the left side of the body towards the right, at about waist height.	This gesture indicates a large area or a collection of items, in this case, referring to a group of buildings or the space they occupy.
+01_beat_align	29.389	41.764	12.375	0.1			
+06_iconic_m	41.764	42.744	0.98	0.6	allowed	The right hand, with the palm facing upwards, moves forward and slightly to the left from a starting position near the right side of the chest. The left hand remains relatively still at the side.	This gesture of presenting an open, upward-facing palm often signifies permission, offering, or allowing something. It metaphorically 'presents' the permission to the listener.
+01_beat_align	42.744	43.389	0.645	0.1			
+09_metaphoric_m	43.389	44.244	0.855	0.9	knowledgeable	A two-handed symmetrical gesture. Both hands, with fingers slightly curled and palms facing each other, start near the chest. They then move outwards and slightly upwards in a smooth, expansive arc, as if presenting or encompassing a large idea.	The gesture visually represents the concept of having a large amount of knowledge, as if holding or presenting a substantial body of information. It emphasizes the breadth and scope of what is known.
+01_beat_align	44.244	51.144	6.9	0.1			
+03_deictic_m	51.144	52.144	1.0	0.3	university	A one-handed gesture is performed with the right hand. The hand is shaped into a 'U' by extending the index and middle fingers together while the other fingers are curled. Starting near the right shoulder with the palm facing forward, the hand moves upwards and outwards in a circular or arcing motion.	This gesture is the American Sign Language (ASL) sign for 'university'. The 'U' handshape combined with the movement associated with institutions signifies a place of higher learning.
+01_beat_align	52.144	53.91	1.766	0.1			
+07_iconic_h	53.91	54.827	0.917	0.7	show	The right hand, with the index finger extended in a pointing shape and the palm oriented downwards, moves forward and slightly to the right from a starting position near the right hip. The left hand remains resting on the hip.	This gesture is used to point towards or indicate a specific location, object, or person being referred to.
+01_beat_align	54.827	57.0	2.173	0.1			

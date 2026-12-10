@@ -1,0 +1,9 @@
+01_beat_align	0	3.447	3.447	0.1			
+06_iconic_m	3.447	4.264	0.817	0.6	scared	Both hands are raised simultaneously and quickly to the upper chest in a symmetric motion. The hands are open with palms facing inward towards the body, held in a protective or defensive posture as the shoulders hunch slightly.	This gesture represents a sudden feeling of fear, being startled, or a defensive reaction to a perceived threat.
+01_beat_align	4.264	16.276	12.012	0.1			
+04_deictic_h	16.276	17.276	1.0	0.4	my	The right hand, with a flat palm facing inward, moves from a position slightly away from the body to make contact with the center of the chest. The left hand remains down by the side.	This gesture indicates self-reference or possession, pointing to the speaker as the subject or owner.
+01_beat_align	17.276	32.452	15.176	0.1			
+04_deictic_h	32.452	33.007	0.555	0.4	me	Both hands, with fingers pointing upwards and palms facing inwards, move towards the upper chest and make contact with it.	This is a deictic gesture used for self-reference, indicating the speaker themselves.
+01_beat_align	33.007	51.16	18.153	0.1			
+04_deictic_h	51.16	51.827	0.667	0.4	my	Both hands, with palms facing inwards towards the body, move to touch the upper chest simultaneously.	This is a deictic gesture indicating self-reference or possession, pointing to oneself to mean 'mine' or 'me'.
+01_beat_align	51.827	65.0	13.173	0.1			

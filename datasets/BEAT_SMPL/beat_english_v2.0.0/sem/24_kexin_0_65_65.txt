@@ -1,0 +1,12 @@
+01_beat_align	0	1.827	1.827	0.1			
+01_beat_align	2.827	3.285	0.458	0.1			
+01_beat_align	4.431	9.581	5.15	0.1			
+01_beat_align	10.581	23.171	12.59	0.1			
+05_iconic_l	23.171	24.171	1.0	0.5	pass	The right hand, held near the right shoulder with the index finger pointing up and palm facing forward, moves forward and to the left in a quick pushing or flicking motion. The left hand remains inactive by the side.	To let something go by, to decline, or to dismiss something.
+01_beat_align	24.171	53.425	29.254	0.1			
+05_iconic_l	53.425	54.681	1.256	0.5	goes	The right hand, with the index finger extended upwards and the palm facing forward, moves in a smooth upward and outward arc, starting from the chest level. The left hand remains relatively stationary in front of the chest.	This gesture indicates a direction of movement, specifically upwards or away, illustrating the action of 'going'.
+01_beat_align	54.681	55.83	1.149	0.1			
+08_metaphoric_l	55.83	56.83	1.0	0.8	happy	Both hands are brought up symmetrically from the sides to meet in front of the chest, where they are clasped together.	This gesture emphasizes a strong, heartfelt feeling of happiness or joy, as if holding the emotion close to one's heart.
+01_beat_align	56.83	57.534	0.704	0.1			
+01_beat_align	58.534	59.668	1.134	0.1			
+01_beat_align	60.431	63.0	2.569	0.1			

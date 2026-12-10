@@ -1,0 +1,5 @@
+01_beat_align	0	17.727	17.727	0.1			
+10_metaphoric_h	17.727	18.727	1.0	1.0	tired	This is a full-body gesture. Starting from a neutral standing position, the entire upper body slumps forward and down. The shoulders drop, the spine curves, the head hangs low, and the arms hang limply at the sides with relaxed hands.	The gesture visually represents the physical state of exhaustion, weariness, or lack of energy, directly illustrating the concept of being tired.
+01_beat_align	18.727	61.77	43.043	0.1			
+09_metaphoric_m	61.77	62.77	1.0	0.9	sleep	Both hands come together with palms touching and are brought to the right side of the head. The head then tilts to the right, resting on the joined hands as if they were a pillow.	This gesture mimes the action of resting one's head on a pillow, conventionally representing the act of sleeping.
+01_beat_align	62.77	71.35	8.58	0.1			

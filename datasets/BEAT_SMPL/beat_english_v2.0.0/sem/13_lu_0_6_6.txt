@@ -1,0 +1,6 @@
+01_beat_align	0	12.869	12.869	0.1			
+09_metaphoric_m	12.869	14.212	1.343	0.9	when	The right hand, with fingers curled into a loose fist and the palm facing the body, is placed on the center of the chest.	This gesture points to the speaker, indicating that the statement is a personal memory or experience. It grounds the temporal reference ("when") in the speaker's own life.
+01_beat_align	14.212	15.931	1.719	0.1			
+01_beat_align	17.431	26.619	9.188	0.1			
+07_iconic_h	26.619	27.785	1.166	0.7	two	The speaker raises their left hand to shoulder height in front of their body. The index and middle fingers are extended upwards, with the palm facing forward, while the other fingers are curled. The right hand remains stationary near the chest.	The gesture represents the number 2.
+01_beat_align	27.785	79.0	51.215	0.1			

@@ -1,0 +1,6 @@
+01_beat_align	0	15.599	15.599	0.1			
+10_metaphoric_h	15.599	17.056	1.457	1.0	good	A symmetrical two-handed gesture where both hands form a 'thumbs-up' shape. The hands are held at shoulder height with palms facing inwards, and they perform a slight, quick upward and downward motion for emphasis.	This is a conventional 'thumbs-up' gesture, used to signify approval, positivity, or that something is good, directly reinforcing the spoken word.
+01_beat_align	17.056	31.327	14.271	0.1			
+01_beat_align	32.535	35.723	3.188	0.1			
+habit	35.723	37.556	1.833	0.0	11	The right hand is raised to head level, to the right of the body. The hand shape is a pointed index finger, with the other fingers curled into the palm. The palm is oriented forward, and the index finger points straight up. The hand is held in this position for emphasis.	This gesture is used for emphasis, to highlight a specific point or idea being made. It draws attention to the word it accompanies.
+01_beat_align	37.556	56.0	18.444	0.1			

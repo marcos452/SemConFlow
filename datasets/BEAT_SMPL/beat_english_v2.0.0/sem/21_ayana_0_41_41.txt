@@ -1,0 +1,13 @@
+01_beat_align	0	2.952	2.952	0.1			
+01_beat_align	5.218	7.704	2.486	0.1			
+01_beat_align	9.931	11.317	1.386	0.1			
+07_iconic_h	11.317	12.317	1.0	0.7	stop	This is a two-handed, symmetric gesture. Both hands are raised to shoulder height with the palms facing forward and fingers spread. They then push forward slightly and hold the position, creating a barrier-like motion.	This gesture universally signifies 'stop', 'halt', or 'wait', creating a symbolic barrier to prevent further action or approach.
+01_beat_align	12.317	20.056	7.739	0.1			
+01_beat_align	21.39	23.856	2.466	0.1			
+07_iconic_h	23.856	24.856	1.0	0.7	third	The right hand is raised to shoulder level, forming the number three with the thumb, index, and middle fingers extended upwards and the palm facing forward. The left hand remains stationary by the side.	The gesture visually represents the number three, directly corresponding to the spoken word 'third'.
+01_beat_align	24.856	25.6	0.744	0.1			
+07_iconic_h	25.6	27.139	1.539	0.7	large	Both hands, with fingers spread and palms facing each other, start near the chest and move outwards horizontally, away from the body in a symmetric motion.	The gesture visually represents the concept of something being big or wide, emphasizing its size.
+01_beat_align	27.139	27.88	0.741	0.1			
+10_metaphoric_h	27.88	28.88	1.0	1.0	cheaply	The right hand, with the palm facing up, makes a small, quick, repeated upward flicking motion from the wrist in front of the right hip, as if tossing something away. The left hand remains still at the side.	The gesture metaphorically represents something as being of little value or easily discarded, reinforcing the idea of low cost.
+01_beat_align	28.88	34.897	6.017	0.1			
+01_beat_align	35.897	47.0	11.103	0.1			

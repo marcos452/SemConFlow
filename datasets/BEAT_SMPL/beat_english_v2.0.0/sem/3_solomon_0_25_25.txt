@@ -1,0 +1,32 @@
+01_beat_align	0	1.136	1.136	0.1			
+06_iconic_m	1.136	2.136	1.0	0.6	One	The right hand is raised to shoulder level, with the index finger extended upwards and the other fingers curled into a fist, palm facing forward. The hand makes a slight upward and forward movement.	The gesture represents the number one, used for counting or indicating a single entity.
+01_beat_align	2.136	3.208	1.072	0.1			
+09_metaphoric_m	3.208	4.208	1.0	0.9	love	The right hand, in a closed or fist-like shape, is brought up and placed over the upper left chest, in the area of the heart, with the palm facing inward. The left hand remains inactive at the side.	This is a conventional gesture used to express sincerity, deep emotion, or affection. By placing the hand over the heart, the speaker indicates that the feeling of 'love' is genuine and deeply felt.
+01_beat_align	4.208	16.7	12.492	0.1			
+06_iconic_m	16.7	17.7	1.0	0.6	sick	This is a static, two-handed symmetric pose where both hands are placed on the hips, creating an 'akimbo' stance.	Placing hands on the hips can signify various attitudes like confidence, impatience, or frustration. When associated with the word 'sick,' it likely emphasizes a feeling of exasperation, as in being 'sick of' something.
+01_beat_align	17.7	19.495	1.795	0.1			
+06_iconic_m	19.495	20.495	1.0	0.6	turn	Both hands are held together in front of the chest with palms facing upwards. They perform a small, quick, clockwise flipping or circular motion, as if turning something over.	To rotate or flip an object, literally enacting the word.
+01_beat_align	20.495	21.035	0.54	0.1			
+06_iconic_m	21.035	22.035	1.0	0.6	Hospital	This is a two-handed gesture. The right hand, with the index finger extended, draws a cross shape on the upper part of the left arm, which is held stationary. The right finger first traces a vertical line downwards, then a horizontal line across it.	The gesture signifies 'hospital' by drawing the cross symbol, which is widely associated with medical aid and institutions like the Red Cross.
+01_beat_align	22.035	28.264	6.229	0.1			
+07_iconic_h	28.264	29.075	0.811	0.7	fight	Both hands are clasped together in front of the lower torso. They perform a short, sharp, downward clenching or wringing motion as a single unit.	The gesture conveys a sense of internal conflict, struggle, or determination, representing the abstract concept of a 'fight' rather than a physical altercation.
+01_beat_align	29.075	30.615	1.54	0.1			
+03_deictic_m	30.615	31.615	1.0	0.3	Team	Both hands, shaped like claws with palms facing each other, start at the sides of the chest and move inwards in a symmetrical, arcing motion, as if gathering or encompassing something.	The gesture metaphorically represents a group of individuals being brought together or contained within a single unit, signifying a collective or a team.
+01_beat_align	31.615	38.198	6.583	0.1			
+06_iconic_m	38.198	39.198	1.0	0.6	formed	Both hands, with palms facing upwards and slightly inwards, start low and apart at waist level. They then move upwards and inwards in a symmetric scooping or gathering motion, coming closer together at chest level.	The gesture visually represents the act of creating, shaping, or bringing elements together to make a whole, reinforcing the concept of formation.
+01_beat_align	39.198	39.486	0.288	0.1			
+01_beat_align	40.486	51.585	11.099	0.1			
+06_iconic_m	51.585	52.585	1.0	0.6	shots	A two-handed gesture where both hands are brought up from the waist to shoulder level in front of the body, shaped as if holding and aiming a rifle. The hands then perform a slight backward recoil motion, mimicking the act of firing.	To represent the act of shooting a gun, specifically a rifle or long gun.
+01_beat_align	52.585	54.495	1.91	0.1			
+06_iconic_m	54.495	55.495	1.0	0.6	story	Both hands, with palms facing each other and fingers slightly curled, start together in front of the chest. They then move smoothly apart and slightly upwards in a symmetrical, arcing motion, as if opening a book.	This gesture iconically represents the act of opening a book, which is directly associated with the concept of a story.
+01_beat_align	55.495	56.306	0.811	0.1			
+01_beat_align	57.619	70.264	12.645	0.1			
+06_iconic_m	70.264	71.425	1.161	0.6	letter	The right hand, with the thumb extended, moves across the open, upward-facing palm of the left hand. The right thumb starts near the base of the left palm and moves towards the fingertips, simulating the action of licking a stamp and placing it on an envelope. The gesture is performed in front of the torso.	This is the American Sign Language (ASL) sign for 'letter' or 'mail', representing the action of putting a stamp on an envelope.
+01_beat_align	71.425	78.905	7.48	0.1			
+03_deictic_m	78.905	79.905	1.0	0.3	everyone	A two-handed symmetrical gesture where both open hands, with palms facing forward, sweep outwards and slightly downwards in a broad, inclusive arc, starting from in front of the shoulders and moving to the sides of the body.	The gesture indicates a large, inclusive group of people, encompassing all individuals being addressed or referred to.
+01_beat_align	79.905	81.636	1.731	0.1			
+05_iconic_l	81.636	82.636	1.0	0.5	visual	A symmetric two-handed gesture where both hands, in a claw-like shape with palms facing each other, start near the eyes and move forward and outward, as if outlining a field of vision.	This gesture represents the act of seeing, looking, or something related to sight or a visual field.
+01_beat_align	82.636	83.827	1.191	0.1			
+06_iconic_m	83.827	85.024	1.197	0.6	no	Both hands are raised symmetrically to about chest level, slightly out to the sides. The palms are oriented upwards as the hands move slightly up and further out in a small, open gesture.	This gesture emphasizes negation or the absence of alternatives, as if showing empty hands to signify 'nothing else'.
+01_beat_align	85.024	86.035	1.011	0.1			
+01_beat_align	87.256	88	0.744	0.1			

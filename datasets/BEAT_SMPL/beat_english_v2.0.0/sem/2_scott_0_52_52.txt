@@ -1,0 +1,6 @@
+01_beat_align	0	12.077	12.077	0.1			
+08_metaphoric_l	12.077	14.421	2.344	0.8	memories	The speaker brings both hands up towards their chest in a symmetric, gentle motion. The hands are slightly cupped with palms facing upwards and inwards, as if holding or cherishing something.	The gesture visually represents holding memories close to the heart, emphasizing their cherished and precious nature.
+01_beat_align	14.421	20.744	6.323	0.1			
+05_iconic_l	20.744	22.329	1.585	0.5	come	Both hands, with palms facing upwards and slightly inwards, move symmetrically from the sides of the body toward the center in a short, beckoning or gathering motion.	The gesture visually represents the act of arriving at or being brought into a central place, reinforcing the idea of 'coming home'.
+01_beat_align	22.329	23.994	1.665	0.1			
+01_beat_align	25.681	45.0	19.319	0.1			

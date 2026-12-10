@@ -1,0 +1,8 @@
+01_beat_align	0	8.514	8.514	0.1			
+09_metaphoric_m	8.514	9.862	1.348	0.9	always	A right-handed gesture where the index finger is extended, and the hand, with the palm facing down, makes a continuous, small, clockwise circular motion in front of the right side of the body at waist level.	The continuous circular motion represents the concept of something being perpetual, unending, or repetitive, reinforcing the meaning of 'always'.
+01_beat_align	9.862	24.184	14.322	0.1			
+01_beat_align	25.184	31.507	6.323	0.1			
+04_deictic_h	31.507	32.507	1.0	0.4	there	A two-handed symmetric gesture. The hands start together at the chest, then move outwards and slightly downwards in an arc, with palms facing up, into the space in front of the body.	The gesture indicates a general area or presents a concept or situation, as in 'there you have it' or 'it's all out there'.
+01_beat_align	32.507	62.688	30.181	0.1			
+04_deictic_h	62.688	63.688	1.0	0.4	I	The right hand, with the index finger extended and other fingers curled, moves upward to tap or point at the right side of the chest. The palm is oriented towards the body.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	63.688	79.0	15.312	0.1			

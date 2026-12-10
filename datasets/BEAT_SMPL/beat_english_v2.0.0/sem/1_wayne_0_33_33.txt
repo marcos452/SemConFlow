@@ -1,0 +1,8 @@
+01_beat_align	0	3.652	3.652	0.1			
+01_beat_align	4.305	7.889	3.584	0.1			
+01_beat_align	8.869	21.285	12.416	0.1			
+08_metaphoric_l	21.285	21.806	0.521	0.8	roughly	Both hands are brought up in front of the chest, with palms facing each other and fingers slightly curled. The hands then perform a small, alternating circular or rubbing motion against one another.	This gesture is often used to signify an approximation, an estimate, or something that is not exact. It visually represents the idea of 'around' or 'about' a certain value or concept.
+01_beat_align	21.806	43.514	21.708	0.1			
+01_beat_align	44.577	52.577	8.0	0.1			
+01_beat_align	53.577	55.139	1.562	0.1			
+01_beat_align	55.91	69.0	13.09	0.1			

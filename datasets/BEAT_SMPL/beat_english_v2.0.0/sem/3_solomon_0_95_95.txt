@@ -1,0 +1,18 @@
+01_beat_align	0	12.618	12.618	0.1			
+06_iconic_m	12.618	14.514	1.896	0.6	world	The right hand, with a relaxed open shape and palm facing inwards, moves from near the right side of the head in a short, backward arc.	The gesture indicates the direction 'back' or 'behind', reinforcing the spoken word.
+01_beat_align	14.514	14.845	0.331	0.1			
+04_deictic_h	14.845	15.845	1.0	0.4	l	The right hand, with what appears to be an extended index finger, moves from a lower resting position up and inward to point at the center of the chest.	This is a self-referential gesture used to indicate the speaker, corresponding to the pronoun "I" or "me".
+01_beat_align	15.845	22.558	6.713	0.1			
+09_metaphoric_m	22.558	23.558	1.0	0.9	wow	With both hands, the figure makes a symmetrical gesture, starting with open hands in front of the upper chest. The hands then move outwards and slightly downwards to the sides of the body in an expansive motion, with palms facing forward.	This gesture expresses surprise, amazement, or being impressed. The expansive movement physically represents the feeling of being 'blown away' or overwhelmed by something positive.
+01_beat_align	23.558	25.21	1.652	0.1			
+01_beat_align	26.827	35.66	8.833	0.1			
+01_beat_align	37.499	38.846	1.347	0.1			
+01_beat_align	40.883	43.816	2.933	0.1			
+06_iconic_m	43.816	44.827	1.011	0.6	went	The right hand, with fingers loosely curled and the index finger extended, moves forward and slightly to the left from the right side of the body in a pointing motion. The palm is oriented downwards. The left hand remains relatively still by the side.	The gesture indicates direction or movement towards a destination, reinforcing the act of 'going' somewhere.
+01_beat_align	44.827	44.987	0.16	0.1			
+06_iconic_m	44.987	45.987	1.0	0.6	sit	The right hand, held at waist level, forms a 'V' shape with the index and middle fingers extended and pointing downwards, while the other fingers are curled. The palm is oriented towards the floor. The hand then makes a short, downward motion, as if placing something onto a surface.	To sit down or take a seat. The two extended fingers often represent a person's legs moving into a seated position.
+01_beat_align	45.987	53.913	7.926	0.1			
+06_iconic_m	53.913	55.056	1.143	0.6	found	Both hands, with palms facing upwards, move slightly outwards and upwards from the waist in a symmetrical presenting motion.	This gesture signifies presentation or revelation, as if offering or showing what has been discovered. It can convey a sense of surprise or the act of making something known.
+01_beat_align	55.056	59.686	4.63	0.1			
+09_metaphoric_m	59.686	61.202	1.516	0.9	overall	Both hands, with open palms facing upwards, sweep outwards and slightly downwards in a symmetrical arc, starting from the center of the torso and expanding to the sides of the body.	The gesture visually represents the concept of 'in general' or 'as a whole,' encompassing a wide scope.
+01_beat_align	61.202	68.0	6.798	0.1			

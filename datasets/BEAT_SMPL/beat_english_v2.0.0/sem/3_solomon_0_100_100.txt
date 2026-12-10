@@ -1,0 +1,31 @@
+01_beat_align	0	0.526	0.526	0.1			
+07_iconic_h	0.526	1.526	1.0	0.7	big	Both hands, with palms facing each other, start close together in front of the torso and then move horizontally outwards and apart, as if outlining the size of a large object.	To indicate something is large, wide, or of a significant size.
+01_beat_align	1.526	2.036	0.51	0.1			
+06_iconic_m	2.036	3.494	1.458	0.6	one	The speaker performs a symmetric two-handed gesture. Both hands, in a relaxed, slightly clawed shape with palms facing inwards, are brought together in front of the lower torso. They make a small, contained inward and upward movement, as if touching or holding the stomach area.	This gesture metaphorically grounds the abstract concept of 'feeling' within the body, often pointing to the gut or heart as the source of an emotion or sensation. It signifies an internal state or a deeply held conviction.
+01_beat_align	3.494	5.381	1.887	0.1			
+06_iconic_m	5.381	6.848	1.467	0.6	felt	A one-handed gesture where the right hand, with a flat shape and palm facing inward, moves from the right side of the chest horizontally toward the center. The left hand remains relatively still near the left chest.	This gesture indicates an internal state or emotion, referencing the self. It signifies a personal feeling, belief, or experience, locating the source of the feeling within the chest or heart area.
+01_beat_align	6.848	8.028	1.18	0.1			
+01_beat_align	9.494	10.429	0.935	0.1			
+06_iconic_m	10.429	11.429	1.0	0.6	walking	This is a full-body gesture. The legs move in an alternating, forward-stepping motion. The arms swing in opposition to the legs (e.g., right arm forward with left leg forward) from the shoulder, with the hands in a relaxed, slightly open posture. The entire movement simulates a natural walking gait.	The gesture directly represents the physical act of walking or moving forward on foot.
+01_beat_align	11.429	16.056	4.627	0.1			
+01_beat_align	17.514	17.843	0.329	0.1			
+06_iconic_m	17.843	19.077	1.234	0.6	Mixed	Both hands, with open palms facing upwards and slightly forwards, move symmetrically outwards and slightly upwards from the sides of the body in a presenting or offering motion.	The gesture visually represents the act of presenting or offering something, in this case, a performance. It can signify 'here it is' or 'look at this,' emphasizing the action of performing for an audience.
+01_beat_align	19.077	24.224	5.147	0.1			
+09_metaphoric_m	24.224	25.224	1.0	0.9	perfoming	A one-handed gesture is made with the left hand. Starting from a relaxed position at the side, the left hand, with an open palm facing forward, sweeps outward and slightly upward in an arc to the left. The right hand remains stationary on the hip throughout the gesture.	This is a presentational gesture, used to introduce or showcase an idea, concept, or the act of performing itself, as if revealing something to an audience.
+01_beat_align	25.224	33.077	7.853	0.1			
+04_deictic_h	33.077	35.11	2.033	0.4	but	A symmetrical two-handed gesture. Both hands start near the waist, palms facing upwards and slightly inwards in a relaxed, cupped shape. They then flick slightly upwards and outwards simultaneously.	This gesture is used to introduce or present a collection of items or concepts. It metaphorically lays out the 'things' being referred to for the listener's consideration.
+01_beat_align	35.11	37.21	2.1	0.1			
+01_beat_align	38.21	50.36	12.15	0.1			
+06_iconic_m	50.36	51.36	1.0	0.6	happy	A one-handed gesture is performed with the right hand. Starting near the right side of the chest with a relaxed, open hand, palm facing up, the hand moves forward and slightly upward in a gentle arc, as if offering or presenting something. The left hand remains relatively still at the side.	This gesture visually represents the act of giving or offering, directly illustrating the concept of 'giving back' mentioned in the speech.
+01_beat_align	51.36	56.092	4.732	0.1			
+05_iconic_l	56.092	57.092	1.0	0.5	tried	The gesture is performed with the right hand. The hand is held at waist level with the palm facing up. The thumb rubs back and forth against the tips of the index and middle fingers. The left hand remains relaxed at the side.	This gesture, which conventionally signifies 'money', is likely used metaphorically to imply that an attempt or effort has a certain value or cost, or is part of a calculated transaction.
+01_beat_align	57.092	57.352	0.26	0.1			
+09_metaphoric_m	57.352	58.352	1.0	0.9	five	The right hand, held up in front of the right side of the chest with the palm facing inwards, opens from a curled position to a flat hand with all five fingers spread apart.	To represent the number or quantity of five.
+01_beat_align	58.352	59.348	0.996	0.1			
+06_iconic_m	59.348	60.299	0.951	0.6	after	The right hand, held in what appears to be a pointing or flat shape with the palm facing left, performs a small, quick downward flick in front of the right side of the chest. The left hand remains relatively still near the waist.	This gesture serves as a beat, adding emphasis to the word and marking the rhythm of the speech. It highlights the past tense being expressed.
+01_beat_align	60.299	60.739	0.44	0.1			
+01_beat_align	61.739	61.942	0.203	0.1			
+06_iconic_m	61.942	62.942	1.0	0.6	five	The right hand, positioned near the right side of the chest, opens from a slightly closed fist to display an open palm with all five fingers extended and spread, facing forward. The left hand remains relatively still at the side.	The gesture visually represents the number five, emphasizing or clarifying the quantity mentioned.
+01_beat_align	62.942	63.336	0.394	0.1			
+09_metaphoric_m	63.336	64.336	1.0	0.9	dropped	The gesture begins with the left hand raised to approximately head height in a static, open-palmed wave. The hand is then lowered in a smooth downward and backward arc, transitioning into the natural arm swing of a walking motion. The right hand remains low during this action.	The gesture signifies the cessation of a previous action (waving) and the beginning of a new one (walking), metaphorically 'dropping' the greeting to move on.
+01_beat_align	64.336	65.0	0.664	0.1			

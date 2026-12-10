@@ -1,0 +1,16 @@
+01_beat_align	0	3.828	3.828	0.1			
+09_metaphoric_m	3.828	4.764	0.936	0.9	more	Both hands, with fingertips bunched together and pointing upwards, are brought together in front of the chest, tapping at the tips.	This is the American Sign Language (ASL) sign for "more," indicating an increase in quantity or amount.
+01_beat_align	4.764	12.986	8.222	0.1			
+07_iconic_h	12.986	13.986	1.0	0.7	one	The right hand is raised to chest level, forming a 'number one' handshape with the index finger extended upwards and the palm facing left. The hand makes a short, definitive upward movement while the left hand remains still near the waist.	Enumerating or indicating the number one.
+01_beat_align	13.986	14.845	0.859	0.1			
+07_iconic_h	14.845	16.223	1.378	0.7	waking	A two-handed gesture where both hands, with index and middle fingers extended forward to represent legs, are held in front of the lower torso. The hands, with palms facing each other, move in an alternating forward and backward motion, mimicking the action of walking.	The gesture visually represents the physical act of walking.
+01_beat_align	16.223	22.86	6.637	0.1			
+09_metaphoric_m	22.86	24.473	1.613	0.9	from	The right hand, with a relaxed and slightly open shape and palm facing upwards, moves from in front of the right chest outwards and away from the body. The left hand remains relatively still in front of the chest.	The gesture indicates the origin or source of something, starting from the speaker.
+01_beat_align	24.473	40.189	15.716	0.1			
+01_beat_align	41.452	43.087	1.635	0.1			
+09_metaphoric_m	43.087	44.087	1.0	0.9	another	The speaker brings their right hand from the right side towards the center of their body in a sweeping, presentational motion. The palm is oriented upwards. The left hand performs a similar, smaller mirroring motion.	The gesture metaphorically introduces or presents an additional item or concept, reinforcing the idea of 'another one'.
+01_beat_align	44.087	44.534	0.447	0.1			
+04_deictic_h	44.534	45.534	1.0	0.4	I	The right hand, with the index finger extended, moves from a relaxed position at the side inward to point at the center of the chest.	This gesture is a self-referential point, used to indicate the speaker themselves, reinforcing the first-person pronoun.
+01_beat_align	45.534	70.364	24.83	0.1			
+06_iconic_m	70.364	71.364	1.0	0.6	stop	A static, two-handed gesture is held in front of the lower chest. The right hand is placed over the back of the left hand, with both palms facing downwards and fingers in a relaxed, slightly open shape.	This gesture of holding the hands together in a still, resting position signifies cessation of action, completion, or coming to a halt. It represents a state of inaction or finality.
+01_beat_align	71.364	88	16.636	0.1			

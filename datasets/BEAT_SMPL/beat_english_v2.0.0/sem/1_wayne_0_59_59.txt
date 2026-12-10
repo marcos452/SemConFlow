@@ -1,0 +1,8 @@
+01_beat_align	0	1.681	1.681	0.1			
+07_iconic_h	1.681	2.702	1.021	0.7	running	The speaker holds a static pose with both arms crossed over the chest. The right arm is positioned over the left, with the hands resting on the opposite upper arms.	This is a neutral, non-illustrative gesture that does not add any specific meaning to the word 'running'. It functions as a beat or a resting posture during speech.
+01_beat_align	2.702	17.361	14.659	0.1			
+05_iconic_l	17.361	18.361	1.0	0.5	running shoes	A symmetrical two-handed gesture. Both hands, in a relaxed claw or C-shape with palms facing each other, are held in front of the chest. They perform a short, sharp, expansive movement, moving outwards and slightly upwards away from the body's midline.	This gesture serves to emphasize the quality ('great') of the running shoes, conveying a sense of significance, excellence, or something impressive.
+01_beat_align	18.361	18.827	0.466	0.1			
+01_beat_align	19.681	41.627	21.946	0.1			
+07_iconic_h	41.627	43.202	1.575	0.7	highly	Both hands, with index fingers extended upwards and other fingers curled, move symmetrically upwards from shoulder level to above head level, with palms facing forward.	The upward movement metaphorically represents a high level or degree, emphasizing the intensity of the word 'highly'.
+01_beat_align	43.202	47.0	3.798	0.1			

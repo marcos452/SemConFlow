@@ -1,0 +1,9 @@
+01_beat_align	0	9.889	9.889	0.1			
+04_deictic_h	9.889	10.514	0.625	0.4	my	Both hands, with palms facing inward towards the body, move simultaneously to touch the center of the chest.	This gesture indicates possession or self-reference, signifying 'my' or 'mine'.
+01_beat_align	10.514	18.43	7.916	0.1			
+09_metaphoric_m	18.43	19.43	1.0	0.9	direction	Both hands, with open palms facing upwards and outwards, start together in front of the chest and move symmetrically outwards and slightly downwards, away from the body.	The gesture indicates a general area or multiple paths, suggesting a broad scope or the presentation of various options or directions.
+01_beat_align	19.43	38.982	19.552	0.1			
+10_metaphoric_h	38.982	39.982	1.0	1.0	near	Both hands, with palms facing each other in a relaxed, slightly cupped shape, move symmetrically from a wider position inward and slightly upward to come close together in front of the chest.	The gesture visually represents the concept of two objects or entities being in close proximity to one another.
+01_beat_align	39.982	44.264	4.282	0.1			
+06_iconic_m	44.264	45.014	0.75	0.6	walked	A one-handed gesture is performed with the right hand. The index and middle fingers are extended and point downwards, while the other fingers are curled. The hand moves from the right side of the body towards the center, while the two extended fingers make an alternating, scissoring motion, mimicking the action of legs walking.	The gesture visually represents the act of walking, with the two fingers acting as legs.
+01_beat_align	45.014	80.0	34.986	0.1			

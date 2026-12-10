@@ -1,0 +1,11 @@
+01_beat_align	0	21.327	21.327	0.1			
+09_metaphoric_m	21.327	22.179	0.852	0.9	done	Both hands, held with palms facing down and slightly forward in front of the chest, move simultaneously and symmetrically outwards and slightly downwards in a quick, dismissive motion.	This gesture signifies completion, finality, or being finished with something, as if wiping one's hands clean of a task.
+01_beat_align	22.179	31.827	9.648	0.1			
+04_deictic_h	31.827	32.889	1.062	0.4	my	Both hands, with open palms facing inward towards the body, move symmetrically from a slightly wide position to touch the upper chest.	This is a deictic gesture used for self-reference, indicating possession or identifying oneself ('me' or 'my').
+01_beat_align	32.889	45.719	12.83	0.1			
+04_deictic_h	45.719	46.869	1.15	0.4	my	The right hand, with an open palm and fingers together, moves to tap the right side of the chest.	The gesture indicates possession or self-reference, corresponding to the word 'my'.
+01_beat_align	46.869	56.288	9.419	0.1			
+09_metaphoric_m	56.288	57.288	1.0	0.9	anything	A symmetrical gesture where both hands, with palms facing upwards, move slightly up and outwards from a starting position near the hips.	The gesture visually represents the broad and inclusive nature of the word 'anything', signifying openness, a wide range of possibilities, or an offering.
+01_beat_align	57.288	68.369	11.081	0.1			
+01_beat_align	69.66	74.827	5.167	0.1			
+01_beat_align	76.931	82	5.069	0.1			

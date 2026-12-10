@@ -1,0 +1,7 @@
+01_beat_align	0	15.535	15.535	0.1			
+01_beat_align	16.959	17.142	0.183	0.1			
+01_beat_align	18.119	30.266	12.147	0.1			
+09_metaphoric_m	30.266	31.266	1.0	0.9	impressed	The speaker raises their right hand, with the palm facing inwards, and places it flat against their upper left chest, over the heart area. The left hand remains down by the side.	This gesture conveys a feeling of being genuinely touched or moved by something, emphasizing the sincerity and depth of the impression made. It physically represents an emotional impact.
+01_beat_align	31.266	48.164	16.898	0.1			
+01_beat_align	49.164	59.371	10.207	0.1			
+01_beat_align	60.371	64.0	3.629	0.1			

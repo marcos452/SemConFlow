@@ -1,0 +1,5 @@
+01_beat_align	0	14.175	14.175	0.1			
+09_metaphoric_m	14.175	15.175	1.0	0.9	very	With both hands held close together in front of the chest, palms facing each other, the hands move symmetrically and horizontally outwards to about shoulder-width apart.	This gesture acts as an intensifier, using the physical expansion of space to metaphorically represent a large degree, quantity, or emphasis, corresponding to the word 'very'.
+01_beat_align	15.175	36.587	21.412	0.1			
+03_deictic_m	36.587	37.587	1.0	0.3	next	This is a full-body gesture where the figure's legs perform an alternating forward stepping motion. The left leg moves forward, followed by the right leg, in a clear imitation of the act of walking. The arms remain held together at the chest.	The gesture visually enacts the process of walking, representing movement on foot from one place to another.
+01_beat_align	37.587	66	28.413	0.1			

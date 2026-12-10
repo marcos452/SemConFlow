@@ -1,0 +1,8 @@
+01_beat_align	0	15.317	15.317	0.1			
+06_iconic_m	15.317	16.317	1.0	0.6	like	Both hands, with palms facing inward towards the chest, start slightly apart in front of the upper chest and move symmetrically inward towards the center, as if pulling something towards the body.	This gesture metaphorically represents bringing an idea or object closer to oneself, indicating acceptance, fondness, or a positive feeling towards the subject being discussed. It reinforces the verbal expression of 'liking'.
+01_beat_align	16.317	27.194	10.877	0.1			
+06_iconic_m	27.194	28.194	1.0	0.6	whole	Both hands are held out in front of the body at waist level, with palms facing upwards and slightly inwards. The fingers are slightly curled, forming a cupped shape, and the hands remain relatively stationary, as if holding or presenting an object.	To possess, support, or present something, often something large or intangible that requires both hands.
+01_beat_align	28.194	33.596	5.402	0.1			
+09_metaphoric_m	33.596	34.596	1.0	0.9	break	Both hands, held in a claw-like shape with palms facing each other, start close together in front of the chest and then move sharply apart horizontally.	The gesture visually represents the action of breaking an object in two, emphasizing the concept of snapping or separation.
+01_beat_align	34.596	51.542	16.946	0.1			
+01_beat_align	52.542	61	8.458	0.1			

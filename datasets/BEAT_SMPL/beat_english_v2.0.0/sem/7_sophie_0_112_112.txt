@@ -1,0 +1,6 @@
+01_beat_align	0	6.723	6.723	0.1			
+01_beat_align	10.327	21.21	10.883	0.1			
+01_beat_align	22.21	22.64	0.43	0.1			
+07_iconic_h	22.64	23.952	1.312	0.7	pressed	Both hands, with fingers spread and slightly curled, are held in front of the upper chest, palms facing inwards. They move symmetrically towards each other in a short, compressing motion.	The gesture visually represents the action of being pressed or compressed, conveying a sense of pressure or being squeezed.
+01_beat_align	23.952	27.938	3.986	0.1			
+01_beat_align	28.938	54	25.062	0.1			

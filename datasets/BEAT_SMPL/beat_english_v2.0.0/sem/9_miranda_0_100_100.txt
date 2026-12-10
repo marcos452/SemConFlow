@@ -1,0 +1,14 @@
+01_beat_align	0	8.334	8.334	0.1			
+04_deictic_h	8.334	8.681	0.347	0.4	I	A one-handed gesture is performed with the right hand. The hand, seemingly with the index finger extended, moves from a neutral position at the side towards the center of the chest, pointing at the speaker's own body.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	8.681	16.373	7.692	0.1			
+01_beat_align	17.181	19.452	2.271	0.1			
+01_beat_align	20.933	22.889	1.956	0.1			
+06_iconic_m	22.889	23.827	0.938	0.6	trying	This is a bimanual, symmetrical gesture. Both open hands, with palms facing forward and slightly upward, move forward and upward from the sides of the body to about waist height.	The gesture visually represents putting forth effort or making an attempt, as if pushing something forward or presenting an idea for consideration.
+01_beat_align	23.827	36.815	12.988	0.1			
+habit	36.815	37.577	0.762	0.0	11	The right hand is held up at shoulder level with the palm facing forward. It performs a small, sharp flicking motion forward, synchronized with the word.	This gesture adds emphasis to the word, marking it as a key point in the narrative.
+01_beat_align	37.577	42.056	4.479	0.1			
+01_beat_align	43.535	43.929	0.394	0.1			
+01_beat_align	44.929	47.832	2.903	0.1			
+01_beat_align	48.832	49.292	0.46	0.1			
+06_iconic_m	49.292	50.16	0.868	0.6	dropped	The left hand, which is raised with an open palm facing forward, quickly moves straight down from chest height to waist height. The right hand remains stationary at the side.	This gesture literally illustrates the action of dropping something, mimicking the downward motion of a falling object.
+01_beat_align	50.16	54	3.84	0.1			

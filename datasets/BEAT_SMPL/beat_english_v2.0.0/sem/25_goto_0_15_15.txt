@@ -1,0 +1,4 @@
+01_beat_align	0	4.619	4.619	0.1			
+01_beat_align	5.746	7.979	2.233	0.1			
+04_deictic_h	7.979	8.619	0.64	0.4	I	The right hand, with fingers together and pointing upwards, moves inwards to tap the center of the chest. The left hand remains relatively still in a similar position near the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	8.619	115.908	107.289	0.1			

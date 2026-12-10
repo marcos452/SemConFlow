@@ -1,0 +1,10 @@
+01_beat_align	0	6.181	6.181	0.1			
+07_iconic_h	6.181	7.181	1.0	0.7	Firstly	The right hand is raised to shoulder height on the right side of the body, with the index finger extended upwards and the other fingers curled into the palm. The palm faces towards the left. The left hand is held stationary against the chest. The right hand is held in this position to emphasize the point.	The gesture visually represents the number one, reinforcing the word 'Firstly' and indicating the start of an enumerated list or the first point in an argument.
+01_beat_align	7.181	11.089	3.908	0.1			
+01_beat_align	12.535	26.406	13.871	0.1			
+01_beat_align	27.406	32.215	4.809	0.1			
+01_beat_align	33.91	37.991	4.081	0.1			
+07_iconic_h	37.991	38.991	1.0	0.7	not	The right hand is raised to chest level with the index finger extended upwards and the palm facing left. The hand then performs a quick side-to-side wagging motion.	This is a conventional emblematic gesture for negation or prohibition, strongly reinforcing the negative word "not".
+01_beat_align	38.991	41.754	2.763	0.1			
+07_iconic_h	41.754	43.077	1.323	0.7	obtain	Both hands are raised symmetrically to shoulder height in front of the body. The hands are open with fingers slightly spread and curled, and the palms face forward and slightly upward, held in a static, receptive posture.	The gesture visually represents the act of receiving, getting, or taking possession of something, aligning with the meaning of 'obtain'.
+01_beat_align	43.077	52.0	8.923	0.1			

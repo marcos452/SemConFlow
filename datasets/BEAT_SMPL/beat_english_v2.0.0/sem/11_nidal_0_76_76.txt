@@ -1,0 +1,6 @@
+01_beat_align	0	7.035	7.035	0.1			
+04_deictic_h	7.035	8.173	1.138	0.4	me	Both hands, with open palms facing inward, move towards the center of the chest, with the fingertips pointing at the speaker's body.	The gesture indicates the speaker themselves, emphasizing that they are the one being referred to.
+01_beat_align	8.173	24.947	16.774	0.1			
+01_beat_align	26.764	32.513	5.749	0.1			
+09_metaphoric_m	32.513	33.513	1.0	0.9	anything	This is a bimanual, symmetrical gesture where both open hands, with palms facing up, move simultaneously from near the hips outwards and slightly upwards in a broad, sweeping arc.	The gesture represents inclusiveness, totality, or a wide, open-ended range of possibilities, corresponding to the concept of 'anything'.
+01_beat_align	33.513	61	27.487	0.1			

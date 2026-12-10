@@ -1,0 +1,19 @@
+01_beat_align	0	3.452	3.452	0.1			
+04_deictic_h	3.452	3.806	0.354	0.4	me	Both open hands, with palms facing the body, move inwards simultaneously to tap the center of the chest.	To indicate oneself, the speaker.
+01_beat_align	3.806	8.666	4.86	0.1			
+08_metaphoric_l	8.666	9.666	1.0	0.8	always	Both hands, with palms facing each other, start in front of the lower chest and move outwards and slightly downwards in a small, symmetrical arc.	This gesture serves to emphasize the word 'always', highlighting its all-encompassing and constant nature.
+01_beat_align	9.666	23.648	13.982	0.1			
+08_metaphoric_l	23.648	24.223	0.575	0.8	another	The right hand, with the index finger extended in a pointing shape, moves forward and slightly to the right in a short, quick pointing motion. The gesture originates from near the right side of the body at waist level. The left hand remains stationary at the side.	This is a deictic or pointing gesture, used to indicate the location of another person or object being referred to.
+01_beat_align	24.223	29.296	5.073	0.1			
+08_metaphoric_l	29.296	29.994	0.698	0.8	always	A bimanual, symmetrical gesture where both open hands, with palms facing upwards, start near the lower torso and sweep up and outwards in a smooth arc, ending at chest height to the sides of the body.	This gesture metaphorically represents the concept of light spreading, illuminating, or something being revealed or presented.
+01_beat_align	29.994	42.022	12.028	0.1			
+03_deictic_m	42.022	43.022	1.0	0.3	people	A one-handed gesture is performed with the right hand. Starting from a position in front of the right shoulder, the hand, with the index finger extended and palm facing down, moves forward in a short, quick pointing motion.	This is a deictic or pointing gesture used to refer to a group of individuals (the 'people' being discussed), even if they are not physically present.
+01_beat_align	43.022	54.374	11.352	0.1			
+08_metaphoric_l	54.374	55.374	1.0	0.8	treated	With both hands held symmetrically at chest height, palms facing upwards and slightly inward, the speaker makes a slight upward and outward motion, as if presenting or offering something.	The gesture metaphorically 'presents' or 'offers' the concept of how something is handled or dealt with, emphasizing the idea being discussed.
+01_beat_align	55.374	59.083	3.709	0.1			
+08_metaphoric_l	59.083	60.083	1.0	0.8	change	A two-handed symmetrical gesture. Both hands, with fingers slightly curled and palms facing each other, are held in front of the chest. They perform a small, alternating circular motion, as if turning something over or mixing it.	The gesture of turning or mixing something represents the abstract concept of transformation or alteration, aligning with the word 'change'.
+01_beat_align	60.083	62.293	2.21	0.1			
+05_iconic_l	62.293	63.293	1.0	0.5	late	A two-handed gesture where the right hand, in a relaxed, slightly open shape, moves across the body to tap the top of the left wrist. The left arm is held up in front of the torso with the palm facing inwards.	This gesture mimes the action of checking a wristwatch and is conventionally used to refer to the concept of time, or in this context, being 'late'.
+01_beat_align	63.293	67.349	4.056	0.1			
+05_iconic_l	67.349	68.349	1.0	0.5	attack	Both hands, held open with fingers slightly curled like claws and palms facing forward, start at chest level near the shoulders. They then thrust forward and slightly outward in a quick, sharp motion.	This gesture visually represents an act of aggression or attack, mimicking the action of grabbing or striking forward, thereby emphasizing the word.
+01_beat_align	68.349	72.606	4.257	0.1			

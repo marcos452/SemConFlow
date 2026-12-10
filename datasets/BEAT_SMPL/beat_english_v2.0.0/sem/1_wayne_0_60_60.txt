@@ -1,0 +1,8 @@
+01_beat_align	0	2.891	2.891	0.1			
+07_iconic_h	2.891	4.056	1.165	0.7	swimming	Both hands are brought together in front of the chest, palms facing down. They then move forward and sweep outwards in a symmetrical, arcing motion, mimicking the breaststroke.	The gesture imitates the arm movements of the breaststroke, visually representing the act of swimming.
+01_beat_align	4.056	5.071	1.015	0.1			
+06_iconic_m	5.071	6.306	1.235	0.6	love	The speaker raises their right hand from a resting position near their hip, moving it upwards and inwards in an arc to touch or point towards the center of their chest. The hand appears to be in a relaxed or slightly cupped shape with the palm facing the body. The left hand remains relatively still at the side.	This is a self-referential gesture, indicating the speaker themselves. It serves to emphasize the pronoun "I".
+01_beat_align	6.306	28.329	22.023	0.1			
+01_beat_align	29.329	45.439	16.11	0.1			
+09_metaphoric_m	45.439	46.439	1.0	0.9	truly	Both hands are clasped together with fingers interlaced, held in front of the chest. They perform a small, quick downward and then upward beat motion.	To emphasize sincerity, earnestness, or the truthfulness of the statement, as if holding the sentiment close to the heart.
+01_beat_align	46.439	55.0	8.561	0.1			

@@ -1,0 +1,12 @@
+01_beat_align	0	10.889	10.889	0.1			
+08_metaphoric_l	10.889	12.66	1.771	0.8	no	The speaker raises their right hand, with a relaxed and slightly open handshape and the palm facing inward, to touch the right side of their head near the ear.	This gesture often accompanies expressions of forgetting, not knowing, or disbelief. By touching the head, it metaphorically points to the location of thoughts, emphasizing the absence of the concept being discussed.
+01_beat_align	12.66	20.119	7.459	0.1			
+05_iconic_l	20.119	21.975	1.856	0.5	forget	The right hand is raised to the side of the head with the palm facing forward and fingers spread. It then performs a quick, short wiping or waving motion from side to side. The left hand remains relaxed at the side.	This gesture metaphorically represents the act of forgetting or dismissing a thought, as if wiping it away from one's mind.
+01_beat_align	21.975	24.681	2.706	0.1			
+06_iconic_m	24.681	26.494	1.813	0.6	down	The right hand, with a relaxed and slightly open shape, moves quickly downwards from chest height in a short, sharp arc, as if tossing something down. The palm is oriented downwards throughout the motion.	The gesture visually represents the action of tossing or throwing something in a downward direction, reinforcing the verbal command.
+06_iconic_m	26.556	27.619	1.063	0.6	down	The right hand, held near the right shoulder, makes a short, quick downward motion. The left hand remains relatively still at the side.	This gesture indicates a downward direction, literally illustrating the word 'down'.
+01_beat_align	26.494	40.285	13.791	0.1			
+08_metaphoric_l	40.285	42.118	1.833	0.8	more	Both hands, with fingers slightly curled and palms facing inward, are held in front of the upper chest. They move towards each other in a symmetric, gathering motion, as if collecting something.	The gesture visually represents the concept of gathering or accumulating, reinforcing the idea of getting 'more' of something.
+01_beat_align	42.118	47.139	5.021	0.1			
+08_metaphoric_l	47.139	48.66	1.521	0.8	more	The right hand, with fingers slightly cupped and palm facing upwards, moves from the right side inwards towards the center of the body in a gathering motion. The left hand remains relatively still near the chest.	The gesture visually represents the concept of accumulating or gathering a larger quantity, reinforcing the idea of 'more'.
+01_beat_align	48.66	75.0	26.34	0.1			

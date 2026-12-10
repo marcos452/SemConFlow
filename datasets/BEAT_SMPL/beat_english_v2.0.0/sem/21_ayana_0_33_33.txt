@@ -1,0 +1,16 @@
+01_beat_align	0	7.16	7.16	0.1			
+07_iconic_h	7.16	9.113	1.953	0.7	expressing	A two-handed symmetrical gesture where both hands, with palms facing upwards and fingers spread, move outwards and slightly upwards from the chest to the sides.	The gesture metaphorically represents the act of bringing something out from within oneself to share or reveal it, emphasizing the idea of open communication or self-revelation.
+01_beat_align	9.113	13.369	4.256	0.1			
+07_iconic_h	13.369	14.369	1.0	0.7	not	This is a head gesture. The head shakes from side to side in a quick, repetitive motion. The hands are held slightly up and out to the sides but remain relatively still.	This is a conventional headshake gesture used to signify negation, disagreement, or 'no'.
+01_beat_align	14.369	17.535	3.166	0.1			
+09_metaphoric_m	17.535	18.892	1.357	0.9	free	A bimanual, symmetric gesture where both open hands, with palms facing up, start near the upper torso and move outwards and slightly downwards away from the body.	This gesture metaphorically represents the concept of release, openness, or offering something without constraint, aligning with the meaning of "free."
+01_beat_align	18.892	23.774	4.882	0.1			
+01_beat_align	25.244	32.859	7.615	0.1			
+04_deictic_h	32.859	33.859	1.0	0.4	my	Both open hands, with palms facing the body, move symmetrically inwards from the sides to touch the center of the chest.	This gesture indicates self-reference, corresponding to the pronoun 'my' and pointing to the speaker as the subject.
+01_beat_align	33.859	38.356	4.497	0.1			
+07_iconic_h	38.356	39.16	0.804	0.7	not	The right hand, with a flat palm facing downwards, moves horizontally from left to right in a quick brushing motion under the chin.	This is a conventional gesture of negation or refusal, meaning 'no' or 'not'.
+01_beat_align	39.16	42.615	3.455	0.1			
+07_iconic_h	42.615	43.931	1.316	0.7	filming	Both hands are raised to chest level, palms facing forward. The thumbs and index fingers of both hands are extended to form a rectangular frame, mimicking the act of looking through a camera viewfinder or framing a shot.	This gesture represents the act of filming, taking a picture, or framing a scene with a camera.
+01_beat_align	43.931	58.014	14.083	0.1			
+09_metaphoric_m	58.014	59.559	1.545	0.9	everything	Both hands, with open palms and spread fingers, sweep outwards and slightly upwards from the center of the body in a symmetrical arc.	The gesture encompasses a wide space, visually representing the concept of totality or 'all things'.
+01_beat_align	59.559	67.0	7.441	0.1			

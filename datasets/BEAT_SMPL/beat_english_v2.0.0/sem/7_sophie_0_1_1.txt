@@ -1,0 +1,5 @@
+01_beat_align	0	14.31	14.31	0.1			
+01_beat_align	15.31	42.536	27.226	0.1			
+01_beat_align	43.536	44.202	0.666	0.1			
+07_iconic_h	44.202	45.305	1.103	0.7	listen	Both hands are raised symmetrically to the sides of the head, near the ears. The hands are cupped with the palms facing inwards towards the ears, and the fingers are pointing upwards.	This gesture iconically represents the act of listening, mimicking the action of cupping one's hands to their ears to hear better. It emphasizes the word 'listen'.
+01_beat_align	45.305	58	12.695	0.1			

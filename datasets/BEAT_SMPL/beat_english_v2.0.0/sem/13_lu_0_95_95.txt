@@ -1,0 +1,5 @@
+01_beat_align	0	1.826	1.826	0.1			
+09_metaphoric_m	1.826	2.826	1.0	0.9	world	The right hand is raised to shoulder level with the palm facing forward and fingers pointing up, held in a static 'stop' or 'halt' position in front of the body. The left hand remains relatively still near the left shoulder.	The gesture visually represents the concept of 'stop' or 'halt,' reinforcing the verbal message of a warning or a need for caution.
+01_beat_align	2.826	6.168	3.342	0.1			
+04_deictic_h	6.168	7.168	1.0	0.4	my	Both hands, with palms facing inwards towards the chest and fingers pointing upwards, move from a slightly open position to touch the upper chest simultaneously.	This gesture indicates self-reference or possession, signifying 'me' or 'my'.
+01_beat_align	7.168	52.848	45.68	0.1			

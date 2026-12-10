@@ -1,0 +1,27 @@
+01_beat_align	0	1.496	1.496	0.1			
+04_deictic_h	1.496	2.181	0.685	0.4	my	The right hand, with a flat palm and fingers together, moves from a resting position at the side up to the center of the chest. The palm is oriented towards the body, making contact with the chest. The left hand remains stationary at the side.	This gesture indicates self-reference, pointing to the speaker to signify 'me' or 'mine'.
+01_beat_align	2.181	3.537	1.356	0.1			
+04_deictic_h	3.537	4.223	0.686	0.4	my	A one-handed gesture is performed with the right hand. The hand, in an open-palm shape with fingers together, moves from the right side of the body inward to make contact with the center of the chest. The palm is oriented towards the speaker's body.	This gesture indicates self-reference or possession, signifying that something belongs to the speaker.
+01_beat_align	4.223	6.106	1.883	0.1			
+07_iconic_h	6.106	7.106	1.0	0.7	biggest	Both hands, with palms likely facing each other, move symmetrically outwards and slightly upwards from a low starting position in front of the body, tracing the outline of a large, round shape.	To visually represent something of a large size or scale.
+05_iconic_l	7.124	7.994	0.87	0.5	house	Both hands, with fingers extended and together, start apart at chest level. They then move upwards and inwards to meet above the head, forming a pointed shape resembling a roof.	The gesture visually represents the shape of a house, specifically its roof, to signify the concept of a house or home.
+01_beat_align	7.106	8.827	1.721	0.1			
+04_deictic_h	8.827	10.16	1.333	0.4	my	The right hand, with a flat or slightly cupped palm facing the body, is brought up to make contact with the center of the chest.	This gesture indicates self-reference or possession, emphasizing that the object being discussed ('room') belongs to or is associated with the speaker.
+01_beat_align	10.16	14.059	3.899	0.1			
+01_beat_align	15.098	18.827	3.729	0.1			
+01_beat_align	20.139	26.806	6.667	0.1			
+06_iconic_m	26.806	28.702	1.896	0.6	packed	Both hands are cupped and clasped together in front of the upper chest, with palms facing each other. They perform a small, sharp compressing motion, moving slightly inward and upward as if squeezing or packing something into a tight space.	The gesture visually represents the action of compressing or fitting a large amount into a small, dense space, reinforcing the idea of being full or crowded.
+01_beat_align	28.702	38.139	9.437	0.1			
+07_iconic_h	38.139	39.869	1.73	0.7	big	Both hands, with open palms and spread fingers facing forward, move symmetrically and horizontally outwards from the center of the chest to beyond shoulder-width, as if outlining the large size of an object.	To illustrate something of a large or expansive size.
+01_beat_align	39.869	41.973	2.104	0.1			
+01_beat_align	43.598	46.223	2.625	0.1			
+01_beat_align	47.444	54.605	7.161	0.1			
+07_iconic_h	54.605	55.848	1.243	0.7	computer	Both hands are held forward at waist level, with palms facing down and fingers slightly spread. The fingers of both hands wiggle up and down in a symmetric motion, mimicking the action of typing on a keyboard.	This gesture represents the act of typing on a keyboard, which is a primary way of interacting with a computer.
+01_beat_align	55.848	66.806	10.958	0.1			
+05_iconic_l	66.806	67.827	1.021	0.5	toys	A right-handed gesture where the hand, starting near the right hip with the palm facing inwards, performs a small, quick upward flick. The left hand remains stationary at the side.	The gesture serves to add emphasis to the word 'toys'.
+01_beat_align	67.827	69.136	1.309	0.1			
+08_metaphoric_l	69.136	70.156	1.02	0.8	free	With both hands starting near the center of the chest, palms facing forward, they move symmetrically outwards and slightly upwards in an expansive, arcing motion, ending with arms extended to the sides.	The gesture represents the concept of release, liberation, or being unconstrained, aligning with the idea of freedom.
+01_beat_align	70.156	73.088	2.932	0.1			
+04_deictic_h	73.088	73.535	0.447	0.4	my	The right hand, with a flat palm facing inward, moves from the side to touch the center of the chest. The left hand remains stationary at the side.	This is a self-referential gesture, indicating possession or identifying oneself as the subject.
+01_beat_align	73.535	80.036	6.501	0.1			
+01_beat_align	81.369	82.583	1.214	0.1			

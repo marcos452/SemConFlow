@@ -1,0 +1,15 @@
+01_beat_align	0	2.624	2.624	0.1			
+01_beat_align	3.624	6.029	2.405	0.1			
+09_metaphoric_m	6.029	7.029	1.0	0.9	most	The right hand, held up near the right shoulder with a relaxed handshape and palm facing inward, performs a small, quick downward flick. The left hand remains relatively still near the left shoulder.	The gesture serves as a beat, adding emphasis to the word being spoken and marking the rhythm of the speech.
+01_beat_align	7.029	13.741	6.712	0.1			
+10_metaphoric_h	13.741	14.741	1.0	1.0	very	Both hands, with palms facing upwards, start at waist level and move upwards and slightly inwards in a quick, symmetric motion.	The gesture serves as an intensifier, emphasizing the degree or quantity associated with the word 'very'.
+01_beat_align	14.741	15.779	1.038	0.1			
+01_beat_align	16.779	19.276	2.497	0.1			
+04_deictic_h	19.276	20.276	1.0	0.4	my	The right hand, with an open palm and fingers together, moves inwards to be placed flat against the upper chest. The left hand is already resting on the chest.	The gesture indicates self-reference or possession, pointing to the speaker as the owner or subject.
+01_beat_align	20.276	30.335	10.059	0.1			
+07_iconic_h	30.335	31.335	1.0	0.7	have	Both hands, with palms facing up, are held in front of the upper chest and move inwards towards the center of the body.	The gesture signifies possession or ownership, as if bringing something towards oneself.
+01_beat_align	31.335	34.772	3.437	0.1			
+07_iconic_h	34.772	35.772	1.0	0.7	go	The right hand, starting from a position near the right side of the chest, moves forward and slightly to the right in a single, decisive motion. The left hand remains stationary, bent at the elbow near the chest.	To proceed or move forward in a particular direction, away from the speaker.
+01_beat_align	35.772	39.061	3.289	0.1			
+04_deictic_h	39.061	40.061	1.0	0.4	my	Both hands, with palms facing inward towards the body, are brought to rest on the upper chest in a symmetric motion.	This gesture indicates self-reference or possession, pointing to the speaker themselves.
+01_beat_align	40.061	41	0.939	0.1			

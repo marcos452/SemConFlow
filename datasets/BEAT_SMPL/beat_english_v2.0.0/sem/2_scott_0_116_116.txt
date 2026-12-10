@@ -1,0 +1,5 @@
+01_beat_align	0	8.507	8.507	0.1			
+07_iconic_h	8.507	9.507	1.0	0.7	slowly	The gesture is performed with the right hand, which is held open with the palm facing forward. Starting from the right side of the body at chest level, the hand moves in a slow, smooth, horizontal arc to the left side of the body. The left hand remains relatively still at the side.	This gesture visually represents the concept of slowness or a long duration, mimicking a slow and deliberate movement to emphasize the word.
+01_beat_align	9.507	39.291	29.784	0.1			
+10_metaphoric_h	39.291	41.202	1.911	1.0	large	The right hand, with an open palm and extended fingers, starts near the right shoulder and sweeps outwards and upwards to the right in a broad, expansive arc.	The gesture visually represents a large or expansive area, emphasizing the size of the subject being described.
+01_beat_align	41.202	71.0	29.798	0.1			

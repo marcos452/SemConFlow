@@ -1,0 +1,48 @@
+01_beat_align	0	3.845	3.845	0.1			
+04_deictic_h	3.845	4.845	1.0	0.4	my	The right hand, shaped as a flat hand with the palm facing inwards, moves up and is placed on the center of the chest. The left hand remains inactive by the side.	To indicate oneself or possession, signifying 'me' or 'mine'.
+01_beat_align	4.845	5.166	0.321	0.1			
+10_metaphoric_h	5.166	6.166	1.0	1.0	biggest	With both hands forming C-shapes with palms facing each other, the speaker moves their hands outwards and slightly upwards from a central position in front of the chest, as if outlining the shape of a large, round object.	To illustrate or emphasize a large size or quantity.
+01_beat_align	6.166	7.062	0.896	0.1			
+06_iconic_m	7.062	8.062	1.0	0.6	adore	Both hands are brought together symmetrically in front of the upper chest. The fingers are interlaced, forming a clasped shape with the palms facing inward towards the body. The hands remain stationary in this position while the head bows slightly forward.	This gesture conveys a sense of deep affection, reverence, or worship, as if holding something precious close to one's heart.
+01_beat_align	8.062	16.119	8.057	0.1			
+04_deictic_h	16.119	17.341	1.222	0.4	there	A right-handed gesture where the hand, with the index finger extended and other fingers curled, moves forward and to the right from a starting position near the right shoulder. The palm is oriented downwards. The left hand remains relatively still near the left shoulder.	This gesture is used to point to or indicate a specific location or direction away from the speaker.
+01_beat_align	17.341	18.895	1.554	0.1			
+10_metaphoric_h	18.895	19.895	1.0	1.0	very	Both hands, with fingers slightly spread and curled, are held at chest level with palms facing each other. They move quickly and tensely towards each other and then slightly up and out.	The gesture acts as an intensifier, adding emphasis to the word 'very'.
+01_beat_align	19.895	21.056	1.161	0.1			
+01_beat_align	22.644	23.483	0.839	0.1			
+07_iconic_h	23.483	24.483	1.0	0.7	packed	Both hands, held with palms facing each other, start apart at chest level and sweep inwards simultaneously, as if gathering items and placing them into a central container.	The gesture illustrates the action of gathering items and putting them together into a container, directly representing the verb 'to pack'.
+01_beat_align	24.483	25.7	1.217	0.1			
+07_iconic_h	25.7	26.7	1.0	0.7	bags	A two-handed symmetrical gesture where both hands form a grasping shape, as if holding handles. The hands are positioned at the sides of the body, around thigh level, with palms facing inwards. There is a slight downward movement, as if taking on the weight of the objects being held.	The gesture mimes the action of holding and carrying bags, one in each hand, suggesting shopping bags or luggage.
+01_beat_align	26.7	27.556	0.856	0.1			
+10_metaphoric_h	27.556	28.598	1.042	1.0	many	Both hands, initially held close together in front of the chest with fingers bunched and palms facing each other, move outwards and slightly upwards while simultaneously spreading the fingers wide.	To indicate a large quantity or a multitude of items, visually representing the idea of 'a lot'.
+01_beat_align	28.598	29.681	1.083	0.1			
+07_iconic_h	29.681	30.681	1.0	0.7	put	This is a one-handed gesture performed with the right hand. Starting from a position near the chest, the right hand, in a shape suggesting it is holding an object, moves forward and slightly downward into the space in front of the body, as if placing an object onto a surface. The left hand remains relatively still near the chest.	The gesture illustrates the physical act of placing or setting an object down in a location in front of the speaker.
+01_beat_align	30.681	31.869	1.188	0.1			
+07_iconic_h	31.869	33.831	1.962	0.7	photo	Both hands are raised symmetrically in front of the upper chest. The hands are shaped as if holding a camera, with the index fingers and thumbs extended and slightly curved, palms facing each other. There is a quick, small downward movement of the index fingers, mimicking the action of pressing a shutter button.	This gesture represents the act of taking a photograph with a camera.
+01_beat_align	33.831	34.632	0.801	0.1			
+10_metaphoric_h	34.632	35.632	1.0	1.0	middle	Both hands, held with palms facing each other, move symmetrically inward from the sides to meet in the center of the chest.	This gesture visually represents the concept of a central point or the space between two outer limits, directly illustrating the word 'middle'.
+01_beat_align	35.632	36.813	1.181	0.1			
+01_beat_align	39.119	39.224	0.105	0.1			
+07_iconic_h	39.224	40.224	1.0	0.7	have	Both hands, with open palms facing upwards and fingers slightly curved, move inwards from the sides towards the center of the chest.	The gesture signifies possession or ownership, as if bringing something towards oneself to hold.
+01_beat_align	40.224	44.674	4.45	0.1			
+01_beat_align	46.598	47.259	0.661	0.1			
+01_beat_align	48.202	49.741	1.539	0.1			
+09_metaphoric_m	49.741	50.741	1.0	0.9	small	The right hand moves up and forward in front of the right chest, forming a pinching shape with the thumb and index finger brought close together. The palm is oriented inwards, facing the left. The left hand remains relaxed at the side.	To indicate something is of a small size or quantity.
+01_beat_align	50.741	54.223	3.482	0.1			
+07_iconic_h	54.223	55.452	1.229	0.7	communicate	This is a two-handed, symmetrical gesture. Both hands are open with palms facing forward, held up at chest level. They move slightly forward and outward in a small, repetitive motion, as if pushing something away from the body.	The gesture represents the act of sending out or transmitting information, ideas, or a message from the speaker to an audience, which directly relates to the concept of communication.
+01_beat_align	55.452	57.023	1.571	0.1			
+06_iconic_m	57.023	58.023	1.0	0.6	watch	A one-handed gesture where the left hand is raised to the face. The index finger and thumb are extended to form a C-shape, which is then placed near the left eye, with the fingertips pointing towards it. The right hand remains stationary at the side.	The gesture indicates the act of seeing or watching by pointing to the eye, the organ associated with sight.
+01_beat_align	58.023	59.742	1.719	0.1			
+07_iconic_h	59.742	60.742	1.0	0.7	put	This is an asymmetrical gesture. The right hand, with an open palm facing up, moves forward and down, rotating so the palm faces down as if placing an object onto a surface in front of the speaker. The left hand remains stationary to the side, held open with the palm up.	The gesture mimes the physical action of placing or setting down an object, directly representing the verb 'put'.
+01_beat_align	60.742	61.419	0.677	0.1			
+04_deictic_h	61.419	62.285	0.866	0.4	I	The left hand moves from a neutral position at the side towards the center of the chest, with the thumb pointing towards the body to indicate the self.	This gesture is a self-referential point, indicating the speaker.
+01_beat_align	62.285	65.298	3.013	0.1			
+10_metaphoric_h	65.298	67.202	1.904	1.0	toys	A symmetric two-handed gesture where both open hands, with palms facing down, move downwards and slightly outwards from waist level, as if indicating a low, flat surface.	This gesture indicates the location of the floor.
+10_metaphoric_h	67.301	68.301	1.0	1.0	free	Both hands, held with open palms and spread fingers, start close together in front of the chest. They then move symmetrically outwards and slightly upwards, away from the body, as if releasing something or breaking apart constraints.	This gesture visually represents the act of releasing, breaking away from constraints, or becoming unburdened, directly illustrating the concept of freedom.
+01_beat_align	67.202	68.717	1.515	0.1			
+07_iconic_h	68.717	69.717	1.0	0.7	play	A two-handed gesture where both hands are raised to chest level. The right hand, with fingers slightly spread and curled and palm facing up, moves slightly forward and upward. The left hand is held in a similar shape but remains relatively stationary with the palm facing inward.	This gesture appears to be used for emphasis or to introduce the concept of the action being discussed, in this case, 'playing'.
+01_beat_align	69.717	71.022	1.305	0.1			
+04_deictic_h	71.022	72.022	1.0	0.4	my	A bimanual, symmetric gesture where both hands, with palms facing inward, move to touch the center of the chest.	This gesture points to the speaker, indicating self-reference or possession.
+01_beat_align	72.022	76.559	4.537	0.1			
+07_iconic_h	76.559	77.559	1.0	0.7	stay	Both hands are raised symmetrically to shoulder height in front of the body. The hands are open with palms facing forward. They perform a short, sharp pushing motion forward, as if creating a barrier.	This gesture is a conventional representation of 'stop' or 'hold', visually reinforcing the command to remain in a specific location.
+01_beat_align	77.559	80.517	2.958	0.1			

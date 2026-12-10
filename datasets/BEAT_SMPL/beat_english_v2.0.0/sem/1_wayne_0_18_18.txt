@@ -1,0 +1,3 @@
+01_beat_align	0	38.869	38.869	0.1			
+08_metaphoric_l	38.869	39.452	0.583	0.8	lying	This is a two-handed gesture. Starting with both hands held close together in front of the upper abdomen, palms facing upwards, they move symmetrically outwards and slightly upwards in a small, quick opening motion.	The gesture, with open palms moving outwards, metaphorically represents openness, honesty, or having nothing to hide. It is used here to contrast with the concept of 'lying', perhaps to emphasize the act of being truthful or to ironically highlight dishonesty.
+01_beat_align	39.452	62.0	22.548	0.1			

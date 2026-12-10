@@ -1,0 +1,7 @@
+01_beat_align	0	25.987	25.987	0.1			
+01_beat_align	26.619	29.91	3.291	0.1			
+01_beat_align	30.91	36.322	5.412	0.1			
+09_metaphoric_m	36.322	37.322	1.0	0.9	However	The speaker starts with both hands crossed in front of the lower chest, palms facing inwards. They then move both hands symmetrically outwards and slightly downwards, away from the body.	This gesture is used as a discourse marker to signal a contrast or a shift in topic. The outward movement can metaphorically represent separating two ideas or clearing the space to introduce a new or opposing point.
+01_beat_align	37.322	39.88	2.558	0.1			
+01_beat_align	41.035	46.702	5.667	0.1			
+01_beat_align	47.943	78.0	30.057	0.1			

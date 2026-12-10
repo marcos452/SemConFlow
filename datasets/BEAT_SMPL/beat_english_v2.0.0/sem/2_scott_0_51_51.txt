@@ -1,0 +1,7 @@
+01_beat_align	0	4.077	4.077	0.1			
+06_iconic_m	4.077	5.431	1.354	0.6	away	The right hand, with a relatively open palm facing downwards, starts near the right side of the chest and pushes outwards and to the right, away from the body. The left hand remains stationary at the side.	The gesture physically represents the concept of distance or separation, pushing something away from the speaker's personal space to reinforce the idea of being 'away'.
+01_beat_align	5.431	22.389	16.958	0.1			
+06_iconic_m	22.389	23.994	1.605	0.6	go	The right hand, with the index finger extended and palm facing inwards, starts near the right shoulder and moves forward and slightly to the right in a short, pointing motion. The left hand remains on the hip.	The gesture physically represents the action of moving forward or traveling to a destination, reinforcing the verb 'go'.
+01_beat_align	23.994	30.369	6.375	0.1			
+05_iconic_l	30.369	31.306	0.937	0.5	away	With both hands in a relaxed, open shape and palms facing upwards, the speaker makes a symmetric outward pushing motion, moving the hands away from the center of the body at waist level.	The gesture visually represents the concept of moving something away or creating distance from oneself.
+01_beat_align	31.306	40.0	8.694	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	37.619	37.619	0.1			
+04_deictic_h	37.619	38.389	0.77	0.4	my	A bimanual, symmetrical gesture where both open hands, with palms facing the chest, move inwards to touch the center of the chest.	This is a self-referential gesture used to indicate oneself, emphasizing possession or personal connection.
+01_beat_align	38.389	49.353	10.964	0.1			
+04_deictic_h	49.353	50.285	0.932	0.4	my hand		
+01_beat_align	50.285	78.0	27.715	0.1			

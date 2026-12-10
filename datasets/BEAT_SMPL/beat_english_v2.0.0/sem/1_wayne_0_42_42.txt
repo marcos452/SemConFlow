@@ -1,0 +1,12 @@
+01_beat_align	0	3.167	3.167	0.1			
+07_iconic_h	3.167	4.368	1.201	0.7	very	Both hands are held open at shoulder height and width, with palms facing upwards. They perform a short, quick upward and inward flick simultaneously.	The gesture adds emphasis to the word 'very', highlighting the magnitude or significance of the quality being described (in this case, 'long').
+01_beat_align	4.368	5.922	1.554	0.1			
+06_iconic_m	5.922	6.702	0.78	0.6	take	Both hands, with fingers curled in a grasping shape, are held in front of the chest, palms facing each other. They make a small, simultaneous inward and downward motion, as if taking or receiving something.	The gesture visually represents the act of acquiring or setting aside something, in this case, the abstract concept of 'time'.
+01_beat_align	6.702	11.827	5.125	0.1			
+01_beat_align	13.011	19.243	6.232	0.1			
+01_beat_align	20.731	24.66	3.929	0.1			
+01_beat_align	26.41	29.285	2.875	0.1			
+01_beat_align	30.713	32.468	1.755	0.1			
+01_beat_align	33.468	37.494	4.026	0.1			
+01_beat_align	38.702	40.274	1.572	0.1			
+01_beat_align	41.274	49.0	7.726	0.1			

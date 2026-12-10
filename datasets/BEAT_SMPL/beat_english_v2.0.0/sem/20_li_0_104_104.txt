@@ -1,0 +1,9 @@
+01_beat_align	0	19.89	19.89	0.1			
+06_iconic_m	19.89	21.035	1.145	0.6	money	The right hand is held in front of the body at waist level, with the palm facing upwards. The thumb repeatedly rubs back and forth across the tips of the index and middle fingers. The left hand remains relatively still by the side.	This is a conventional gesture representing money, mimicking the action of rubbing coins or bills together.
+01_beat_align	21.035	22.581	1.546	0.1			
+01_beat_align	23.581	26.243	2.662	0.1			
+01_beat_align	27.619	58.474	30.855	0.1			
+07_iconic_h	58.474	59.474	1.0	0.7	go	A bimanual, symmetrical gesture where both hands, with fingers loosely curled and palms facing each other, start in front of the chest and then push forward and slightly outward.	This gesture visually represents the act of moving forward or proceeding, often used to encourage or command action.
+01_beat_align	59.474	66.635	7.161	0.1			
+04_deictic_h	66.635	67.493	0.858	0.4	my	The right hand, with a relatively flat shape and palm facing inward, performs a small tapping motion against the center of the chest. The left hand is also held against the chest but remains mostly stationary.	This gesture indicates self-reference or possession, pointing to the speaker as the owner or subject.
+01_beat_align	67.493	87.0	19.507	0.1			

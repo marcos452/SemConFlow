@@ -1,0 +1,8 @@
+01_beat_align	0	15.494	15.494	0.1			
+04_deictic_h	15.494	16.056	0.562	0.4	me	A two-handed deictic gesture where both hands, with fingers together and pointing upwards and palms facing the body, move inwards to tap the upper chest.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	16.056	19.327	3.271	0.1			
+06_iconic_m	19.327	19.978	0.651	0.6	fat	Both hands, in a claw-like or C-shape with palms facing each other, start in front of the chest and move symmetrically outwards and slightly downwards in an arc, as if outlining the shape of a large belly or torso.	This gesture visually depicts a large, round shape, specifically representing a large body or being overweight.
+01_beat_align	19.978	54.764	34.786	0.1			
+01_beat_align	56.23	83.202	26.972	0.1			
+04_deictic_h	83.202	85.327	2.125	0.4	I	Both hands are held symmetrically in front of the upper chest, with the palms facing inwards towards the body and the fingers of each hand pointing towards the other.	The gesture indicates self-reference, pointing to oneself while saying 'I'.
+01_beat_align	85.327	93.0	7.673	0.1			

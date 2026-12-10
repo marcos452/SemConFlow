@@ -1,0 +1,5 @@
+01_beat_align	0	26.459	26.459	0.1			
+06_iconic_m	26.459	27.459	1.0	0.6	shocked	Both hands are raised symmetrically to chest level, held out in front of the body with palms facing forward. The fingers are spread and slightly curled in a tense, claw-like shape.	This gesture expresses a state of surprise, astonishment, or being startled, as if physically reacting to unexpected news or events.
+01_beat_align	27.459	32.732	5.273	0.1			
+09_metaphoric_m	32.732	34.285	1.553	0.9	oh	Both hands, with palms facing upwards and fingers slightly curled, move symmetrically upwards and slightly outwards from the waist level in a shrugging motion.	This gesture expresses surprise, confusion, or a lack of knowledge, as if asking a question like 'how?' or stating 'I don't know'.
+01_beat_align	34.285	49	14.715	0.1			

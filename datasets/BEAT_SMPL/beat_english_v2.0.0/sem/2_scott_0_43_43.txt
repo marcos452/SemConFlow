@@ -1,0 +1,13 @@
+01_beat_align	0	3.994	3.994	0.1			
+04_deictic_h	3.994	6.122	2.128	0.4	I	Both hands, with palms facing inward, move towards the upper chest and tap it simultaneously.	The gesture points to the speaker, emphasizing self-reference ('me' or 'I').
+01_beat_align	6.122	13.952	7.83	0.1			
+06_iconic_m	13.952	15.869	1.917	0.6	spreading	The right hand, with a relaxed and slightly open shape and the palm facing downwards and forwards, starts near the right hip and sweeps outwards and forwards to the right in a single, smooth motion. The left hand remains relatively still, resting near the left hip.	The outward sweeping motion visually represents the act of disseminating or distributing something widely, which in this context refers to rumors.
+01_beat_align	15.869	21.327	5.458	0.1			
+04_deictic_h	21.327	22.202	0.875	0.4	me	The right hand, with fingers together and pointing upwards, moves from a lower position to tap the upper right side of the chest. The left hand remains down at the side.	The speaker is referring to themself, indicating 'I' or 'me'.
+01_beat_align	22.202	32.244	10.042	0.1			
+07_iconic_h	32.244	33.702	1.458	0.7	jumping	This is a full-body gesture. The figure performs a small, quick upward and downward motion, bending at the knees as if preparing to jump and then straightening them to push off. The arms are held in front of the chest and move in unison with the body's vertical movement.	The gesture directly illustrates the physical act of jumping.
+01_beat_align	33.702	43.66	9.958	0.1			
+05_iconic_l	43.66	44.619	0.959	0.5	wild	A two-handed symmetrical gesture where both open hands, with palms facing upwards, start near the center of the torso and quickly expand outwards and slightly upwards.	The gesture uses the expansion into open space to represent the concept of something being uncontrolled, expansive, or all-encompassing, which aligns with the meaning of 'wild'.
+01_beat_align	44.619	47.494	2.875	0.1			
+04_deictic_h	47.494	48.556	1.062	0.4	you	The right hand, with the index finger extended and palm facing down, moves forward from the chest area, pointing towards the listener. The left hand remains relatively still near the chest.	To indicate the person being addressed (the listener).
+01_beat_align	48.556	51.0	2.444	0.1			

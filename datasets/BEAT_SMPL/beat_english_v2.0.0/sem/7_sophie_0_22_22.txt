@@ -1,0 +1,5 @@
+01_beat_align	0	23.019	23.019	0.1			
+06_iconic_m	23.019	24.494	1.475	0.6	involved	Both hands, with fingers slightly curled and palms facing each other, are held in front of the upper chest. They then move towards each other and slightly down in a small, symmetrical scooping or circular motion.	The gesture of gathering or encompassing suggests the inclusion or combination of multiple elements, fitting the meaning of 'involved'.
+01_beat_align	24.494	51.119	26.625	0.1			
+07_iconic_h	51.119	52.389	1.27	0.7	recommend	A right-handed gesture is performed. The right hand, with an open palm facing upwards, moves from the right side of the body forward and slightly to the right in a smooth, presenting motion. The left hand remains inactive at the side.	This gesture of presenting the hand forward with an open palm suggests offering or putting forth an idea for consideration, reinforcing the act of making a recommendation.
+01_beat_align	52.389	77	24.611	0.1			

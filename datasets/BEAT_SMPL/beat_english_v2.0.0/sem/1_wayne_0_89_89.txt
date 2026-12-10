@@ -1,0 +1,5 @@
+01_beat_align	0	33.827	33.827	0.1			
+08_metaphoric_l	33.827	35.264	1.437	0.8	someone	The right hand, positioned at chest level with the index finger extended upwards and the palm facing left, performs a short, quick upward and outward arc. The left hand remains relatively still by the side.	The gesture emphasizes the singularity of the person being referred to, highlighting the idea of 'one' individual.
+01_beat_align	35.264	37.577	2.313	0.1			
+08_metaphoric_l	37.577	38.431	0.854	0.8	others	Both hands, with open palms facing upwards and fingers slightly spread, start near the hips and sweep outwards and slightly upwards in a symmetrical motion away from the body.	To refer to a general, unspecified group of people or things, separate from the speaker or the immediate topic.
+01_beat_align	38.431	70.0	31.569	0.1			

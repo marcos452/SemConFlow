@@ -1,0 +1,10 @@
+01_beat_align	0	4.327	4.327	0.1			
+04_deictic_h	4.327	5.014	0.687	0.4	my	Both hands, with open palms facing inward, move symmetrically from the sides of the chest to touch the center of the chest.	This is a deictic gesture indicating self-reference, possession, or personal involvement, directly corresponding to the meaning of the word "my".
+01_beat_align	5.014	15.726	10.712	0.1			
+01_beat_align	16.726	50.119	33.393	0.1			
+01_beat_align	51.764	54.619	2.855	0.1			
+04_deictic_h	54.619	56.353	1.734	0.4	my	Both hands, with slightly curled fingers and palms facing inwards, move towards the upper chest and tap it.	The gesture indicates possession or refers to the speaker themselves.
+01_beat_align	56.353	75.035	18.682	0.1			
+01_beat_align	76.327	96.327	20.0	0.1			
+07_iconic_h	96.327	97.722	1.395	0.7	good	The right hand forms a thumbs-up gesture, with the palm facing inward, and moves slightly upward and forward from the chest area. The left hand remains stationary near the waist.	The gesture is a conventional thumbs-up, signifying approval, positivity, or that something is 'good,' directly reinforcing the spoken word.
+01_beat_align	97.722	99	1.278	0.1			

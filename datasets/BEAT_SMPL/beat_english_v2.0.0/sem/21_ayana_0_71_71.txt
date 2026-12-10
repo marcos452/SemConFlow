@@ -1,0 +1,17 @@
+01_beat_align	0	8.732	8.732	0.1			
+09_metaphoric_m	8.732	9.732	1.0	0.9	25	Both hands, with open palms facing forward and fingers spread, move simultaneously outwards and slightly upwards from the chest area in a symmetrical motion.	This gesture expresses awe, wonder, or something grand and impressive, emphasizing the word 'amazing'. The expansive movement suggests a large or significant feeling or concept.
+04_deictic_h	5.733	6.733	1.0	0.4	amazing	Both hands are raised to shoulder level with palms facing forward and fingers spread wide. They then move outwards and slightly upwards in a quick, expansive motion, as if representing an explosion.	This gesture is often used to express awe, wonder, or that something is fantastic or 'mind-blowing'. The outward explosive motion metaphorically represents a burst of excitement or a big, impressive idea.
+01_beat_align	9.732	9.908	0.176	0.1			
+04_deictic_h	9.908	10.908	1.0	0.4	two	The right hand is raised to shoulder height with the palm facing forward. The index and middle fingers are extended upwards, while the thumb holds down the other two fingers, forming the conventional sign for the number two.	The gesture represents the number two, used for counting or enumeration.
+01_beat_align	10.908	11.531	0.623	0.1			
+01_beat_align	12.531	16.703	4.172	0.1			
+06_iconic_m	16.703	17.39	0.687	0.6	dare	The right arm is raised to shoulder level with the index finger extended, pointing forward and slightly up in a direct pointing motion. The left hand is held closer to the chest, also with the index finger extended but pointing across the body.	This pointing gesture singles out the person being addressed, adding a confrontational or challenging emphasis to the word 'dare'.
+01_beat_align	17.39	22.827	5.437	0.1			
+06_iconic_m	22.827	23.993	1.166	0.6	excited	Both hands are raised symmetrically to shoulder height, positioned out to the sides of the body. The hands are open with fingers spread, and the palms face forward, away from the speaker, in a static, expressive pose.	This gesture expresses a high level of enthusiasm, energy, and excitement, emphasizing the spoken word.
+01_beat_align	23.993	27.556	3.563	0.1			
+09_metaphoric_m	27.556	29.285	1.729	0.9	incredibly	Both hands, with open palms facing upwards and fingers spread, move symmetrically outwards and slightly upwards from the center of the body to about shoulder width.	The expansive gesture emphasizes the high degree or intensity of the quality being described, conveying a sense of largeness or significance.
+01_beat_align	29.285	40.369	11.084	0.1			
+06_iconic_m	40.369	41.556	1.187	0.6	brought	Both hands, with palms facing up and slightly towards each other, start at the sides of the body at chest level and move inwards towards the center, as if carrying or presenting something large.	The gesture mimes the action of carrying or presenting a large object, visually representing the act of 'bringing' something forward.
+01_beat_align	41.556	43.202	1.646	0.1			
+09_metaphoric_m	43.202	44.452	1.25	0.9	best	A symmetrical two-handed gesture where both hands, with palms facing upwards, move outwards and slightly up from the lower chest area in a quick, expansive motion.	This gesture emphasizes the superlative quality of the word 'best', presenting the idea as something significant, open, or grand.
+01_beat_align	44.452	46.0	1.548	0.1			

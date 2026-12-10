@@ -1,0 +1,13 @@
+01_beat_align	0	2.779	2.779	0.1			
+07_iconic_h	2.779	3.779	1.0	0.7	one	The right hand is raised to shoulder height on the right side of the body. The index finger is extended upwards, with the other fingers curled into the palm, which faces forward. The hand is held in this position to represent the number.	The gesture represents the number one, used for enumeration or to emphasize singularity.
+01_beat_align	3.779	6.697	2.918	0.1			
+06_iconic_m	6.697	7.697	1.0	0.6	returned	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing forward. The hand makes a small, quick downward flick, synchronized with the spoken word. The left hand remains resting at the side.	This gesture serves to add emphasis to the word, marking it as a significant point or action in the narrative.
+01_beat_align	7.697	25.317	17.62	0.1			
+09_metaphoric_m	25.317	26.868	1.551	0.9	poorly	A bimanual, symmetrical gesture. Both hands, with what appear to be open palms facing upwards, move simultaneously from near the upper chest outwards and downwards to the sides of the body.	The gesture expresses a sense of resignation, helplessness, or dismissal, akin to a shrug, indicating something is lacking, inadequate, or has failed.
+01_beat_align	26.868	28.994	2.126	0.1			
+10_metaphoric_h	28.994	30.598	1.604	1.0	Anything	A symmetrical two-handed gesture where both open hands, with palms facing up, sweep outwards and slightly downwards from shoulder level, extending the arms.	The gesture visually represents a wide, open range of possibilities, emphasizing the inclusiveness and boundlessness implied by the word 'anything'.
+01_beat_align	30.598	33.918	3.32	0.1			
+09_metaphoric_m	33.918	35.202	1.284	0.9	many	A one-handed gesture performed with the left hand. The hand is held open with fingers spread, palm facing upwards and slightly to the right. Starting from a position near the left waist, the hand moves slightly up and out to the left while the fingers wiggle.	The gesture visually represents a large quantity, a multitude, or a variety of items, reinforcing the meaning of the word 'many'.
+01_beat_align	35.202	40.806	5.604	0.1			
+07_iconic_h	40.806	42.089	1.283	0.7	shrug	The figure performs a symmetrical two-handed gesture, raising both shoulders towards the ears while simultaneously abducting the arms (moving them out to the sides) with bent elbows. The hands are open with the palms oriented upwards.	This gesture, a classic shrug, typically signifies uncertainty, ignorance, or indifference, often conveying the meaning of "I don't know" or "I don't care."
+01_beat_align	42.089	73.0	30.911	0.1			

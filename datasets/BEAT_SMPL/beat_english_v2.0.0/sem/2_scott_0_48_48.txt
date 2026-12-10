@@ -1,0 +1,9 @@
+01_beat_align	0	20.556	20.556	0.1			
+08_metaphoric_l	20.556	22.421	1.865	0.8	75%	A two-handed symmetrical gesture where both open hands, with palms facing forward, sweep outward and slightly upward from the sides of the body to about shoulder width.	This gesture is used for emphasis, highlighting the quantity "75%" as a significant or substantial amount.
+01_beat_align	22.421	25.702	3.281	0.1			
+02_deictic_l	25.702	26.952	1.25	0.2	land	The right hand, with the palm facing downwards, moves down and slightly forward from chest height in a smooth, arcing motion.	The gesture depicts a flat, horizontal surface, representing the ground or 'land'.
+01_beat_align	26.952	33.452	6.5	0.1			
+06_iconic_m	33.452	35.253	1.801	0.6	global	The right hand, with an open palm and slightly spread fingers, sweeps in a large, horizontal arc from right to left across the front of the body, outlining a large, round shape.	The gesture depicts a large, spherical shape, representing the globe or the world, to emphasize the worldwide scale of the topic.
+01_beat_align	35.253	42.744	7.491	0.1			
+03_deictic_m	42.744	44.264	1.52	0.3	inside	The right hand, held in a relaxed, slightly cupped shape with the palm facing the body, makes a quick, small tapping or pointing motion towards the center of the chest. The left hand remains resting on the hip.	The gesture points to the speaker's own torso to represent the concept of an internal space, self, or being.
+01_beat_align	44.264	55.0	10.736	0.1			

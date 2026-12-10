@@ -1,0 +1,26 @@
+01_beat_align	0	2.159	2.159	0.1			
+06_iconic_m	2.159	3.159	1.0	0.6	think	The right hand, with the index finger extended and pointing upwards and the other fingers curled, is brought up to the side of the head near the temple. The palm is oriented inward, towards the head. The left hand remains resting at the side.	This gesture indicates the act of thinking, cognition, or having an idea by pointing to the head, the location associated with the mind.
+01_beat_align	3.159	6.315	3.156	0.1			
+03_deictic_m	6.315	7.315	1.0	0.3	in	The right hand, with a cupped or claw-like shape and palm facing upwards, moves from the right side of the body inwards towards the center in a short, scooping motion. The left hand remains relaxed at the side.	The gesture visually represents the action of bringing something inside or including it within a group or space.
+01_beat_align	7.315	27.288	19.973	0.1			
+09_metaphoric_m	27.288	28.288	1.0	0.9	but	The speaker performs a unimanual gesture with their right hand. Starting near the right shoulder with a relaxed, slightly open handshape and the palm facing forward, the hand makes a short, quick pushing motion forward and slightly down.	The gesture serves to emphasize the word 'but', marking a transition or introducing a contrasting point in the discourse.
+01_beat_align	28.288	32.777	4.489	0.1			
+06_iconic_m	32.777	34.014	1.237	0.6	flustered	The right hand, with a relaxed and slightly open shape, moves up to the upper abdomen and performs a quick, fluttering circular motion over the stomach area, where the left hand is already resting. The palm of the right hand is oriented towards the body.	The gesture represents an internal feeling of nervousness, agitation, or being unsettled, often described as 'butterflies in the stomach', which aligns with the state of being flustered.
+01_beat_align	34.014	34.867	0.853	0.1			
+03_deictic_m	34.867	35.867	1.0	0.3	player	A left-handed gesture where the hand, in a relaxed, open shape, moves slightly forward and to the left at waist level. The palm faces inwards and slightly down. The right hand remains stationary at the side.	The gesture points to or indicates the person or entity being referred to as the 'player'.
+01_beat_align	35.867	37.921	2.054	0.1			
+01_beat_align	39.411	39.832	0.421	0.1			
+06_iconic_m	39.832	41.389	1.557	0.6	front	Both hands, held open with palms facing forward, move together from the chest straight out in front of the body.	To indicate the location or direction directly ahead of the speaker.
+01_beat_align	41.389	41.675	0.286	0.1			
+07_iconic_h	41.675	42.675	1.0	0.7	two	The right hand is held up at shoulder height, to the right of the head, with the palm facing forward. The gesture begins with the index finger extended upwards. As the word is spoken, the middle finger is also extended to join the index finger, forming a 'V' shape. The other fingers remain curled into the palm.	This is a conventional gesture used to represent the number two, often for counting or enumeration.
+01_beat_align	42.675	45.945	3.27	0.1			
+04_deictic_h	45.945	46.945	1.0	0.4	left	The left hand is raised to chest height with an open palm facing upwards. The arm, bent at the elbow, then extends outwards to the left, indicating a direction. The right arm remains down at the side.	To indicate a direction or location to the left.
+01_beat_align	46.945	48.131	1.186	0.1			
+04_deictic_h	48.131	49.131	1.0	0.4	right	The right hand, held open with the palm facing left and fingers pointing upwards, moves horizontally from the center of the body outwards to the right. The left hand remains stationary at the side.	This gesture indicates the direction 'right'.
+01_beat_align	49.131	54.899	5.768	0.1			
+06_iconic_m	54.899	55.899	1.0	0.6	says	The right hand is held up near the right shoulder in a relaxed, slightly open shape, with the palm facing left. It makes small, repetitive forward and backward movements, mimicking the act of speaking. The left hand remains down at the side.	This gesture represents the act of speaking or quoting someone, often used to introduce reported speech, as in 'he says...'.
+01_beat_align	55.899	60.784	4.885	0.1			
+04_deictic_h	60.784	61.784	1.0	0.4	you	The right hand, with the index finger extended in a pointing shape, moves forward from the right side of the chest, pointing directly at the listener. The palm is oriented downwards. The left hand remains relatively still by the side.	This gesture singles out and refers to the person being addressed.
+01_beat_align	61.784	62.077	0.293	0.1			
+04_deictic_h	62.077	64.077	2.0	0.4	straightforward	The right hand, with the palm facing upwards, moves from the right side of the chest in a smooth, straight line forward and slightly to the left.	This gesture metaphorically represents a direct, simple, and uncomplicated path or idea, aligning with the meaning of 'straightforward'.
+01_beat_align	64.077	76	11.923	0.1			

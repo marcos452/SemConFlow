@@ -1,0 +1,36 @@
+01_beat_align	0	3.51	3.51	0.1			
+02_deictic_l	3.51	4.889	1.379	0.2	me	A bimanual, symmetrical gesture where both open hands, with palms facing the body, start at the center of the chest and move outwards to the sides.	The gesture originates from the chest, the location for self-reference, indicating 'me'. The outward motion suggests something emanating from the self, like a feeling or an expression, perhaps conveying 'from me' or 'my feeling'.
+01_beat_align	4.889	5.371	0.482	0.1			
+01_beat_align	6.371	7.694	1.323	0.1			
+05_iconic_l	7.694	8.694	1.0	0.5	Firstly	The right hand is raised to shoulder level with the index finger extended upwards and the palm facing towards the left. The hand performs a short, sharp upward beat motion.	The gesture represents the number one, used here to emphasize that this is the first point in a list or sequence of arguments.
+01_beat_align	8.694	14.588	5.894	0.1			
+08_metaphoric_l	14.588	15.588	1.0	0.8	plenty	Using both hands symmetrically, the speaker starts with open, upward-facing palms near the lower torso. The hands then sweep outwards and slightly upwards in a broad arc, ending wide apart at approximately chest level.	This expansive gesture visually represents a large quantity, abundance, or a wide variety, reinforcing the concept of 'plenty'.
+01_beat_align	15.588	23.785	8.197	0.1			
+05_iconic_l	23.785	24.785	1.0	0.5	high	The right hand, held in a relaxed, slightly open shape with the palm facing inwards, starts in front of the right chest and moves straight up to head level. The left hand remains stationary in front of the left chest.	To indicate a high level, position, or quantity.
+01_beat_align	24.785	26.81	2.025	0.1			
+03_deictic_m	26.81	27.81	1.0	0.3	me	The right hand, with a relatively open shape and palm facing the body, moves inwards to touch or point at the center of the chest. The left hand remains stationary near the chest.	This is a self-referential gesture, used to indicate the speaker.
+01_beat_align	27.81	28.788	0.978	0.1			
+05_iconic_l	28.788	30.119	1.331	0.5	Secondly	The right hand is raised in front of the right chest, palm facing forward. The index and middle fingers are extended upwards to form a 'two' sign, while the other fingers are curled. The hand is held relatively still.	Enumerating the second point in a list.
+01_beat_align	30.119	31.303	1.184	0.1			
+05_iconic_l	31.303	32.303	1.0	0.5	sends	The right hand, starting near the chest with a closed or cupped shape and palm facing up, moves forward and slightly upward while opening up, as if releasing or presenting something. The left hand remains relatively still near the chest.	The gesture visually represents the act of sending, giving, or offering something outward from oneself.
+01_beat_align	32.303	32.801	0.498	0.1			
+02_deictic_l	32.801	33.801	1.0	0.2	my	The right hand, with a flat or slightly cupped shape and the palm facing the body, moves from the upper right space to touch the center of the chest.	This is a deictic gesture indicating self-reference, signifying possession or identifying something as belonging to the speaker (e.g., "my job").
+01_beat_align	33.801	35.28	1.479	0.1			
+05_iconic_l	35.28	36.28	1.0	0.5	continue	The right hand, held in an open-palm shape with fingers together, starts near the right shoulder with the palm facing forward. It then moves forward in a smooth, pushing motion, extending away from the body. The left hand remains stationary near the waist.	To proceed or move forward with an action or narrative, encouraging the continuation of something.
+01_beat_align	36.28	36.91	0.63	0.1			
+01_beat_align	38.121	38.631	0.51	0.1			
+06_iconic_m	38.631	39.631	1.0	0.6	free	A one-handed gesture is performed with the right hand. The hand is raised to chest level, held slightly out to the right side of the body. The hand is open with fingers spread, and the palm faces forward, away from the speaker. The left hand remains resting at the side.	The open, forward-facing hand can metaphorically represent the concept of being unconstrained, open, or released, aligning with the idea of being 'free'.
+01_beat_align	39.631	50.294	10.663	0.1			
+05_iconic_l	50.294	51.294	1.0	0.5	praise	A bimanual, symmetrical gesture where both open hands, with palms facing upwards, start near the chest and move upwards and outwards in an expansive motion.	This gesture signifies offering up praise, exaltation, or adoration. The upward and outward movement visually represents lifting or presenting something of value.
+01_beat_align	51.294	56.187	4.893	0.1			
+06_iconic_m	56.187	57.187	1.0	0.6	share	This is a two-handed, symmetrical gesture where both open hands, with palms facing up, move simultaneously from the center of the torso outwards and slightly upwards in a gentle arc.	The gesture represents the act of offering, giving, or presenting something to others, directly illustrating the concept of sharing.
+01_beat_align	57.187	58.309	1.122	0.1			
+01_beat_align	59.309	60.374	1.065	0.1			
+09_metaphoric_m	60.374	61.374	1.0	0.9	More	A two-handed symmetrical gesture where the fingers and thumb of each hand are brought together to form a tapered or bunched shape. The hands are held in front of the chest, palms facing each other, and the fingertips of both hands tap together.	This gesture is the American Sign Language (ASL) sign for 'more', indicating an increase in quantity or a desire for an additional amount.
+01_beat_align	61.374	66.951	5.577	0.1			
+02_deictic_l	66.951	67.951	1.0	0.2	in	The right hand, with a flat or slightly cupped palm facing up, moves from the right side of the body towards the center in front of the torso.	The gesture visually represents the concept of 'in' or 'inside', as if placing an object into a container or indicating an interior space.
+01_beat_align	67.951	78.599	10.648	0.1			
+03_deictic_m	78.599	79.599	1.0	0.3	my	The right hand, with a flat palm facing the body, moves inward to make contact with the center of the chest. The left hand remains relatively still in a similar position.	This gesture indicates self-reference, possession, or ownership, corresponding to words like 'me' or 'my'.
+01_beat_align	79.599	80.389	0.79	0.1			
+08_metaphoric_l	80.389	81.702	1.313	0.8	now	Both hands, with palms facing upwards, start close together in front of the lower torso and then move sharply outwards and slightly downwards in a symmetric motion.	To emphasize the immediacy and importance of the present moment.
+01_beat_align	81.702	83.852	2.15	0.1			

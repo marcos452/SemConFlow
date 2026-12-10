@@ -1,0 +1,10 @@
+01_beat_align	0	15.797	15.797	0.1			
+07_iconic_h	15.797	16.797	1.0	0.7	went	This is a two-handed symmetric gesture. Starting with both hands held near the upper chest with the index fingers extended and palms facing each other, the hands move forward and slightly outward in a smooth motion.	The gesture visually represents the action of moving or traveling away from the speaker's location to a destination.
+01_beat_align	16.797	28.073	11.276	0.1			
+01_beat_align	30.077	63.397	33.32	0.1			
+06_iconic_m	63.397	64.397	1.0	0.6	get	The right hand, starting in front of the chest with a slightly open, claw-like shape and palm facing inwards, moves forward and slightly down while closing into a grasping motion. The left hand remains stationary near the left shoulder.	The gesture represents the action of taking, receiving, or acquiring something, mimicking the physical act of grabbing an object.
+01_beat_align	64.397	65.782	1.385	0.1			
+04_deictic_h	65.782	66.782	1.0	0.4	we	Both hands, with palms facing inward towards the body, start near the shoulders and move symmetrically inward to tap or cross over the upper chest.	This gesture is used to refer to the speaker and the group they are a part of, signifying 'us' or the collective self.
+01_beat_align	66.782	92.679	25.897	0.1			
+06_iconic_m	92.679	93.679	1.0	0.6	ask	Both hands are brought together in front of the chest. The palms face each other and are slightly cupped upwards, with the fingers together, resembling a prayer or pleading gesture.	The gesture visually represents the act of asking for something, often with a sense of politeness, sincerity, or pleading.
+01_beat_align	93.679	95	1.321	0.1			

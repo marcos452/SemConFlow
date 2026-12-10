@@ -1,0 +1,9 @@
+01_beat_align	0	14.073	14.073	0.1			
+07_iconic_h	14.073	15.577	1.504	0.7	no	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing forward. The finger then wags from side to side. The left hand remains relatively still, held out to the side with an open palm.	This is a conventional gesture of negation or prohibition, reinforcing the spoken word 'no'.
+01_beat_align	15.577	33.997	18.42	0.1			
+07_iconic_h	33.997	34.997	1.0	0.7	low	The right hand, held in a flat shape with the palm facing down, moves straight down from chest height to waist height. The left hand remains stationary at the side.	This gesture physically represents the concept of a low level or position.
+01_beat_align	34.997	42.841	7.844	0.1			
+10_metaphoric_h	42.841	43.841	1.0	1.0	happy	Both hands, with thumbs and pinkies extended in a 'shaka' or 'hang loose' shape, are held in front of the upper chest with palms facing inwards. They then move symmetrically outwards and slightly upwards in a quick, expansive motion.	This gesture expresses a feeling of joy, excitement, or positive energy. The outward, expansive movement visually represents the feeling of happiness being radiated outwards.
+01_beat_align	43.841	46.557	2.716	0.1			
+10_metaphoric_h	46.557	47.557	1.0	1.0	happy	Both hands are raised symmetrically to shoulder height, positioned out to the sides. The index fingers of both hands are extended and pointing upwards, while the other fingers are curled into a fist, with the palms facing forward.	The upward-pointing gesture visually represents the positive and elevated feeling of happiness, as in 'feeling up' or being in 'high spirits'.
+01_beat_align	47.557	50.0	2.443	0.1			

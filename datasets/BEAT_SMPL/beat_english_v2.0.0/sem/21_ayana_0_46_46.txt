@@ -1,0 +1,10 @@
+01_beat_align	0	3.079	3.079	0.1			
+01_beat_align	5.514	6.744	1.23	0.1			
+01_beat_align	8.187	9.452	1.265	0.1			
+07_iconic_h	9.452	11.681	2.229	0.7	avoid	Both hands, with open palms facing forward and fingers slightly spread, push forward and slightly outward from the chest area in a symmetric motion.	The gesture of pushing something away visually represents the act of avoiding, rejecting, or keeping something at a distance.
+01_beat_align	11.681	13.706	2.025	0.1			
+01_beat_align	15.347	29.389	14.042	0.1			
+01_beat_align	31.181	40.75	9.569	0.1			
+07_iconic_h	40.75	42.264	1.514	0.7	uploading	A two-handed gesture where the right hand, with an open palm facing up, moves upward from the hip to chest level in a lifting or presenting motion. The left hand, with a slightly cupped shape, makes a smaller, similar upward motion near the left hip.	The upward lifting motion metaphorically represents the act of sending something (data/files) from a local source up to a remote server or the cloud.
+01_beat_align	42.264	57.43	15.166	0.1			
+07_iconic_h	57.43	58.931	1.501	0.7	exercising	A two-handed, symmetrical gesture where both hands are formed into fists with palms facing inwards. The hands are held up at shoulder level and move up and down in an alternating motion, mimicking the action of lifting weights or pumping arms while running.	The gesture visually represents the physical act of exercising.

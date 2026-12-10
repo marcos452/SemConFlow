@@ -1,0 +1,5 @@
+01_beat_align	0	55.65	55.65	0.1			
+03_deictic_m	55.65	56.327	0.677	0.3	here	Both hands, with palms facing up, start near the lower abdomen and move slightly upwards and outwards in a small, symmetric presenting motion.	To indicate or present a location or concept that is close to the speaker, in the immediate vicinity.
+01_beat_align	56.327	80.431	24.104	0.1			
+09_metaphoric_m	80.431	81.098	0.667	0.9	Now	The speaker makes a quick, small, symmetrical gesture with both hands. Starting at waist level with palms facing up, both hands flick slightly upwards and outwards.	This gesture serves to add emphasis to the word 'Now', marking it as a point of focus or the start of a statement.
+01_beat_align	81.098	94.0	12.902	0.1			

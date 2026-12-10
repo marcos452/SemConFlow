@@ -1,0 +1,8 @@
+01_beat_align	0	2.276	2.276	0.1			
+07_iconic_h	2.276	2.994	0.718	0.7	panting	This is a full-body gesture where the primary movement is in the torso. The chest rapidly expands and contracts, and the shoulders heave up and down in a quick, rhythmic motion, simulating heavy breathing. The hands hang limply at the sides.	The gesture illustrates the physical act of panting, conveying a state of being out of breath, tired, or exhausted.
+01_beat_align	2.994	11.033	8.039	0.1			
+01_beat_align	12.033	36.056	24.023	0.1			
+04_deictic_h	36.056	37.785	1.729	0.4	one	The right hand is raised from the side to chest level, with the index finger extended upwards and the other fingers curled into the palm. The palm faces towards the left.	This gesture represents the number one, used here to enumerate or introduce the first point in a list or statement.
+01_beat_align	37.785	43.464	5.679	0.1			
+10_metaphoric_h	43.464	44.464	1.0	1.0	show	The right hand, with an open palm facing upwards, moves forward and slightly to the right from the hip area in a presenting motion. The left hand remains at the side.	To present, offer, or reveal something for others to see.
+01_beat_align	44.464	63.0	18.536	0.1			

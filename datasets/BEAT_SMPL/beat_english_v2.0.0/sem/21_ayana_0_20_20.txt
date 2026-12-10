@@ -1,0 +1,40 @@
+01_beat_align	0	5.035	5.035	0.1			
+06_iconic_m	5.035	8.764	3.729	0.6	stop	Both hands are raised to chest level, palms facing forward with fingers together. They perform a short, sharp pushing motion forward and then hold the position, as if creating a barrier.	This gesture is a conventional representation of halting or creating a barrier, directly reinforcing the verbal command to 'stop'.
+01_beat_align	8.764	11.223	2.459	0.1			
+05_iconic_l	11.223	15.494	4.271	0.5	car	Both hands are held up in front of the chest, shaped as if gripping a steering wheel with palms facing each other. They perform small, alternating circular movements, mimicking the action of steering a car.	The gesture represents the act of driving a car by miming the turning of a steering wheel.
+01_beat_align	15.494	18.119	2.625	0.1			
+09_metaphoric_m	18.119	19.494	1.375	0.9	fast	The right hand, held in a loose fist with the palm facing inwards, performs a quick, sharp downward flick from a starting position near the right waist. The left hand remains stationary near the left waist.	The gesture emphasizes the concept of speed or rapidity, visually representing the word 'fast' through a quick motion.
+01_beat_align	19.494	22.869	3.375	0.1			
+06_iconic_m	22.869	25.494	2.625	0.6	three	The right hand is raised to the side at shoulder height, with the palm facing forward. The index, middle, and ring fingers are extended upwards, while the thumb holds the pinky finger down, forming a conventional sign for the number three. The left hand remains at the side in a relaxed fist.	The gesture visually represents the quantity 'three', directly corresponding to the spoken word.
+01_beat_align	25.494	26.182	0.688	0.1			
+06_iconic_m	26.182	27.389	1.207	0.6	eat	The right hand, with fingers and thumb forming a bunched shape as if holding a small item, moves from the chest area up towards the mouth. The palm is oriented towards the body.	This gesture mimes the action of bringing food to the mouth, directly representing the act of eating.
+01_beat_align	27.389	27.758	0.369	0.1			
+05_iconic_l	27.758	29.758	2.0	0.5	use	The right hand, with the index finger extended in a pointing gesture, moves forward and to the right from the waist area. The left hand remains relatively still by the side.	The gesture indicates a direction, likely pointing towards the location of the restroom being mentioned.
+06_iconic_m	29.723	30.223	0.5	0.6	Once	The left hand, with the index finger extended upwards and the palm facing inwards, performs a short, quick upward flicking motion near the left shoulder. The right hand remains stationary at the side.	The gesture represents the number one, signifying a single instance or a point in the past, often used in storytelling.
+01_beat_align	29.758	34.931	5.173	0.1			
+03_deictic_m	34.931	36.494	1.563	0.3	destination	The right hand, with the index finger extended in a pointing shape, moves forward and slightly to the right from a starting position near the shoulder. The left hand remains relatively still by the side.	This gesture points towards a location, reinforcing the concept of a place or goal that is being referred to.
+01_beat_align	36.494	38.098	1.604	0.1			
+06_iconic_m	38.098	40.264	2.166	0.6	minimize	Both hands, with palms facing downwards, start at chest height and move downwards and slightly inwards in a short, pressing motion.	The gesture visually represents the action of reducing or making something smaller, reinforcing the concept of minimization.
+01_beat_align	40.264	40.619	0.355	0.1			
+06_iconic_m	40.619	42.258	1.639	0.6	stop	Both hands, with open palms facing forward, move simultaneously and symmetrically from near the waist outwards and slightly upwards to chest level, stopping abruptly.	To halt or cease an action, creating a virtual barrier.
+01_beat_align	42.258	42.952	0.694	0.1			
+03_deictic_m	42.952	44.494	1.542	0.3	destination	A right-handed gesture is performed. The right hand, with an open palm facing upwards, moves from the right side of the body in a smooth arc towards the left, ending in front of the body. The left hand remains relatively still near the chest.	The gesture points to an abstract location in the space in front of the speaker, representing the concept of a goal or a place to be reached.
+01_beat_align	44.494	44.723	0.229	0.1			
+02_deictic_l	44.723	47.119	2.396	0.2	there	A one-handed gesture is performed with the right hand. The hand, shaped with the index finger extended in a point and other fingers curled, moves from near the right shoulder forward and to the right. The palm is oriented downwards.	This is a deictic (pointing) gesture used to indicate a location or destination, reinforcing the idea of arriving at a particular place or goal.
+01_beat_align	47.119	49.389	2.27	0.1			
+08_metaphoric_l	49.389	50.035	0.646	0.8	Plus	The right hand is raised to shoulder level with the index finger pointing straight up and the palm facing forward. The other fingers are curled towards the palm. The hand holds this position steadily.	This gesture is used for emphasis, as if making a specific point, introducing a new idea, or enumerating the first item in a list.
+01_beat_align	50.035	50.556	0.521	0.1			
+05_iconic_l	50.556	53.452	2.896	0.5	long	The right hand, with the index finger extended and thumb up, starts near the right shoulder and moves forward and to the left in a straight, horizontal line, as if tracing a path. The left hand remains relatively still by the side.	The gesture visually represents a long distance or duration, corresponding to the length of the road or the time spent on it.
+01_beat_align	53.452	53.994	0.542	0.1			
+05_iconic_l	53.994	54.556	0.562	0.5	traffic	Both hands are raised symmetrically to chest level in front of the body, with the palms facing forward in a 'stop' or 'halt' gesture.	This gesture visually represents the idea of stopping or a blockage, commonly associated with a traffic jam or the act of a traffic controller halting vehicles.
+01_beat_align	54.556	54.952	0.396	0.1			
+05_iconic_l	54.952	56.059	1.107	0.5	delays	Both hands, held with palms facing each other in a relaxed, open shape, start close together in front of the upper abdomen. They then move symmetrically outwards and slightly downwards, coming to a rest further apart.	The gesture of pushing something away or setting it aside metaphorically represents the concept of postponing or creating a delay in time.
+01_beat_align	56.059	58.723	2.664	0.1			
+03_deictic_m	58.723	60.535	1.812	0.3	I	The right hand moves up and inwards to point towards the center of the chest.	The gesture indicates self-reference, pointing to the speaker as the subject of the statement.
+01_beat_align	60.535	63.431	2.896	0.1			
+06_iconic_m	63.431	65.264	1.833	0.6	9pm	The right hand is raised to shoulder height, palm facing forward. It forms the number '9' by touching the index finger and thumb to form a circle, with the remaining three fingers extended upwards. The left hand is held in a similar position but remains relatively still with a relaxed, open hand shape.	The gesture visually represents the number nine, emphasizing the specific time being mentioned.
+01_beat_align	65.264	65.369	0.105	0.1			
+02_deictic_l	65.369	66.723	1.354	0.2	destination	The right hand, with the index finger extended, moves forward and slightly to the right in a pointing motion. The palm is oriented downwards. The left hand remains relatively still by the side.	The gesture indicates a specific forward location or goal, visually representing the concept of a target or endpoint.
+01_beat_align	66.723	66.994	0.271	0.1			
+06_iconic_m	66.994	68.702	1.708	0.6	6or7am	The right hand, held up at shoulder height to the right with the palm facing forward, first forms the number six by touching the thumb to the pinky finger. It then quickly transitions to form the number seven by shifting the thumb to touch the ring finger, accompanied by a slight side-to-side rocking motion.	The gesture visually represents the numbers six and seven, illustrating the choice or range between these two numerical options.
+01_beat_align	68.702	73.0	4.298	0.1			

@@ -1,0 +1,4 @@
+01_beat_align	0	54.931	54.931	0.1			
+08_metaphoric_l	54.931	55.869	0.938	0.8	manner	Both hands are clasped together in front of the lower torso. They then move in a small, gentle arc upwards and slightly forwards.	The gesture frames or presents the abstract concept of 'manner' or 'a way of doing something,' as if holding and offering the idea for consideration.
+01_beat_align	55.869	58.639	2.77	0.1			
+01_beat_align	59.66	68.0	8.34	0.1			

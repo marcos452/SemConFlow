@@ -1,0 +1,24 @@
+01_beat_align	0	2.955	2.955	0.1			
+04_deictic_h	2.955	4.056	1.101	0.4	I	The right hand moves from a resting position at the side of the body, inwards and slightly upwards, to point towards the center of the chest. The left hand remains stationary at the side.	This gesture indicates self-reference, referring to the speaker.
+01_beat_align	4.056	5.204	1.148	0.1			
+04_deictic_h	5.204	6.514	1.31	0.4	alone	Both hands, with palms facing upwards, start near the upper chest and move slightly upwards and outwards in a quick, symmetrical motion.	The gesture emphasizes the word 'when', highlighting a specific point in time or a question about time.
+01_beat_align	6.514	12.685	6.171	0.1			
+06_iconic_m	12.685	13.685	1.0	0.6	I	A one-handed gesture is performed with the right hand. The hand, shaped as if pointing with the index finger, moves from a resting position at the side up and inward to point at the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	13.685	17.764	4.079	0.1			
+04_deictic_h	17.764	18.452	0.688	0.4	no	The right hand is raised to about chest height in front of the body, with the index finger extended and the palm oriented downwards. The hand then performs a quick side-to-side shaking motion.	This is a conventional gesture for negation, refusal, or prohibition, directly translating to the word 'no'.
+01_beat_align	18.452	20.794	2.342	0.1			
+09_metaphoric_m	20.794	21.619	0.825	0.9	left	The left hand, in a relaxed open shape with the palm facing slightly inwards, makes a short, quick flicking motion forward and to the left, away from the hip. The right hand remains still at the side.	The gesture serves as a rhythmic beat to add emphasis to the spoken word, without carrying a specific semantic meaning on its own.
+01_beat_align	21.619	25.441	3.822	0.1			
+04_deictic_h	25.441	26.441	1.0	0.4	north	A one-handed gesture is performed with the left hand. Starting from a position near the center of the body, the hand moves horizontally to the left.	The gesture points to the left, indicating a direction that is contextually meant to represent 'north'.
+01_beat_align	26.441	27.431	0.99	0.1			
+04_deictic_h	27.431	28.785	1.354	0.4	south	The right hand, held in a relatively flat shape with the palm facing down, starts in front of the upper right torso and makes a short, downward movement.	The gesture indicates the direction 'south', iconically representing the downward direction on a standard map.
+04_deictic_h	28.727	29.619	0.892	0.4	suitcase	The right hand forms a fist shape, as if gripping a handle, with the palm facing inward. It is positioned at the right side of the body, near the hip, and makes a slight up-and-down motion, simulating the act of carrying a heavy object. The left hand is held up and remains static.	The gesture depicts the action of carrying a suitcase by its handle, suggesting travel or luggage.
+01_beat_align	28.785	31.535	2.75	0.1			
+06_iconic_m	31.535	33.184	1.649	0.6	phone	The left hand, formed into a gripping shape as if holding a handle, is held at the side of the body. It then moves slightly upward and outward, simulating the action of lifting a suitcase. The right hand remains relatively still.	This gesture pantomimes the action of carrying or lifting suitcases by their handles.
+01_beat_align	33.184	39.937	6.753	0.1			
+01_beat_align	41.056	45.014	3.958	0.1			
+01_beat_align	46.355	60.622	14.267	0.1			
+07_iconic_h	60.622	61.41	0.788	0.7	second	Both hands, with open palms facing downwards, start at waist level and perform a quick, sharp downward motion, stopping abruptly around thigh level.	This gesture iconically represents the action of landing from a jump or pushing down, adding emphasis and visual illustration to the word.
+01_beat_align	61.41	64.654	3.244	0.1			
+04_deictic_h	64.654	65.223	0.569	0.4			
+01_beat_align	65.223	86.0	20.777	0.1			

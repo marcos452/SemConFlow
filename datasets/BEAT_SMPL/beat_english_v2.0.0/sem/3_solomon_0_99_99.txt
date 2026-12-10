@@ -1,0 +1,10 @@
+01_beat_align	0	3.119	3.119	0.1			
+07_iconic_h	3.119	4.363	1.244	0.7	One	The left hand is raised to chest level, with the index finger extended upwards and the other fingers curled into the palm. The palm is oriented towards the right, facing the body.	This gesture is a conventional representation of the number one, used for counting or enumeration.
+01_beat_align	4.363	30.077	25.714	0.1			
+03_deictic_m	30.077	32.25	2.173	0.3	before	A two-handed symmetric gesture where both hands move towards the center in front of the lower torso and clasp together, with fingers interlocked.	This gesture does not directly illustrate the meaning of 'before'. It's a self-contained, resting, or transitional pose that punctuates the speech, indicating a pause or moment of consideration before the next action.
+01_beat_align	32.25	40.121	7.871	0.1			
+06_iconic_m	40.121	41.702	1.581	0.6	zombie	Both arms are raised forward from the sides with bent elbows, holding the hands in a relaxed, slightly claw-like shape in front of the lower torso. The movement is stiff and lumbering, mimicking a stereotypical zombie walk.	The gesture imitates the stereotypical posture and walk of a zombie, as commonly portrayed in popular culture.
+01_beat_align	41.702	47.402	5.7	0.1			
+01_beat_align	48.994	59.408	10.414	0.1			
+07_iconic_h	59.408	60.619	1.211	0.7	really	Both hands are raised symmetrically upwards and outwards to shoulder height, with open palms facing up and forwards in a shrugging motion.	This gesture, a shrug, typically expresses uncertainty, lack of knowledge, or indifference.
+01_beat_align	60.619	61.0	0.381	0.1			

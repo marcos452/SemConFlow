@@ -1,0 +1,15 @@
+01_beat_align	0	1.035	1.035	0.1			
+09_metaphoric_m	1.035	2.764	1.729	0.9	incredibly	The left hand, with an open palm facing upwards, moves from the center of the chest outwards to the left in a smooth, presenting motion. The right hand remains relatively still near the chest.	This gesture serves to emphasize the scale or magnitude of the following adjective ('important'). By 'presenting' the idea in open space, the speaker highlights its significance and weight.
+01_beat_align	2.764	10.389	7.625	0.1			
+07_iconic_h	10.389	11.95	1.561	0.7	No	The right hand, held flat with the palm facing down at chest level, makes a quick side-to-side shaking motion. The left hand is held stationary near the left shoulder, palm facing inwards.	This gesture is a conventional emblem for negation, reinforcing the spoken word 'no' to mean 'not at all' or to dismiss an idea.
+01_beat_align	11.95	31.715	19.765	0.1			
+07_iconic_h	31.715	33.035	1.32	0.7	save	Both hands, with fingers curved as if cupping something, move symmetrically towards each other in front of the chest. The palms face each other and slightly upwards, coming together to hold or cradle an imaginary object.	The gesture represents gathering, collecting, or protecting something, visually embodying the concept of saving or preserving it.
+01_beat_align	33.035	40.994	7.959	0.1			
+07_iconic_h	40.994	42.391	1.397	0.7	more	A symmetrical two-handed gesture where both open hands, with palms facing up, move slightly upwards and outwards from a starting position near the waist.	This gesture metaphorically represents holding or presenting a quantity, thus illustrating the concept of 'more' or an unspecified amount.
+01_beat_align	42.391	46.16	3.769	0.1			
+07_iconic_h	46.16	47.671	1.511	0.7	not	The right hand is raised to shoulder level with the index finger extended upwards and the palm facing left. The hand then performs a quick side-to-side shaking motion.	This is a conventional gesture for negation, reinforcing the verbal 'not'. It signifies 'no' or disapproval.
+01_beat_align	47.671	48.681	1.01	0.1			
+01_beat_align	50.181	52.319	2.138	0.1			
+07_iconic_h	52.319	53.319	1.0	0.7	Not		
+01_beat_align	53.319	55.103	1.784	0.1			
+01_beat_align	56.369	65.0	8.631	0.1			

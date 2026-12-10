@@ -1,0 +1,9 @@
+01_beat_align	0	3.502	3.502	0.1			
+05_iconic_l	3.502	4.502	1.0	0.5	watching	The right hand, formed into a C-shape with the palm facing inward, is raised to the right eye, as if looking through a telescope or binoculars.	This gesture mimes the action of looking intently at something, directly illustrating the concept of 'watching'.
+01_beat_align	4.502	21.851	17.349	0.1			
+01_beat_align	22.851	26.426	3.575	0.1			
+01_beat_align	27.426	30.325	2.899	0.1			
+01_beat_align	31.325	36.747	5.422	0.1			
+01_beat_align	37.747	59.221	21.474	0.1			
+05_iconic_l	59.221	60.221	1.0	0.5	become	The right hand, with a relatively flat shape and palm facing the body, starts near the right hip. It then moves in a smooth, upward arc across the torso, ending near the left shoulder. The left hand remains stationary by the side.	This gesture metaphorically represents a process of transformation or change from one state to another, tracing a path of development or transition across the body.
+01_beat_align	60.221	72.0	11.779	0.1			

@@ -1,0 +1,10 @@
+01_beat_align	0	12.948	12.948	0.1			
+07_iconic_h	12.948	15.723	2.775	0.7	pockets	A two-handed, symmetrical gesture where both open hands move down and inwards to rest on the sides of the hips, in the location where pockets would typically be found.	This gesture points to the location of the pockets on the body, directly illustrating the object being mentioned in the speech.
+01_beat_align	15.723	24.332	8.609	0.1			
+06_iconic_m	16.584	17.584	1.0	0.6	beaten	With the left hand resting on the hip, the right hand, held in a relaxed shape with the palm facing the body, moves in a single, short downward motion from the chin to the upper abdomen.	This gesture metaphorically represents a feeling of being overwhelmed, defeated, or having had enough, as if taking a blow to the gut or being full to the point of discomfort.
+01_beat_align	25.332	26.256	0.924	0.1			
+07_iconic_h	26.256	27.256	1.0	0.7	fall	Both arms are raised slightly and then drop down as the entire body collapses, bending at the knees and waist in a motion that mimics the act of falling.	To literally fall or collapse downwards.
+01_beat_align	27.256	28.694	1.438	0.1			
+07_iconic_h	28.694	30.327	1.633	0.7	kick	The figure performs a kicking motion with its right leg, swinging it forward and upward from the hip. The upper body leans back for balance, while the arms are held up and away from the body.	The gesture literally depicts the action of kicking, meaning to strike something with the foot.
+01_beat_align	30.327	30.494	0.167	0.1			
+01_beat_align	32.536	52.0	19.464	0.1			

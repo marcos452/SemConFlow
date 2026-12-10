@@ -1,0 +1,21 @@
+01_beat_align	0	11.821	11.821	0.1			
+01_beat_align	12.821	15.778	2.957	0.1			
+01_beat_align	16.778	18.568	1.79	0.1			
+07_iconic_h	18.568	19.568	1.0	0.7	waiting	The right hand is raised to the side of the head with the palm facing forward and fingers slightly curled. It performs a small, repetitive back-and-forth waving or tapping motion, while the left hand remains relaxed at the side. The body sways slightly, suggesting a casual, idle stance.	This gesture pantomimes the act of looking out for someone and waiting, often conveying a sense of impatience or boredom.
+01_beat_align	19.568	19.946	0.378	0.1			
+01_beat_align	20.946	21.472	0.526	0.1			
+01_beat_align	22.472	23.793	1.321	0.1			
+09_metaphoric_m	23.793	24.793	1.0	0.9	gunfire	The right hand is raised to the side of the head, shaped like a pistol with the index finger extended and thumb pointing up. The hand then makes a short, sharp, recoiling movement forward and back. The left hand is held up slightly with a relaxed, open palm.	The gesture imitates the action and recoil of firing a gun, directly representing the word "gunfire".
+01_beat_align	24.793	26.984	2.191	0.1			
+01_beat_align	28.494	30.889	2.395	0.1			
+01_beat_align	32.127	32.576	0.449	0.1			
+01_beat_align	33.92	40.532	6.612	0.1			
+01_beat_align	42.056	42.758	0.702	0.1			
+01_beat_align	43.758	47.619	3.861	0.1			
+01_beat_align	48.889	52.54	3.651	0.1			
+01_beat_align	53.598	55.183	1.585	0.1			
+01_beat_align	57.16	64.182	7.022	0.1			
+07_iconic_h	64.182	65.182	1.0	0.7	ignored	Both hands, with fingers spread and slightly curled, start near the top of the head with palms facing forward. They then move simultaneously downwards and outwards, ending around shoulder level.	This gesture indicates something large in size, scope, or quantity.
+01_beat_align	65.182	65.895	0.713	0.1			
+01_beat_align	67.202	69.786	2.584	0.1			
+01_beat_align	70.786	82	11.214	0.1			

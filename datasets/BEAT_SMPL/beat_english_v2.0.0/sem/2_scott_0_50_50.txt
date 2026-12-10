@@ -1,0 +1,21 @@
+01_beat_align	0	1.202	1.202	0.1			
+07_iconic_h	1.202	3.056	1.854	0.7	one	The right hand is raised to head height with the index finger extended upwards and the palm facing forward, while the other fingers are curled into a fist. The hand is held in this position.	The gesture represents the number one, emphasizing the quantity being discussed.
+02_deictic_l	3.077	4.929	1.852	0.2	horror	The right hand, shaped into a tense claw with fingers spread and slightly curled, is raised to the side of the head, near the right ear. The palm faces towards the head. The left hand remains down by the side.	This gesture conventionally represents the feeling of fear, shock, or horror, as if recoiling from something frightening.
+01_beat_align	3.056	7.202	4.146	0.1			
+01_beat_align	9.975	16.202	6.227	0.1			
+02_deictic_l	16.202	17.952	1.75	0.2	Hellraiser	Both hands are held up in front of the chest, palms facing each other with fingers spread and slightly curled. The hands move symmetrically inwards and slightly down, as if manipulating or holding a small object between them.	The gesture iconically represents the act of manipulating the Lament Configuration puzzle box from the movie 'Hellraiser'.
+01_beat_align	17.952	19.431	1.479	0.1			
+08_metaphoric_l	19.431	21.014	1.583	0.8	great	Both hands, with open palms facing forward, move symmetrically outwards and slightly upwards from the chest area.	The gesture emphasizes the quality or scale of the film, using physical size to represent the abstract concept of 'greatness' or impressiveness.
+01_beat_align	21.014	21.306	0.292	0.1			
+06_iconic_m	21.306	23.212	1.906	0.6	hands	The right hand, held in a relaxed, slightly cupped shape with the palm facing upwards, is positioned in front of the lower torso. It performs a small, subtle upward flick from the wrist. The left hand remains down by the side.	The gesture visually represents the concept of 'hands', perhaps in the sense of presenting, offering, or receiving, which aligns with the abstract idea of 'the hands of fate'.
+01_beat_align	23.212	41.327	18.115	0.1			
+05_iconic_l	41.327	43.935	2.608	0.5	scary	Both hands are brought up in front of the chest, palms facing each other. They move inwards and clasp together in a quick, clutching motion.	This gesture physically represents a feeling of fear, shock, or being startled, as if one is clutching their chest in reaction to something frightening.
+01_beat_align	43.935	44.452	0.517	0.1			
+02_deictic_l	44.452	46.545	2.093	0.2	hand	The right hand, with a relaxed and slightly open palm facing upwards, moves slightly up and out to the right from its starting position near the left elbow. The left hand remains relatively stationary in front of the chest, supporting the right arm.	This gesture metaphorically presents an alternative or contrasting point, creating a separate conceptual space for the 'other hand' of the argument.
+01_beat_align	46.545	59.181	12.636	0.1			
+05_iconic_l	59.181	60.64	1.459	0.5	looks	The right hand, with the index finger extended, starts near the right eye and moves forward and down in a pointing motion. The head is also tilted down, following the direction of the point.	The gesture visually represents the act of looking, originating from the eye and then pointing to what is being observed or what something appears to be. It emphasizes the visual nature of the assessment.
+01_beat_align	60.64	63.285	2.645	0.1			
+09_metaphoric_m	63.285	64.702	1.417	0.9	bad	With both hands held in a relaxed, slightly clawed shape with palms facing down, the speaker performs a quick, symmetrical outward and downward pushing motion away from the chest, as if dismissing or pushing something away.	This gesture emphasizes the negative quality of the subject, conveying a sense of dismissal, rejection, or disgust.
+01_beat_align	64.702	64.91	0.208	0.1			
+05_iconic_l	64.91	66.702	1.792	0.5	masterpiece	Both hands, with open palms facing inwards and fingers spread, move symmetrically from the sides of the body in a smooth, inward arc to clasp together in front of the stomach.	The gesture conveys a sense of deep appreciation and cherishing, as if holding something precious close to oneself. It emphasizes the profound positive emotional impact of the 'masterpiece'.
+01_beat_align	66.702	69.0	2.298	0.1			

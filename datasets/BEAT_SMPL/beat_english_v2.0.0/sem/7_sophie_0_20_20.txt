@@ -1,0 +1,6 @@
+01_beat_align	0	9.869	9.869	0.1			
+01_beat_align	11.764	19.905	8.141	0.1			
+07_iconic_h	19.905	20.905	1.0	0.7	three	The left hand is raised to chest height with the palm facing forward. The index, middle, and ring fingers are extended upwards while the thumb and pinky finger are curled in, forming the number three.	The gesture represents the number three.
+01_beat_align	20.905	45.327	24.422	0.1			
+07_iconic_h	45.327	46.58	1.253	0.7	stop	Both hands, with open palms and spread fingers, start near the chest and push forward and slightly outward in a sharp, definitive motion, ending with the palms facing away from the body.	This is a conventional gesture used to mean 'stop', 'halt', or 'wait'. It acts as a command to cease an action.
+01_beat_align	46.58	59	12.42	0.1			

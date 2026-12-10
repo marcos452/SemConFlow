@@ -1,0 +1,26 @@
+01_beat_align	0	1.184	1.184	0.1			
+01_beat_align	2.639	3.458	0.819	0.1			
+01_beat_align	4.16	6.333	2.173	0.1			
+03_deictic_m	6.333	7.333	1.0	0.3	client	A one-handed gesture is made with the right hand. Starting from the right side of the body around waist level with the palm facing upwards, the hand moves slightly forward and to the right in a small, presenting motion.	The gesture serves to introduce or refer to the 'client' as a third-party entity being discussed.
+01_beat_align	7.333	7.892	0.559	0.1			
+01_beat_align	8.66	9.785	1.125	0.1			
+01_beat_align	11.336	11.792	0.456	0.1			
+01_beat_align	12.792	13.274	0.482	0.1			
+01_beat_align	14.035	16.181	2.146	0.1			
+01_beat_align	16.702	17.832	1.13	0.1			
+01_beat_align	18.494	18.841	0.347	0.1			
+01_beat_align	19.452	28.596	9.144	0.1			
+01_beat_align	29.244	29.366	0.122	0.1			
+01_beat_align	30.056	30.793	0.737	0.1			
+01_beat_align	31.556	32.308	0.752	0.1			
+01_beat_align	33.308	34.044	0.736	0.1			
+01_beat_align	34.452	34.605	0.153	0.1			
+01_beat_align	35.577	36.178	0.601	0.1			
+01_beat_align	36.869	38.474	1.605	0.1			
+01_beat_align	39.056	50.278	11.222	0.1			
+01_beat_align	50.764	50.88	0.116	0.1			
+06_iconic_m	50.88	51.806	0.926	0.6	found	The right hand, with a relaxed and slightly open shape, palm facing upwards, makes a small, quick scooping or lifting motion upwards and inwards from the side of the body. The left hand remains relatively still at the side.	This gesture acts as a beat to emphasize the word 'found', adding a sense of presentation or offering of the discovered item or information.
+01_beat_align	51.806	55.456	3.65	0.1			
+03_deictic_m	55.456	56.456	1.0	0.3	college	A two-handed gesture where the non-dominant (left) hand is held flat with the palm facing up in front of the body, acting as a base. The dominant (right) hand, also with a flat, open palm facing up, starts near the non-dominant hand, sweeps outwards and upwards in a large circular arc, and then moves horizontally over the top of the non-dominant hand without touching it.	This is the American Sign Language (ASL) sign for 'college', symbolizing advancing from a foundational level to a higher level of education.
+01_beat_align	56.456	57.257	0.801	0.1			
+01_beat_align	58.056	65.0	6.944	0.1			

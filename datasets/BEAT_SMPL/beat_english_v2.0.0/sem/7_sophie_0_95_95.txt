@@ -1,0 +1,11 @@
+01_beat_align	0	2.806	2.806	0.1			
+01_beat_align	3.806	3.938	0.132	0.1			
+01_beat_align	4.938	5.473	0.535	0.1			
+01_beat_align	7.056	7.327	0.271	0.1			
+01_beat_align	8.327	9.73	1.403	0.1			
+01_beat_align	10.73	16.742	6.012	0.1			
+01_beat_align	17.742	20.28	2.538	0.1			
+10_metaphoric_h	20.28	21.535	1.255	1.0	happy	Both open hands, with palms facing inwards, are brought to the upper chest. They then perform small, simultaneous, upward circular motions against the chest.	This gesture expresses a positive, heartfelt emotion, directly illustrating the feeling of happiness or contentment being discussed.
+01_beat_align	21.535	25.157	3.622	0.1			
+01_beat_align	26.369	43.534	17.165	0.1			
+01_beat_align	45.16	47	1.84	0.1			

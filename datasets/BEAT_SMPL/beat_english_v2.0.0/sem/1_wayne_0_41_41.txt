@@ -1,0 +1,8 @@
+01_beat_align	0	8.327	8.327	0.1			
+01_beat_align	9.642	23.285	13.643	0.1			
+06_iconic_m	23.285	24.285	1.0	0.6	rest	Both hands, with palms facing downwards, move simultaneously down and slightly out from the chest, coming to a stop at waist level.	The gesture metaphorically represents setting something aside or bringing it to a state of rest, reinforcing the idea of 'the remainder' or the part that is not currently active.
+01_beat_align	24.285	29.803	5.518	0.1			
+09_metaphoric_m	29.803	30.803	1.0	0.9	cheaply	Both hands are raised to the upper chest level, with palms facing each other. The thumb of each hand rubs against the tips of the index and middle fingers in a repetitive motion.	This is a conventional gesture for 'money' or 'cost'. In this context, it emphasizes the financial aspect of the word 'cheaply', referring to a low cost.
+01_beat_align	30.803	33.934	3.131	0.1			
+06_iconic_m	33.934	34.934	1.0	0.6	half	A two-handed gesture where the left hand is held stationary in front of the chest, palm facing right. The right hand, with a flat handshape and palm facing left, performs a sharp downward chopping motion, as if cutting the left hand in two.	To divide something into two equal parts.
+01_beat_align	34.934	51.0	16.066	0.1			

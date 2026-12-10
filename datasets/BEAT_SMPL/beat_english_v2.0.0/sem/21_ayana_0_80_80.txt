@@ -1,0 +1,13 @@
+01_beat_align	0	20.276	20.276	0.1			
+01_beat_align	22.077	23.827	1.75	0.1			
+06_iconic_m	23.827	25.369	1.542	0.6	15hour	A symmetrical two-handed gesture. Both hands, in an open 'five' shape with palms facing forward, start near the shoulders. They then move outwards and slightly downwards in a quick, emphatic motion.	The gesture adds emphasis to the quantity '15 hours', highlighting its significance or magnitude.
+01_beat_align	25.369	26.135	0.766	0.1			
+01_beat_align	27.135	31.745	4.61	0.1			
+07_iconic_h	31.745	32.745	1.0	0.7	hidden	A symmetric two-handed gesture where both hands, with palms facing inwards, move from the sides of the hips to cover the groin area.	This gesture iconically represents the act of concealing or hiding something, often associated with secrecy or shame.
+01_beat_align	32.745	54.41	21.665	0.1			
+01_beat_align	55.461	57.173	1.712	0.1			
+04_deictic_h	57.173	58.91	1.737	0.4	above	The right hand, with fingers extended and palm facing forward, moves upward from shoulder level, indicating a position higher up. The left hand remains by the side.	To indicate a location that is physically higher or on a level above the current one.
+01_beat_align	58.91	61.827	2.917	0.1			
+01_beat_align	63.514	63.928	0.414	0.1			
+07_iconic_h	63.928	64.928	1.0	0.7	no	The head shakes from side to side in a horizontal motion. The arms and hands remain stationary at the sides of the body.	This gesture signifies negation, disagreement, or refusal, directly reinforcing the spoken word 'no'.
+01_beat_align	64.928	68.0	3.072	0.1			

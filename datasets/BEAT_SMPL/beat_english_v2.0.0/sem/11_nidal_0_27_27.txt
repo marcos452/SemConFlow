@@ -1,0 +1,7 @@
+01_beat_align	0	27.223	27.223	0.1			
+01_beat_align	29.619	31.763	2.144	0.1			
+01_beat_align	32.763	49.431	16.668	0.1			
+09_metaphoric_m	49.431	49.994	0.563	0.9	explain	A two-handed symmetrical gesture where both hands, with palms facing up and fingers slightly spread, start together in front of the chest and move outwards and slightly downwards to the sides.	This gesture is used to present or lay out information, signifying the act of making something clear or open for understanding.
+01_beat_align	49.994	50.173	0.179	0.1			
+09_metaphoric_m	50.173	50.952	0.779	0.9	explore	The figure performs a symmetrical bimanual gesture. Starting with open hands, palms facing upwards in front of the chest, both hands move outwards and slightly downwards to the sides, as if opening up a space.	The gesture visually represents the act of opening up a topic or area for investigation, suggesting breadth and discovery.
+01_beat_align	50.952	85.0	34.048	0.1			

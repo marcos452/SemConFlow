@@ -1,0 +1,19 @@
+01_beat_align	0	24.035	24.035	0.1			
+05_iconic_l	24.035	25.452	1.417	0.5	continue	A symmetric, two-handed gesture. Both hands, in a relaxed open shape with palms facing forward, start near the chest and push forward and slightly outward.	The gesture visually represents the idea of moving forward or progressing along a path, reinforcing the concept of continuation.
+01_beat_align	25.452	28.744	3.292	0.1			
+05_iconic_l	28.744	30.894	2.15	0.5	wanted	The right hand, held in front of the right side of the chest with the palm facing inwards, makes a small, quick outward flicking motion to the right. The left hand remains relatively still in front of the left chest.	This gesture serves to add emphasis to the word, highlighting the desire or intention being expressed.
+01_beat_align	30.894	34.369	3.475	0.1			
+03_deictic_m	34.369	35.431	1.062	0.3	next	The right hand, with the index finger extended in a pointing shape, moves forward from a position near the right side of the chest in a quick, jabbing motion. The palm is oriented towards the left. The left hand remains relatively still by the side.	This is a deictic gesture used to point forward, metaphorically indicating the future or the next item in a sequence, thus emphasizing the word 'next'.
+01_beat_align	35.431	36.181	0.75	0.1			
+06_iconic_m	36.181	39.064	2.883	0.6	public	A two-handed symmetrical gesture. Both hands, with palms facing upwards and slightly inwards, start near the chest and then sweep outwards and slightly downwards in a broad, open motion.	This gesture metaphorically represents the concept of 'the public' as a large, widespread, and encompassing entity. The outward, open motion suggests inclusiveness and a broad scope.
+01_beat_align	39.064	40.41	1.346	0.1			
+02_deictic_l	40.41	41.994	1.584	0.2	make	Both hands, with fingers slightly curled and palms facing each other, are held in front of the chest. They move symmetrically towards each other as if bringing something together or shaping an object.	To create, form, or construct something.
+01_beat_align	41.994	42.389	0.395	0.1			
+02_deictic_l	42.389	44.119	1.73	0.2	rethink	The right hand is raised to the side of the head at temple level, with the index finger extended upwards and the other fingers curled. The hand performs a small, quick circular motion near the temple. The left hand remains relatively still near the chest.	This gesture metaphorically points to the head, the location of thought, to emphasize the mental action of thinking or reconsidering something.
+01_beat_align	44.119	44.639	0.52	0.1			
+05_iconic_l	44.639	46.889	2.25	0.5	slighted	The right hand, with the palm facing down and slightly inward, makes a quick, sharp brushing or sweeping motion from the right shoulder across the chest to the left, as if dismissing or pushing something away. The left hand remains relatively still near the center of the chest.	This gesture metaphorically represents the act of being dismissed, disregarded, or brushed aside, visually reinforcing the concept of being 'slighted'.
+01_beat_align	46.889	48.327	1.438	0.1			
+06_iconic_m	48.327	49.744	1.417	0.6	strike	Both hands are held up in front of the chest, with palms facing each other and fingers spread wide in a claw-like shape. The hands then move forward and slightly apart in a quick, sharp, and tense motion.	The gesture visually represents the act of attacking or striking, mimicking the motion of pouncing or grabbing something forcefully.
+01_beat_align	49.744	50.931	1.187	0.1			
+03_deictic_m	50.931	52.93	1.999	0.3	their	The right hand, with a flat palm facing downwards, sweeps horizontally from the right side of the body to the left at waist level. The left hand remains resting on the hip.	The gesture indicates a third party or group of people who are not present, signifying 'them' or 'those people'.
+01_beat_align	52.93	59.0	6.07	0.1			

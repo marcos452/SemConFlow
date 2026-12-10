@@ -1,0 +1,13 @@
+01_beat_align	0	1.499	1.499	0.1			
+04_deictic_h	1.499	1.952	0.453	0.4	me	Both hands, with palms facing inward, move symmetrically from a position slightly away from the body to touch the center of the chest.	This gesture indicates the speaker, referring to oneself.
+01_beat_align	1.952	11.482	9.53	0.1			
+08_metaphoric_l	11.482	12.502	1.02	0.8	entire	Both hands, held with palms facing each other and fingers slightly curled, start at waist level out to the sides and move slightly upwards and inwards, as if presenting or holding a large, intangible object.	This gesture metaphorically presents the 'course' as a contained entity or a topic being introduced.
+01_beat_align	12.502	20.9	8.398	0.1			
+08_metaphoric_l	20.9	21.9	1.0	0.8	from	Both hands, with palms facing up and slightly inward, start close together in front of the lower torso and move outwards and slightly upwards in a symmetrical, scooping motion away from the body.	The gesture visually represents the concept of origin or source, with the movement away from the body signifying something coming 'from' a starting point.
+01_beat_align	21.9	38.514	16.614	0.1			
+04_deictic_h	27.823	28.823	1.0	0.4	every	The right hand, with a relaxed, open palm-up shape, makes a small, quick arcing sweep from right to left in front of the torso. The left hand remains relatively still by the side.	The sweeping motion visually represents the concept of totality or inclusiveness, encompassing all items in a group, which aligns with the meaning of 'every'.
+01_beat_align	38.827	47.764	8.937	0.1			
+01_beat_align	48.764	65.329	16.565	0.1			
+01_beat_align	66.329	72.7	6.371	0.1			
+08_metaphoric_l	72.7	73.7	1.0	0.8	gossipy	This is a right-handed gesture where the hand is raised to head level with an open palm facing forward. The hand then pivots side-to-side at the wrist in a waving motion. The non-dominant left hand remains at the side.	This is a conventional wave, typically used as a greeting ('hello') or a farewell ('goodbye'). The gesture shown does not have a conventional association with the word 'gossipy'.
+01_beat_align	73.7	83.15	9.45	0.1			

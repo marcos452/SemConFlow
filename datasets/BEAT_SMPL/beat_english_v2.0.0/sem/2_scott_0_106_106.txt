@@ -1,0 +1,10 @@
+01_beat_align	0	16.79	16.79	0.1			
+07_iconic_h	16.79	17.764	0.974	0.7	pockets	Both hands move symmetrically from a resting position at the sides inwards and slightly downwards to pat or rest on the upper thigh/hip area, where pockets would be located.	The gesture indicates the location of the speaker's pockets, drawing the listener's attention to them.
+01_beat_align	17.764	18.322	0.558	0.1			
+07_iconic_h	18.322	19.285	0.963	0.7	reaching	The right arm extends forward and slightly upward from the body, with the hand in a relaxed, open posture, moving from the side of the body into the space in front. The left arm remains stationary at the side.	The gesture illustrates the physical act of extending one's arm to grasp or touch something that is out of immediate reach.
+01_beat_align	19.285	21.889	2.604	0.1			
+01_beat_align	23.285	25.153	1.868	0.1			
+04_deictic_h	25.153	26.153	1.0	0.4	nose	The right hand, with the index finger extended in a pointing shape, moves upwards from the side to touch the tip of the nose. The palm faces inwards towards the body.	To indicate or refer to the nose.
+01_beat_align	26.153	26.53	0.377	0.1			
+07_iconic_h	26.53	27.785	1.255	0.7	fall	This is a full-body gesture. The entire figure mimes the action of falling by slumping downwards. The torso bends forward, the head drops, the arms fall limply to the sides, and the knees buckle, causing the whole figure to collapse towards the ground.	The gesture visually represents the physical act of falling or collapsing.
+01_beat_align	27.785	52.0	24.215	0.1			

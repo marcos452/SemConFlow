@@ -1,0 +1,3 @@
+01_beat_align	0	36.431	36.431	0.1			
+09_metaphoric_m	36.431	37.098	0.667	0.9	however	A one-handed gesture is performed with the right hand. Starting near the right side of the chest with a relaxed, slightly open handshape and palm facing left, the hand makes a quick, small downward and outward flicking or pushing motion. The left hand remains relatively still near the center of the chest.	The gesture serves to dismiss or set aside the previous point, introducing a contrasting idea or a shift in the conversation.
+01_beat_align	37.098	104.0	66.902	0.1			

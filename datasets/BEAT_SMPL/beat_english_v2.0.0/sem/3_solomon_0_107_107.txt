@@ -1,0 +1,9 @@
+01_beat_align	0	10.902	10.902	0.1			
+10_metaphoric_h	10.902	12.14	1.238	1.0	best	The speaker performs a right-handed thumbs-up gesture. The hand, with the thumb pointing up and fingers curled into a fist, is held in front of the right shoulder and moves slightly upward and forward. The palm faces towards the left.	This is a conventional thumbs-up gesture, used to signify approval, positivity, or that something is very good. It emphasizes the superlative quality implied by the word 'best'.
+01_beat_align	12.14	19.555	7.415	0.1			
+04_deictic_h	19.555	20.555	1.0	0.4	this	Both hands are clasped together in front of the lower torso, with the right hand resting on top of the left. A slight downward and upward beat motion is made with the clasped hands.	The gesture serves to add emphasis to the word 'this', marking a specific point in time or in the narrative being discussed.
+01_beat_align	20.555	21.498	0.943	0.1			
+04_deictic_h	21.498	22.498	1.0	0.4	me	Both hands, with palms facing inward towards the body, move simultaneously to touch the center of the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	22.498	38.699	16.201	0.1			
+06_iconic_m	38.699	39.699	1.0	0.6	worried	A two-handed, symmetric gesture where both hands are brought together in front of the lower chest. The fingers are interlaced, and the hands perform a small, repetitive wringing or rubbing motion against each other.	This gesture, commonly known as hand-wringing, is a classic non-verbal expression of anxiety, nervousness, or distress. It physically manifests the internal feeling of being worried.
+01_beat_align	39.699	49.0	9.301	0.1			

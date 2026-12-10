@@ -1,0 +1,17 @@
+01_beat_align	0	4.133	4.133	0.1			
+08_metaphoric_l	4.133	5.133	1.0	0.8	nightmare	Both hands are raised symmetrically to head level, positioned on either side of the face. The palms face forward with the fingers spread and tensed in a claw-like shape. The hands are held in this position, conveying a sense of shock or fear.	This gesture represents the feeling of fear, horror, or being startled, which is strongly associated with the concept of a nightmare. It's a conventional expression of fright.
+01_beat_align	5.133	5.683	0.55	0.1			
+01_beat_align	6.683	9.647	2.964	0.1			
+05_iconic_l	9.647	10.647	1.0	0.5	hectic	This is a bimanual, asymmetrical gesture. The right hand is raised to shoulder height with the palm facing forward and fingers spread, while the left hand is held lower at chest level with the palm facing inward and fingers also spread. Both hands perform a rapid, small, shaking or fluttering motion, conveying a sense of agitation.	The rapid, agitated, and multi-directional movement of both hands visually represents a state of chaos, busyness, or being overwhelmed, as if juggling too many things at once.
+01_beat_align	10.647	13.758	3.111	0.1			
+01_beat_align	14.758	16.463	1.705	0.1			
+01_beat_align	19.223	22.207	2.984	0.1			
+08_metaphoric_l	22.207	23.207	1.0	0.8	provided	The right hand, with an open, upward-facing palm, moves forward and slightly downward from near the head, as if presenting or offering something. The left hand remains relaxed at the side.	The gesture visually represents the act of giving, offering, or making something available, which directly corresponds to the meaning of the word 'provided'.
+01_beat_align	23.207	25.593	2.386	0.1			
+01_beat_align	26.593	35.045	8.452	0.1			
+03_deictic_m	35.045	36.045	1.0	0.3	noses	The right hand moves up to the face, with the index finger extended to touch the location of the nose. The left hand remains resting at the side.	This is a pointing gesture to indicate the location of the nose on the body.
+01_beat_align	36.045	69.173	33.128	0.1			
+08_metaphoric_l	69.173	70.173	1.0	0.8	differences	A bimanual, symmetrical gesture where both hands, held open with palms facing each other in front of the chest, move outwards and slightly downwards, away from the center of the body.	This gesture visually represents the concept of separation, distinction, or contrast, reinforcing the idea of things being different or apart from each other.
+01_beat_align	70.173	72.102	1.929	0.1			
+08_metaphoric_l	72.102	73.102	1.0	0.8	current	Both hands are held up symmetrically at shoulder height, with the elbows bent. The hands are open with fingers spread, and the palms face forward in a static pose.	The gesture frames the space in front of the speaker, as if presenting or introducing the topic being discussed, in this case, the 'current' situation or idea.
+01_beat_align	73.102	76	2.898	0.1			

@@ -1,0 +1,6 @@
+01_beat_align	0	8.619	8.619	0.1			
+01_beat_align	9.306	17.744	8.438	0.1			
+09_metaphoric_m	17.744	19.126	1.382	0.9	relax	Both hands, in what appears to be a relaxed or slightly open posture, move simultaneously and symmetrically downwards and slightly outwards from a starting position near the hips. The movement is short and slow, ending with the arms resting more loosely at the sides.	The gesture physically illustrates the act of releasing tension or 'letting go', reinforcing the verbal command to relax.
+01_beat_align	19.126	52.785	33.659	0.1			
+06_iconic_m	52.785	53.264	0.479	0.6	watching	A two-handed, symmetric gesture. Both hands, with palms open and facing forward, start together in front of the chest. They then move horizontally outwards in a smooth arc before returning to the starting position.	This gesture seems to encompass a wide area, metaphorically representing the 'scene' or the entirety of what is being watched, as if presenting it to the viewer.
+01_beat_align	53.264	56.0	2.736	0.1			

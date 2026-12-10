@@ -1,0 +1,9 @@
+01_beat_align	0	25.16	25.16	0.1			
+08_metaphoric_l	25.16	26.827	1.667	0.8	before	Both hands, with open palms facing each other, are held in front of the lower torso. They then make a small, quick movement backwards towards the body.	The backward motion signifies a point in the past, reinforcing the temporal meaning of 'before'.
+01_beat_align	26.827	36.723	9.896	0.1			
+06_iconic_m	36.723	38.035	1.312	0.6	shocked	Both hands, with palms facing forward, simultaneously perform a quick, sharp outward and upward flick from a starting position near the hips.	This gesture emphasizes the feeling of surprise or astonishment, as if physically reacting to unexpected news.
+01_beat_align	38.035	62.327	24.292	0.1			
+03_deictic_m	62.327	63.389	1.062	0.3	me	Both hands, with palms facing inward towards the body, move symmetrically from a slightly outstretched position to tap the center of the chest.	This is a self-referential gesture, pointing to the speaker to emphasize that they are the subject of the statement.
+01_beat_align	63.389	66.452	3.063	0.1			
+05_iconic_l	66.452	67.889	1.437	0.5	completely	Both hands, starting close together in front of the chest with palms facing each other, move outwards and slightly upwards in a symmetric, expansive motion. As they move, the hands open up from a loose fist to an open palm shape, ending with palms facing forward.	The gesture emphasizes the idea of totality, wholeness, or the full extent of something, reinforcing the meaning of 'completely'.
+01_beat_align	67.889	70.0	2.111	0.1			

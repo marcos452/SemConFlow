@@ -1,0 +1,8 @@
+01_beat_align	0	7.035	7.035	0.1			
+01_beat_align	7.958	42.771	34.813	0.1			
+09_metaphoric_m	42.771	44.285	1.514	0.9	fascinating	Both hands are raised symmetrically to the upper chest. The hands are shaped with fingers spread and slightly curled, palms facing inwards towards each other. They perform a small, slow inward movement, as if drawing something towards the body.	This gesture conveys a sense of wonder, intrigue, or being captivated by an idea, as if physically wanting to hold or examine it more closely.
+01_beat_align	44.285	51.952	7.667	0.1			
+01_beat_align	52.764	56.895	4.131	0.1			
+01_beat_align	57.598	90.285	32.687	0.1			
+06_iconic_m	90.285	91.056	0.771	0.6	watching	This is a bimanual, symmetric gesture. Both hands, with fingers curled as if holding binoculars, are raised from a resting position at the waist up to the eyes. The palms face inward towards the head, and the hands stop in front of the eyes.	This gesture mimes the action of looking through binoculars, directly representing the act of watching or observing something, often with focus or from a distance.
+01_beat_align	91.056	92.0	0.944	0.1			

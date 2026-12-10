@@ -1,0 +1,26 @@
+01_beat_align	0	7.702	7.702	0.1			
+09_metaphoric_m	7.702	9.077	1.375	0.9	dream	A bimanual, symmetrical gesture where both hands, in a relaxed open or slightly clawed shape with palms facing inwards, move simultaneously from the upper chest outwards and slightly upwards in a smooth, arcing motion, ending at about shoulder width.	This expansive gesture metaphorically represents an abstract concept, like an idea or aspiration, originating from the self and expanding outwards into the world, which aligns with the concept of a 'dream' job.
+01_beat_align	9.077	13.202	4.125	0.1			
+09_metaphoric_m	13.202	14.91	1.708	0.9	Never	Both hands are raised to chest height with open palms and spread fingers facing forward. They perform a symmetrical, sharp pushing motion forward and slightly outward, away from the body.	This gesture strongly emphasizes negation or prohibition, as if physically pushing away or stopping an idea or action. It conveys a sense of 'absolutely not' or 'do not do this'.
+01_beat_align	14.91	16.494	1.584	0.1			
+04_deictic_h	16.494	18.119	1.625	0.4	I	The right hand, with a flat palm facing inward, moves to the upper chest and taps it once.	The gesture points to the speaker, emphasizing the self-referential pronoun 'I'.
+01_beat_align	18.119	27.306	9.187	0.1			
+08_metaphoric_l	27.306	28.41	1.104	0.8	communication	Both hands, shaped like the letter 'C' with palms facing each other, are held in front of the mouth. They move alternately forward and backward in a reciprocal motion.	This gesture is the American Sign Language (ASL) sign for 'communication'. It visually represents the back-and-forth exchange of information between people, signifying dialogue or conversation.
+01_beat_align	28.41	29.452	1.042	0.1			
+08_metaphoric_l	29.452	30.875	1.423	0.8	interviews	With both hands held open in front of the chest, palms facing each other, the speaker moves them symmetrically outwards to the sides.	The gesture outlines a space in front of the speaker, metaphorically presenting the concept or category of 'interviews' as the topic of discussion.
+01_beat_align	30.875	34.327	3.452	0.1					
+01_beat_align	35.556	35.66	0.104	0.1			
+02_deictic_l	35.66	36.869	1.209	0.2	journalist	Both hands are raised symmetrically to chest level, positioned in front of the body. The hands are shaped as if holding a large, invisible object, with palms facing each other and fingers slightly curled. They are held statically in this position.	The gesture mimes the action of holding an object associated with journalism, such as a camera or a notepad, to represent the profession.
+01_beat_align	36.869	37.681	0.812	0.1			
+07_iconic_h	37.681	39.369	1.688	0.7	photography	Both hands are raised symmetrically to approximately eye level in front of the body. The hands are shaped as if holding a camera, with the index fingers extended and slightly curled, and the other fingers curled inwards. The palms face each other. There is a quick, slight downward movement of both index fingers, simulating the action of pressing a camera's shutter button.	This gesture pantomimes the action of taking a picture with a camera, directly representing the word 'photography'.
+01_beat_align	39.369	39.91	0.541	0.1			
+06_iconic_m	39.91	41.056	1.146	0.6	feel	Both hands, with palms facing inward and fingers slightly curled, move symmetrically to touch the upper chest.	This gesture points to the self, specifically the chest/heart area, to signify an internal state, emotion, or personal sensation.
+01_beat_align	41.056	48.41	7.354	0.1			
+07_iconic_h	48.41	50.055	1.645	0.7	compositions	Both hands, held in a relaxed, slightly open shape with palms facing each other, start near the shoulders and move symmetrically outwards and slightly downwards in a small, expansive gesture.	The gesture metaphorically creates spaces or containers in the air, suggesting a variety or collection of different, distinct items or arrangements.
+01_beat_align	50.055	53.244	3.189	0.1			
+01_beat_align	54.535	60.744	6.209	0.1			
+01_beat_align	61.556	63.285	1.729	0.1			
+10_metaphoric_h	63.285	64.264	0.979	1.0	happy	This is a bimanual, symmetric gesture. Both hands start clasped together in front of the center of the chest. They then move apart and slightly upwards in a smooth, outward arc, ending with the hands separated in front of the upper chest.	This gesture metaphorically represents an opening up or expansion of positive feeling from the chest or heart area, commonly used to express happiness, contentment, or relief.
+01_beat_align	64.264	65.535	1.271	0.1			
+09_metaphoric_m	65.535	67.139	1.604	0.9	better	A unimanual gesture is performed with the right hand. The hand is held open with the palm facing upwards, positioned to the right of the body around waist height. It makes a slight downward and inward motion, as if presenting or offering something.	This open-palm, upward-facing gesture is often used to present an idea or concept for consideration. In this context, it presents the quality of being 'better' or superior to other options.
+01_beat_align	67.139	68.0	0.861	0.1			

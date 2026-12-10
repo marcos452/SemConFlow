@@ -1,0 +1,15 @@
+01_beat_align	0	5.244	5.244	0.1			
+05_iconic_l	5.244	7.285	2.041	0.5	know	The right hand, with the index finger extended upwards and the other fingers curled towards the palm, moves from in front of the right shoulder to tap the side of the head near the temple. The left hand is held open in a relaxed position in front of the left shoulder.	This gesture metaphorically points to the head as the location of thought and knowledge, reinforcing the speaker's claim of understanding or being aware of something.
+01_beat_align	7.285	12.369	5.084	0.1			
+05_iconic_l	12.369	15.806	3.437	0.5	interesting	A two-handed symmetrical gesture where both hands, with fingers slightly spread and curved, are held in front of the upper chest, palms facing inwards. They make a small, simultaneous inward motion towards the chest.	The gesture of bringing the hands towards the chest metaphorically represents taking something in or holding it close, emphasizing a personal connection or deep engagement with the idea being discussed. It conveys that the topic is captivating or personally appealing.
+01_beat_align	15.806	19.41	3.604	0.1			
+06_iconic_m	19.41	21.077	1.667	0.6	rides	Both hands, with fingers spread and slightly curled in a claw-like shape and palms facing down, are held at chest height. They then move down and slightly out in a short, sharp motion.	The gesture mimes the action of holding onto something like handlebars or a steering wheel, representing the physical experience of being on an amusement park ride.
+01_beat_align	21.077	21.535	0.458	0.1			
+08_metaphoric_l	21.535	22.514	0.979	0.8	best	A symmetric two-handed gesture where both hands are raised to shoulder level, positioned on either side of the head. The index fingers are extended and point upwards, while the other fingers are curled. The palms face forward. The hands are held in this position without significant movement.	This gesture iconically represents the concept of being 'number one' or at the top, thereby emphasizing the superlative quality of the word 'best'.
+01_beat_align	22.514	22.889	0.375	0.1			
+01_beat_align	24.66	35.639	10.979	0.1			
+06_iconic_m	35.639	36.494	0.855	0.6	get	Both hands are raised to shoulder height with palms facing forward and fingers spread and slightly curled in a grasping shape. The hands then pull back slightly towards the body in a clenching or grabbing motion.	The gesture visually represents the act of grabbing, taking, or receiving something, emphasizing the concept of acquisition.
+01_beat_align	36.494	37.056	0.562	0.1			
+01_beat_align	37.744	38.056	0.312	0.1			
+05_iconic_l	38.056	39.583	1.527	0.5	places	A symmetric two-handed gesture where both hands, with open palms facing upwards, move outwards and slightly up from the center of the body.	The gesture illustrates the concept of multiple or various locations, creating a sense of a wide, open space or a broad category.
+01_beat_align	39.583	57.0	17.417	0.1			

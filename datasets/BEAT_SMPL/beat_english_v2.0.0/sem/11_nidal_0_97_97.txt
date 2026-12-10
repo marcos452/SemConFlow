@@ -1,0 +1,18 @@
+01_beat_align	0	6.535	6.535	0.1			
+08_metaphoric_l	6.535	8.056	1.521	0.8	accidentally	Both hands, held open with palms facing upwards, move simultaneously upwards and slightly outwards from the waist in a small, quick shrugging motion.	The gesture conveys a sense of helplessness, lack of control, or unintentional action, as if to say 'it wasn't my fault' or 'it just happened'.
+01_beat_align	8.056	15.556	7.5	0.1			
+09_metaphoric_m	15.556	16.494	0.938	0.9	never	Both hands, held open with palms facing each other in front of the chest, move symmetrically and quickly outwards to the sides.	This gesture emphasizes negation or refusal, as if pushing away or dismissing an idea or possibility.
+01_beat_align	16.494	17.16	0.666	0.1			
+08_metaphoric_l	17.16	18.098	0.938	0.8	but	The right hand, held in a relaxed, slightly open shape with the palm facing down and slightly inward, makes a small, quick downward and outward flicking motion in front of the right side of the torso. The left hand remains relatively still.	This gesture serves as an emphasis beat on the contrastive conjunction 'but', signaling a shift in the argument or brushing aside the previous point to introduce a counterpoint.
+01_beat_align	18.098	34.202	16.104	0.1			
+05_iconic_l	34.202	36.598	2.396	0.5	walking	This is a full-body gesture. Both arms swing back and forth in an alternating motion at the sides of the body, with relaxed hands and palms facing inwards. Simultaneously, the legs perform a stepping motion, with one leg moving forward while the opposite arm swings forward, mimicking the natural motion of walking.	The gesture directly represents the physical act of a person moving forward on foot.
+01_beat_align	36.598	36.994	0.396	0.1			
+01_beat_align	38.383	39.827	1.444	0.1			
+08_metaphoric_l	39.827	40.598	0.771	0.8	to	Both hands, with index fingers extended and palms facing each other, move forward from the chest in a symmetrical pointing motion.	The gesture visually represents the number 'two' as part of a count.
+01_beat_align	40.598	50.556	9.958	0.1			
+09_metaphoric_m	50.556	52.766	2.21	0.9	way	The right hand, with the index finger extended in a pointing shape and palm facing down, makes a sweeping horizontal motion from right to left across the front of the body. The left hand performs a similar, smaller motion simultaneously.	The gesture visually represents a path or direction, illustrating the concept of a 'way' or route.
+01_beat_align	52.766	58.494	5.728	0.1			
+08_metaphoric_l	58.494	60.327	1.833	0.8	accidentally	Both hands, held open with palms facing down and slightly inward, start at waist level and flick upwards and inwards towards the chest in a quick, symmetrical motion.	The gesture conveys a sense of surprise or a mistake, like a physical 'oops' or 'whoops' motion, emphasizing the unintentional nature of an action.
+01_beat_align	60.327	62.056	1.729	0.1			
+08_metaphoric_l	62.056	63.119	1.063	0.8	maybe	A quick, subtle gesture is made with the right hand. The hand, in what appears to be a loose fist or pointing shape, makes a small, sharp upward flick in the space in front of the right side of the torso. The left hand remains still by the side.	This is a beat gesture used to add emphasis or rhythm to the word "maybe," highlighting it as a point of consideration or uncertainty.
+01_beat_align	63.119	66.0	2.881	0.1			

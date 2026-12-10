@@ -1,0 +1,24 @@
+01_beat_align	0	3.952	3.952	0.1			
+06_iconic_m	3.952	5.556	1.604	0.6	owned	A symmetric, two-handed gesture where both hands, held in a relaxed, open shape with palms facing upwards, move from near the center of the chest outwards and slightly downwards in a presenting motion.	The gesture metaphorically presents or indicates the concept of possession or ownership, as if holding or offering the 'properties' being discussed.
+01_beat_align	5.556	7.91	2.354	0.1			
+09_metaphoric_m	7.91	10.673	2.763	0.9	very	Both hands, with open palms facing upwards and inwards, move simultaneously in a quick, upward and inward scooping motion from waist level towards the upper chest.	The gesture serves as an intensifier, emphasizing the degree or magnitude of the quality being described. It metaphorically 'gathers' or 'presents' the concept to highlight its significance.
+01_beat_align	10.673	11.556	0.883	0.1			
+01_beat_align	13.431	14.556	1.125	0.1			
+07_iconic_h	14.556	15.577	1.021	0.7	call	The right hand forms a 'call me' gesture, with the thumb and pinky extended and the middle three fingers curled. The hand is brought up to the side of the head, with the palm facing inward, the thumb near the ear, and the pinky near the mouth.	The gesture mimes the action of holding a telephone receiver to one's head, directly representing the act of making a phone call.
+01_beat_align	15.577	18.202	2.625	0.1			
+06_iconic_m	18.202	19.639	1.437	0.6	done	The right hand, with a flat or slightly open shape and palm facing down, makes a short, sharp downward and outward chopping motion, starting from the right chest area and ending around the waist. The left hand remains relaxed at the side.	This gesture emphasizes finality and completion, signifying that an action is finished or over.
+01_beat_align	19.639	24.577	4.938	0.1			
+08_metaphoric_l	24.577	26.431	1.854	0.8	Where	The speaker raises both hands to approximately waist level, positioned out to the sides of the body. The palms are oriented upwards with the fingers slightly curled. The hands move slightly up and outwards in a subtle shrugging motion.	This gesture signifies a question, uncertainty, or a lack of information. The open, upturned palms convey a sense of seeking an answer or admitting a lapse in memory, reinforcing the interrogative nature of the word "Where".
+01_beat_align	26.431	29.595	3.164	0.1			
+07_iconic_h	29.595	31.014	1.419	0.7	three	The right hand is raised to shoulder height on the right side of the body, with the palm facing inward. The index, middle, and ring fingers are extended upwards while the thumb holds the pinky finger down. The hand is held in this static position.	The gesture represents the number three, used for enumeration or to specify a quantity.
+01_beat_align	31.014	32.056	1.042	0.1			
+08_metaphoric_l	32.056	32.952	0.896	0.8	after	The right hand is raised to head height with the palm facing forward. It performs a short, pushing motion backward and slightly upward.	The gesture metaphorically places an event or concept in the past or at a later point in a sequence, aligning with the temporal meaning of 'after'.
+01_beat_align	32.952	36.244	3.292	0.1			
+06_iconic_m	36.244	37.568	1.324	0.6	back	The right hand, held in a relaxed, open shape with the palm facing inwards near the right shoulder, moves backward away from the body. The left hand remains stationary near the waist.	The gesture indicates a return to a previous location or state, physically representing the direction 'back'.
+01_beat_align	37.568	38.94	1.372	0.1			
+08_metaphoric_l	38.94	39.94	1.0	0.8	but	A two-handed symmetrical gesture where both hands, held in a relaxed open shape with palms facing each other, start in front of the chest and then quickly flick outwards and slightly downwards, away from the midline of the body.	This gesture metaphorically 'pushes aside' or dismisses a previous idea to introduce a contrasting point, reinforcing the contrastive function of the word 'but'.
+01_beat_align	39.94	56.827	16.887	0.1			
+01_beat_align	59.459	60.431	0.972	0.1			
+04_deictic_h	60.431	62.28	1.849	0.4	above	Both hands are raised symmetrically above the head. The index fingers are extended and pointing upwards and slightly outwards, while the other fingers are curled. The palms face forward. The movement is a sharp, upward thrust.	The gesture adds strong emphasis to the word 'time', signifying a pivotal or important moment, as if pointing to a specific point in time or a higher authority.
+01_beat_align	62.28	63.16	0.88	0.1			
+01_beat_align	67.659	71.0	3.341	0.1			

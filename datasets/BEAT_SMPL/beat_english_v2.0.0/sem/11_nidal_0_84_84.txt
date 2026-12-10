@@ -1,0 +1,8 @@
+01_beat_align	0	24.785	24.785	0.1			
+01_beat_align	25.994	30.223	4.229	0.1			
+04_deictic_h	30.223	31.535	1.312	0.4	I	The right hand, with a flat palm facing inward and fingers pointing up, is brought to the center of the chest.	This is a deictic gesture used to refer to oneself, the speaker.
+01_beat_align	31.535	39.369	7.834	0.1			
+06_iconic_m	39.369	39.994	0.625	0.6	stay	This is a bimanual, symmetric gesture. Both hands, with open palms facing forward, push slightly forward and downward from the waist to the lower abdomen area and then hold the position.	The gesture acts as a command to stop or remain in place, reinforcing the verbal command to 'stay'.
+01_beat_align	39.994	40.423	0.429	0.1			
+06_iconic_m	40.423	41.202	0.779	0.6	staying	Both hands, with palms facing downwards, move down and slightly out in front of the lower torso, coming to a firm stop.	The gesture emphasizes the concept of remaining in a fixed position or state, grounding the idea of 'staying'.
+01_beat_align	41.202	71.0	29.798	0.1			

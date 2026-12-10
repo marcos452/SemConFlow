@@ -1,0 +1,9 @@
+01_beat_align	0	21.389	21.389	0.1			
+01_beat_align	23.035	35.869	12.834	0.1			
+01_beat_align	38.056	45.202	7.146	0.1			
+06_iconic_m	45.202	46.452	1.25	0.6	sit	The right hand, with the index and middle fingers extended downwards and the palm facing down, makes a short, sharp downward motion. The left hand is held in a similar position but remains relatively static.	This gesture iconically represents the action of sitting down, where the two extended fingers symbolize a person's legs being placed onto a surface like a chair.
+01_beat_align	46.452	61.994	15.542	0.1			
+06_iconic_m	61.994	62.869	0.875	0.6	overall	A two-handed symmetrical gesture where both hands, with palms facing down, start in front of the upper chest and sweep outwards and downwards in a large arc, ending at about waist level and to the sides of the body.	This gesture visually represents an encompassing or summarizing idea, signifying concepts like "in general," "the big picture," or "all things considered."
+01_beat_align	62.869	69.931	7.062	0.1			
+08_metaphoric_l	69.931	71.369	1.438	0.8	friend	Both hands are raised in front of the chest with palms facing each other. The index fingers on both hands are extended and hooked. The hands move towards each other, and the right index finger hooks over the left. Then, the hands switch so the left index finger hooks over the right, symbolizing two people linking together.	This is the American Sign Language (ASL) sign for 'friend', representing the bond and connection between two people.
+01_beat_align	71.369	72.0	0.631	0.1			

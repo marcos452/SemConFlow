@@ -1,0 +1,13 @@
+01_beat_align	0	1.601	1.601	0.1			
+01_beat_align	2.014	4.973	2.959	0.1			
+01_beat_align	5.559	9.693	4.134	0.1			
+01_beat_align	10.993	17.27	6.277	0.1			
+08_metaphoric_l	17.27	18.181	0.911	0.8	turning	Both hands are held in front of the chest, with palms facing each other and fingers slightly cupped. They move in a circular, alternating motion, rotating around a central point, as if turning a small wheel or rolling an object between them.	This gesture illustrates the physical action of rotating or turning something.
+01_beat_align	18.181	27.982	9.801	0.1			
+01_beat_align	28.982	32.723	3.741	0.1			
+09_metaphoric_m	32.723	34.348	1.625	0.9	formed	Both hands, with fingers slightly curved and pointing upwards, move symmetrically inwards in front of the chest until the fingers interlace, as if bringing something together or shaping it.	The gesture visually represents the act of coming together, combining, or creating a single entity from multiple parts, directly illustrating the word 'formed'.
+01_beat_align	34.348	35.764	1.416	0.1			
+09_metaphoric_m	37.119	39.204	2.085	0.9	marrying	Both hands are brought together symmetrically in front of the upper chest. The palms face each other, and the fingers interlock or clasp together.	This gesture iconically represents the joining of two people, symbolizing union, partnership, or the act of marriage itself.
+01_beat_align	37.09	49.777	12.687	0.1			
+08_metaphoric_l	49.777	50.777	1.0	0.8	story	Both hands are held up in front of the chest with palms facing each other. In a symmetrical and alternating motion, the hands move apart and then back towards each other, mimicking the action of weaving or unfolding a narrative.	This gesture metaphorically represents the unfolding or telling of a narrative, with the hands weaving the different parts of the story together.
+01_beat_align	50.777	61.518	10.741	0.1			

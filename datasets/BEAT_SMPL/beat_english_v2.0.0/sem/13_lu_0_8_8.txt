@@ -1,0 +1,15 @@
+01_beat_align	0	14.884	14.884	0.1			
+03_deictic_m	14.884	15.884	1.0	0.3	money	A right-handed gesture where the hand is held up near the shoulder, palm facing left. The thumb repeatedly rubs back and forth across the tips of the index and middle fingers.	This gesture is a conventional sign for money, mimicking the action of rubbing coins or bills together.
+01_beat_align	15.884	28.198	12.314	0.1			
+07_iconic_h	28.198	29.198	1.0	0.7	boost	This is a two-handed, asymmetric gesture. The right hand, in a closed or grasping shape, starts near the right shoulder and performs a short, quick upward thrust. Simultaneously, the left hand is held high above the head in a static, open-palm position.	The gesture visually represents the concept of lifting or increasing something, directly illustrating the meaning of 'boost'.
+01_beat_align	29.198	34.577	5.379	0.1			
+07_iconic_h	34.577	36.136	1.559	0.7	remix	Both hands, with fingers slightly curled and palms facing each other, are held in front of the chest. They perform a symmetrical, circular mixing motion, as if shuffling or combining invisible objects.	The gesture mimes the action of mixing or combining elements, directly illustrating the concept of a 'remix'.
+01_beat_align	36.136	37.806	1.67	0.1			
+01_beat_align	39.301	46.535	7.234	0.1			
+04_deictic_h	46.535	47.118	0.583	0.4	I	Both hands are held symmetrically in front of the upper chest, with palms facing inwards towards the body. The hands make a slight, brief movement towards the center of the chest.	This is a deictic gesture used to refer to the self, indicating 'me' or 'myself'.
+01_beat_align	47.118	50.25	3.132	0.1			
+01_beat_align	51.25	53.405	2.155	0.1			
+08_metaphoric_l	53.405	54.014	0.609	0.8	rap	A symmetric two-handed gesture where both hands, with palms facing up, move upwards and slightly forwards from a low starting position near the hips to about waist level.	This gesture acts as a beat, emphasizing the word and presenting the concept as something being offered or brought forward.
+01_beat_align	54.014	55.282	1.268	0.1			
+04_deictic_h	55.282	56.077	0.795	0.4	my	With both hands open and palms facing inward towards the body, the hands move simultaneously to touch the upper chest.	This gesture indicates self-reference, corresponding to the pronoun 'my' and signifying ownership or personal connection.
+01_beat_align	56.077	68.0	11.923	0.1			

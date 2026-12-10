@@ -1,0 +1,22 @@
+01_beat_align	0	3.963	3.963	0.1			
+10_metaphoric_h	3.963	4.963	1.0	1.0	big	A two-handed symmetrical gesture where both hands, in a claw-like shape with palms facing each other, start in front of the chest and move outwards and slightly upwards, away from each other, as if outlining a large object.	To indicate a large size, dimension, or volume.
+01_beat_align	4.963	8.769	3.806	0.1			
+06_iconic_m	8.769	10.389	1.62	0.6	going	The right hand, in a relaxed, slightly open shape, moves from near the right side of the chest outward and slightly downward to the right, away from the body. The left hand remains relatively still.	The gesture illustrates the concept of movement away from the current location, reinforcing the idea of departure or travel.
+01_beat_align	10.389	13.759	3.37	0.1			
+10_metaphoric_h	13.759	14.759	1.0	1.0	huge	This is a two-handed symmetrical gesture. Both hands, with fingers spread, start close together in front of the chest. They then move outwards and slightly upwards away from each other, expanding the space between them as if outlining a large object.	To illustrate or emphasize something of great size, scale, or magnitude.
+01_beat_align	14.759	15.978	1.219	0.1			
+01_beat_align	20.014	20.16	0.146	0.1			
+07_iconic_h	20.16	21.652	1.492	0.7	performing	Both hands are held up in front of the upper chest, with palms facing each other. They move in small, alternating, circular motions.	The gesture illustrates the concept of an ongoing action or activity, representing the continuous nature of 'performing'.
+01_beat_align	21.652	31.761	10.109	0.1			
+01_beat_align	32.761	34.192	1.431	0.1			
+01_beat_align	35.369	35.559	0.19	0.1			
+07_iconic_h	35.559	36.559	1.0	0.7	taking	Both hands, with palms facing each other and fingers slightly curled, move symmetrically inward from a position in front of the chest, as if grasping an object and bringing it closer to the body.	The gesture visually represents the action of taking, grasping, or receiving an object and bringing it into one's possession.
+01_beat_align	36.559	37.035	0.476	0.1			
+09_metaphoric_m	37.035	38.507	1.472	0.9	happy	A symmetric two-handed gesture where both hands, with palms facing up and slightly inward, start near the lower chest and move upwards and outwards in a broad, expansive arc.	This open and upward gesture metaphorically represents the idea of presenting, offering, or spreading the positive feeling of happiness to others.
+01_beat_align	38.507	38.653	0.146	0.1			
+07_iconic_h	38.653	39.653	1.0	0.7	one	The right hand, with the palm facing down, moves forward and slightly downward from the right side of the chest, as if placing an object onto a surface in front of the body.	The gesture illustrates the action of placing one object on top of another, directly representing the preposition 'onto'.
+01_beat_align	39.653	45.869	6.216	0.1			
+01_beat_align	46.931	47.494	0.563	0.1			
+01_beat_align	48.785	50.309	1.524	0.1			
+07_iconic_h	50.309	51.785	1.476	0.7	arguing	A two-handed symmetrical gesture where both hands are held up at shoulder height to the sides of the body. The index fingers are extended while the other fingers are curled, with the palms facing each other. The hands perform a short, repetitive up-and-down shaking motion from the wrists.	This gesture emphasizes the act of making a point or counterpoint in a heated discussion, suggesting a back-and-forth exchange or a scolding tone.
+01_beat_align	51.785	58	6.215	0.1			

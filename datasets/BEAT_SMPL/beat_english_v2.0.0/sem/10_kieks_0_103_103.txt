@@ -1,0 +1,11 @@
+01_beat_align	0	13.091	13.091	0.1			
+01_beat_align	14.091	25.284	11.193	0.1			
+09_metaphoric_m	25.284	26.926	1.642	0.9	scared	Both hands are brought up simultaneously and quickly to the upper chest area. The palms face inward towards the body in a protective, startled motion.	This gesture is a conventional representation of being frightened, shocked, or startled. It mimics an instinctive, self-protective reaction to a perceived threat.
+01_beat_align	26.926	40.535	13.609	0.1			
+09_metaphoric_m	40.535	42.409	1.874	0.9	exaggerating	Both hands are raised symmetrically to shoulder height, positioned to the sides of the body. The palms face forward with the fingers spread apart. The hands are held in this static, defensive-like posture.	This gesture is used to add emphasis and sincerity to the statement, as if to ward off disbelief or skepticism from the listener. It reinforces the claim that the speaker is being truthful and not overstating the facts.
+01_beat_align	42.409	54.223	11.814	0.1			
+06_iconic_m	54.223	57.389	3.166	0.6	shut	Both hands, shaped as if gripping an object with palms facing each other, are held in front of the chest. They then move rapidly and symmetrically back and forth horizontally, mimicking the action of shaking something.	The gesture literally depicts the action of shaking an object, reinforcing the verb 'shook'.
+01_beat_align	57.389	57.827	0.438	0.1			
+09_metaphoric_m	57.827	58.952	1.125	0.9	horrible	The speaker raises both hands symmetrically to shoulder level in front of the upper chest. The hands are held in a tense, slightly clawed shape with palms facing inwards. As the word is spoken, the hands make a small, sharp, recoil-like movement forward and slightly upward.	This gesture expresses a strong feeling of disgust, repulsion, or aversion, as if physically recoiling from something unpleasant.
+01_beat_align	58.952	60.717	1.765	0.1			
+01_beat_align	61.717	64.0	2.283	0.1			

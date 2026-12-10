@@ -1,0 +1,17 @@
+01_beat_align	0	5.098	5.098	0.1			
+03_deictic_m	5.098	6.119	1.021	0.3	I	A two-handed gesture where both hands move inwards from the sides to the center of the chest. The right hand forms a pointing shape with the index finger extended, pointing directly at the chest. The left hand is more relaxed and open, mirroring the movement towards the chest.	To refer to oneself, meaning 'I' or 'me'.
+01_beat_align	6.119	10.056	3.937	0.1			
+08_metaphoric_l	10.056	12.148	2.092	0.8	but	Both hands, with palms facing upwards and slightly inwards, start close together in front of the lower chest. They then move symmetrically outwards and slightly upwards in a quick, expansive motion.	This gesture is used to introduce a contrasting point or an opposing idea. The outward movement creates a metaphorical space to present a new or different piece of information, signaling a shift in the discourse.
+01_beat_align	12.148	12.431	0.283	0.1			
+08_metaphoric_l	12.431	13.223	0.792	0.8	or	A two-handed symmetrical gesture where both hands, with palms facing up, move outwards and slightly upwards from the center of the body at waist level.	The gesture presents two distinct options or alternatives, corresponding to the function of the word 'or'.
+01_beat_align	13.223	17.431	4.208	0.1			
+08_metaphoric_l	17.431	19.223	1.792	0.8	University	Both hands, with open palms facing each other, start at the sides of the chest and move inwards in a symmetrical arc, closing as they come together in front of the chest.	The gesture metaphorically represents an institution or a central place of gathering, such as a university, by outlining a space or structure in front of the body.
+01_beat_align	19.223	34.369	15.146	0.1			
+01_beat_align	37.827	38.452	0.625	0.1			
+01_beat_align	40.889	46.702	5.813	0.1			
+02_deictic_l	46.702	48.785	2.083	0.2	behind	The right hand, with an open palm and slightly curled fingers, sweeps from the front of the body backward and to the right, as if pushing something behind the speaker. The left hand makes a smaller, similar motion on its side.	The gesture physically illustrates the spatial concept of 'behind,' indicating a location in the back or out of sight.
+01_beat_align	48.785	56.285	7.5	0.1			
+08_metaphoric_l	56.285	58.16	1.875	0.8	interest	Both hands, with fingers slightly spread and palms facing inwards, move symmetrically from the sides of the chest towards the center, as if gathering something towards the body.	The gesture of pulling something towards the chest metaphorically represents taking something in or holding it close, emphasizing the personal and deeply-felt nature of the 'interest'.
+01_beat_align	58.16	70.369	12.209	0.1			
+03_deictic_m	70.369	71.598	1.229	0.3	back	The right hand, held in a relaxed, open shape with the palm facing inward, starts in front of the right side of the torso and makes a short, distinct movement backward.	The gesture indicates a movement or reference to a point in the past or a location behind the speaker.
+01_beat_align	71.598	76.327	4.729	0.1			

@@ -1,0 +1,6 @@
+01_beat_align	0	15.931	15.931	0.1			
+07_iconic_h	15.931	18.702	2.771	0.7	something	The speaker uses their right hand to perform the gesture. The index and middle fingers are extended, pointing forward with the palm facing down, while the other fingers are curled. The hand moves forward and across the body from right to left, with the two extended fingers making an alternating 'walking' motion, as if they were legs. The left hand is held stationary in a relaxed, open position near the chest.	The gesture visually represents the physical act of walking, with the two fingers mimicking the movement of legs.
+10_metaphoric_h	8.113	9.113	1.0	1.0	walk	A static, bimanual gesture is held. Both hands are raised to the upper chest level, with the left hand slightly above the right. The hands are in a relaxed, slightly open shape with the palms oriented towards each other.	The gesture is a static pose and does not illustrate the action of walking. Its function is likely pragmatic, such as holding focus or marking a narrative beat, rather than conveying semantic meaning related to the word.
+01_beat_align	18.702	35.6	16.898	0.1			
+01_beat_align	36.6	38.595	1.995	0.1			
+01_beat_align	39.202	58.0	18.798	0.1			

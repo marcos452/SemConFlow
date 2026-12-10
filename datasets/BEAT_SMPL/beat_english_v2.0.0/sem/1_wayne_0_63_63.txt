@@ -1,0 +1,13 @@
+01_beat_align	0	6.639	6.639	0.1			
+04_deictic_h	6.639	7.368	0.729	0.4	seven	The right hand, held in a relatively open shape with the palm facing left, performs a small, quick upward and outward flick in front of the right chest. The left hand remains relatively still in front of the chest.	The gesture serves to emphasize the number 'seven' as part of an enumeration or list.
+01_beat_align	7.368	10.598	3.23	0.1			
+04_deictic_h	10.598	11.598	1.0	0.4	two	This is a two-handed, asymmetric gesture. The left hand is raised to the left of the chest, palm facing forward, with the index and middle fingers extended upwards to represent the number 'two'. Simultaneously, the right hand is raised to the right of the chest, forming the number 'one' with the index finger pointing up. The hands move apart from a central starting position.	The gesture represents the number two, likely used for enumeration or to list a second point.
+01_beat_align	11.598	20.972	9.374	0.1			
+04_deictic_h	20.972	21.618	0.646	0.4	first	Both hands, with fingers loosely curled and palms facing each other, are held in front of the chest. They perform a small, symmetrical twisting or manipulating motion, as if shaping an object between them.	This gesture visually represents the act of creating, forming, or constructing something.
+01_beat_align	21.618	27.971	6.353	0.1			
+10_metaphoric_h	27.971	29.952	1.981	1.0	steadily	The right hand, in a relaxed, slightly open shape with the palm facing inwards, moves in a slow, smooth, horizontal arc from the right side of the chest across to the left. The left hand remains relatively still near the center of the chest.	The gesture visually represents a slow, continuous, and controlled progression or action, embodying the concept of steadiness.
+01_beat_align	29.952	34.015	4.063	0.1			
+01_beat_align	35.015	44.91	9.895	0.1			
+01_beat_align	45.889	48.287	2.398	0.1			
+07_iconic_h	48.287	49.452	1.165	0.7	communicate	Both hands are held up in front of the mouth, with palms facing each other. They then move alternately back and forth in a repetitive motion, with one hand moving forward as the other moves back.	This gesture iconically represents the act of speaking or the back-and-forth flow of conversation, directly illustrating the concept of communication.
+01_beat_align	49.452	51.0	1.548	0.1			

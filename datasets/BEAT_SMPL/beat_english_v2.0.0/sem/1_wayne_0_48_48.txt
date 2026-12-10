@@ -1,0 +1,7 @@
+01_beat_align	0	1.76	1.76	0.1			
+01_beat_align	3.427	11.113	7.686	0.1			
+10_metaphoric_h	11.113	12.113	1.0	1.0	amazing	This is a symmetrical two-handed gesture. Both hands, with fingers spread and palms facing forward, are raised upwards and outwards from the body to approximately shoulder height.	This expansive gesture visually represents a feeling of awe, wonder, or great surprise, amplifying the positive and impactful nature of the word 'amazing'.
+01_beat_align	12.113	18.646	6.533	0.1			
+01_beat_align	19.646	32.182	12.536	0.1			
+06_iconic_m	32.182	32.994	0.812	0.6	global	Both hands are raised to shoulder level with palms facing each other. They then move back and forth in a small, repetitive motion, as if rubbing them together.	The gesture represents the act of rubbing hands together to generate heat, literally 'warming' them.
+01_beat_align	32.994	54.0	21.006	0.1			

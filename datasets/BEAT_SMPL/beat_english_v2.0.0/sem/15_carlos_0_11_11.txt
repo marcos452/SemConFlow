@@ -1,0 +1,13 @@
+01_beat_align	0	2.179	2.179	0.1			
+09_metaphoric_m	2.179	2.702	0.523	0.9	favorite	The right hand, with the middle finger extended and the other fingers curled towards the palm, taps the center of the chest twice. The palm is oriented towards the body. The left hand is held in a similar position near the chest but remains relatively still.	This gesture is the American Sign Language (ASL) sign for 'favorite' or 'prefer', indicating a strong liking or preference for something.
+01_beat_align	2.702	3.389	0.687	0.1			
+03_deictic_m	3.389	4.764	1.375	0.3	my	Both hands, with palms facing inward towards the body, move simultaneously to touch the upper chest.	This is a deictic gesture pointing to the self, indicating possession or self-reference, equivalent to saying 'me' or 'mine'.
+01_beat_align	4.764	12.45	7.686	0.1			
+09_metaphoric_m	12.45	13.45	1.0	0.9	inspirational	Both hands, with palms facing upwards, move simultaneously from near the lower torso upwards and outwards in a broad, open arc, ending at about chest height and away from the body.	This expansive and open gesture visually represents something uplifting, grand, or being presented, which aligns with the abstract concept of inspiration.
+01_beat_align	13.45	17.639	4.189	0.1			
+07_iconic_h	17.639	18.361	0.722	0.7	computer	Both hands are held symmetrically in front of the lower chest, palms facing downwards with fingers slightly curved and spread apart. The fingers then perform a rapid, alternating wiggling or tapping motion, mimicking the action of typing on a keyboard.	The gesture represents the act of typing on a keyboard, which is a common action associated with using a computer.
+01_beat_align	18.361	38.419	20.058	0.1			
+09_metaphoric_m	38.419	39.419	1.0	0.9	healthier	The right hand is raised to shoulder height in front of the right side of the chest, forming a thumbs-up gesture with the thumb pointing upwards and the palm facing inwards. The left hand rests near the waist. The pose is held statically.	This gesture signifies positivity, approval, or that something is good. In this context, it affirms that being 'healthier' is a positive state or goal.
+01_beat_align	39.419	39.889	0.47	0.1			
+09_metaphoric_m	39.889	41.014	1.125	0.9	energetic	With both hands held in front of the chest, they are thrust outwards and slightly upwards in a quick, expansive, and symmetric motion.	The gesture metaphorically represents a burst of energy or vitality, emphasizing the quality of being energetic.
+01_beat_align	41.014	44.783	3.769	0.1			

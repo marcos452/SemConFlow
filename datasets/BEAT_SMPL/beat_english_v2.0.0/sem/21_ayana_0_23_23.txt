@@ -1,0 +1,35 @@
+01_beat_align	0	1.431	1.431	0.1			
+03_deictic_m	1.431	2.764	1.333	0.3	I	The right hand, with the index finger extended and other fingers curled, moves from the right side of the upper chest to tap or point at the center of the chest. The palm is oriented towards the body.	The gesture indicates the speaker themselves, reinforcing the pronoun 'I'.
+01_beat_align	2.764	3.035	0.271	0.1			
+01_beat_align	4.869	5.223	0.354	0.1			
+08_metaphoric_l	5.223	7.098	1.875	0.8	octopus	This is a two-handed, symmetric gesture. Both hands are held in front of the chest, palms down, with fingers spread and slightly curled. The hands move outwards and slightly downwards from a central point while the fingers wiggle.	The gesture imitates the wiggling tentacles of an octopus to represent the animal.
+01_beat_align	7.098	11.369	4.271	0.1			
+08_metaphoric_l	11.369	12.494	1.125	0.8	time	The right hand, with the index finger extended and other fingers curled, moves to tap the left wrist, which is held up in front of the chest.	The gesture indicates the concept of 'time' by mimicking the action of checking or pointing to a wristwatch.
+07_iconic_h	12.389	16.098	3.709	0.7	waiking	Both hands, with fingers slightly curled and palms facing each other, are held in front of the chest. They perform a small, alternating forward and backward motion, mimicking the arm swing of walking.	The gesture visually represents the physical act of walking.
+01_beat_align	12.494	16.723	4.229	0.1			
+03_deictic_m	16.723	18.408	1.685	0.3	in	Both hands, with fingers slightly curled and palms facing each other, are held in front of the upper chest. They perform a small, symmetric movement, drawing slightly closer together.	The gesture represents the concept of containment or being located within a specific place, reinforcing the word 'in'.
+01_beat_align	18.408	20.931	2.523	0.1			
+01_beat_align	22.785	22.931	0.146	0.1			
+06_iconic_m	22.931	24.452	1.521	0.6	good	The right hand forms a thumbs-up gesture, with the thumb pointing upwards and the palm facing inwards. The hand is held in front of the right side of the chest and makes a short, upward and forward motion. The left hand remains relatively still near the center of the chest.	This is a conventional 'thumbs-up' gesture, used to signify approval, positivity, or that something is good.
+04_deictic_h	24.535	25.056	0.521	0.4	I	The right hand, with what appears to be an extended index finger, moves from a slightly lowered position up to point at the center of the chest. The left arm remains relatively still at the side.	This gesture is a form of self-reference, indicating the speaker themselves.
+01_beat_align	24.452	25.035	0.583	0.1			
+08_metaphoric_l	25.035	27.119	2.084	0.8	why	Both hands, with open palms facing upwards and fingers slightly spread, are raised to shoulder level and moved slightly outwards from the body in a symmetrical shrugging motion.	The gesture is a classic shrug, used to pose a rhetorical question or express a sense of 'why not?' or 'what's the alternative?'. It conveys a feeling of obviousness or acceptance.
+01_beat_align	27.119	27.619	0.5	0.1			
+08_metaphoric_l	27.619	28.223	0.604	0.8	now	The right hand is held up at chest level with the index finger extended and pointing forward and slightly to the left. The palm is oriented towards the left. As the word is spoken, the hand makes a very small, sharp downward flick.	The gesture points to the current topic or moment being discussed, adding emphasis to the word 'now'.
+01_beat_align	28.223	28.827	0.604	0.1			
+08_metaphoric_l	28.827	33.598	4.771	0.8	not	The right hand, with fingers initially together and palm facing left, sweeps from left to right across the chest. As it moves, the hand opens with fingers spread and the palm turns to face forward. The left hand remains relatively still in front of the left side of the chest.	This gesture is a clear sign of negation, emphasizing the word 'not'. It acts as a visual representation of 'no' or 'stop'.
+01_beat_align	33.598	33.702	0.104	0.1			
+06_iconic_m	33.702	35.035	1.333	0.6	second	Both hands, held in front of the chest with palms facing each other, move symmetrically outwards to the sides.	The gesture emphasizes the introduction of the second point in a list, presenting it as a new item for consideration.
+01_beat_align	35.035	35.494	0.459	0.1			
+01_beat_align	50.327	50.535	0.208	0.1			
+06_iconic_m	50.535	52.264	1.729	0.6	coughed	The right hand, formed into a loose fist, is brought up to the mouth area. Simultaneously, the upper torso and head jerk forward and slightly downward in a convulsive motion, mimicking the physical action of a cough.	This gesture pantomimes the physical act of coughing, visually representing the action being described in the speech.
+01_beat_align	52.264	53.952	1.688	0.1			
+06_iconic_m	53.952	56.119	2.167	0.6	burning	The right hand is raised to shoulder level, to the right of the head, with the palm facing forward. The fingers are spread and wiggle rapidly, mimicking the flickering motion of flames. The left hand remains resting on the hip.	The gesture visually represents the flickering quality of flames, illustrating the nature of a 'burning' sensation.
+01_beat_align	56.119	58.556	2.437	0.1			
+09_metaphoric_m	58.556	60.535	1.979	0.9	super	The right hand, held up at shoulder level, forms a pinch shape with the thumb and index finger. The palm faces left as the hand performs a small, quick upward flick. The left hand remains resting near the waist.	This gesture, often called a 'chef's kiss', is used to emphasize that something is excellent, perfect, or delicious.
+01_beat_align	60.535	61.389	0.854	0.1			
+03_deictic_m	61.389	62.931	1.542	0.3	back	The right hand, with the index finger extended upwards and other fingers curled, is held near the right shoulder with the palm facing inwards. It performs a short, quick flicking motion backward, towards the shoulder. The left hand remains relatively still near the waist.	The gesture indicates a location behind the speaker, referring to a place of origin or a point in the past.
+01_beat_align	62.931	63.389	0.458	0.1			
+08_metaphoric_l	63.389	65.431	2.042	0.8	terrified	Both hands are raised symmetrically to shoulder level in front of the body. The fingers are spread wide and the palms face forward, as if pushing something away or warding off a threat. The hands exhibit a slight, quick trembling motion.	This gesture is a classic, almost pantomimic representation of fear, shock, or being startled. It acts as a defensive or protective posture, as if creating a barrier against a perceived threat, strongly conveying the emotion of terror.
+01_beat_align	65.431	70.556	5.125	0.1			
+09_metaphoric_m	70.556	72.952	2.396	0.9	intelligent	The right hand, with the index finger extended and pointing upwards, is brought up to tap the side of the head at the temple. The left hand remains resting on the hip.	The gesture points to the head, the metaphorical seat of thought and intellect, to emphasize the concept of intelligence or being smart.

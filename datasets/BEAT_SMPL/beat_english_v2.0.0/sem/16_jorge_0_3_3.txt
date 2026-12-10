@@ -1,0 +1,13 @@
+01_beat_align	0	5.546	5.546	0.1			
+08_metaphoric_l	5.546	6.994	1.448	0.8	dream	The speaker raises their right hand, formed into a fist with the palm facing inward, and places it on their right chest area. The left hand remains relatively still at their side.	This gesture of placing a hand on the chest signifies that the 'dream' is something deeply personal, heartfelt, and important to the speaker.
+01_beat_align	6.994	9.035	2.041	0.1			
+05_iconic_l	9.035	10.231	1.196	0.5	journalist	The right hand, shaped as if holding a small cylindrical object like a microphone, is raised and held in front of the right side of the mouth. The palm faces inwards towards the body. The left hand remains down by the side.	This gesture iconically represents a journalist holding a microphone to conduct an interview or report, symbolizing the act of speaking to an audience or gathering information.
+01_beat_align	10.231	13.098	2.867	0.1			
+09_metaphoric_m	13.098	14.596	1.498	0.9	truth	In a symmetrical motion, both hands move downwards from the upper abdomen to the waist level, ending with open palms facing upwards.	This gesture of open, upturned palms often signifies openness, sincerity, and presenting something for consideration. In this context, it metaphorically represents the 'truth' as something to be revealed or offered openly.
+01_beat_align	14.596	28.4	13.804	0.1			
+08_metaphoric_l	28.4	29.4	1.0	0.8	prossess	The right hand, with a slightly cupped shape and the palm facing inward, moves from the right side of the body in a smooth arc towards the center of the chest. The left hand remains stationary at the side.	This gesture of bringing something towards the chest often signifies taking possession, embracing, or internalizing a concept or object. It represents holding something close and making it one's own.
+08_metaphoric_l	25.982	27.16	1.178	0.8	journalist	No discernible gesture is made. The figure remains in a neutral standing position with both arms hanging down at the sides.	The absence of a gesture indicates a neutral or resting state, with no specific meaning conveyed through body language.
+01_beat_align	29.4	39.139	9.739	0.1			
+08_metaphoric_l	39.139	40.21	1.071	0.8	different	Both hands, with fingers slightly spread and palms facing forward, start close together in front of the lower torso. They then move symmetrically outward and apart to the sides.	The gesture visually represents the concept of separation or distinction, reinforcing the idea of multiple, distinct items or components.
+01_beat_align	40.21	42.056	1.846	0.1			
+01_beat_align	44.28	56.0	11.72	0.1			

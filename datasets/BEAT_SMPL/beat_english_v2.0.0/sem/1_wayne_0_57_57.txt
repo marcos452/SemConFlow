@@ -1,0 +1,15 @@
+01_beat_align	0	2.827	2.827	0.1			
+01_beat_align	3.952	5.234	1.282	0.1			
+07_iconic_h	5.234	6.234	1.0	0.7	biggest	This is a two-handed symmetrical gesture. Both hands, in a relaxed C-shape with palms facing each other, start close together in front of the chest. They then move outwards and slightly upwards to the sides, as if outlining the shape of a large, round object.	The gesture visually represents and emphasizes the concept of a large size or scale.
+01_beat_align	6.234	17.237	11.003	0.1			
+07_iconic_h	17.237	18.139	0.902	0.7	hanging	The right hand is raised to the right side of the head, with the fingers curled into a C-shape and the palm facing down, as if gripping something from above. The hand is then held stationary in this position, while the left hand remains near the chest.	The gesture visually represents the action or state of being suspended from a point above.
+01_beat_align	18.139	23.827	5.688	0.1			
+01_beat_align	25.327	28.14	2.813	0.1			
+07_iconic_h	28.14	29.14	1.0	0.7	big	A two-handed symmetrical gesture where the hands, with palms facing each other, start close together in front of the chest and then move horizontally apart to the sides, outlining a large space.	The gesture visually represents the concept of 'big' by outlining a large size or expanse.
+01_beat_align	29.14	34.368	5.228	0.1			
+01_beat_align	35.368	44.501	9.133	0.1			
+04_deictic_h	44.501	45.501	1.0	0.4	three	The gesture is performed with the right hand, which is held up in front of the right side of the chest. The hand forms the number three by extending the thumb, index, and middle fingers, while the ring and pinky fingers are curled down. The palm is oriented towards the left. The hand moves slightly forward and upward as the number is presented. The left hand remains in a relaxed, slightly clenched position near the chest.	The gesture visually represents the quantity 'three'.
+01_beat_align	45.501	45.867	0.366	0.1			
+07_iconic_h	45.867	46.639	0.772	0.7	big	A two-handed symmetrical gesture where both open hands, with palms facing each other, start close together in front of the chest and then move horizontally outwards and away from each other, as if outlining the sides of a large object.	To indicate something is large, wide, or of a significant size.
+01_beat_align	46.639	47.936	1.297	0.1			
+01_beat_align	48.936	53.0	4.064	0.1			

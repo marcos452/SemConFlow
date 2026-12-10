@@ -1,0 +1,13 @@
+01_beat_align	0	4.535	4.535	0.1			
+07_iconic_h	4.535	5.369	0.834	0.7	got	The right hand, held in front of the right side of the chest with the palm facing inwards, quickly closes from a slightly open shape into a grasping fist while moving slightly down and towards the body. The left hand remains relatively still near the left chest.	The gesture represents the act of acquiring, possessing, or understanding something, as if physically grasping it.
+01_beat_align	5.369	42.733	37.364	0.1			
+06_iconic_m	42.733	43.733	1.0	0.6	inside	A two-handed gesture where the right hand forms a cupped shape in front of the torso, palm up, creating a container. The left hand, with fingers held together, moves from the left and is placed down into the cupped right hand.	The gesture visually represents the concept of one object being placed within another, signifying containment or being enclosed.
+01_beat_align	43.733	44.749	1.016	0.1			
+09_metaphoric_m	44.749	45.744	0.995	0.9	However	A symmetric, two-handed gesture. Starting with open palms facing upwards near the center of the body at waist level, both hands move outwards and slightly upwards to the sides.	This gesture is used to introduce a contrasting point or to set aside a previous statement to present an alternative idea, metaphorically separating two concepts.
+01_beat_align	45.744	54.092	8.348	0.1			
+04_deictic_h	54.092	55.744	1.652	0.4	I	The right hand, with the index finger extended and palm facing inward, moves from the right side of the chest to point towards the center of the chest.	The gesture indicates the speaker is referring to themself, reinforcing the pronoun 'I'.
+01_beat_align	55.744	58.779	3.035	0.1			
+01_beat_align	59.952	60.247	0.295	0.1			
+09_metaphoric_m	60.247	61.494	1.247	0.9	usually	With both hands held in front of the upper torso, palms facing up and slightly inward, the speaker performs a small, symmetric gesture, moving both hands slightly up and out.	The gesture emphasizes the word 'usually,' highlighting the habitual or typical nature of the statement being made. The open-handed posture can also convey presenting a fact or idea.
+01_beat_align	61.494	73.485	11.991	0.1			
+01_beat_align	74.764	78.0	3.236	0.1			

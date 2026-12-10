@@ -1,0 +1,9 @@
+01_beat_align	0	20.097	20.097	0.1			
+09_metaphoric_m	20.097	21.097	1.0	0.9	find	The speaker performs a symmetrical two-handed gesture. Both hands, held in a relaxed, slightly curled shape, move forward and slightly outward from a starting position in front of the lower torso, with palms oriented towards each other and slightly upward.	The gesture represents the act of searching for and locating or presenting something, as if reaching out to grasp or identify it.
+01_beat_align	21.097	54.151	33.054	0.1			
+09_metaphoric_m	54.151	54.931	0.78	0.9	core	A two-handed, symmetrical gesture where both hands, starting open with palms facing each other in front of the chest, move slightly forward and close into a grasping shape.	The gesture directly illustrates the action of taking hold of or seizing something with both hands.
+01_beat_align	54.931	57.806	2.875	0.1			
+09_metaphoric_m	57.806	58.91	1.104	0.9	environment	Both hands, with open palms and spread fingers facing forward, start near the lower chest and sweep outwards and upwards in a large, symmetrical, encompassing motion.	The gesture visually represents a large, all-encompassing space, corresponding to the meaning of 'environment' as one's surroundings or the world at large.
+01_beat_align	58.91	68.785	9.875	0.1			
+04_deictic_h	68.785	69.617	0.832	0.4	me	The right hand, with a flat palm facing inward and fingers pointing up, moves from the side to tap the center of the chest.	This is a deictic gesture indicating the speaker, meaning 'myself'.
+01_beat_align	69.617	81.361	11.744	0.1			

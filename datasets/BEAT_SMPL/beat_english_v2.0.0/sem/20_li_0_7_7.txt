@@ -1,0 +1,17 @@
+01_beat_align	0	0.619	0.619	0.1			
+01_beat_align	4.285	6.66	2.375	0.1			
+07_iconic_h	6.66	7.591	0.931	0.7	cooking	Both hands are held out in front of the body at waist level with palms facing up. They move in small, alternating circular motions, mimicking the action of stirring something in a bowl.	The gesture represents the action of stirring, a common activity associated with cooking.
+01_beat_align	7.591	11.865	4.274	0.1			
+06_iconic_m	11.865	12.681	0.816	0.6	abroad	The right hand, with the index finger extended and other fingers curled, is held at shoulder height to the right of the body. It moves slightly upwards and outwards, pointing away to the right. The left hand is held in a similar but more static pointing pose closer to the body.	The gesture indicates a location that is distant or 'over there,' reinforcing the concept of being in a foreign country or away from the speaker's current location.
+01_beat_align	12.681	13.535	0.854	0.1			
+08_metaphoric_l	13.535	14.514	0.979	0.8	necessary	A two-handed symmetrical gesture. Both hands, with fingers slightly bent and palms facing each other, start apart at chest level and move inward towards each other in a short, sharp motion.	This gesture emphasizes the importance or indispensability of the concept being discussed, underscoring that it is a required or essential point.
+04_deictic_h	14.611	15.431	0.82	0.4	me	The right hand, with the index finger extended and other fingers curled into the palm, moves inward to point at the center of the chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	14.514	22.119	7.605	0.1			
+04_deictic_h	22.119	22.507	0.388	0.4	me	Both hands, with open palms facing inward, move symmetrically from the sides of the body to touch the center of the chest.	This gesture indicates the speaker, referring to oneself.
+01_beat_align	22.507	26.806	4.299	0.1			
+09_metaphoric_m	26.806	27.598	0.792	0.9	good	The right hand forms a thumbs-up gesture, with the palm oriented towards the left. It starts near the right side of the chest and moves forward and slightly downward in a short, affirmative motion.	A conventional sign of approval, agreement, or affirmation, indicating that something is 'good'.
+01_beat_align	27.598	61.931	34.333	0.1			
+01_beat_align	64.077	79.994	15.917	0.1			
+04_deictic_h	79.994	80.369	0.375	0.4	my	Both hands, with palms facing inward towards the body, move symmetrically from the sides to touch the center of the chest.	This gesture indicates possession or self-reference, pointing to the speaker to signify 'me' or 'belonging to me'.
+01_beat_align	80.369	85.853	5.484	0.1			
+01_beat_align	86.473	88.077	1.604	0.1			

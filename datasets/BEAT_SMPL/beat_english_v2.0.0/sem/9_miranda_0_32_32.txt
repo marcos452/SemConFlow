@@ -1,0 +1,19 @@
+01_beat_align	0	4.195	4.195	0.1			
+01_beat_align	5.195	8.11	2.915	0.1			
+10_metaphoric_h	8.11	9.11	1.0	1.0	nice	A symmetrical two-handed gesture where both open hands, with palms facing up, move upwards and outwards from the waist to shoulder level in a shrugging motion, accompanied by a slight raising of the shoulders.	This gesture, commonly known as a shrug, typically expresses uncertainty, ignorance, or indifference, conveying meanings such as 'I don't know' or 'it is what it is'.
+01_beat_align	9.11	14.791	5.681	0.1			
+07_iconic_h	14.791	15.931	1.14	0.7	fight	A one-handed gesture is performed with the right hand. The hand is formed into a fist with the palm facing inward (towards the left). Starting from a position in front of the right side of the chest, the fist makes a short, sharp, forward punching motion.	This gesture directly represents the physical act of fighting or punching, symbolizing conflict, struggle, or confrontation.
+01_beat_align	15.931	23.776	7.845	0.1			
+07_iconic_h	23.776	24.776	1.0	0.7	not	This is a non-manual gesture. The head shakes from side to side, moving from the center to the right, then to the left, and back towards the center. The hands and arms remain stationary at the sides of the body.	This gesture is a conventional sign for negation, disagreement, or refusal, directly reinforcing the meaning of the word 'not'.
+01_beat_align	24.776	28.095	3.319	0.1			
+10_metaphoric_h	28.095	29.095	1.0	1.0	Thanksgiving	The right hand, with fingers spread and palm facing left, starts at the chin and moves down and slightly forward to the chest area. The left hand remains stationary at the side.	This is the American Sign Language (ASL) sign for 'Thanksgiving', representing the holiday.
+01_beat_align	29.095	39.745	10.65	0.1			
+06_iconic_m	39.745	40.745	1.0	0.6	enjoy	Both open hands, with palms facing the body, make small, simultaneous circular motions on the upper chest.	This gesture conveys a feeling of pleasure, satisfaction, or savoring an experience.
+01_beat_align	40.745	50.452	9.707	0.1			
+09_metaphoric_m	50.452	51.264	0.812	0.9	sometimes	A symmetric two-handed gesture where both hands, with palms facing upwards and slightly inwards, start apart at waist level and move horizontally towards the center of the body in a gathering motion.	This gesture visually represents the concept of bringing multiple separate things into a single, unified group, reinforcing the idea of 'togetherness'.
+01_beat_align	51.264	51.421	0.157	0.1			
+01_beat_align	52.421	55.052	2.631	0.1			
+08_metaphoric_l	55.052	56.139	1.087	0.8	however	No gesture is performed. The figure remains in a static, neutral standing pose with arms at its sides.	No meaning can be inferred as no gesture is present.
+01_beat_align	56.139	58.165	2.026	0.1			
+09_metaphoric_m	58.165	59.165	1.0	0.9	entire	This is a two-handed symmetrical gesture. Both hands, with palms facing each other, start close together in front of the lower torso and move horizontally outwards to the sides, away from each other.	The gesture visually represents and emphasizes the concept of length, size, or duration.
+01_beat_align	59.165	61	1.835	0.1			

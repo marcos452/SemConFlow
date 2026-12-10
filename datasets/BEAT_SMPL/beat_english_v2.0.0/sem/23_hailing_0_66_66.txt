@@ -1,0 +1,12 @@
+01_beat_align	0	4.491	4.491	0.1			
+09_metaphoric_m	4.491	5.491	1.0	0.9	best	Both hands, with fingers spread and palms facing outwards, start together in front of the chest and move outwards and slightly downwards in a symmetrical arc to the sides of the body.	This expansive, open gesture emphasizes the superlative quality of the word 'best', as if presenting the best option or idea for all to see and consider.
+01_beat_align	5.491	9.701	4.21	0.1			
+01_beat_align	10.931	11.221	0.29	0.1			
+09_metaphoric_m	11.221	12.221	1.0	0.9	because	A one-handed gesture is performed with the right hand. Starting near the right side of the torso with a relaxed, open hand shape and the palm facing upwards, the hand makes a short, quick upward and forward flicking motion. The left hand remains relatively still.	This gesture serves to add emphasis to the word and introduce the following reason or explanation, acting as a rhythmic marker in the discourse.
+01_beat_align	12.221	28.067	15.846	0.1			
+09_metaphoric_m	28.067	29.306	1.239	0.9	memorable	A bimanual, symmetrical gesture where both open hands, with palms facing up, start near the upper chest and move outwards and slightly downwards to the sides of the body.	The gesture of presenting or offering something openly suggests that the concept being discussed is significant, clear, and being laid out for the audience to consider and remember.
+01_beat_align	29.306	35.691	6.385	0.1			
+01_beat_align	36.691	41.09	4.399	0.1			
+04_deictic_h	41.09	42.09	1.0	0.4	themselves	Both hands, with palms facing inwards, start at the sides of the body and move simultaneously inwards towards the center of the torso.	The gesture indicates the group of people being referred to, mapping their location onto the speaker's own body space.
+01_beat_align	42.09	53.951	11.861	0.1			
+01_beat_align	55.257	66.284	11.027	0.1			

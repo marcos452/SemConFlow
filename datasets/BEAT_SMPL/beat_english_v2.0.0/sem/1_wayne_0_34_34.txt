@@ -1,0 +1,6 @@
+01_beat_align	0	2.952	2.952	0.1			
+habit	2.952	4.264	1.312	0.0	11	Both hands, with fingers together and palms facing each other, start close together in front of the chest. They then move symmetrically outwards and slightly upwards, expanding the space between them.	The gesture emphasizes a large quantity or amount, visually representing the concept of 'a lot'.
+01_beat_align	4.264	20.139	15.875	0.1			
+08_metaphoric_l	20.139	21.077	0.938	0.8	distracts	Both hands are raised to chest level, with palms facing inwards and fingers spread and slightly curled. They perform a rapid, symmetrical, fluttering or wiggling motion from the wrists.	The fluttering motion metaphorically represents the idea of something being scattered, chaotic, or pulling attention in multiple directions, visually embodying the concept of distraction.
+01_beat_align	21.077	30.639	9.562	0.1			
+01_beat_align	31.556	52.0	20.444	0.1			

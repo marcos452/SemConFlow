@@ -1,0 +1,6 @@
+01_beat_align	0	5.888	5.888	0.1			
+07_iconic_h	5.888	6.66	0.772	0.7	packed	The right hand, which was previously raised, moves sharply downwards and slightly forward to about chest level. The hand shape is relaxed and slightly cupped, with the palm oriented downwards. The left hand remains stationary at the side.	This gesture iconically represents the action of putting things into a container or a space being filled up, reinforcing the idea of a place being full or crowded.
+01_beat_align	6.66	12.598	5.938	0.1			
+01_beat_align	14.016	28.389	14.373	0.1			
+07_iconic_h	28.389	31.264	2.875	0.7	throws	The figure performs a right-handed throwing motion. Starting with the right arm raised high and back, the arm swings forward and downward in a quick arc, with an open hand, palm facing down and inward. The body leans into the motion.	The gesture literally depicts the action of throwing an object.
+01_beat_align	31.264	53.0	21.736	0.1			

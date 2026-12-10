@@ -1,0 +1,5 @@
+01_beat_align	0	38.681	38.681	0.1			
+04_deictic_h	38.681	39.821	1.14	0.4	myself	Both open hands, with palms facing inward towards the body, move symmetrically from a position in front of the shoulders to touch the center of the chest.	To refer to oneself, indicating 'me' or 'I'.
+01_beat_align	39.821	80.035	40.214	0.1			
+06_iconic_m	80.035	81.514	1.479	0.6	photo	Both hands are raised symmetrically to either side of the head, at about eye level. The index and middle fingers on both hands are extended to form a 'V' shape, with the palms facing forward. The hands are held stationary in this position.	This is a common pose for having a photograph taken, often used to convey a sense of fun, peace, or cuteness. It directly illustrates the concept of a 'photo'.
+01_beat_align	81.514	85.0	3.486	0.1			

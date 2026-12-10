@@ -1,0 +1,31 @@
+01_beat_align	0	13.864	13.864	0.1			
+10_metaphoric_h	13.864	14.864	1.0	1.0	problem	The right hand, with the index finger extended and palm facing down, makes a short, sharp, downward pointing motion in front of the right side of the body.	The gesture serves to emphasize the word 'problem', adding a sense of finality or seriousness to the statement.
+01_beat_align	14.864	16.756	1.892	0.1			
+01_beat_align	17.756	32.683	14.927	0.1			
+01_beat_align	34.014	39.836	5.822	0.1			
+10_metaphoric_h	39.836	41.181	1.345	1.0	other	The right hand, with an open palm and spread fingers, sweeps from a central position near the waist outwards to the right side of the body.	This gesture is used to indicate something separate, different, or located elsewhere, effectively pointing to another category or option.
+01_beat_align	41.181	42.772	1.591	0.1			
+10_metaphoric_h	42.772	43.619	0.847	1.0	trouble	Both hands are raised symmetrically to shoulder height, positioned out to the sides of the body. The palms face forward with fingers spread and slightly tensed. The hands perform a rapid, symmetrical, back-and-forth shaking or wiggling motion.	This gesture conveys a sense of difficulty, frustration, or being in a problematic or messy situation. The shaking motion can represent the complexity or anxiety associated with the 'trouble'.
+01_beat_align	43.619	44.476	0.857	0.1			
+09_metaphoric_m	44.476	45.264	0.788	0.9	never	The right hand, held flat with the palm facing forward, makes a quick, sharp, horizontal swiping motion from right to left across the front of the body at chest level. The left hand remains relaxed at the side.	This is a strong gesture of negation or refusal, emphasizing the absolute meaning of the word 'never'.
+01_beat_align	45.264	48.837	3.573	0.1			
+09_metaphoric_m	48.837	49.66	0.823	0.9	any	The right hand, with an open palm facing forward, sweeps horizontally from right to left across the front of the body. The left hand remains at the side.	This is a common emblematic gesture for negation, refusal, or denial, reinforcing the meaning of the word 'never'.
+01_beat_align	49.66	50.335	0.675	0.1			
+10_metaphoric_h	50.335	51.335	1.0	1.0	someone	The right hand, with the index finger extended and pointing upwards, makes a small, quick drawing motion in the air in front of the right shoulder, as if outlining the shape of a person. The left hand remains at the side.	The gesture visually represents an individual, reinforcing the idea of an unspecified person.
+01_beat_align	51.335	53.503	2.168	0.1			
+09_metaphoric_m	53.503	54.503	1.0	0.9	hot	The right hand is raised to the side of the face, with the palm facing forward and fingers slightly spread and curled. The hand then waves back and forth rapidly, as if fanning the mouth. The left hand remains down at the side.	To indicate that something is physically hot, like spicy food or a high temperature, by mimicking the action of fanning one's mouth or face to cool down.
+01_beat_align	54.503	55.103	0.6	0.1			
+06_iconic_m	55.103	56.264	1.161	0.6	cook	The right hand, shaped as if holding a utensil with the palm facing down, makes small, repeated circular motions in front of the body at waist height, mimicking the action of stirring something in a pot. The left hand remains relaxed at the side.	The gesture represents the action of cooking, specifically the act of stirring ingredients in a pot or pan.
+01_beat_align	56.264	58.9	2.636	0.1			
+01_beat_align	60.681	63.635	2.954	0.1			
+10_metaphoric_h	63.635	64.635	1.0	1.0	not	A symmetric, two-handed gesture where both open hands, with palms facing forward, push outward and slightly downward from the chest area, as if pushing something away.	This gesture reinforces the negation expressed by the word 'not', visually representing dismissal or rejection of an idea.
+01_beat_align	64.635	66.087	1.452	0.1			
+07_iconic_h	66.087	67.087	1.0	0.7	inclines	This is a full-body gesture where the entire figure, previously standing upright, tilts or leans to its right side.	The gesture literally demonstrates the action of inclining or leaning, directly illustrating the meaning of the spoken word.
+01_beat_align	67.087	68.029	0.942	0.1			
+10_metaphoric_h	68.029	69.41	1.381	1.0	hot	The right hand is raised to the side of the head with an open palm facing forward and fingers spread. It performs a small, rapid side-to-side fanning or waving motion. The left hand remains down by the side.	The gesture mimes fanning oneself, indicating that something is hot, either in temperature or taste.
+01_beat_align	69.41	70.85	1.44	0.1			
+10_metaphoric_h	70.85	71.85	1.0	1.0	wish	The right hand, with a relaxed and slightly open shape, moves upward and inward from the side to rest on the upper right chest, with the palm facing the body. The left hand remains stationary at the side.	This gesture, placing the hand over the heart/chest area, emphasizes sincerity and heartfelt emotion, reinforcing the idea of a genuine wish or desire.
+01_beat_align	71.85	74.024	2.174	0.1			
+01_beat_align	75.202	78.051	2.849	0.1			
+01_beat_align	79.051	82.98	3.929	0.1			
+01_beat_align	83.98	87	3.02	0.1			

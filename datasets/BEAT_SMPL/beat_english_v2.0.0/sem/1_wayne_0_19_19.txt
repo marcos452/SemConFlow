@@ -1,0 +1,8 @@
+01_beat_align	0	13.871	13.871	0.1			
+04_deictic_h	13.871	14.369	0.498	0.4	straight	The speaker gestures with their right hand, which starts near the right shoulder. The hand is held flat, like a blade with the palm facing down and slightly inward, and it moves forward in a quick, straight path away from the body. The left hand remains stationary near the chest.	The gesture visually represents the concept of a straight line, directly illustrating the word being spoken. It emphasizes directness and an un-deviating path.
+01_beat_align	14.369	24.723	10.354	0.1			
+04_deictic_h	24.723	24.994	0.271	0.4	i	The right hand, with the index finger extended and other fingers curled, points forward towards the listener from a position near the chest. The left hand remains relatively still in a similar position.	To indicate or single out the person being addressed.
+01_beat_align	24.994	37.223	12.229	0.1			
+01_beat_align	38.598	52.202	13.604	0.1			
+10_metaphoric_h	52.202	52.535	0.333	1.0	entire	Both hands are raised symmetrically from around waist level upwards and outwards. The palms are facing up with the fingers spread, in a classic shrugging motion.	This gesture, a shrug, signifies inability, helplessness, or uncertainty.
+01_beat_align	52.535	71.0	18.465	0.1			

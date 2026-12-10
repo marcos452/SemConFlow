@@ -1,0 +1,29 @@
+01_beat_align	0	1.889	1.889	0.1			
+04_deictic_h	1.889	2.452	0.563	0.4	me	The right hand, with the palm facing inward and fingers together pointing upward, moves from a position slightly away from the body to tap the center of the chest.	This gesture is a direct form of self-reference, indicating the speaker.
+01_beat_align	2.452	2.952	0.5	0.1			
+04_deictic_h	2.952	3.952	1.0	0.4	volunteer	This is a two-handed, symmetrical gesture. Both arms are raised outwards and upwards from the sides of the body, with elbows bent. The hands are open with the palms facing upwards and slightly forwards, ending in a held position at approximately chest height and shoulder width.	This gesture of presenting open, empty hands often signifies offering, presenting, or appealing. In this context, it can represent the act of offering oneself or one's help, or it could be a questioning gesture asking, "Who will volunteer?"
+01_beat_align	3.952	7.513	3.561	0.1			
+04_deictic_h	7.513	8.035	0.522	0.4	guide	Both hands are raised to chest level with palms facing forward and fingers spread. They make a small, quick motion, moving slightly apart and then back together.	This gesture serves to add emphasis to the statement being made, as if presenting a fact or an idea.
+04_deictic_h	8.113	8.764	0.651	0.4	people	The speaker performs a one-handed gesture with their right hand. Starting from a position in front of the right side of the chest, the hand, with the index finger extended, makes a short, quick pointing motion forward and slightly to the right. The left hand remains stationary near the center of the chest.	This is a deictic or pointing gesture, used to refer to a group of people, either physically present or as a general concept.
+01_beat_align	8.035	10.474	2.439	0.1			
+01_beat_align	11.264	12.014	0.75	0.1			
+01_beat_align	13.16	14.878	1.718	0.1			
+04_deictic_h	14.878	15.619	0.741	0.4	elevator	The right hand, with the palm facing upwards, starts at waist level and moves straight up to shoulder height, while the left hand remains stationary at waist level with the palm also facing up.	The gesture depicts the upward movement of an elevator.
+01_beat_align	15.619	15.779	0.16	0.1			
+09_metaphoric_m	15.779	16.779	1.0	0.9	guide	A two-handed symmetric gesture where both hands, with palms facing forward, start at chest level and move forward and slightly outward in a presenting or offering motion.	This gesture visually represents the act of leading, showing the way, or presenting a path forward, reinforcing the concept of being a guide.
+01_beat_align	16.779	28.119	11.34	0.1			
+04_deictic_h	28.119	29.035	0.916	0.4	me	Both hands, with palms facing upwards and slightly inwards, move symmetrically from the sides towards the center of the chest.	This is a self-referential gesture, pointing towards the speaker to emphasize or clarify who is being referred to by the pronoun 'me'.
+01_beat_align	29.035	29.764	0.729	0.1			
+04_deictic_h	29.764	30.264	0.5	0.4	his	The right hand, with an open palm facing towards the body, makes a short, sweeping motion from the right side of the torso towards the center.	Indicates possession or association with a male person.
+01_beat_align	30.264	31.431	1.167	0.1			
+01_beat_align	33.04	34.746	1.706	0.1			
+04_deictic_h	34.746	35.746	1.0	0.4	chigasaki	A symmetrical two-handed gesture. Both hands start at chest level, slightly apart, with an open hand shape and palms facing forward. They then move simultaneously outwards and slightly downwards in a smooth, arcing motion, ending at the sides of the body around waist level.	This gesture appears to be outlining a broad, curved shape, possibly representing a geographical feature like a coastline or a bay associated with the place name "Chigasaki".
+01_beat_align	35.746	36.535	0.789	0.1			
+07_iconic_h	36.535	37.112	0.577	0.7	goes	The left hand, held open with the palm facing upwards and slightly inwards, makes a small, short movement forward and to the left at chest height. The right hand is held in a similar, relatively static position.	This gesture acts as a beat, emphasizing the word and marking the progression of the narrative without adding specific semantic content about the action of 'going'.
+01_beat_align	37.112	37.4	0.288	0.1			
+04_deictic_h	37.4	38.4	1.0	0.4	syounan	A one-handed gesture is performed with the right hand. Starting near the right side of the chest with the palm facing left and fingers pointing up, the hand moves slightly forward and upward in a small, smooth, presentational arc.	This gesture is used to introduce or present the concept or name being spoken, as if offering it to the audience.
+01_beat_align	38.4	38.58	0.18	0.1			
+09_metaphoric_m	38.58	39.223	0.643	0.9	very	A symmetrical two-handed gesture where both open hands, with palms facing upwards, move slightly up and out from a starting position around waist level.	This gesture serves as an intensifier, emphasizing the degree of the feeling being described (happiness). The open, upward palms can also convey sincerity and openness.
+01_beat_align	39.223	41.55	2.327	0.1			
+09_metaphoric_m	41.55	42.619	1.069	0.9	many	A symmetric two-handed gesture where both open hands, with palms facing up, start near the center of the body and move outwards and slightly upwards.	To indicate a large quantity or a wide range of items.
+01_beat_align	42.619	45.0	2.381	0.1			

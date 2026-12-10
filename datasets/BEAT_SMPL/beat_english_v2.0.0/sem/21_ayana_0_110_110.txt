@@ -1,0 +1,7 @@
+01_beat_align	0	5.181	5.181	0.1			
+07_iconic_h	5.181	7.202	2.021	0.7	drop	The right hand, which was previously held near the center of the chest alongside the left hand, performs a quick downward motion, ending near the waist. The hand shape is relaxed and slightly open, with the palm oriented downwards. The left hand remains relatively stationary near the chest.	This gesture iconically represents the action of dropping something, directly illustrating the spoken word.
+01_beat_align	7.202	13.403	6.201	0.1			
+01_beat_align	14.403	18.081	3.678	0.1			
+01_beat_align	20.723	20.907	0.184	0.1			
+01_beat_align	21.907	33.065	11.158	0.1			
+01_beat_align	34.869	50.0	15.131	0.1			

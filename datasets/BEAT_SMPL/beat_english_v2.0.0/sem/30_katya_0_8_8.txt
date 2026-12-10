@@ -1,0 +1,25 @@
+01_beat_align	0	11.556	11.556	0.1			
+04_deictic_h	11.556	13.663	2.107	0.4	my foreign friends	Both hands are held open with palms facing up in front of the torso. They move symmetrically from a slightly wide position inwards towards the center in a gathering or collecting motion.	This gesture iconically represents the act of receiving or gathering something, visually reinforcing the concept of obtaining a large quantity.
+01_beat_align	13.663	15.431	1.768	0.1			
+07_iconic_h	15.431	16.889	1.458	0.7	share	Both hands are raised to chest level, with palms facing upwards and slightly towards each other. They then move symmetrically outwards and slightly forwards in a smooth, sweeping motion, as if presenting or offering something to an audience.	This gesture visually represents the act of offering, presenting, or distributing something to a wider group, reinforcing the concept of sharing or a commonality.
+01_beat_align	16.889	17.035	0.146	0.1			
+04_deictic_h	17.035	18.535	1.5	0.4	my	The speaker performs a one-handed gesture with their right hand. The hand, in a slightly cupped shape with the palm facing inwards towards the body, moves from a raised position at the right shoulder towards the center of the chest.	This is a self-referential gesture, pointing to the speaker to indicate possession or personal involvement.
+01_beat_align	18.535	21.869	3.334	0.1			
+06_iconic_m	21.869	23.035	1.166	0.6	do	A symmetric two-handed gesture where both hands, with palms facing inward towards the body, move upward from the lower torso to the upper chest.	This gesture refers to the self, indicating something personal, internal, or related to one's own identity or feelings.
+01_beat_align	23.035	23.514	0.479	0.1			
+01_beat_align	25.181	30.764	5.583	0.1			
+04_deictic_h	30.764	32.41	1.646	0.4	me	A symmetrical two-handed gesture where both open hands, with palms facing upwards, move outwards and slightly up from the chest area in an expansive motion.	The gesture metaphorically presents the abstract concept of 'passion' as something open, expansive, and offered sincerely to the audience.
+01_beat_align	32.41	46.369	13.959	0.1			
+08_metaphoric_l	46.369	47.285	0.916	0.8	result	A one-handed gesture is performed with the right hand. Starting near the right side of the chest with a relaxed, open hand shape and the palm facing downwards, the hand sweeps outwards and slightly down to the right side of the body.	This gesture metaphorically presents or lays out the concluding point, emphasizing the sense of arrival or completion conveyed by the word "finally."
+01_beat_align	47.285	48.431	1.146	0.1			
+04_deictic_h	48.431	49.785	1.354	0.4	I	A right-handed gesture where the hand, with a pointing or slightly open shape, moves from the right side of the body inwards to tap or point at the center of the chest. The left hand remains relatively still near the left side of the chest.	This is a self-referential gesture, indicating the speaker themselves. It signifies "I" or "me."
+01_beat_align	49.785	51.91	2.125	0.1			
+04_deictic_h	51.91	53.785	1.875	0.4	me	The right hand, with the index finger extended and other fingers curled towards the palm, moves to point towards the speaker's own chest. The palm is oriented towards the left.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	53.785	58.577	4.792	0.1			
+09_metaphoric_m	58.577	60.035	1.458	0.9	interest	A symmetric two-handed gesture where both hands, with fingers slightly curled and palms facing each other, start close together in front of the chest and then move outwards and slightly upwards in a smooth, expansive arc.	This gesture metaphorically outlines the 'song' as a complete entity or a container, emphasizing its wholeness, scope, or all-encompassing nature.
+07_iconic_h	60.056	61.327	1.271	0.7	continue	Both hands, with open palms facing upwards and slightly forwards, move forward and slightly outward from a starting position near the waist.	This gesture metaphorically represents moving forward with a narrative or presenting the next part of an explanation, emphasizing progression.
+01_beat_align	60.035	62.202	2.167	0.1			
+04_deictic_h	62.202	64.535	2.333	0.4	I	The right hand, with the index finger extended and other fingers curled in a pointing shape, moves forward from the chest area. The palm is oriented towards the left.	This is a deictic or pointing gesture. By pointing forward while referencing the self ("I"), the speaker is likely presenting their own idea or perspective, directing attention to their personal contribution or statement.
+01_beat_align	64.535	65.035	0.5	0.1			
+07_iconic_h	65.035	66.997	1.962	0.7	remix	Both hands are raised to chest level. The right hand, with a relaxed, open shape and palm facing left, makes a small, rhythmic side-to-side waving motion. The left hand performs a similar, smaller motion.	The gesture mimes the act of conducting or the flow of a melody, representing the concept of music.
+01_beat_align	66.997	77	10.003	0.1			

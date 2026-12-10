@@ -1,0 +1,7 @@
+01_beat_align	0	7.744	7.744	0.1			
+04_deictic_h	7.744	8.997	1.253	0.4	forget	The right hand is raised to head height on the right side of the body. The palm faces forward, with the index and middle fingers extended upwards in a 'V' shape, while the thumb holds down the other two fingers.	This gesture is a conventional sign for the number two, reinforcing the quantity mentioned in the speech.
+01_beat_align	8.997	16.543	7.546	0.1			
+09_metaphoric_m	16.543	17.543	1.0	0.9	face	The right hand, with the index finger extended upwards and palm facing left, makes a small, quick upward arc in front of the right shoulder. The left hand remains relatively still, holding an object.	The gesture adds emphasis to the word being spoken, highlighting it as an important point in the discourse.
+01_beat_align	17.543	43.744	26.201	0.1			
+07_iconic_h	18.044	19.044	1.0	0.7	think	The right hand, with the index finger extended and pointing upwards while the other fingers are curled, moves to the side of the head and taps the temple. The left hand is held up with an open palm, remaining relatively still.	This gesture conventionally represents the act of thinking, having an idea, or using one's brain by pointing to the head.
+07_iconic_h	26.448	27.264	0.816	0.7	me	The right hand, with what appears to be a pointing shape, moves from a lower position up towards the center of the chest, pointing at the speaker's own body. The left hand remains relatively still near the hip.	This is a self-referential gesture, used to indicate the speaker themselves, reinforcing the pronoun 'me'.

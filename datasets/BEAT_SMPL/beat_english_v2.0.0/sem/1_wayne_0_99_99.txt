@@ -1,0 +1,3 @@
+01_beat_align	0	37.452	37.452	0.1			
+07_iconic_h	37.452	38.702	1.25	0.7	zombies	The speaker performs a one-handed gesture with their left hand. They extend their left arm out to the side at waist level, with an open, claw-like handshape and the palm facing forward. The arm then makes a small, trembling motion, mimicking the stereotypical movement of a zombie. The right hand remains still at the side.	The gesture imitates the stereotypical lurching or shambling movement of a zombie, visually representing the creature being discussed.
+01_beat_align	38.702	55.0	16.298	0.1			

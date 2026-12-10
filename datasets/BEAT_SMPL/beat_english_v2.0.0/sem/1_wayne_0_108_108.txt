@@ -1,0 +1,7 @@
+01_beat_align	0	6.571	6.571	0.1			
+09_metaphoric_m	6.571	7.571	1.0	0.9	ground	A symmetric two-handed gesture where both hands, with index fingers extended, move from the sides of the body inward to point at the center of the chest. The palms face the body.	The gesture points to the self, reinforcing the reflexive pronoun 'themselves' and indicating the subject of the action.
+01_beat_align	7.571	25.845	18.274	0.1			
+04_deictic_h	25.845	26.845	1.0	0.4	kick	The right leg swings forward from the hip in a kicking motion. The knee bends and then extends as the foot moves forward and upward into the space in front of the body. The arms remain relatively still at the sides.	The gesture literally depicts the action of kicking an object.
+01_beat_align	26.845	29.202	2.357	0.1			
+01_beat_align	30.202	33.966	3.764	0.1			
+01_beat_align	34.966	56.0	21.034	0.1			

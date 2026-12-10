@@ -1,0 +1,16 @@
+01_beat_align	0	3.636	3.636	0.1			
+01_beat_align	4.636	6.587	1.951	0.1			
+08_metaphoric_l	6.587	7.587	1.0	0.8	become	Both hands, with fingers slightly curled and palms facing each other, start together in front of the chest. They then move apart horizontally to the sides while rotating outwards so the palms end up facing forward.	This gesture metaphorically represents a transformation or emergence, with the hands opening up and moving apart to signify a change from one state to another.
+01_beat_align	7.587	22.65	15.063	0.1			
+03_deictic_m	22.65	23.65	1.0	0.3	that	The right hand, held in a relaxed, open C-shape with the palm facing inwards, makes a short, quick flicking motion forward and to the right at waist level. The left hand remains stationary at the side.	The gesture serves to emphasize the preceding statement, indicating simplicity, finality, or a concluding point, as in 'and that's all there is to it'.
+01_beat_align	23.65	32.859	9.209	0.1			
+08_metaphoric_l	32.859	33.859	1.0	0.8	communicating	A two-handed symmetrical gesture where both hands, with palms facing each other and slightly upward, are held in front of the chest. They move in a repetitive, alternating fashion, moving outwards and then back inwards.	The gesture visually represents the act of speaking, explaining, or the exchange of information, emphasizing the back-and-forth nature of a conversation.
+01_beat_align	33.859	50.537	16.678	0.1			
+01_beat_align	51.537	59.645	8.108	0.1			
+08_metaphoric_l	59.645	61.473	1.828	0.8	different	A two-handed symmetrical gesture where both hands, with index fingers extended, start crossed in front of the chest and then move horizontally apart to the sides.	This gesture visually represents the concept of separation or distinction, signifying that the items being discussed are not the same.
+01_beat_align	61.473	66.198	4.725	0.1			
+06_iconic_m	66.198	67.198	1.0	0.6	shift	Both hands, with palms facing downwards and fingers slightly curled, start in front of the body at waist level and then move together in a short, quick motion to the right.	The gesture visually represents the action of moving or displacing something from one position to another, directly illustrating the concept of a 'shift'.
+01_beat_align	67.198	69.127	1.929	0.1			
+01_beat_align	70.127	79.354	9.227	0.1			
+01_beat_align	80.354	89.093	8.739	0.1			
+01_beat_align	90.093	90.452	0.359	0.1			

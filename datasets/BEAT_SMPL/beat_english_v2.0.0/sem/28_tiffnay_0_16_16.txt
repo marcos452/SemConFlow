@@ -1,0 +1,16 @@
+01_beat_align	0	10.431	10.431	0.1			
+01_beat_align	11.795	16.785	4.99	0.1			
+10_metaphoric_h	16.785	18.198	1.413	1.0	no	A symmetric two-handed gesture where both hands, held open with palms facing forward at shoulder height, push forward and slightly outward in a definitive motion.	This gesture reinforces negation, indicating a lack, absence, or rejection of something, in this case, information.
+01_beat_align	18.198	19.723	1.525	0.1			
+10_metaphoric_h	19.723	20.836	1.113	1.0	no	Both hands are raised to head height with palms facing forward and index fingers extended upwards. The hands then wag from side to side in a symmetrical, repetitive motion.	This is a conventional gesture of negation or prohibition, meaning 'no' or 'don't'.
+01_beat_align	20.836	24.649	3.813	0.1			
+01_beat_align	26.869	33.254	6.385	0.1			
+10_metaphoric_h	33.254	34.254	1.0	1.0	no	The head shakes from side to side. Simultaneously, both hands are raised to chest level with palms facing forward and fingers spread, and they move from side to side in a shaking motion, mirroring the head's movement.	This gesture is a clear and emphatic form of negation, refusal, or disagreement.
+01_beat_align	34.254	45.942	11.688	0.1			
+01_beat_align	47.764	53.935	6.171	0.1			
+06_iconic_m	53.935	54.935	1.0	0.6	touched	The right hand, with the fingers and thumb brought together, moves in a circular arc across the front of the face from right to left. As the hand moves, the fingers spread apart into an open '5' handshape.	This is the American Sign Language (ASL) sign for 'beautiful' or 'pretty'. It iconically represents a lovely face by tracing its outline.
+01_beat_align	54.935	55.875	0.94	0.1			
+06_iconic_m	55.875	56.875	1.0	0.6	watch	The right hand, with the index finger extended and other fingers curled, is brought across the body to point at the left wrist, which is held up in front of the chest.	This gesture refers to a wristwatch or the concept of time by indicating the location where a watch is typically worn.
+01_beat_align	56.875	58.16	1.285	0.1			
+10_metaphoric_h	58.16	59.379	1.219	1.0	many	Both hands, with palms facing up and fingers initially curled, start near the center of the body at waist level. They then move outwards and slightly upwards while the fingers spread open.	The gesture visually represents a large quantity or number, reinforcing the word 'many'.
+01_beat_align	59.379	82.0	22.621	0.1			

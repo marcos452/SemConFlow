@@ -1,0 +1,27 @@
+01_beat_align	0	9.702	9.702	0.1			
+04_deictic_h	9.702	10.639	0.937	0.4	my	The right hand, with a flat palm facing inward, moves to the center of the chest.	The gesture indicates possession or self-reference, pointing to the speaker to mean 'me' or 'my'.
+01_beat_align	10.639	17.931	7.292	0.1			
+07_iconic_h	17.931	19.41	1.479	0.7	no	A two-handed symmetric gesture where both hands, with palms facing up, start close together in front of the chest and then move outwards and slightly downwards, as if opening a book or unfolding a map.	This gesture visually represents the object 'map' by mimicking the action of unfolding it or holding it open to be read.
+01_beat_align	19.41	21.389	1.979	0.1			
+01_beat_align	24.327	29.639	5.312	0.1			
+07_iconic_h	29.639	31.452	1.813	0.7	no	A symmetrical two-handed gesture where both hands, with fingers spread and palms facing forward, move from a central position near the chest outwards and slightly downwards to the sides.	This gesture emphasizes negation or absence, visually representing the idea of having 'nothing' or pushing away the concept of having plans.
+01_beat_align	31.452	33.556	2.104	0.1			
+07_iconic_h	33.556	34.889	1.333	0.7	arrived	The left hand is raised to the side of the head. The hand is shaped with the thumb and pinky finger extended while the middle three fingers are curled into the palm. The palm faces the head, with the thumb positioned near the ear and the pinky near the mouth, mimicking the act of holding a telephone receiver.	This gesture iconically represents a telephone or the act of making a call. While it directly corresponds to the word 'phone' in the accompanying audio, its association with 'arrived' could metaphorically suggest that a call has arrived or been received.
+01_beat_align	34.889	35.181	0.292	0.1			
+07_iconic_h	35.181	36.264	1.083	0.7	checked	Both hands are brought together in front of the upper chest, clasping with fingers interlocked. The clasped hands then make a slight upward and forward movement.	The gesture of bringing two hands together and clasping them represents the concept of joining, combining, or adding, which directly relates to the conjunctive function of the word 'and'.
+01_beat_align	36.264	42.181	5.917	0.1			
+04_deictic_h	42.181	43.764	1.583	0.4	hotel	The right hand forms the American Sign Language (ASL) sign for the letter 'H', with the index and middle fingers extended upwards and the thumb held across the palm. With the palm facing forward, the hand makes a short, horizontal sweeping motion from left to right in front of the right shoulder, mimicking the shape of a flag on a pole. The left hand is held stationary near the left side of the chest.	This gesture is the American Sign Language (ASL) sign for 'hotel', which visually represents a flag on a pole.
+01_beat_align	43.764	59.056	15.292	0.1			
+04_deictic_h	55.327	59.014	3.687	0.4	many	Both hands, held in front of the chest with palms facing up and fingers initially together, move outwards and slightly upwards while the fingers spread wide open.	The gesture uses an expansive motion to visually represent the concept of a large quantity or a multitude of items.
+01_beat_align	60.619	65.285	4.666	0.1			
+07_iconic_h	65.285	66.16	0.875	0.7	go	Both hands, held open with palms facing each other, push forward and slightly outward from the chest in a short, sharp, symmetrical motion.	This gesture is used to urge or command someone to move forward, proceed, or leave.
+01_beat_align	66.16	69.16	3.0	0.1			
+07_iconic_h	69.16	71.345	2.185	0.7	forgotten	The right hand, with fingers extended and together, moves quickly upwards to tap the forehead, with the palm facing inward. The left hand relaxes at the side.	This gesture signifies a moment of sudden realization, often associated with forgetting something or making a foolish mistake.
+01_beat_align	71.345	74.514	3.169	0.1			
+07_iconic_h	74.514	76.66	2.146	0.7	put	The right hand, held in a slightly cupped shape with the palm facing inwards, moves forward and slightly down from chest level, as if placing an object. The left hand remains relatively still in a similar raised position.	The gesture illustrates the physical act of placing or putting an object somewhere.
+01_beat_align	76.66	77.619	0.959	0.1			
+04_deictic_h	77.619	78.098	0.479	0.4	tree	The left hand is held up at shoulder height with fingers spread wide and pointing upwards, while the right hand moves up to make contact with the left forearm.	The gesture depicts the shape of a tree, with one arm and hand representing the trunk and the other hand with spread fingers representing the branches and leaves.
+03_deictic_m	78.056	78.619	0.563	0.3	in	The right hand, with a slightly cupped shape and palm facing upwards, moves from a position out to the right side of the body inwards towards the center of the chest. The left hand remains relatively still near the left side of the chest.	This gesture metaphorically represents the concept of joining or being included. The inward motion towards the body reinforces the verbal statement of being 'in' on something, signifying agreement or participation.
+01_beat_align	78.098	82.369	4.271	0.1			
+06_iconic_m	82.369	83.16	0.791	0.6	bring	In a symmetric two-handed gesture, the hands, with a relaxed and open shape and palms facing each other, push forward and slightly upward from the chest area.	This gesture metaphorically represents the concept of the future, placing it in the space ahead of the speaker.
+01_beat_align	83.16	85.096	1.936	0.1			

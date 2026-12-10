@@ -1,0 +1,14 @@
+01_beat_align	0	4.764	4.764	0.1			
+06_iconic_m	4.764	6.163	1.399	0.6	ends	The right hand, held in a relaxed, slightly open shape with the palm facing inwards, performs a small, quick downward flick from a position near the right hip.	This gesture serves as a beat, adding emphasis to the word "it" and marking the rhythm of the speech.
+01_beat_align	6.163	8.431	2.268	0.1			
+05_iconic_l	8.431	10.931	2.5	0.5	studying	The right hand, with fingers loosely curled as if holding a pen, makes small, repetitive circular motions in front of the right side of the chest. The palm faces inwards towards the body. The left hand remains relaxed at the side.	The gesture mimes the act of writing or reading, visually representing the concept of 'studying'.
+01_beat_align	10.931	11.285	0.354	0.1			
+04_deictic_h	11.285	13.764	2.479	0.4	above	The right hand is raised high, above head level, with the index finger extended and pointing directly upwards towards the ceiling. The hand makes a slight upward flick, emphasizing the direction.	This gesture is used to physically indicate the spatial location being referred to, in this case, the room that is literally "above" the speaker.
+01_beat_align	13.764	17.681	3.917	0.1			
+07_iconic_h	17.681	19.989	2.308	0.7	bowling	The right arm performs an underhand swinging motion. It starts near the right hip, swings back behind the body, and then swings forward in a smooth arc, as if releasing an object at the bottom of the swing. The left arm is held up and bent at the elbow, remaining relatively still.	The gesture enacts the physical motion of rolling a bowling ball down a lane.
+01_beat_align	19.989	23.181	3.192	0.1			
+07_iconic_h	23.181	24.854	1.673	0.7	smashed	The right hand, formed into a loose fist or claw shape with the palm facing downwards, is raised to the right side of the head and then brought down forcefully in a sharp, downward arc, ending around waist level. The left hand remains relatively still at the side.	This gesture mimes the action of forcefully striking or smashing something downwards, directly illustrating the literal meaning of the word.
+01_beat_align	24.854	28.119	3.265	0.1			
+01_beat_align	29.633	30.53	0.897	0.1			
+07_iconic_h	30.53	32.785	2.255	0.7	knocked	The right hand is raised to about head height, formed into a fist with the knuckles facing forward. It then performs a short, sharp forward movement from the elbow, as if striking a surface like a door. The left hand remains down by the side.	This gesture pantomimes the physical act of knocking on a door.
+01_beat_align	32.785	34.0	1.215	0.1			

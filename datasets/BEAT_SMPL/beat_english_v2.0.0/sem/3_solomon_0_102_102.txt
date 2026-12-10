@@ -1,0 +1,12 @@
+01_beat_align	0	8.449	8.449	0.1			
+01_beat_align	9.449	13.823	4.374	0.1			
+09_metaphoric_m	13.823	14.823	1.0	0.9	forgot	A right-handed gesture where the hand, with fingers held together, is brought up to the forehead. The fingertips make brief contact with the right side of the forehead in a tapping or wiping motion, with the palm facing inward towards the head. The left hand remains stationary near the chest.	This is a conventional gesture indicating the act of forgetting, a mental lapse, or the sudden realization of something that was forgotten.
+01_beat_align	14.823	35.925	21.102	0.1			
+04_deictic_h	35.925	36.925	1.0	0.4	near	This is a two-handed symmetrical gesture. Both hands, with index fingers extended and bent into a hook shape, are brought together in front of the chest. The right index finger hooks over the left, and then they quickly reverse, with the left index finger hooking over the right.	This is the American Sign Language (ASL) sign for 'FRIEND'. The interlocking fingers iconically represent the close bond and connection between friends.
+01_beat_align	36.925	41.692	4.767	0.1			
+06_iconic_m	41.692	43.307	1.615	0.6	happened	A symmetric two-handed gesture where both hands, with open palms facing forward, push forward and slightly outward from the chest area in a sharp, halting motion.	This gesture acts as a signal to stop, halt, or not proceed. It visually creates a barrier or pushes something away.
+01_beat_align	43.307	47.126	3.819	0.1			
+06_iconic_m	47.126	48.577	1.451	0.6	my	A right-handed gesture where the hand, with fingers together and palm facing inward, moves from a position in front of the body to make contact with the upper chest.	This is a self-referential gesture, pointing to the speaker to indicate possession or identity (e.g., 'me' or 'my').
+01_beat_align	48.577	51.167	2.59	0.1			
+09_metaphoric_m	51.167	52.167	1.0	0.9	any	The speaker makes a small gesture with their right hand. Starting near the center of their torso with the palm facing upwards, the hand moves slightly outwards and upwards to the right in a brief, fluid motion. The left hand remains stationary near the waist.	The gesture adds emphasis to the word, signaling the addition of a new piece of information or point.
+01_beat_align	52.167	65.0	12.833	0.1			

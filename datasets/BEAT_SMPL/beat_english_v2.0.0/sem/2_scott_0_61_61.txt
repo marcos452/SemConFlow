@@ -1,0 +1,25 @@
+01_beat_align	0	0.16	0.16	0.1			
+05_iconic_l	0.16	2.619	2.459	0.5	wish	The right hand, held flat with fingers extended and together, is raised to the forehead in a salute. The palm faces down and slightly inward, with the fingertips making contact with the brow area.	This gesture, a salute, metaphorically frames the concept of a 'wish' as a command to be acknowledged and fulfilled, as in the expression 'Your wish is my command.'
+06_iconic_m	2.681	4.679	1.998	0.6	last	The right hand, held in a relaxed, slightly open posture with the palm facing down, moves slightly forward and to the right in a small arc at waist level.	This gesture points to an abstract, non-present location, indicating 'that place' (Cambodia) that the speaker is referring to.
+01_beat_align	2.619	11.41	8.791	0.1			
+03_deictic_m	11.41	13.937	2.527	0.3	went	In a symmetrical, two-handed gesture, the hands, initially held together in front of the chest, move outwards and slightly downwards in a smooth arc. The hands are open with the palms facing upwards.	The gesture of moving the hands outwards from the body can metaphorically signify departure, distribution, or something ceasing to be present. In the context of 'went,' it could illustrate the idea of something moving away or being spread out from a central point.
+01_beat_align	13.937	16.16	2.223	0.1			
+01_beat_align	17.942	21.764	3.822	0.1			
+06_iconic_m	21.764	23.494	1.73	0.6	huge	A bimanual, symmetrical gesture where both hands, open with palms facing forward, start raised at about shoulder height. They then sweep outwards and slightly downwards in a large, expansive arc, as if outlining a large, round object in the space in front of the body.	This gesture illustrates the concept of something being large, complete, or all-encompassing, reinforcing the idea of "the whole thing."
+01_beat_align	23.494	24.681	1.187	0.1			
+01_beat_align	28.035	31.16	3.125	0.1			
+01_beat_align	33.257	35.931	2.674	0.1			
+09_metaphoric_m	35.931	37.452	1.521	0.9	went	The right hand, with the index finger extended in a pointing shape, starts near the right side of the chest. It then moves backward in an arc over the right shoulder, as if pointing to a location behind the speaker. The left hand remains relatively still, held near the center of the chest.	This gesture literally points backward to signify returning to a previous location or referring to something in the past.
+01_beat_align	37.452	43.556	6.104	0.1			
+09_metaphoric_m	43.556	44.389	0.833	0.9	someday	The right hand, held in a flat, palm-up shape, starts near the right side of the face and moves forward and slightly upward in a smooth arc, away from the body. The left hand remains stationary near the chest.	The gesture indicates a point in the future, mapping the concept of time onto the physical space in front of the speaker.
+05_iconic_l	44.431	45.91	1.479	0.5	many	A symmetric two-handed gesture. Both hands start near the center of the chest with fingers together and palms facing up. They then move outwards and slightly upwards, away from the body, while the fingers spread open.	This gesture visually represents a large quantity or a multitude of something, illustrating the concept of 'many'.
+01_beat_align	44.389	46.91	2.521	0.1			
+05_iconic_l	46.91	47.827	0.917	0.5	riding	This is a two-handed gesture where both hands are formed into fists, as if gripping reins or handlebars, with palms facing each other. The hands are held in front of the chest and move up and down in a short, rhythmic, bouncing motion.	The gesture pantomimes the action of holding onto reins or handlebars while moving, representing the act of riding something like a horse or a bicycle.
+01_beat_align	47.827	50.639	2.812	0.1			
+05_iconic_l	50.639	52.91	2.271	0.5	see	Both hands, with open palms facing upwards, start together in front of the chest and sweep outwards in a symmetrical arc, presenting the space in front of the speaker.	The gesture indicates a broad, encompassing scene or a general observation, emphasizing the widespread nature of seeing many people on bikes and scooters.
+01_beat_align	52.91	54.452	1.542	0.1			
+01_beat_align	56.744	56.869	0.125	0.1			
+06_iconic_m	56.869	58.696	1.827	0.6	long	Both hands, with open palms facing each other, move from the sides of the chest to clasp together in the center of the chest.	The gesture visually represents being bound or restricted, reinforcing the idea of being unable to move.
+01_beat_align	58.696	59.056	0.36	0.1			
+06_iconic_m	59.056	60.764	1.708	0.6	move	Both hands, with open palms facing each other, start close together in front of the chest and then move horizontally apart, away from the body's centerline.	The gesture visually represents the action of moving things apart or creating space, emphasizing the concept of displacement or separation.
+01_beat_align	60.764	62.0	1.236	0.1			

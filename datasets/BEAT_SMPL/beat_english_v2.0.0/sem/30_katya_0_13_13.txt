@@ -1,0 +1,32 @@
+01_beat_align	0	3.639	3.639	0.1			
+07_iconic_h	3.639	5.556	1.917	0.7	destroyed	A symmetrical two-handed gesture. Both hands, with fingers spread and slightly curled, start at shoulder height and width. They then move inwards towards the chest and then explode downwards and outwards, ending with fingers fully spread.	This gesture visually represents something being shattered, torn apart, or exploding, emphasizing the concept of complete destruction.
+01_beat_align	5.556	7.389	1.833	0.1			
+01_beat_align	9.514	12.327	2.813	0.1			
+02_deictic_l	12.327	13.223	0.896	0.2	from	Both hands, held in a relaxed, slightly open shape with palms facing forward, move slightly up and out from shoulder height in a symmetrical shrugging motion.	The gesture indicates hesitation, uncertainty, or a moment of thought, similar to a shrug.
+03_deictic_m	13.257	14.257	1.0	0.3	my	The speaker performs a left-handed gesture, bringing their flat hand with the palm facing inward to touch the center of their chest. The right hand remains relatively still at the side.	This gesture indicates self-reference, signifying possession or identifying oneself as the subject.
+01_beat_align	13.223	18.91	5.687	0.1			
+01_beat_align	20.514	25.681	5.167	0.1			
+07_iconic_h	25.681	27.327	1.646	0.7	take	The right hand, with fingers slightly curled in a grasping shape and palm facing inwards, moves from in front of the right shoulder towards the center of the chest. The left hand is held stationary in a similar position on the left side.	The gesture represents the action of taking or bringing something (in this case, the speaker) towards a location.
+01_beat_align	27.327	33.16	5.833	0.1			
+01_beat_align	35.66	39.389	3.729	0.1			
+03_deictic_m	39.389	40.931	1.542	0.3	this	The right hand, with the index finger extended and palm facing inwards, moves in a short horizontal arc from right to left in front of the chest. The left hand remains relatively still by the side.	The gesture is used to point to and specify the location being discussed, emphasizing its particularity.
+01_beat_align	40.931	42.66	1.729	0.1			
+01_beat_align	43.889	45.306	1.417	0.1			
+07_iconic_h	45.306	46.556	1.25	0.7	long	A right-handed gesture where the hand, with the index finger extended and other fingers curled, starts near the right shoulder. The palm faces inwards as the hand moves straight down, tracing a vertical line along the side of the torso. The left hand remains stationary near the chest.	This gesture visually represents the concept of length, tracing a long line in space to correspond with the word.
+01_beat_align	46.556	48.827	2.271	0.1			
+10_metaphoric_h	48.827	50.244	1.417	1.0	scenery	Both hands, with palms facing upwards and slightly forwards, start close together in front of the chest and move symmetrically outwards and slightly upwards in a broad, sweeping motion.	The gesture visually represents the vastness and expanse of the scenery being referred to, as if presenting it to the listener.
+01_beat_align	50.244	55.952	5.708	0.1			
+08_metaphoric_l	55.952	56.994	1.042	0.8	much	A bimanual, symmetrical gesture where both hands, in a relaxed, slightly cupped shape with palms facing up, start in front of the chest and move outwards and slightly upwards, away from the body.	This gesture visually represents a large quantity, size, or extent, metaphorically outlining a large space to emphasize the concept of 'a lot'.
+01_beat_align	56.994	58.035	1.041	0.1			
+06_iconic_m	58.035	59.514	1.479	0.6	happy	Both hands, with open palms facing the body, are brought up to the chest and make a repeated, small upward brushing motion against the upper chest.	This gesture indicates an internal, positive emotional state, locating the feeling of happiness within the chest or heart area. It emphasizes the personal experience of the emotion.
+01_beat_align	59.514	59.681	0.167	0.1			
+07_iconic_h	59.681	60.556	0.875	0.7	close	The right hand, held up at shoulder level with the palm facing left, moves from an open-fingered shape to a closed shape by bringing the fingers and thumb together. The left hand remains relatively still.	The gesture visually represents the action of closing, mirroring the literal meaning of the word.
+01_beat_align	60.556	66.535	5.979	0.1			
+07_iconic_h	66.535	67.889	1.354	0.7	11	Both hands, with fingers initially curled, start near the upper chest with palms facing inwards. They then move symmetrically outwards and slightly upwards in an expansive, arcing motion, while the fingers spread open, ending with palms facing forward and upward.	This gesture expresses awe, wonder, or the grand scale of something, visually representing the concept of 'amazing' as something large and expansive.
+habit	64.452	65.369	0.917	0.0	amazing	Both hands, initially held close together in front of the chest, move symmetrically outwards and slightly upwards. As they move, the hands open with palms facing up and outwards, ending in the space in front of the shoulders.	This expansive gesture visually represents a feeling of awe, wonder, or something large and impressive, emphasizing the grand scale of the concept being described.
+10_metaphoric_h	67.764	68.744	0.98	1.0	full	The right hand, with the fingers and thumb brought together into a bunched or flattened 'O' shape, repeatedly taps near the mouth. The left hand remains relatively still at the side.	This gesture iconically represents the act of eating or the concept of food itself by mimicking the motion of bringing something to the mouth.
+01_beat_align	67.889	74.119	6.23	0.1			
+05_iconic_l	74.119	75.327	1.208	0.5	barbecue	With both hands held open and palms facing up in front of the torso, the hands move symmetrically outwards from the center to the sides.	The gesture depicts the shape and size of a barbecue grill.
+01_beat_align	75.327	77.181	1.854	0.1			
+03_deictic_m	77.181	78.556	1.375	0.3	this	The right hand, with the palm facing upwards and fingers together, performs a short, sweeping motion from the right side of the torso towards the center of the body. The left hand remains relatively still near the left side of the chest.	This gesture is used to indicate or present the immediate surroundings or the subject being discussed, in this case, 'this place'.
+01_beat_align	78.556	86.0	7.444	0.1			

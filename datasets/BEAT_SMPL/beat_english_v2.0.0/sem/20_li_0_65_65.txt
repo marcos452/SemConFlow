@@ -1,0 +1,15 @@
+01_beat_align	0	15.664	15.664	0.1			
+01_beat_align	16.347	23.522	7.175	0.1			
+01_beat_align	24.639	24.869	0.23	0.1			
+06_iconic_m	24.869	25.869	1.0	0.6	come	With both hands clasped together in front of the upper chest, palms facing inward, the right hand performs a small, quick beckoning motion, pulling slightly away from and then back towards the body.	To invite or beckon someone or something to approach or move closer to the speaker.
+01_beat_align	25.869	32.519	6.65	0.1			
+01_beat_align	33.519	34.545	1.026	0.1			
+01_beat_align	35.286	39.081	3.795	0.1			
+01_beat_align	39.494	42.841	3.347	0.1			
+07_iconic_h	42.841	43.306	0.465	0.7	greet	The right hand is raised from the side to shoulder height with the palm facing forward in a single, smooth motion, resembling the start of a wave. The left hand remains stationary by the side.	A conventional gesture for greeting or saying hello.
+01_beat_align	43.306	47.541	4.235	0.1			
+01_beat_align	47.993	56.389	8.396	0.1			
+01_beat_align	56.605	59.747	3.142	0.1			
+01_beat_align	60.41	73.106	12.696	0.1			
+03_deictic_m	73.106	73.952	0.846	0.3	others	Both hands, with palms facing upwards, start close together in front of the chest and move symmetrically outwards and slightly forwards in a sweeping motion.	To refer to a group of people or individuals other than oneself, encompassing a general audience or the public.
+01_beat_align	73.952	79.793	5.841	0.1			

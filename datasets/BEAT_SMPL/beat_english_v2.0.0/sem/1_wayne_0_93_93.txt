@@ -1,0 +1,3 @@
+01_beat_align	0	18.514	18.514	0.1			
+09_metaphoric_m	18.514	19.327	0.813	0.9	someone	The right hand, with the index finger extended and pointing upwards, is held in front of the right shoulder. It then makes a small, quick, upward arcing or circular motion.	This gesture represents a single, unspecified person, similar to the sign for 'someone' or 'one' in American Sign Language, by outlining the form of an individual.
+01_beat_align	19.327	35.0	15.673	0.1			

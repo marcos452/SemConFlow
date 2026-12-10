@@ -1,0 +1,10 @@
+01_beat_align	0	6.139	6.139	0.1			
+06_iconic_m	6.139	7.535	1.396	0.6	moving	A one-handed gesture is performed with the right hand. With the palm facing down and fingers extended together, the hand sweeps horizontally from the left side of the body to the right, in front of the chest. The left hand remains relatively still at the side.	This gesture visually depicts the action of a group of entities traversing from one point to another, illustrating the concept of movement across a space.
+01_beat_align	7.535	36.994	29.459	0.1			
+06_iconic_m	36.994	38.452	1.458	0.6	move	The speaker performs a right-handed gesture. With a relaxed, open hand and palm facing upwards, they sweep their hand from the right side of their body across to the left in a smooth, slightly upward arc.	The gesture visually represents the act of changing location or transitioning from one place to another, mirroring the meaning of the word 'move'.
+01_beat_align	38.452	52.577	14.125	0.1			
+01_beat_align	54.056	78.702	24.646	0.1			
+01_beat_align	80.619	80.819	0.2	0.1			
+03_deictic_m	80.819	81.806	0.987	0.3	cafes	A two-handed, asymmetric gesture. The right hand, with a cupped C-shape and palm facing up, performs a small circular stirring motion in front of the right shoulder. The left hand is held in a similar cupped, palm-up shape, but remains relatively still, positioned lower and more centrally in front of the torso, as if holding a cup.	The gesture pantomimes the action of stirring a drink in a cup, representing 'coffee' or 'cafe'.
+01_beat_align	81.806	84.005	2.199	0.1			
+01_beat_align	85.805	103	17.195	0.1			

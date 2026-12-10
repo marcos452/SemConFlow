@@ -1,0 +1,13 @@
+01_beat_align	0	15.469	15.469	0.1			
+06_iconic_m	15.469	16.469	1.0	0.6	power	Both hands, clenched into fists with palms facing each other, are held up at shoulder height and then brought down simultaneously in a short, forceful movement.	This gesture visually represents strength, control, and emphasis, directly illustrating the concept of power.
+01_beat_align	16.469	18.366	1.897	0.1			
+03_deictic_m	18.366	19.366	1.0	0.3	people	A two-handed symmetrical gesture. The hands start close together in front of the lower torso, with palms oriented upwards. They then sweep outwards and slightly upwards in a broad, encompassing arc.	The gesture indicates a large, collective group of individuals, such as an audience or the general public, spread out in the space in front of the speaker.
+01_beat_align	19.366	36.811	17.445	0.1			
+01_beat_align	37.811	43.285	5.474	0.1			
+01_beat_align	44.58	48.645	4.065	0.1			
+09_metaphoric_m	48.645	49.645	1.0	0.9	more	Both hands are used symmetrically. Starting with open hands, palms facing up near the lower torso, they move upwards and outwards in an expansive arc, ending around chest level.	The gesture visually represents an increase in quantity, size, or extent, reinforcing the meaning of 'more'.
+01_beat_align	49.645	50.494	0.849	0.1			
+09_metaphoric_m	50.494	51.494	1.0	0.9	continue	A bimanual and symmetrical gesture. Both hands, in a loose fist with thumbs pointing up, start near the chest. They then push forward and slightly outward in a smooth, continuous motion.	This gesture metaphorically represents moving forward or proceeding with an action or process, indicating continuation.
+01_beat_align	51.494	53.882	2.388	0.1			
+06_iconic_m	53.882	54.882	1.0	0.6	catches	The right hand, positioned in front of the right shoulder with the palm facing inwards, makes a quick, small grabbing motion, closing from a relaxed shape into a fist, as if catching something out of the air. The left hand remains stationary at the side.	The gesture literally represents the action of catching or grabbing something, often something small, from the air.
+01_beat_align	54.882	74	19.118	0.1			

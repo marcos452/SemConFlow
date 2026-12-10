@@ -1,0 +1,8 @@
+01_beat_align	0	7.587	7.587	0.1			
+06_iconic_m	7.587	8.587	1.0	0.6	First	The right hand is raised to chest level with the index finger extended upwards and the other fingers curled into the palm. The palm faces towards the left. The hand makes a short, distinct upward movement.	This gesture represents the number one, used to introduce the first point in a list or sequence.
+01_beat_align	8.587	22.369	13.782	0.1			
+01_beat_align	24.119	50.494	26.375	0.1			
+01_beat_align	51.889	59.66	7.771	0.1			
+01_beat_align	61.197	73.473	12.276	0.1			
+09_metaphoric_m	73.473	74.785	1.312	0.9	which	Both hands, with palms facing upwards, start close together in front of the lower chest and move symmetrically outwards and slightly upwards.	This gesture is used to present or introduce an idea or concept, metaphorically holding it in the space created by the hands for the listener to consider.
+01_beat_align	74.785	92.0	17.215	0.1			

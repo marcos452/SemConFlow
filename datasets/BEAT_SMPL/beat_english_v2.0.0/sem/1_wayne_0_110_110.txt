@@ -1,0 +1,13 @@
+01_beat_align	0	15.764	15.764	0.1			
+07_iconic_h	15.764	17.356	1.592	0.7	lost	The left hand, with fingers spread in an open shape, sweeps in a large arc upwards and backwards over the left shoulder. The movement originates from in front of the body and concludes by pointing behind the speaker. The right hand remains relatively stationary in front of the chest.	This gesture metaphorically represents something being in the distant past. By sweeping the hand backwards, it indicates that the subject is far away in time, gone, or 'lost' to the present.
+01_beat_align	17.356	26.978	9.622	0.1			
+01_beat_align	27.978	28.91	0.932	0.1			
+07_iconic_h	28.91	30.327	1.417	0.7	worse	Both hands are held in front of the chest, palms facing each other with fingers slightly curled. The hands then perform a rapid, alternating up-and-down fluttering motion, pivoting at the wrists, to mimic the flapping wings of a butterfly.	This gesture visually represents the word 'butterflies,' illustrating the common idiom 'feeling of butterflies in the stomach' to describe nervousness or excitement.
+07_iconic_h	5.827	6.827	1.0	0.7	drop	The right hand, held up at chest level with the palm facing downwards, moves quickly downwards to waist level, mimicking the action of releasing an object. The left hand remains still by the side.	The gesture visually represents the action of letting something fall or be released from one's grasp.
+07_iconic_h	18.397	19.397	1.0	0.7	me	The right hand, with fingers slightly curled and palm facing inward, moves quickly from a position slightly out from the body to tap or point at the center of the chest. The left hand remains relaxed at the side.	The gesture indicates the speaker themselves, serving as a non-verbal equivalent of 'I' or 'me'.
+01_beat_align	30.327	30.762	0.435	0.1			
+07_iconic_h	30.762	31.762	1.0	0.7			
+01_beat_align	31.762	41.112	9.35	0.1			
+07_iconic_h	41.112	42.112	1.0	0.7	butterflies	A bimanual, symmetrical gesture is performed in front of the lower chest. The hands are open with fingers spread and thumbs interlocked. The hands then flap up and down from the wrists, mimicking the motion of butterfly wings.	This gesture visually represents the word 'butterflies' by imitating their characteristic wing movement.
+01_beat_align	42.112	42.791	0.679	0.1			
+01_beat_align	43.827	45.0	1.173	0.1			

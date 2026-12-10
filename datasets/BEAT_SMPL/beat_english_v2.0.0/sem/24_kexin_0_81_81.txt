@@ -1,0 +1,5 @@
+01_beat_align	0	40.559	40.559	0.1			
+01_beat_align	41.559	66.306	24.747	0.1			
+01_beat_align	67.306	71.452	4.146	0.1			
+06_iconic_m	71.452	72.738	1.286	0.6	hope	Both hands move inwards from the sides to meet and clasp together in front of the upper chest. The fingers are interlocked, and the hands are held in this position.	This gesture is conventionally associated with prayer, pleading, or expressing a strong desire or wish, thereby reinforcing the sentiment of hope.
+01_beat_align	72.738	74.0	1.262	0.1			

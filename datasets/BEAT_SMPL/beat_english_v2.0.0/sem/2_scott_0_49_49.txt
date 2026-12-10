@@ -1,0 +1,13 @@
+01_beat_align	0	15.452	15.452	0.1			
+05_iconic_l	15.452	17.181	1.729	0.5	sad	This is a full-body posture where the head tilts down, the torso slumps forward, and both arms drop limply down to the sides of the body with relaxed hands.	This posture embodies the feeling of dejection and low energy associated with sadness, as if being weighed down by the emotion.
+01_beat_align	17.181	19.869	2.688	0.1			
+08_metaphoric_l	19.869	21.806	1.937	0.8	sadness	The right hand is slowly raised from the side to the chest in a clutching motion, while the head and shoulders slump forward.	This gesture signifies a feeling of deep emotional pain, heartache, or sadness, locating the abstract feeling physically in the chest.
+01_beat_align	21.806	23.306	1.5	0.1			
+06_iconic_m	23.306	24.932	1.626	0.6	brings	The right hand, with a relaxed and slightly open palm facing upwards, moves from the right side of the body in a smooth arc forward and towards the center of the chest. The left hand remains at the side.	The gesture physically represents the abstract concept of 'bringing' or 'offering' something (in this case, what the comedy provides), drawing it from an external space towards the speaker's core.
+01_beat_align	24.932	27.264	2.332	0.1			
+05_iconic_l	27.264	28.887	1.623	0.5	spending	Both hands, with palms facing up, move symmetrically outwards and slightly downwards from the chest area.	The gesture metaphorically represents offering or giving one's time, suggesting an open and generous act.
+01_beat_align	28.887	29.244	0.357	0.1			
+05_iconic_l	29.244	30.535	1.291	0.5	watch	Both hands, with open palms facing upwards and slightly inwards, are held in front of the lower torso. They make a small, simultaneous upward and forward presenting motion.	The gesture presents or offers the idea of watching something, serving as an invitation or suggestion.
+01_beat_align	30.535	31.889	1.354	0.1			
+05_iconic_l	31.889	33.985	2.096	0.5	laugh	The right hand, with an open and slightly curled shape and palm facing the chest, makes a small, repetitive up-and-down patting or vibrating motion over the upper abdomen/lower chest area. The left hand remains relaxed at the side.	The gesture mimes the physical sensation or action of laughing, visually representing the movement of the chest and stomach to emphasize the word and convey amusement.
+01_beat_align	33.985	36.0	2.015	0.1			

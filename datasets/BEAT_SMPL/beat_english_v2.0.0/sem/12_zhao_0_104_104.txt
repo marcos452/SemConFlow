@@ -1,0 +1,7 @@
+01_beat_align	0	22.324	22.324	0.1			
+10_metaphoric_h	22.324	23.324	1.0	1.0	horrible	Both hands are raised to shoulder level, with palms facing forward and fingers spread and slightly curled. They then push forward and slightly outward in a symmetric, repulsive motion.	The gesture conveys a strong sense of aversion, disgust, or rejection, as if physically pushing away something unpleasant or "horrible."
+01_beat_align	23.324	24.202	0.878	0.1			
+01_beat_align	25.431	34.035	8.604	0.1			
+07_iconic_h	34.035	35.246	1.211	0.7	one	The right hand is raised to the chest, with the index finger extended to point directly at the center of the chest while the other fingers are curled.	The gesture indicates the speaker themselves, corresponding directly to the word 'me'.
+07_iconic_h	1.071	2.071	1.0	0.7	give	A bimanual, symmetrical gesture where both hands, with palms facing up, move forward and slightly apart from the chest, as if offering or presenting something.	The gesture visually represents the act of offering or transferring something to another person.
+01_beat_align	35.246	80.0	44.754	0.1			

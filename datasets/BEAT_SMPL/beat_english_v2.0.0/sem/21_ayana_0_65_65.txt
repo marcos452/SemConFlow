@@ -1,0 +1,15 @@
+01_beat_align	0	3.292	3.292	0.1			
+01_beat_align	4.292	11.785	7.493	0.1			
+08_metaphoric_l	11.785	13.056	1.271	0.8	last	Both hands are raised symmetrically to shoulder height, positioned out to the sides. The palms face forward with the fingers spread apart in a shrugging motion.	This is a conventional shrug gesture, which typically indicates uncertainty, lack of knowledge, or helplessness.
+01_beat_align	13.056	16.41	3.354	0.1			
+01_beat_align	17.744	21.648	3.904	0.1			
+01_beat_align	22.869	23.702	0.833	0.1			
+01_beat_align	24.702	27.927	3.225	0.1			
+01_beat_align	29.202	30.364	1.162	0.1			
+01_beat_align	31.119	31.781	0.662	0.1			
+01_beat_align	33.327	34.098	0.771	0.1			
+01_beat_align	35.202	36.171	0.969	0.1			
+01_beat_align	37.171	39.824	2.653	0.1			
+01_beat_align	40.824	42.223	1.399	0.1			
+01_beat_align	43.431	49.931	6.5	0.1			
+01_beat_align	52.723	54.0	1.277	0.1			

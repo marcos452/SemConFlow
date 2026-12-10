@@ -1,0 +1,26 @@
+01_beat_align	0	3.452	3.452	0.1			
+08_metaphoric_l	3.452	4.213	0.761	0.8	First	Both hands, with fingers slightly curled and palms facing upwards, are held in front of the upper abdomen. They move slightly downwards and inwards towards each other in a gentle, cradling motion.	The gesture conveys a sense of ease, comfort, and calmness, representing the state of being relaxed.
+01_beat_align	4.213	5.91	1.697	0.1			
+08_metaphoric_l	5.91	7.079	1.169	0.8	relaxing	Both hands are raised symmetrically, with palms facing inward and fingers slightly curled, moving from a lower position up to the upper chest where they are held briefly.	This is a self-referential gesture, bringing the hands inward to the chest to emphasize a personal state or feeling, in this case, the feeling of being tired.
+01_beat_align	7.079	9.452	2.373	0.1			
+01_beat_align	10.272	13.165	2.893	0.1			
+01_beat_align	14.056	15.389	1.333	0.1			
+01_beat_align	16.585	17.264	0.679	0.1			
+01_beat_align	18.14	20.202	2.062	0.1			
+01_beat_align	20.785	24.721	3.936	0.1			
+01_beat_align	25.721	27.975	2.254	0.1			
+01_beat_align	28.869	29.245	0.376	0.1			
+05_iconic_l	29.245	30.245	1.0	0.5	walk	A symmetrical gesture where both arms are raised to shoulder height with elbows bent. The hands are held open with palms facing forward, forming a gesture with the index and pinky fingers extended and the other fingers curled.	This gesture could be interpreted as a stylized, non-naturalistic preparatory motion before the act of walking, perhaps for a creature or character, conveying a sense of readiness, attitude, or menace.
+01_beat_align	30.245	32.494	2.249	0.1			
+01_beat_align	32.91	34.327	1.417	0.1			
+05_iconic_l	34.327	35.431	1.104	0.5	something	Both hands are raised symmetrically to shoulder height, positioned out to the sides of the body. The palms face upwards and slightly towards each other, with fingers spread and slightly curled in a presentational or questioning manner.	The gesture represents an abstract or unknown concept, as if holding or presenting an intangible idea for consideration.
+01_beat_align	35.431	40.627	5.196	0.1			
+01_beat_align	41.627	46.785	5.158	0.1			
+06_iconic_m	46.785	47.984	1.199	0.6	sunshine	A static, two-handed symmetrical gesture where both hands are held up at head height. The hands are open with fingers spread wide, and the palms face forward, away from the body.	The gesture visually represents rays of light emanating from a source, like the sun, to depict the concept of 'sunshine' or something bright and radiant.
+01_beat_align	47.984	55.41	7.426	0.1			
+01_beat_align	56.702	57.014	0.312	0.1			
+01_beat_align	57.452	60.13	2.678	0.1			
+01_beat_align	61.13	62.06	0.93	0.1			
+01_beat_align	63.06	68.66	5.6	0.1			
+07_iconic_h	0.92	1.92	1.0	0.7	me	The right hand, with the index finger extended and other fingers curled into the palm, moves towards the body and points at the upper right chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker themselves, meaning 'I' or 'me'.
+01_beat_align	69.285	72.142	2.857	0.1			

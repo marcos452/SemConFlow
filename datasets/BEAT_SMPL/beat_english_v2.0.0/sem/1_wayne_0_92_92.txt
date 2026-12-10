@@ -1,0 +1,6 @@
+01_beat_align	0	5.908	5.908	0.1			
+01_beat_align	6.764	43.431	36.667	0.1			
+09_metaphoric_m	43.431	44.306	0.875	0.9	good	The right hand forms a thumbs-up gesture, with the palm facing towards the body's left side. The hand starts near the right shoulder and moves slightly upward and forward.	This is a conventional thumbs-up gesture, used to signify approval, agreement, or that something is positive or 'good'.
+01_beat_align	44.306	45.597	1.291	0.1			
+09_metaphoric_m	45.597	46.494	0.897	0.9	but	With both hands held in a relaxed, open shape with palms facing each other, the speaker makes a symmetrical outward and slightly upward gesture, starting from the chest and moving apart to about shoulder-width.	This gesture serves to present or introduce the concept or condition that follows, metaphorically opening up a space for the new information.
+01_beat_align	46.494	51.0	4.506	0.1			

@@ -1,0 +1,8 @@
+01_beat_align	0	10.035	10.035	0.1			
+01_beat_align	11.639	11.764	0.125	0.1			
+01_beat_align	13.619	30.556	16.937	0.1			
+02_deictic_l	30.556	32.878	2.322	0.2	having	Both hands are held up in front of the upper chest, palms facing up and slightly towards each other, with fingers loosely curled as if holding an object. There is a slight upward and inward motion of the hands.	The gesture metaphorically represents possessing, holding, or presenting an idea or object.
+01_beat_align	32.878	45.514	12.636	0.1			
+06_iconic_m	45.514	47.666	2.152	0.6	flower	The right hand, initially held in a bunched shape with fingertips together near the right shoulder and palm facing up, moves slightly upwards as the fingers spread open, mimicking the action of a flower blooming. The left hand remains stationary near the waist.	The gesture visually represents a flower opening or blooming, directly illustrating the object being named.
+01_beat_align	47.666	50.014	2.348	0.1			
+01_beat_align	52.125	62.264	10.139	0.1			

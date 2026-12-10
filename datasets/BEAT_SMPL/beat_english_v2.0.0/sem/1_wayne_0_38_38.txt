@@ -1,0 +1,8 @@
+01_beat_align	0	24.556	24.556	0.1			
+10_metaphoric_h	24.556	25.535	0.979	1.0	best	A one-handed gesture is performed with the right hand. The hand forms a thumbs-up shape with the palm oriented towards the body. Starting from the center of the chest, the hand moves outwards to the right in a definitive motion.	This is a conventional thumbs-up gesture, widely used to signify approval, agreement, or that something is good or the best. It directly reinforces the positive evaluation conveyed by the word.
+01_beat_align	25.535	34.369	8.834	0.1			
+09_metaphoric_m	34.369	35.452	1.083	0.9	amazing	Both hands are raised symmetrically, moving upwards and outwards from shoulder level to a position above and to the sides of the head. The hands are open with fingers spread, and the palms face forward.	This gesture amplifies the word 'amazing' by conveying a sense of awe, wonder, or being overwhelmed by something grand or impressive. The upward and outward motion can signify the scale or magnitude of what is being described.
+01_beat_align	35.452	39.619	4.167	0.1			
+07_iconic_h	39.619	40.077	0.458	0.7	go	A symmetrical two-handed gesture where both hands are raised to shoulder height, positioned out to the sides. Both hands form a 'rock on' or 'horns' sign, with the index and pinky fingers extended upwards and the palms facing forward. The pose is held statically.	This gesture, commonly known as the 'rock on' sign, expresses excitement, approval, or high energy. In the context of the word 'go,' it likely serves as an enthusiastic exclamation, similar to 'Let's go!' or 'Rock on!', conveying a sense of excitement and readiness to start.
+01_beat_align	40.077	51.077	11.0	0.1			
+01_beat_align	52.619	62.0	9.381	0.1			

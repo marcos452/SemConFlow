@@ -1,0 +1,6 @@
+01_beat_align	0	7.063	7.063	0.1			
+05_iconic_l	7.063	8.389	1.326	0.5	parents	The right hand, with a flat or slightly cupped shape and palm facing left, moves from the right side of the chin downwards and slightly outwards to the right shoulder area. The left arm remains crossed over the chest.	This gesture is the American Sign Language (ASL) sign for 'parents', which combines the locations for 'mother' (chin) and 'father' (forehead) into a single motion.
+01_beat_align	8.389	13.889	5.5	0.1			
+08_metaphoric_l	13.889	15.151	1.262	0.8	leave	No gesture is performed. The model remains in a neutral standing position with both arms resting at its sides.	The absence of a gesture indicates the word is not being emphasized or illustrated physically.
+01_beat_align	15.151	58.992	43.841	0.1			
+habit	58.992	59.992	1.0	0.0	11	The right hand, with the index finger extended and pointing upwards, starts near the right temple. It then performs a quick, downward flicking motion away from the head, ending around shoulder level. The left hand remains relaxed at the side.	This gesture often signifies a moment of realization, a sudden idea, or is used to emphasize a key point, as if an idea is coming from the head.

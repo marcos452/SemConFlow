@@ -1,0 +1,9 @@
+01_beat_align	0	18.967	18.967	0.1			
+04_deictic_h	18.967	19.967	1.0	0.4	me	Both hands, with fingers slightly spread and cupped and palms facing inward, move simultaneously from a position slightly in front of the body to tap the upper chest.	To indicate oneself, the speaker.
+01_beat_align	19.967	28.327	8.36	0.1			
+06_iconic_m	28.327	29.204	0.877	0.6	excited	Both hands are held up in front of the upper chest, with palms facing inwards. They perform a rapid, small, simultaneous up-and-down shaking or vibrating motion.	This gesture conveys a feeling of high energy, anticipation, or glee, visually representing an internal state of excitement.
+01_beat_align	29.204	34.119	4.915	0.1			
+09_metaphoric_m	34.119	34.723	0.604	0.9	such	Both hands, with fingers slightly spread and palms facing inwards, are held in front of the chest. They make a small, symmetrical movement, slightly separating and then coming back together, as if gesturing towards or encompassing something in front of the body.	The gesture emphasizes or illustrates the quality, type, or nature of the thing being discussed, as if presenting an abstract concept for consideration.
+01_beat_align	34.723	53.412	18.689	0.1			
+04_deictic_h	53.412	54.035	0.623	0.4	me	Both hands, with open palms facing the chest and fingers pointing upwards, move symmetrically from the sides of the upper chest inwards to touch or point at the center of the chest.	The gesture indicates the speaker, signifying 'I' or 'me'.
+01_beat_align	54.035	60.0	5.965	0.1			

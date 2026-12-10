@@ -1,0 +1,5 @@
+01_beat_align	0	21.764	21.764	0.1			
+01_beat_align	22.764	25.788	3.024	0.1			
+07_iconic_h	25.788	26.788	1.0	0.7	drawing	A two-handed, asymmetric gesture. The non-dominant (left) hand is held up with the palm facing inwards, representing a surface. The dominant (right) hand, with the index finger and thumb in a pincer grip as if holding a pencil, makes small sketching motions in front of the non-dominant hand. The gesture is performed in the space before the chest.	The gesture mimes the physical act of drawing or sketching on a surface like a piece of paper or a tablet.
+01_beat_align	26.788	28.799	2.011	0.1			
+01_beat_align	29.799	36.0	6.201	0.1			

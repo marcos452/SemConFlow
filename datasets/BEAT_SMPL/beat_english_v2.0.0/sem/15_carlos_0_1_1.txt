@@ -1,0 +1,38 @@
+01_beat_align	0	2.455	2.455	0.1			
+09_metaphoric_m	2.455	3.494	1.039	0.9	thing	The right hand is raised to shoulder height, with an open palm facing towards the left and fingers pointing upwards. The hand is held steady in this position with a very slight movement forward.	This gesture is used to represent or introduce a concept or object, as if holding the 'thing' in the space in front of the speaker for discussion.
+01_beat_align	3.494	5.133	1.639	0.1			
+09_metaphoric_m	5.133	6.389	1.256	0.9	relaxing	In a bimanual, symmetric gesture, both arms drop down from a slightly raised position at the sides of the torso to rest naturally by the hips. The hands are open and the movement is smooth and fluid, signifying a release of tension.	The gesture physically embodies the concept of 'relaxing' by showing the body releasing tension and settling into a resting state.
+01_beat_align	6.389	14.813	8.424	0.1			
+01_beat_align	16.119	18.993	2.874	0.1			
+09_metaphoric_m	18.993	20.244	1.251	0.9	from	Both hands, with palms facing up and fingers slightly curled, move symmetrically from a slightly outstretched position inwards towards the chest, as if gathering or holding something.	The gesture visually represents the concept of possession, holding, or being responsible for something, bringing it into one's personal domain.
+01_beat_align	20.244	21.565	1.321	0.1			
+09_metaphoric_m	21.565	22.565	1.0	0.9	whole	The right hand, with the palm facing down and fingers extended, makes a sweeping horizontal motion from right to left across the front of the body. The left hand remains relatively still at the side.	This gesture represents a continuous duration or span of time, indicating the period from a starting point (Monday) to an ending point (Friday).
+01_beat_align	22.565	26.16	3.595	0.1			
+01_beat_align	27.576	29.431	1.855	0.1			
+09_metaphoric_m	29.431	30.702	1.271	0.9	excellent	The right hand, formed into a loose fist with the palm facing inwards, is held near the right side of the chest. It then performs a single, short, sharp downward beat. The left hand remains relaxed at the side.	This is a beat gesture used to add emphasis to the accompanying speech, highlighting the significance of the word 'important'.
+01_beat_align	30.702	33.546	2.844	0.1			
+04_deictic_h	33.546	34.546	1.0	0.4	I	A right-handed gesture where the hand, with fingers slightly curled and the index finger somewhat extended, moves from a resting position at the side inward to tap or point at the center of the chest.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	34.546	35.691	1.145	0.1			
+06_iconic_m	35.691	36.691	1.0	0.6	walk	This is a full-body gesture. The legs move in an alternating stepping motion, while the arms swing symmetrically and in opposition to the legs (right arm forward with left leg, and vice-versa). The hands are in a relaxed, slightly open shape with the palms oriented inwards towards the body, moving back and forth beside the torso.	The gesture pantomimes the physical act of walking.
+01_beat_align	36.691	39.194	2.503	0.1			
+01_beat_align	40.194	47.655	7.461	0.1			
+04_deictic_h	47.655	48.655	1.0	0.4	I	A symmetrical bimanual gesture. Both open hands, with palms oriented forward, sweep outwards from the center of the torso to the sides.	This gesture, when paired with the word 'I', likely serves to add emphasis to the speaker as the subject, rather than conveying a specific semantic meaning. A more typical gesture for 'I' would be a deictic point to the chest.
+01_beat_align	48.655	52.728	4.073	0.1			
+06_iconic_m	52.728	54.035	1.307	0.6	tried	The right hand, with fingers loosely curled and palm facing inwards, starts near the right shoulder and performs a small, quick flicking motion downwards and slightly away from the body. The left hand remains relatively still.	This gesture serves to emphasize the word, highlighting the act of making an attempt or effort.
+01_beat_align	54.035	57.706	3.671	0.1			
+01_beat_align	58.706	61.843	3.137	0.1			
+06_iconic_m	61.843	63.389	1.546	0.6	move	Both hands, with palms facing upwards and slightly inwards, are held in front of the lower torso. They perform a small, symmetric outward and then inward motion.	This gesture serves to present or introduce the concept of 'work' in the conversation, emphasizing the word.
+01_beat_align	63.389	63.965	0.576	0.1			
+09_metaphoric_m	63.965	64.965	1.0	0.9	not	The right hand, with a flat palm facing downwards, performs a quick, horizontal swiping motion from the right side of the body across to the left at chest level. The left hand remains stationary at the side.	This gesture signifies negation, denial, or rejection, equivalent to saying 'no' or 'not'.
+01_beat_align	64.965	68.753	3.788	0.1			
+06_iconic_m	68.753	69.753	1.0	0.6	free	With both hands starting close together in front of the lower chest, the figure performs a symmetrical outward and slightly downward movement, pushing the hands away from the body to the sides. The hands are in a relaxed, open posture.	The gesture of moving the hands outwards from the body metaphorically represents release, openness, or breaking away from constraints, visually embodying the concept of being 'free'.
+01_beat_align	69.753	71.383	1.63	0.1			
+06_iconic_m	71.383	72.383	1.0	0.6	listen	The right hand is raised to head height, positioned to the right of the head. The hand shape is an index finger pointing upwards, with the other fingers curled towards the palm, which is oriented forward.	This gesture is typically used to make a point, to signal the number one, or to ask for attention. In this context, it serves to emphasize the command to listen, as if saying, "Listen up, I have an important point to make."
+01_beat_align	72.383	72.535	0.152	0.1			
+09_metaphoric_m	72.535	73.535	1.0	0.9	or	The right hand is cupped and brought up to the right ear, with the palm facing the ear, as if to better capture sound. The left hand remains resting near the chest.	This gesture signifies the act of listening, hearing, or paying attention to an auditory stimulus.
+01_beat_align	73.535	74.912	1.377	0.1			
+06_iconic_m	74.912	76.369	1.457	0.6	laptop	A two-handed gesture where both hands are held in front of the body at waist level, with palms facing down. The fingers are slightly curled and move up and down rapidly and alternately, mimicking the action of typing on a keyboard.	The gesture represents the action of typing on a keyboard, which is used to signify a 'laptop'.
+01_beat_align	76.369	77.89	1.521	0.1			
+06_iconic_m	77.89	78.89	1.0	0.6	sleep	Both hands, with palms together and fingers extended, are brought together next to the right side of the head. Simultaneously, the head tilts to the right, as if to rest on the hands, which are positioned like a pillow.	This gesture mimes the action of sleeping by resting one's head on a pillow (represented by the hands).
+01_beat_align	78.89	90.218	11.328	0.1			
+01_beat_align	93.139	94.283	1.144	0.1			

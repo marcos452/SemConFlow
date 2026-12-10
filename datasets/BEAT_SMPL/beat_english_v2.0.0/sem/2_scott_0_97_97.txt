@@ -1,0 +1,18 @@
+01_beat_align	0	5.074	5.074	0.1			
+05_iconic_l	5.074	6.074	1.0	0.5	lived	The right hand is raised to the side of the head, with the index finger pointing upwards and the palm facing inwards. The hand then makes a short, quick downward flick.	This gesture serves as an emphasis marker, often used when recalling or referring to a specific point in time or a past state. The location near the head can connote memory or thought.
+01_beat_align	6.074	11.38	5.306	0.1			
+01_beat_align	12.38	14.222	1.842	0.1			
+01_beat_align	15.222	16.999	1.777	0.1			
+05_iconic_l	16.999	17.999	1.0	0.5	decide	The right hand is raised to the chin, with the index finger extended and touching the side of the chin. The palm faces inwards towards the body. The left hand remains stationary at the side.	This gesture commonly signifies thinking, pondering, or contemplation, representing the internal mental process of making a decision.
+01_beat_align	17.999	18.541	0.542	0.1			
+05_iconic_l	18.541	19.541	1.0	0.5	surprised	A symmetric two-handed gesture is performed. Starting with open hands, palms facing upwards and held close together in front of the upper abdomen, the hands move outwards and slightly upwards to the sides of the body.	This gesture expresses astonishment, disbelief, or being taken aback by an unexpected event or piece of information. The outward motion can signify a physical reaction to something startling.
+01_beat_align	19.541	21.757	2.216	0.1			
+05_iconic_l	21.757	22.757	1.0	0.5	saw	The right hand, with a flat or slightly cupped shape and palm facing the body, is brought up to the right side of the chest and moves inward in a short tapping or touching motion towards the center of the chest. The left hand remains down at the side.	This is a self-referential gesture, pointing to the speaker themselves. It emphasizes the 'I' in the sentence 'I saw', indicating personal experience or witness.
+01_beat_align	22.757	28.122	5.365	0.1			
+05_iconic_l	28.122	29.122	1.0	0.5	talked	The right hand is raised to about chest height to the side of the body. With a relaxed, slightly cupped handshape and the palm facing inwards, it performs small, repetitive back-and-forth movements, seemingly to emphasize speech. The left hand remains stationary at the side.	This gesture serves to add emphasis and rhythm to the act of speaking, marking the flow of the narrative.
+01_beat_align	29.122	35.715	6.593	0.1			
+01_beat_align	36.715	38.617	1.902	0.1			
+06_iconic_m	39.598	40.495	0.897	0.6	two	The left hand is raised to about head height, with the palm facing forward. The index and middle fingers are extended upwards to form a 'V' shape, while the thumb holds down the other two fingers. The right hand is also raised in a similar position but with a more open, relaxed handshape.	The gesture represents the quantity 'two'.
+01_beat_align	39.617	42.418	2.801	0.1			
+08_metaphoric_l	42.418	43.418	1.0	0.8	but	The speaker makes a small, quick upward flick with their right hand, which is in a relaxed shape with the palm facing inwards, in the lower right space in front of their hip. The left hand remains still.	The gesture serves to add emphasis to the word 'but', marking a contrast or a turn in the discourse.
+01_beat_align	43.418	44.0	0.582	0.1			

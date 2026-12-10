@@ -1,0 +1,13 @@
+01_beat_align	0	8.627	8.627	0.1			
+06_iconic_m	8.627	9.627	1.0	0.6	repeatedly	Both hands, with fingers slightly curled and palms facing each other, are held in front of the chest. They perform a small, repeated, alternating circular motion, moving away from and back towards the center of the body in a cyclical pattern.	The gesture visually represents the concept of something happening over and over again, indicating a cycle or repetition.
+01_beat_align	9.627	20.937	11.31	0.1			
+09_metaphoric_m	20.937	21.937	1.0	0.9	ok	The right hand is raised to chest level in front of the body, forming a circle with the thumb and index finger while the other three fingers are extended upwards. The palm faces forward. The left hand remains stationary at the side.	This gesture signifies agreement, approval, or that something is satisfactory or correct.
+01_beat_align	21.937	27.761	5.824	0.1			
+06_iconic_m	27.761	28.761	1.0	0.6	change	Both hands, held in a neutral, slightly open posture, start in front of the upper chest. They then move symmetrically downwards and slightly outwards, ending around waist level with a slight wrist rotation.	The gesture metaphorically represents a shift or transformation, pushing away an old state to make way for a new one, reinforcing the concept of 'change'.
+01_beat_align	28.761	32.362	3.601	0.1			
+06_iconic_m	32.362	33.362	1.0	0.6	discussion	Both hands are held up in front of the lower chest, palms facing each other in a relaxed, open shape. They perform a small, symmetric, oscillating movement, moving slightly apart and then back together in a repetitive motion.	This gesture metaphorically represents the back-and-forth exchange of ideas that occurs in a discussion, as if holding or shaping the conversation in the space between the hands.
+01_beat_align	33.362	45.268	11.906	0.1			
+06_iconic_m	45.268	46.268	1.0	0.6	change	With both hands held close together in front of the chest in a relaxed, claw-like shape with palms facing each other, the hands move symmetrically and horizontally apart.	The gesture visually represents a shift, alteration, or transformation, as if moving from one state or configuration to another.
+01_beat_align	46.268	47.174	0.906	0.1			
+06_iconic_m	47.174	47.764	0.59	0.6	agree	The head nods up and down once. The hands remain clasped together in front of the upper chest throughout the gesture.	This gesture signifies agreement, affirmation, or 'yes'.
+01_beat_align	47.764	54.018	6.254	0.1			

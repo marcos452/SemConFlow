@@ -1,0 +1,4 @@
+01_beat_align	0	15.506	15.506	0.1			
+01_beat_align	17.056	18.619	1.563	0.1			
+07_iconic_h	18.619	21.024	2.405	0.7	75%	A two-handed symmetrical gesture where both hands, with open palms and spread fingers facing forward, move outwards from the chest to the sides, fully extending the arms.	The gesture emphasizes the largeness or significance of the quantity mentioned, visually representing a large scope or amount.
+01_beat_align	21.024	49.0	27.976	0.1			

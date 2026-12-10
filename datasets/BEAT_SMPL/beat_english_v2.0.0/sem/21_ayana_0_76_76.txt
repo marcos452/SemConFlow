@@ -1,0 +1,8 @@
+01_beat_align	0	14.615	14.615	0.1			
+01_beat_align	15.91	17.146	1.236	0.1			
+07_iconic_h	17.146	18.146	1.0	0.7	strangled	The right hand, with fingers slightly curled, moves up to the neck area, as if to grasp it.	To physically represent the act of being strangled or choking.
+01_beat_align	18.146	22.268	4.122	0.1			
+09_metaphoric_m	22.268	23.268	1.0	0.9	ever	The right hand, held in a relaxed, slightly cupped shape with the palm facing up, makes a small, gentle upward and forward flick in front of the right side of the torso. The left hand remains relatively still at the side.	This gesture serves as a beat, adding emphasis to the word "ever" and highlighting its significance in the utterance.
+01_beat_align	23.268	44.133	20.865	0.1			
+07_iconic_h	44.133	45.133	1.0	0.7	never	The speaker performs a two-handed gesture, led by the right hand. The right hand, with an open palm facing forward, sweeps from near the center of the chest outward to the right in a pushing-away or negating motion. The left hand performs a smaller, mirrored motion.	This gesture reinforces the negative word 'never' by physically representing negation, dismissal, or pushing an idea away.
+01_beat_align	45.133	47.0	1.867	0.1			

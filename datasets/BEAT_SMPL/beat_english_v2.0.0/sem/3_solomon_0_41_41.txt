@@ -1,0 +1,33 @@
+01_beat_align	0	5.66	5.66	0.1			
+10_metaphoric_h	5.66	7.163	1.503	1.0	long	A two-handed symmetrical gesture where both hands, with palms facing each other, start in front of the torso and move horizontally apart, away from the body's midline.	The gesture visually represents a large extent or duration, reinforcing the meaning of 'long'.
+01_beat_align	7.163	7.66	0.497	0.1			
+01_beat_align	8.785	11.285	2.5	0.1			
+10_metaphoric_h	11.285	12.647	1.362	1.0	long	Both hands, with open palms facing each other, start in front of the chest and move horizontally outwards and away from each other in a symmetrical motion.	This gesture visually represents the concept of length or a large extent, mirroring the meaning of the word.
+01_beat_align	12.647	13.994	1.347	0.1			
+10_metaphoric_h	13.994	15.41	1.416	1.0	everything	A symmetrical two-handed gesture where both hands are raised to shoulder height, with palms facing forward and fingers spread. The hands then move outwards and slightly upwards in a broad, sweeping motion.	This expansive gesture visually represents a large, all-encompassing scope, reinforcing the idea of totality or including all things.
+01_beat_align	15.41	15.681	0.271	0.1			
+07_iconic_h	15.681	16.077	0.396	0.7	stop	The left hand is raised to chest level with an open palm facing forward and fingers pointing upwards. The hand is held in a static, presentational pose.	This is a conventional gesture universally understood to mean 'stop', 'halt', or 'wait'. It functions as a command or a signal to cease an action.
+01_beat_align	16.077	16.306	0.229	0.1			
+07_iconic_h	16.306	17.264	0.958	0.7	smell	The left hand, with a slightly cupped shape and palm facing inward, is brought up in front of the nose. It makes a small, subtle wafting or sniffing motion towards the face. The right hand is held stationary near the chest.	The gesture imitates the physical act of smelling something, indicating the concept of scent or the action of smelling.
+01_beat_align	17.264	20.181	2.917	0.1			
+03_deictic_m	20.181	20.806	0.625	0.3	Vietnam	The speaker performs a one-handed gesture with their right hand. With the index finger extended, they trace an 'S'-like shape in the air in front of their right torso, starting high, moving down and to the left, and then curving back up. The left hand remains stationary near the waist.	The gesture iconically represents the geographical shape of the country Vietnam.
+01_beat_align	20.806	28.431	7.625	0.1			
+09_metaphoric_m	28.431	29.556	1.125	0.9	rest	A symmetric two-handed gesture where both hands are raised to shoulder height and held wide. The palms face forward with the fingers spread.	This gesture is used to encompass or present the abstract idea of 'the remainder' or 'everything else', treating it as a tangible quantity.
+01_beat_align	29.556	31.827	2.271	0.1			
+01_beat_align	32.952	34.16	1.208	0.1			
+10_metaphoric_h	34.16	35.16	1.0	1.0	large	With both hands moving symmetrically, the speaker starts with hands close together in front of the lower torso, palms facing up. The hands then move outwards and slightly upwards in a smooth arc, as if outlining the shape of a large, round object.	The gesture illustrates the concept of a large size or quantity by outlining a large shape.
+01_beat_align	35.16	36.514	1.354	0.1			
+04_deictic_h	36.514	37.41	0.896	0.4	these	Both hands, held with palms facing upwards and slightly inwards, move symmetrically outwards and slightly downwards from a starting position at the lower chest.	This gesture is used to present or indicate the group of 'countries' being referred to, defining a conceptual space for them in front of the speaker.
+01_beat_align	37.41	44.889	7.479	0.1			
+08_metaphoric_l	44.889	45.639	0.75	0.8	happy	This is a bimanual, symmetrical gesture where both hands, initially clasped in front of the chest, move outwards and slightly upwards in a broad, expansive arc. The hands are open with palms facing forward, ending with the arms spread wide at chest level.	The gesture visually represents an expansive and open feeling of joy or contentment, metaphorically expressing happiness as something that fills and radiates from the person.
+01_beat_align	45.639	46.91	1.271	0.1			
+08_metaphoric_l	46.91	48.264	1.354	0.8	months	The right hand, formed into an index finger handshape pointing upwards with the palm facing left, starts near the right side of the chin and moves straight down to the chest level. The left hand remains still by the side.	This gesture is the American Sign Language (ASL) sign for "MONTH". It is used here to directly represent the spoken word.
+01_beat_align	48.264	49.035	0.771	0.1			
+10_metaphoric_h	49.035	50.615	1.58	1.0	all	Both hands, initially raised and open to the sides, sweep down and inward in a large, symmetrical arc, coming together in front of the lower torso as if gathering or encompassing everything.	The gesture signifies totality or inclusivity, as if gathering everything into one group.
+01_beat_align	50.615	51.056	0.441	0.1			
+01_beat_align	51.827	52.306	0.479	0.1			
+09_metaphoric_m	52.306	53.139	0.833	0.9	now	A two-handed symmetrical gesture. Both hands, held with palms facing down, start together in front of the chest. They then move sharply downwards and slightly outwards, ending around waist level.	This gesture emphasizes the present moment, adding a sense of immediacy, finality, or grounding to the word 'now'. It serves to mark a specific point in time.
+01_beat_align	53.139	54.556	1.417	0.1			
+01_beat_align	55.931	56.702	0.771	0.1			
+10_metaphoric_h	56.702	57.327	0.625	1.0	little	The gesture is performed with the right hand, while the left hand rests on the hip. The right hand is held up in front of the right shoulder with the palm facing left. The thumb and index finger are pinched close together, and the hand makes a slight shaking or bouncing motion.	This gesture visually represents a small quantity or size, emphasizing the concept of 'little'.
+01_beat_align	57.327	57.619	0.292	0.1			

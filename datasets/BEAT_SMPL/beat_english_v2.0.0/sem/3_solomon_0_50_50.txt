@@ -1,0 +1,12 @@
+01_beat_align	0	42.572	42.572	0.1			
+10_metaphoric_h	42.572	43.572	1.0	1.0	world	A two-handed symmetrical gesture where both hands, open with fingers spread, start at shoulder height and move outwards and downwards in a large arc, as if outlining a large sphere in front of the body. The palms face forward throughout the movement.	The gesture visually represents the large, spherical shape of the 'world', emphasizing its size and all-encompassing nature.
+01_beat_align	43.572	48.348	4.776	0.1			
+01_beat_align	49.462	54.168	4.706	0.1			
+01_beat_align	55.244	59.868	4.624	0.1			
+10_metaphoric_h	59.868	60.783	0.915	1.0	sold	The right hand, starting near the right shoulder with a relaxed fist and palm facing down, moves forward and slightly down while opening up, ending with the palm facing forward and slightly up, away from the body. The left hand remains near the waist.	The gesture represents the idea of pushing something away or presenting it as finished, signifying that the item is gone or the transaction is complete.
+01_beat_align	60.783	69.165	8.382	0.1			
+07_iconic_h	69.165	70.165	1.0	0.7	shot	The right hand, formed into a gun shape with the index finger extended and thumb pointing up, makes a short, sharp forward thrust away from the body. The left hand remains relatively still, held in front of the chest.	This gesture iconically represents the act of shooting a gun, mimicking the recoil or the firing action.
+01_beat_align	70.165	71.631	1.466	0.1			
+04_deictic_h	71.631	72.631	1.0	0.4	30	The right hand is raised to shoulder height. The thumb and index finger are joined to form a circle, while the other three fingers are extended upwards. The palm faces forward. The left hand is held stationary near the waist.	This gesture represents the number '3' (from the three extended fingers) as part of the number 'thirty'.
+01_beat_align	72.631	75.931	3.3	0.1			
+01_beat_align	76.931	80.0	3.069	0.1			

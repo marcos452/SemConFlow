@@ -1,0 +1,33 @@
+01_beat_align	0	1.744	1.744	0.1			
+01_beat_align	3.181	4.119	0.938	0.1			
+07_iconic_h	4.119	5.369	1.25	0.7	get	Both hands, with a relaxed, slightly open shape and palms facing upwards, move symmetrically upwards and slightly inwards from a position out to the sides at chest level.	The gesture visually represents the act of arriving at or reaching a destination, reinforcing the idea of 'getting' there.
+01_beat_align	5.369	8.514	3.145	0.1			
+01_beat_align	9.827	11.535	1.708	0.1			
+01_beat_align	12.785	15.139	2.354	0.1			
+05_iconic_l	15.139	16.452	1.313	0.5	went	The right hand, with the index finger extended and palm facing down, moves forward and to the right in a single, directional motion away from the body.	The gesture visually represents the act of traveling or moving from one location to another, illustrating the concept of 'going somewhere'.
+01_beat_align	16.452	16.827	0.375	0.1			
+01_beat_align	17.931	18.244	0.313	0.1			
+04_deictic_h	19.139	19.744	0.605	0.4	front	Both hands, held flat with palms facing the body and fingers pointing upwards, start at the chest and push forward in a symmetrical motion.	To indicate the location or direction directly in front of the speaker.
+01_beat_align	19.327	19.681	0.354	0.1			
+06_iconic_m	19.681	20.764	1.083	0.6	elevator	With both hands held flat and palms facing up, the speaker raises them simultaneously in a straight line from waist level to shoulder level.	This gesture visually represents the upward movement of an elevator, mimicking its ascent.
+01_beat_align	20.764	23.181	2.417	0.1			
+07_iconic_h	23.181	24.306	1.125	0.7	greet	A one-handed gesture where the right hand, with an open palm facing upwards, moves from the right side of the body upwards and forwards to chest level in a smooth, presentational motion. The left hand remains at the side.	The gesture of presenting or offering something with an open, upturned palm is used here to represent the social act of offering a greeting or welcoming someone.
+01_beat_align	24.306	25.119	0.813	0.1			
+01_beat_align	26.056	28.056	2.0	0.1			
+01_beat_align	28.869	33.056	4.187	0.1			
+01_beat_align	34.452	35.431	0.979	0.1			
+01_beat_align	36.514	36.869	0.355	0.1			
+10_metaphoric_h	36.869	38.16	1.291	1.0	happily	This is a two-handed, symmetrical gesture. Both hands are open with fingers spread, palms oriented forward. Starting at shoulder height, they both make a small, quick upward and outward flicking motion.	The gesture visually emphasizes the word 'happily,' conveying a sense of openness, positivity, and lighthearted joy through the expansive and upward movement.
+01_beat_align	38.16	40.827	2.667	0.1			
+01_beat_align	42.035	42.368	0.333	0.1			
+03_deictic_m	42.368	43.389	1.021	0.3	into	Both hands, held in a neutral shape with palms facing each other, start at the chest and move forward and slightly outward into the space in front of the body.	The gesture visually represents the action of moving or placing something inside a container or space, illustrating the concept of entry or transition.
+01_beat_align	43.389	43.66	0.271	0.1			
+01_beat_align	45.035	47.994	2.959	0.1			
+07_iconic_h	47.119	48.41	1.291	0.7	Chigasaki	The right hand, with the index finger extended, makes a quick downward pointing motion to the right, starting from near the right shoulder. The palm is oriented downwards. The left hand remains relatively still near the chest.	The gesture points to a specific location, indicating the place where the person lives.
+01_beat_align	48.992	49.577	0.585	0.1			
+01_beat_align	50.285	50.535	0.25	0.1			
+03_deictic_m	50.535	51.744	1.209	0.3	Shonan	A symmetrical two-handed gesture. Starting with open hands, palms up, in front of the lower chest, both hands move outwards and slightly downwards in a smooth arc, as if presenting or indicating a wide, open space.	This gesture delineates a broad area, indicating the geographical region of Shonan.
+01_beat_align	51.744	55.535	3.791	0.1			
+01_beat_align	56.535	57.952	1.417	0.1			
+10_metaphoric_h	57.952	59.66	1.708	1.0	unexpected	A symmetrical two-handed gesture where both arms move down and out to the sides, ending at shoulder height. The hands are open with fingers spread, and the palms face forward.	This gesture emphasizes surprise or the unforeseen nature of an event, conveying a sense of being caught off guard or presenting something that is surprising.
+01_beat_align	59.66	61.0	1.34	0.1			

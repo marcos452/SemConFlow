@@ -1,0 +1,6 @@
+01_beat_align	0	31.41	31.41	0.1			
+07_iconic_h	31.41	33.188	1.778	0.7	take	The right hand, positioned near the right shoulder with the palm facing inward, moves slightly forward and toward the center of the chest while forming a grasping shape, as if taking hold of an object. The left hand remains relaxed at the side.	The gesture mimes the physical action of taking or grabbing an object, in this case, a bottle.
+01_beat_align	33.188	36.261	3.073	0.1			
+01_beat_align	38.993	39.406	0.413	0.1			
+07_iconic_h	39.406	40.406	1.0	0.7	cut	The right hand, held flat in a blade-like shape with the palm facing down, is brought up to the neck and makes a quick, horizontal slicing motion across the throat. The left hand remains inactive at the side.	This gesture iconically represents the action of cutting, often used to signal 'stop,' 'end it,' or 'cut it out,' as in cutting a film take.
+01_beat_align	40.406	44.0	3.594	0.1			

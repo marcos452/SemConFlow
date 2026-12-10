@@ -1,0 +1,5 @@
+01_beat_align	0	51.903	51.903	0.1			
+09_metaphoric_m	51.903	52.903	1.0	0.9	next	The right hand, with the index finger extended and other fingers curled, makes a short pointing motion forward and to the right from a starting position in front of the chest. The palm is oriented towards the left.	To indicate the subsequent item, person, or topic in a sequence, signaling a transition or progression.
+01_beat_align	52.903	67.744	14.841	0.1			
+05_iconic_l	67.744	69.222	1.478	0.5	worried	Both hands, with fingers loosely together, move inward to clasp together in front of the upper chest.	The gesture conveys a sense of anxiety, concern, or unease, reinforcing the spoken word.
+01_beat_align	69.222	81.0	11.778	0.1			

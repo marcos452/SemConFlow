@@ -1,0 +1,4 @@
+01_beat_align	0	3.377	3.377	0.1			
+06_iconic_m	3.377	4.377	1.0	0.6	question	The right hand, held near the right shoulder with the index finger extended upwards and the palm facing inwards, makes a quick, sharp upward flicking motion. The left hand remains relatively still near the chest.	The gesture serves to add emphasis to the word 'question', highlighting it as a key point in the discourse.
+01_beat_align	4.377	16.785	12.408	0.1			
+01_beat_align	18.744	33.0	14.256	0.1			

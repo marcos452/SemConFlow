@@ -1,0 +1,4 @@
+01_beat_align	0	53.556	53.556	0.1			
+09_metaphoric_m	53.556	54.702	1.146	0.9	sometimes	Both hands are held close together in front of the upper abdomen, with palms facing each other and fingers slightly curled. They perform a small, symmetrical, rhythmic movement, slightly separating and then returning to the starting position.	This gesture acts as a beat to mark the beginning of a new phrase or thought, accompanying the discourse marker 'So'. It helps to structure the speech and signal a transition.
+01_beat_align	54.702	75.848	21.146	0.1			
+01_beat_align	76.869	78.0	1.131	0.1			

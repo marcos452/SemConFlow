@@ -1,0 +1,5 @@
+01_beat_align	0	13.191	13.191	0.1			
+08_metaphoric_l	13.191	14.743	1.552	0.8	went	The right hand, with fingers loosely curled and palm facing down and slightly left, moves forward and to the left away from the body in a single, smooth motion.	The gesture illustrates the action of moving away from the speaker's current location, representing the act of 'going' or 'leaving'.
+01_beat_align	14.743	70.952	56.209	0.1			
+09_metaphoric_m	70.952	72.818	1.866	0.9	oniy	The right hand is raised to shoulder level with the index finger extended upwards and the other fingers curled into the palm. The palm is oriented towards the left. The hand performs a small, repetitive up-and-down bouncing motion.	The gesture emphasizes the word 'only', highlighting a singular point, a limitation, or a specific condition.
+01_beat_align	72.818	87.0	14.182	0.1			

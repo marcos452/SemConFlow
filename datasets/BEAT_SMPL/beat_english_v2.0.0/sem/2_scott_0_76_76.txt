@@ -1,0 +1,36 @@
+01_beat_align	0	6.744	6.744	0.1			
+06_iconic_m	6.744	7.806	1.062	0.6	upset	A unimanual gesture is performed with the right hand. Starting from the side, the hand, shaped like a loose fist, is quickly flicked upwards and inwards towards the right shoulder in a short, sharp motion.	This gesture serves to emphasize the emotional state of being 'upset,' adding a sense of intensity or a sharp feeling to the word.
+01_beat_align	7.806	8.181	0.375	0.1			
+05_iconic_l	8.181	9.181	1.0	0.5	find	A bimanual, symmetrical gesture where both arms are raised outwards to the sides, slightly bent at the elbows. The hands are open with palms facing forward, held around shoulder height. The overall posture resembles a shrug.	This gesture expresses a question, uncertainty, confusion, or a lack of knowledge, as in asking "how is this possible?" or stating "I don't know how."
+01_beat_align	9.181	14.264	5.083	0.1			
+07_iconic_h	14.264	16.095	1.831	0.7	hands	Both hands are brought up symmetrically and held out in front of the body at waist level. The palms are oriented upwards, and the hands are open as if to present or display them.	This gesture is used to visually present and refer to the speaker's own hands, which are the subject of the story being told.
+01_beat_align	16.095	16.494	0.399	0.1			
+03_deictic_m	16.494	17.056	0.562	0.3	me	Both hands, with fingers pointing upwards and palms facing the body, move inwards to tap the upper chest simultaneously.	This gesture is used to refer to oneself, indicating the speaker.
+09_metaphoric_m	17.119	18.535	1.416	0.9	not	The right hand is raised to shoulder height with the index finger extended upwards and the other fingers curled into the palm. The hand then performs a quick side-to-side shaking or wagging motion.	This is a conventional finger-wag gesture used to signify negation, prohibition, or 'no', directly reinforcing the spoken word 'not'.
+01_beat_align	17.056	22.806	5.75	0.1			
+01_beat_align	24.41	30.431	6.021	0.1			
+02_deictic_l	30.431	32.604	2.173	0.2	this	The right hand, with the index finger extended upwards and palm facing forward, performs a quick upward flick from shoulder level to head level on the right side of the body.	The gesture is used to introduce or emphasize a specific point or concept the speaker is about to discuss, functioning like pointing to an idea.
+01_beat_align	32.604	37.494	4.89	0.1			
+09_metaphoric_m	37.494	38.869	1.375	0.9	Wow	In a symmetrical motion, both hands are quickly raised from a low, resting position near the hips up to chest level. The shoulders also shrug upwards, and the entire upper body recoils slightly backward, conveying a sudden jolt.	This gesture is a physical expression of surprise, shock, or amazement, amplifying the verbal exclamation.
+01_beat_align	38.869	40.514	1.645	0.1			
+08_metaphoric_l	40.514	41.369	0.855	0.8	because	The right hand, with the index finger extended, starts at the right temple and moves outwards and slightly downwards to the right. The left hand remains relaxed at the side.	This gesture points to the head, the location of thought and reason, to emphasize that an explanation or rationale is about to be given.
+01_beat_align	41.369	45.779	4.41	0.1			
+01_beat_align	46.779	50.994	4.215	0.1			
+07_iconic_h	50.994	52.035	1.041	0.7	smoking	The right hand, with the index and middle fingers extended together as if holding a small object, is brought up to the mouth and then pulled slightly away, while the left hand remains relaxed at the side.	The gesture mimes the action of bringing a cigarette to the lips to smoke.
+01_beat_align	52.035	53.119	1.084	0.1			
+08_metaphoric_l	53.119	54.466	1.347	0.8	generally	The right hand, with a relaxed and slightly cupped shape and palm facing upwards, performs a small, sweeping, circular motion in front of the right side of the body at waist level. The left hand remains relatively still.	This gesture metaphorically outlines a space or gathers items, indicating a broad, all-encompassing, or general concept.
+01_beat_align	54.466	57.827	3.361	0.1			
+08_metaphoric_l	57.827	60.8	2.973	0.8	someone	Both hands, with open palms facing upwards, move symmetrically outwards and slightly upwards from the sides of the body in a shrugging or presenting motion.	This gesture is used to refer to a general, unspecified, or hypothetical person, essentially asking 'who?' or indicating 'any person'.
+02_deictic_l	60.452	62.091	1.639	0.2	these	The right hand, with the fingers loosely extended and the palm facing down, makes a short, sharp pointing motion forward and slightly to the left from the chest area. The left hand remains relaxed at the side.	This is a deictic gesture used to indicate or refer to the specific group of people ('kids') being discussed, as if they are present in the immediate context.
+01_beat_align	60.8	68.382	7.582	0.1			
+02_deictic_l	68.382	69.382	1.0	0.2	these	The right hand, with an open palm facing upwards and slightly inwards, makes a short, quick scooping or presenting motion upwards and towards the center of the body at waist level. The left hand remains relatively still by the side.	The gesture indicates or presents the items being referred to, inviting the listener to consider them for purchase.
+01_beat_align	69.382	71.452	2.07	0.1			
+05_iconic_l	71.452	72.556	1.104	0.5	in	A two-handed symmetrical gesture. Both hands are held up near the shoulders with palms facing inwards and fingers slightly curled. They then move slightly down and in towards the upper chest, as if delineating the boundaries of a container or space.	This gesture metaphorically represents the concept of containment, inclusion, or being located within a specific area or group. It defines a space.
+01_beat_align	72.556	76.16	3.604	0.1			
+05_iconic_l	76.16	78.19	2.03	0.5	follow	The right hand, with the index finger extended and other fingers curled in, is held up near the right shoulder with the palm facing inwards. It makes a short, upward and forward arc-like motion, as if tracing a path.	This gesture metaphorically represents a path or a line to be followed, illustrating the concept of adhering to a sequence or a set of rules.
+01_beat_align	78.19	80.744	2.554	0.1			
+01_beat_align	82.702	83.556	0.854	0.1			
+05_iconic_l	83.556	85.1	1.544	0.5	show	The right hand, with an open palm and fingers pointing up, is held near the right shoulder and moves slightly forward and to the right in a small, presenting motion. The palm faces forward towards the viewer.	This gesture visually represents the act of presenting or displaying an idea or concept for consideration, reinforcing the verbal act of 'showing'.
+01_beat_align	85.1	88.431	3.331	0.1			
+05_iconic_l	88.431	89.86	1.429	0.5	do	The right hand, held in a relaxed open shape with the palm facing up and slightly inward, performs a small, quick upward flick from the wrist in front of the right side of the chest. The left hand remains still at the side.	The gesture adds rhythmic emphasis to the word 'do', highlighting the action being discussed.
+01_beat_align	89.86	90.577	0.717	0.1			

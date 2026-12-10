@@ -1,0 +1,5 @@
+01_beat_align	0	29.317	29.317	0.1			
+05_iconic_l	29.317	30.317	1.0	0.5	change	Both hands, with open palms, start in front of the upper chest, palms facing each other. They then move simultaneously in a symmetrical outward and downward arc, rotating so that the palms end up facing upwards and away from the body at about waist level.	The gesture of turning the hands over represents a transformation, reversal, or alteration from one state to another, visually embodying the concept of change.
+01_beat_align	30.317	33.638	3.321	0.1			
+05_iconic_l	33.638	34.638	1.0	0.5	change	Both hands are held close together in front of the chest with palms facing each other. They then simultaneously rotate at the wrists in opposite directions, so the palms end up facing outwards and slightly down.	This is the American Sign Language (ASL) sign for 'change' or 'adapt.' The twisting motion represents a transformation or alteration from one state to another.
+01_beat_align	34.638	73.0	38.362	0.1			

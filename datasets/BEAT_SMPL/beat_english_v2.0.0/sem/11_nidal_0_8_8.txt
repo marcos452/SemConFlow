@@ -1,0 +1,5 @@
+01_beat_align	0	22.019	22.019	0.1			
+06_iconic_m	22.019	23.019	1.0	0.6	money	Both hands are brought up in front of the lower torso, palms facing upwards. The thumbs repeatedly rub back and forth against the tips of the index and middle fingers in a symmetric motion.	This gesture universally represents money, cash, or payment, mimicking the action of rubbing coins or bills between the fingers.
+01_beat_align	23.019	65.552	42.533	0.1			
+09_metaphoric_m	65.552	66.552	1.0	0.9	also	A right-handed gesture where the hand, in a flat or slightly cupped shape with the palm facing up, starts near the right side of the chest and performs a short, outward flick away from the body. The left hand remains stationary at the side.	This gesture serves to introduce or add another piece of information, similar to presenting a new item for consideration. It emphasizes the word 'also' and signals an addition to what has already been said.
+01_beat_align	66.552	102.0	35.448	0.1			

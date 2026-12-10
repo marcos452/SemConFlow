@@ -1,0 +1,7 @@
+01_beat_align	0	19.014	19.014	0.1			
+09_metaphoric_m	19.014	19.535	0.521	0.9	not	Both hands, with palms facing inwards, move towards each other in front of the upper chest and cross at the wrists in a quick, definitive gesture.	This gesture is a conventional sign for negation, refusal, or 'no'. It signifies blocking or stopping something.
+01_beat_align	19.535	20.683	1.148	0.1			
+01_beat_align	22.056	26.723	4.667	0.1			
+09_metaphoric_m	26.723	27.623	0.9	0.9	years	Both hands, with a relaxed or slightly open shape and palms facing each other, start together in front of the chest and move symmetrically and horizontally outwards, away from the body.	This gesture metaphorically represents a span or duration of time, with the space created between the hands indicating the length of the period.
+01_beat_align	27.623	48.598	20.975	0.1			
+01_beat_align	49.598	52.0	2.402	0.1			

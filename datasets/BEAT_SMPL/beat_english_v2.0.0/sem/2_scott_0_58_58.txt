@@ -1,0 +1,9 @@
+01_beat_align	0	4.931	4.931	0.1			
+05_iconic_l	4.931	6.431	1.5	0.5	fun	A symmetric, two-handed gesture where both open hands, with palms facing upwards and slightly inwards, move from in front of the lower chest outwards and slightly upwards in an expansive motion.	The gesture visually represents the magnitude or encompassing nature of the concept 'fun', emphasizing its great extent.
+01_beat_align	6.431	9.806	3.375	0.1			
+01_beat_align	11.292	15.014	3.722	0.1			
+01_beat_align	16.327	20.452	4.125	0.1			
+05_iconic_l	20.452	21.639	1.187	0.5	ended	A symmetric two-handed gesture. Both hands, with palms facing down and slightly inward, start in front of the chest and then move sharply downwards and outwards, coming to an abrupt stop.	This gesture signifies finality, completion, or termination, as if pushing something away or putting a definitive end to it.
+01_beat_align	21.639	26.494	4.855	0.1			
+06_iconic_m	26.494	27.702	1.208	0.6	think	The right hand, with the index finger extended and pointing upwards from a loose fist, moves up to tap the side of the head near the temple. The left hand is held stationary near the upper chest.	This gesture directly illustrates the act of thinking or cognition by pointing to the head, the location associated with the mind and thought processes.
+01_beat_align	27.702	31.0	3.298	0.1			

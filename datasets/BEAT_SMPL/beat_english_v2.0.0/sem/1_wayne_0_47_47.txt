@@ -1,0 +1,6 @@
+01_beat_align	0	7.685	7.685	0.1			
+04_deictic_h	7.685	8.685	1.0	0.4	firstly	The right hand is raised to shoulder height in front of the right shoulder, with the index finger extended upwards and the other fingers curled into the palm. The palm faces towards the left. The hand holds this position briefly.	The gesture represents the number one, emphasizing that this is the first point in a list or argument.
+01_beat_align	8.685	19.059	10.374	0.1			
+04_deictic_h	19.059	20.327	1.268	0.4	secondly	The speaker raises their right hand to shoulder height, forming a 'two' sign with the index and middle fingers extended and pointing upwards. The palm is oriented forward, away from the body. The hand is held relatively still in this position. The left hand is held stationary near the chest.	The gesture enumerates the second point in a list, visually representing the number two to correspond with the word 'secondly'.
+01_beat_align	20.327	32.817	12.49	0.1			
+01_beat_align	33.577	58.0	24.423	0.1			

@@ -1,0 +1,19 @@
+01_beat_align	0	4.514	4.514	0.1			
+09_metaphoric_m	4.514	5.681	1.167	0.9	high	Both hands are raised to shoulder level, positioned out to the sides. The hands are open with fingers spread, and the palms face inwards. The hands then move slightly towards the center while the fingers wiggle repeatedly.	The gesture visually represents a large, dense group of individual people, conveying the idea of a multitude or a bustling mass.
+01_beat_align	5.681	14.702	9.021	0.1			
+09_metaphoric_m	14.702	15.723	1.021	0.9	crowded	Both hands, with fingers spread and slightly curved in a claw-like shape and palms facing each other, start apart at chest level. They then move towards each other, and the fingers interlock or bunch up together in front of the chest.	The gesture visually represents many individual elements (fingers) coming together into a confined space, illustrating the concept of being packed together or crowded.
+01_beat_align	15.723	22.556	6.833	0.1			
+09_metaphoric_m	22.556	23.369	0.813	0.9	especially	With both hands held close together in front of the chest, palms facing upwards and fingers slightly curled, the hands move symmetrically outwards to the sides.	The gesture emphasizes the word 'especially' by metaphorically presenting or setting apart the idea that follows, highlighting its particular importance.
+01_beat_align	23.369	25.719	2.35	0.1			
+10_metaphoric_h	25.719	26.91	1.191	1.0	pressed	Both hands, with palms facing inwards, move symmetrically from a position slightly out from the body towards the upper chest, as if pressing something against it or indicating pressure being applied to that area.	The gesture physically illustrates the concept of being 'pressed' or pressured, reinforcing the speaker's statement of refusal to be in that state.
+01_beat_align	26.91	28.597	1.687	0.1			
+09_metaphoric_m	28.597	29.556	0.959	0.9	not	Both hands are raised symmetrically to the sides of the head at about ear level, with palms facing forward and fingers spread. The hands then perform a short, quick, outward shaking or vibrating motion.	This gesture iconically represents the concept of a loud sound, with the hands near the ears indicating hearing and the shaking motion suggesting sound waves radiating outwards or the jarring nature of the noise.
+01_beat_align	29.556	44.827	15.271	0.1			
+01_beat_align	45.619	46.931	1.312	0.1			
+09_metaphoric_m	46.931	47.452	0.521	0.9	crawling	The right hand, formed into a claw shape with the palm facing down, moves forward and slightly downward in front of the body in a small arc. This motion mimics a hand being placed on the ground to pull the body forward. The left hand remains relatively still by the side.	The gesture visually represents the physical action of crawling.
+01_beat_align	47.452	52.702	5.25	0.1			
+06_iconic_m	52.702	53.681	0.979	0.6	also	A two-handed gesture where the arms are crossed over the chest, and the hands rub the opposite upper arms in a repetitive motion. The shoulders are slightly hunched forward.	To indicate the sensation of being physically cold or shivering.
+01_beat_align	53.681	53.931	0.25	0.1			
+06_iconic_m	53.931	54.994	1.063	0.6	cold	A bimanual, symmetric gesture where both arms cross over the chest, with each hand gripping the opposite upper arm. The entire upper body then performs a slight, rapid shaking or shivering motion.	This gesture pantomimes the physical reaction to feeling cold, indicating a low temperature or the sensation of being cold.
+01_beat_align	54.994	55.16	0.166	0.1			
+01_beat_align	55.952	58.0	2.048	0.1			

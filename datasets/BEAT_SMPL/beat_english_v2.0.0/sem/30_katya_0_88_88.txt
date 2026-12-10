@@ -1,0 +1,11 @@
+01_beat_align	0	22.648	22.648	0.1			
+09_metaphoric_m	22.648	23.723	1.075	0.9	nothing	The speaker makes a gesture with their right hand, holding it up at chest level to the side with the palm facing forward. With a relaxed, open hand shape, they perform a small, quick outward flick from the wrist.	This gesture visually reinforces the concept of 'nothing' or emptiness, similar to showing an empty hand to signify that nothing is present or has occurred.
+01_beat_align	23.723	29.179	5.456	0.1			
+10_metaphoric_h	29.179	30.179	1.0	1.0	so	A symmetrical two-handed gesture where both hands are raised to chest level, positioned out to the sides. The hands are open with palms facing upwards and slightly forward.	This gesture is used to present an idea or a consequence, functioning as a discourse marker to introduce the following point. It can convey a sense of 'here is the situation' or 'as a result'.
+01_beat_align	30.179	35.723	5.544	0.1			
+07_iconic_h	35.723	36.556	0.833	0.7	know	This is a symmetric two-handed gesture. Both hands are raised to chest level with the palms facing forward and fingers spread. The hands then push forward and slightly outward in a short, definitive motion.	This gesture, often accompanied by a shoulder shrug, typically signifies uncertainty or a lack of knowledge, as in the phrase 'I don't know'.
+01_beat_align	36.556	40.827	4.271	0.1			
+10_metaphoric_h	40.827	41.981	1.154	1.0	ever	Both hands, open with palms facing up, move symmetrically outwards and slightly upwards from the chest area in a presenting or offering motion.	The gesture emphasizes the continuous, all-encompassing, or widespread nature of the subject, reinforcing the idea of 'always' or 'forever'.
+01_beat_align	41.981	63.952	21.971	0.1			
+01_beat_align	65.852	71.298	5.446	0.1			
+01_beat_align	72.056	88.934	16.878	0.1			

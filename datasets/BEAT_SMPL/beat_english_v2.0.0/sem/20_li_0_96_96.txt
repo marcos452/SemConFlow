@@ -1,0 +1,20 @@
+01_beat_align	0	1.15	1.15	0.1			
+03_deictic_m	1.15	1.556	0.406	0.3	my	Both hands, with palms facing inward towards the body, move symmetrically from the sides to touch the center of the chest.	This gesture is a form of self-reference, indicating possession or identifying the speaker themselves.
+01_beat_align	1.556	17.725	16.169	0.1			
+04_deictic_h	17.725	18.097	0.372	0.4	him	The right hand, with the index finger extended, points forward and to the right, away from the body. The left hand remains at rest by the side.	This is a pointing gesture used to indicate a specific male person located to the right of the speaker.
+01_beat_align	18.097	26.806	8.709	0.1			
+01_beat_align	28.092	28.716	0.624	0.1			
+01_beat_align	29.716	32.764	3.048	0.1			
+08_metaphoric_l	32.764	33.517	0.753	0.8	plan	A right-handed gesture is performed. The right hand, in a flat shape with the palm facing down, makes a smooth, horizontal sweeping motion from right to left in front of the body at waist level. The left hand remains relaxed at the side.	This gesture metaphorically 'lays out' the plan on a surface, suggesting the creation of a structured or organized idea or foundation.
+01_beat_align	33.517	37.473	3.956	0.1			
+03_deictic_m	37.473	37.785	0.312	0.3	my	The right hand, with a flat or slightly cupped shape and the palm facing inward, moves from a neutral position at the side to touch the center of the chest. The left hand remains stationary by the side.	This gesture indicates self-reference, signifying possession or identifying the speaker as the subject.
+01_beat_align	37.785	40.202	2.417	0.1			
+03_deictic_m	40.202	41.463	1.261	0.3	my	Both hands, with open palms facing inward, move symmetrically from the sides to touch the center of the upper chest.	This gesture indicates self-reference or possession, pointing to the speaker to signify 'me' or 'mine'.
+01_beat_align	41.463	45.758	4.295	0.1			
+04_deictic_h	45.758	46.285	0.527	0.4	you	The right hand, with the index finger extended and other fingers curled into the palm, moves forward from the chest area in a pointing motion. The palm is oriented downwards.	This gesture is used to indicate the person being addressed, singling them out from others.
+01_beat_align	46.285	49.541	3.256	0.1			
+01_beat_align	50.541	52.096	1.555	0.1			
+09_metaphoric_m	52.096	52.889	0.793	0.9	surprise	Both hands are raised symmetrically from a low position up to shoulder height and out to the sides. The palms face forward with the fingers spread in an open shape.	This gesture conventionally represents the act of revealing something, a flourish, or the emotion of surprise itself, often with a 'ta-da!' or 'voila!' connotation.
+01_beat_align	52.889	53.195	0.306	0.1			
+04_deictic_h	53.195	53.701	0.506	0.4	me	The right hand, with the index finger extended, moves from a lower position up towards the center of the chest, pointing directly at the speaker's body.	This gesture is a form of self-reference, clearly indicating the speaker.
+01_beat_align	53.701	60.0	6.299	0.1			

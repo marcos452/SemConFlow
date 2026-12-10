@@ -1,0 +1,15 @@
+01_beat_align	0	2.71	2.71	0.1			
+07_iconic_h	2.71	3.71	1.0	0.7	highly	The right hand is raised to the right side of the head, with the index finger extended and pointing upwards. The other fingers are curled towards the palm. The hand is held relatively still in this position.	The upward-pointing gesture metaphorically represents a high level or degree, reinforcing the meaning of the word 'highly'. It can also serve to add emphasis.
+01_beat_align	3.71	23.243	19.533	0.1			
+07_iconic_h	23.243	24.243	1.0	0.7	woods	A two-handed symmetrical gesture where both hands, with fingers spread, start in front of the upper chest, palms facing forward. They then move outwards and slightly downwards in a sweeping motion to the sides of the body.	This gesture delineates a large, expansive area, representing the vastness of the woods.
+01_beat_align	24.243	26.388	2.145	0.1			
+04_deictic_h	26.388	27.388	1.0	0.4	behind	The right hand, with the index finger extended and pointing upwards, starts in front of the right shoulder. It then makes a quick backward arcing motion over the shoulder, as if flicking something behind the body. The palm faces inward throughout the gesture. The left hand remains stationary near the chest.	The gesture uses the space behind the speaker to represent the concept of 'behind,' either in a physical sense (at the rear) or a temporal sense (in the past).
+01_beat_align	27.388	30.322	2.934	0.1			
+01_beat_align	31.702	38.97	7.268	0.1			
+07_iconic_h	38.97	39.97	1.0	0.7	jumping	This is a full-body gesture. The legs bend at the knees into a crouch and then quickly straighten, propelling the entire body upwards in a short, sharp motion. The arms, held at the sides, move slightly upwards in sync with the body's upward movement.	The gesture visually represents the physical act of jumping, directly illustrating the spoken word.
+01_beat_align	39.97	46.37	6.4	0.1			
+07_iconic_h	46.37	47.37	1.0	0.7	four	The right hand is raised to head height on the right side of the body, with the palm facing forward. The four fingers are extended upwards and slightly spread, while the thumb is tucked in. The left hand is also raised but in a more relaxed, open-palm pose.	The gesture represents the number four, corresponding directly to the spoken word.
+01_beat_align	47.37	53.092	5.722	0.1			
+01_beat_align	54.806	56.516	1.71	0.1			
+01_beat_align	58.16	64.182	6.022	0.1			
+01_beat_align	65.785	76.0	10.215	0.1			

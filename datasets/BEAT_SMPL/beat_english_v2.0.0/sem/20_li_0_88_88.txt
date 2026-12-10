@@ -1,0 +1,8 @@
+01_beat_align	0	32.452	32.452	0.1			
+08_metaphoric_l	32.452	33.968	1.516	0.8	around	Both hands, with palms facing forward and fingers slightly spread, move forward and slightly outward from the body in a small, symmetrical pushing or presenting motion.	The gesture indicates the people being referred to ('them'), pointing them out to the listener.
+01_beat_align	33.968	83.056	49.088	0.1			
+01_beat_align	84.459	85.347	0.888	0.1			
+05_iconic_l	85.347	86.806	1.459	0.5	build	The right hand, formed into a fist as if holding a hammer, performs a repeated downward striking motion in front of the right shoulder. The left hand remains stationary at the side.	The gesture mimes the action of hammering, representing the concept of construction or building something.
+01_beat_align	86.806	91.535	4.729	0.1			
+09_metaphoric_m	91.535	92.918	1.383	0.9	keep	Both hands, with palms facing inwards and fingers slightly curled, start in front of the chest and move inwards towards the center of the body in a pulling or gathering motion.	The gesture visually represents the act of taking or holding onto something, signifying possession or retention.
+01_beat_align	92.918	94.0	1.082	0.1			

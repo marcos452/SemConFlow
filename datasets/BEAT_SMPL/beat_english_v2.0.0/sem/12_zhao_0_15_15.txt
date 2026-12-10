@@ -1,0 +1,16 @@
+01_beat_align	0	18.348	18.348	0.1			
+04_deictic_h	18.348	19.473	1.125	0.4	my	The right hand, with a flat palm facing inwards towards the body, is placed on the upper chest. The left hand remains down at the side.	This gesture indicates self-reference or possession, signifying that the subject being discussed (parents) belongs to or is associated with the speaker.
+01_beat_align	19.473	23.612	4.139	0.1			
+04_deictic_h	23.612	24.494	0.882	0.4	peaceful	A symmetrical two-handed gesture where both open hands, with palms facing downwards, move slowly outwards and slightly downwards from the waist area to the sides.	This gesture metaphorically represents the concept of calm or tranquility, as if smoothing something out or settling it down. It conveys a sense of placation or establishing peace.
+01_beat_align	24.494	29.285	4.791	0.1			
+08_metaphoric_l	29.285	31.014	1.729	0.8	move	A two-handed symmetrical gesture where both arms move outwards and slightly upwards from the sides of the body, with the palms oriented downwards.	This gesture depicts the action of moving something outwards or spreading something apart.
+01_beat_align	31.014	39.431	8.417	0.1			
+07_iconic_h	39.431	40.327	0.896	0.7	our	The right hand, with a flat or slightly cupped palm facing the body, starts at the right shoulder and sweeps in a small arc across the chest to the left. The left hand remains at the side.	This gesture indicates possession or belonging to a group that includes the speaker. It delineates a conceptual space representing 'us' or 'our'.
+01_beat_align	40.327	53.973	13.646	0.1			
+04_deictic_h	53.973	55.264	1.291	0.4	slowly	Both hands, with open palms facing each other, start close together in front of the chest and then move slowly and smoothly apart horizontally.	To indicate that something is happening at a slow pace or should be done slowly.
+01_beat_align	55.264	72.097	16.833	0.1			
+10_metaphoric_h	72.097	73.244	1.147	1.0	studying	Both hands are raised to chest level, held open with palms facing each other as if holding an open book. The head is slightly tilted downwards, looking towards the hands.	The gesture mimes the action of reading a book, a common activity associated with studying.
+01_beat_align	73.244	82.371	9.127	0.1			
+06_iconic_m	82.371	83.556	1.185	0.6	12	The right hand, held in a relaxed posture at the side of the body with the palm facing inwards, performs a very small, quick downward flick. The left hand remains still.	This gesture adds emphasis or rhythm to the spoken word, but does not carry a specific semantic meaning on its own.
+01_beat_align	83.556	98.223	14.667	0.1			
+need_cut	98.223	103.202	4.979	0.0	my		

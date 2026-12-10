@@ -1,0 +1,15 @@
+01_beat_align	0	9.336	9.336	0.1			
+10_metaphoric_h	9.336	10.077	0.741	1.0	first	The right hand is raised to head height with the index finger extended upwards and the other fingers curled into a fist, palm facing left. The hand is held in this static position.	The gesture visually represents the number one, reinforcing the concept of 'first'.
+01_beat_align	10.077	13.398	3.321	0.1			
+10_metaphoric_h	13.398	14.398	1.0	1.0	laugh	With both hands held in a relaxed, open position in front of the upper abdomen, palms facing inwards, the entire upper body, including the shoulders and head, shakes up and down in a rapid, rhythmic motion.	The gesture physically represents the act of laughing, conveying amusement or joy.
+01_beat_align	14.398	21.46	7.062	0.1			
+10_metaphoric_h	21.46	22.46	1.0	1.0	forget	Both hands are raised to head level, with palms facing forward and fingers spread. They then move slightly downwards and outwards in a symmetrical, dismissive motion.	The gesture visually represents the act of pushing away or dismissing a thought or memory, signifying the desire to forget.
+01_beat_align	22.46	24.304	1.844	0.1			
+10_metaphoric_h	24.304	25.304	1.0	1.0	focus	This is a bimanual, symmetrical gesture. Both hands, with fingers slightly curved and palms facing each other, move forward and inward from the chest. They converge at a single point in front of the lower chest, with the fingertips of both hands coming together to form a pointed or focused shape.	The gesture visually represents bringing multiple elements to a single point, metaphorically illustrating the concept of concentration, precision, or focusing on a specific idea or target.
+01_beat_align	25.304	27.202	1.898	0.1			
+01_beat_align	28.386	32.1	3.714	0.1			
+01_beat_align	33.1	37.598	4.498	0.1			
+10_metaphoric_h	37.598	38.816	1.218	1.0	together	Both hands, initially held apart in front of the lower torso with palms facing each other, move symmetrically inward to meet at the centerline, clasping or interlocking the fingers.	The gesture visually represents the act of joining or combining separate elements into a single unit, emphasizing unity or a collective action.
+01_beat_align	38.816	39.151	0.335	0.1			
+10_metaphoric_h	39.151	40.244	1.093	1.0	together	Both hands, with palms facing each other, start separated at waist level and move horizontally inward to meet at the center of the body.	The gesture visually represents the concept of unity or combination by bringing two separate hands together into a single unit.
+01_beat_align	40.244	42.0	1.756	0.1			

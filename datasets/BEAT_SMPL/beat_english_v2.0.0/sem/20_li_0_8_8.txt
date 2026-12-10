@@ -1,0 +1,16 @@
+01_beat_align	0	5.814	5.814	0.1			
+04_deictic_h	5.814	6.814	1.0	0.4	me	Both hands move symmetrically inwards to touch the center of the chest, with the palms facing the body.	This is a deictic gesture used to refer to oneself, the speaker.
+01_beat_align	6.814	14.356	7.542	0.1			
+01_beat_align	15.473	18.932	3.459	0.1			
+07_iconic_h	18.932	19.723	0.791	0.7	money	A one-handed gesture is performed with the right hand. The hand is raised to chest level with the palm facing up. The thumb then rubs back and forth against the tips of the index and middle fingers in a repeated motion. The left hand remains inactive at the side.	This is a conventional gesture used to signify money, mimicking the action of rubbing coins or paper bills between the fingers.
+01_beat_align	19.723	30.514	10.791	0.1			
+08_metaphoric_l	30.514	31.514	1.0	0.8	process	The speaker uses both hands in a symmetrical gesture. Starting with hands held close together in front of the chest, palms facing upwards, they move outwards and slightly downwards in a smooth, arcing motion, ending with the hands apart at about waist level.	The gesture metaphorically lays out or presents the stages or components of a process, suggesting an unfolding or progression of events.
+01_beat_align	31.514	38.869	7.355	0.1			
+07_iconic_h	38.869	39.636	0.767	0.7	job	A two-handed gesture where both hands are formed into fists and held in front of the chest, with palms facing inward. The right fist moves forward to tap the back of the left fist, and then the left fist moves forward to tap the back of the right fist.	This is the American Sign Language (ASL) sign for 'job' or 'work', iconically representing labor or a repeated task.
+01_beat_align	39.636	50.744	11.108	0.1			
+07_iconic_h	50.744	51.744	1.0	0.7	money	The right hand is held up in front of the right side of the chest, palm facing up. The thumb repeatedly rubs back and forth against the tips of the index and middle fingers. The left hand is held in a similar, but static, position on the left side.	This is a conventional gesture representing the act of rubbing coins or bills together, used to signify money.
+01_beat_align	51.744	75.973	24.229	0.1			
+04_deictic_h	75.973	76.268	0.295	0.4	my	Both hands, with open palms and fingers together, are placed flat against the upper chest. The hands move symmetrically from a position slightly in front of the chest to make contact with it.	This gesture indicates possession or self-reference, signifying 'my' or 'mine'. It points to the self as the owner or subject.
+01_beat_align	76.268	87.091	10.823	0.1			
+04_deictic_h	87.091	87.442	0.351	0.4	my	Both hands, with open palms facing the body and fingers pointing upwards, move symmetrically inwards to touch the upper chest.	This gesture indicates possession or self-reference, signifying that something belongs to the speaker.
+01_beat_align	87.442	92.524	5.082	0.1			

@@ -1,0 +1,26 @@
+01_beat_align	0	7.678	7.678	0.1			
+06_iconic_m	7.678	8.827	1.149	0.6	went	The right hand, with the index finger extended and palm facing down, starts near the right side of the torso and moves forward and away from the body in a quick, pointing motion. The left hand remains relaxed at the side.	The gesture indicates movement away from the speaker or to a specific, albeit abstract, location, reinforcing the idea of 'going' somewhere.
+01_beat_align	8.827	11.623	2.796	0.1			
+09_metaphoric_m	11.623	12.623	1.0	0.9	vacation	A bimanual, symmetric gesture where both hands, with thumbs pointing up and palms facing the body, start at the upper chest and move outwards and slightly downwards in a relaxed, arcing motion.	This gesture metaphorically represents the idea of relaxing, taking it easy, or being free from responsibility, which are all common concepts associated with a vacation.
+01_beat_align	12.623	18.16	5.537	0.1			
+04_deictic_h	18.16	19.099	0.939	0.4	us	The right hand, held with the palm facing inwards, starts near the right shoulder and makes a sweeping, horizontal arc across the chest towards the left shoulder.	This gesture is used to refer to a group of people that includes the speaker, signifying 'we' or 'all of us'. The sweeping motion encompasses the individuals being referred to.
+01_beat_align	19.099	20.834	1.735	0.1			
+04_deictic_h	20.834	21.834	1.0	0.4	you	The right hand, with the index finger extended and the other fingers curled, moves forward from the right side of the body in a pointing motion. The palm is oriented downwards. The left hand remains relaxed at the side.	This is a pointing gesture used to indicate the person being addressed.
+01_beat_align	21.834	30.624	8.79	0.1			
+07_iconic_h	30.624	31.624	1.0	0.7	large	Both hands, with palms facing each other and fingers slightly curved, start close together in front of the chest and move symmetrically and horizontally apart to the sides of the body.	To indicate something is big, wide, or of a significant size by outlining its large dimensions.
+01_beat_align	31.624	36.478	4.854	0.1			
+07_iconic_h	36.478	37.478	1.0	0.7	take	The right hand, held at waist level with the palm facing up and fingers slightly curled, closes into a grasping shape. The left hand is held higher, near the chest, with the palm also facing up in a static position.	To grasp, receive, or acquire an object.
+01_beat_align	37.478	38.447	0.969	0.1			
+10_metaphoric_h	38.447	39.447	1.0	1.0	next	The left hand, held open with the palm facing upwards at waist level, makes a small, sweeping motion outwards to the left.	The gesture serves to introduce or present the subsequent item or topic being discussed, as if placing it on a conceptual stage for the audience.
+01_beat_align	39.447	40.51	1.063	0.1			
+09_metaphoric_m	40.51	41.51	1.0	0.9	agreed	The head nods up and down once, while the hands remain relaxed at the sides.	To signal agreement, affirmation, or understanding.
+01_beat_align	41.51	41.832	0.322	0.1			
+07_iconic_h	41.832	42.832	1.0	0.7	say	The right hand is held up at shoulder height to the right of the body, with the palm facing forward and fingers slightly spread. As the word is spoken, the hand makes a small, quick downward flick from the wrist. The left hand remains down by the side.	The gesture serves to dismiss or set aside a previous point, creating a transition to a contrasting idea, which aligns with the function of the word 'but'.
+01_beat_align	42.832	44.997	2.165	0.1			
+07_iconic_h	44.997	45.997	1.0	0.7	find	The gesture is performed with the left hand. The hand, shaped as if holding a very small object between the thumb and index finger (a pincer grip), is held near the left hip with the palm facing down. It makes a small, sharp upward movement, as if plucking something.	This gesture metaphorically represents finding or selecting a very specific or precise item, idea, or piece of information, as if picking it out from a larger set.
+01_beat_align	45.997	47.07	1.073	0.1			
+04_deictic_h	47.07	48.07	1.0	0.4	Our	A two-handed symmetrical gesture. Both hands, in a slightly cupped, open shape with palms facing up, start near the center of the chest and sweep outwards in a smooth arc to the sides of the body.	This gesture indicates collective ownership or inclusion, defining a shared space or concept that belongs to the speaker and at least one other person.
+01_beat_align	48.07	51.593	3.523	0.1			
+01_beat_align	52.593	67.864	15.271	0.1			
+05_iconic_l	67.864	68.864	1.0	0.5	walking	This is a full-body gesture. The legs move in an alternating forward and backward stepping motion. The arms swing in opposition to the legs at the sides of the body; the right arm swings forward as the left leg steps forward, and the left arm swings forward as the right leg steps forward. The hands are in a relaxed, slightly open shape.	The gesture represents the physical act of walking or moving from one place to another on foot.
+01_beat_align	68.864	71.0	2.136	0.1			

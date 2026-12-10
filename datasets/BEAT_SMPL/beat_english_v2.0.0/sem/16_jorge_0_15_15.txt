@@ -1,0 +1,5 @@
+01_beat_align	0	18.535	18.535	0.1			
+09_metaphoric_m	18.535	19.327	0.792	0.9	together	This is a two-handed symmetrical gesture. Both hands, with palms facing each other and fingers slightly curled, start separated in front of the chest and move horizontally inward to meet and clasp at the center of the body.	The gesture visually represents the concept of bringing separate items into a single unit, signifying unity, combination, or coming together.
+01_beat_align	19.327	50.285	30.958	0.1			
+09_metaphoric_m	50.285	51.431	1.146	0.9	slowly	Both hands, with palms facing each other and fingers slightly curled, start close together in front of the chest and then move slowly and smoothly apart horizontally.	To represent something happening at a slow pace or taking a long time.
+01_beat_align	51.431	71.0	19.569	0.1			

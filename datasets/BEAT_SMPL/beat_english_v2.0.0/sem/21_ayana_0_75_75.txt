@@ -1,0 +1,6 @@
+01_beat_align	0	3.984	3.984	0.1			
+04_deictic_h	3.984	4.984	1.0	0.4	my	The left hand, with an open palm and fingers together, moves inward to touch the upper chest.	This is a deictic gesture used for self-reference, indicating possession or identifying oneself.
+01_beat_align	4.984	12.7	7.716	0.1			
+01_beat_align	13.931	17.16	3.229	0.1			
+01_beat_align	19.026	21.889	2.863	0.1			
+01_beat_align	22.889	31.0	8.111	0.1			

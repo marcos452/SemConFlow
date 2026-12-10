@@ -1,0 +1,13 @@
+01_beat_align	0	5.764	5.764	0.1			
+08_metaphoric_l	5.764	6.494	0.73	0.8	you	The right hand, with the index finger extended in a pointing shape, moves forward from the body at chest level, palm oriented downwards. The left hand remains relaxed at the side.	To indicate the person being addressed.
+01_beat_align	6.494	7.764	1.27	0.1			
+01_beat_align	8.285	10.119	1.834	0.1			
+04_deictic_h	10.119	10.889	0.77	0.4	disgusting	A one-handed gesture is performed with the right hand. Starting near the right hip with an open palm facing forward, the hand moves up and away from the body to the right in a pushing or waving-away motion. The left hand remains stationary at the side.	This gesture of pushing or waving something away physically represents the feeling of aversion or rejection, reinforcing the negative sentiment of the word 'disgusting'.
+01_beat_align	10.889	22.889	12.0	0.1			
+07_iconic_h	22.889	24.285	1.396	0.7	I	Both hands are brought up to the upper chest in a symmetric motion. The hands are open with fingers slightly curled, and the palms face inwards towards the body. The hands make a short, subtle movement towards the center of the chest.	This gesture points to the speaker, reinforcing the self-referential pronoun 'I'.
+01_beat_align	24.285	27.66	3.375	0.1			
+01_beat_align	28.452	32.035	3.583	0.1			
+08_metaphoric_l	32.035	33.889	1.854	0.8	chewing	A two-handed, symmetric gesture where both hands, shaped as if holding a bowl or a large item of food with palms facing inwards and slightly up, are brought up together from waist level to in front of the mouth.	This gesture mimes the action of bringing food to the mouth, iconically representing the concept of 'food' or 'eating'.
+01_beat_align	33.889	37.619	3.73	0.1			
+07_iconic_h	11.481	12.66	1.179	0.7	never	The right hand, with fingers held together and slightly bent, moves from a position near the right shoulder inwards to touch the center of the chest with the fingertips. The left hand remains relaxed at the side.	By touching the chest, the gesture grounds the statement of negation in the self, adding personal emphasis and sincerity, as in 'I personally would never do that'.
+01_beat_align	38.598	41.0	2.402	0.1			

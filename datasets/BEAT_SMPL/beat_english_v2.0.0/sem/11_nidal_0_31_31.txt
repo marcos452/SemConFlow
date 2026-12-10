@@ -1,0 +1,6 @@
+01_beat_align	0	7.827	7.827	0.1			
+01_beat_align	8.452	14.702	6.25	0.1			
+09_metaphoric_m	14.702	15.431	0.729	0.9	social	Both hands, with a relaxed open shape, start together in front of the chest with palms facing each other. They then move symmetrically outwards and slightly downwards in a gentle arc, ending with the hands apart at the sides of the body.	The gesture metaphorically represents the concept of a group, community, or the encompassing nature of social interaction.
+01_beat_align	15.431	21.618	6.187	0.1			
+09_metaphoric_m	21.618	22.785	1.167	0.9	anyone	A symmetrical two-handed gesture. Both hands, open with fingers spread and palms facing up, move simultaneously outwards and slightly upwards from a starting position near the waist.	This gesture visually represents the concept of openness and inclusiveness, reinforcing the idea of 'any person' without restriction.
+01_beat_align	22.785	92.0	69.215	0.1			

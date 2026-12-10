@@ -1,0 +1,21 @@
+01_beat_align	0	3.62	3.62	0.1			
+04_deictic_h	3.62	4.993	1.373	0.4	helped	A two-handed gesture where the left hand forms a thumbs-up shape with the palm facing upwards, positioned in front of the chest. The right hand, with an open palm facing downwards, is placed on top of the left hand. Both hands then move upwards together in a short, lifting motion.	This gesture is the American Sign Language (ASL) sign for 'help' or 'support', visually representing the act of lifting or assisting someone.
+01_beat_align	4.993	32.906	27.913	0.1			
+09_metaphoric_m	32.906	34.181	1.275	0.9	my	A symmetric two-handed gesture where both open hands, with palms facing upwards, are raised slightly outwards from the sides of the body in a shrugging or presenting motion.	This gesture, accompanying the self-referential word, acts as an open, expressive emphasis. The upward-facing palms can signify receptiveness or a sense of 'what can I say?' in response to the feeling being described.
+01_beat_align	34.181	39.792	5.611	0.1			
+06_iconic_m	39.792	41.39	1.598	0.6	happy	The speaker raises both hands symmetrically in an upward and outward arc, moving from waist level to shoulder level. The palms face forward with fingers spread.	This gesture expresses and emphasizes the positive emotion of happiness, joy, or excitement.
+01_beat_align	41.39	49.842	8.452	0.1			
+06_iconic_m	49.842	51.181	1.339	0.6	feelings	Both hands, with palms facing up and fingers slightly curled, are held in front of the lower chest. They move symmetrically and slightly inwards in a small, contained gathering or holding motion.	This gesture metaphorically represents feelings as something held within the self, located in the chest or core of the body. It points to an internal, personal state.
+01_beat_align	51.181	54.572	3.391	0.1			
+06_iconic_m	54.572	55.572	1.0	0.6	street	Both hands, held with palms facing each other and fingers pointing forward, start close together in front of the chest and move symmetrically outwards in a straight horizontal line.	The gesture outlines two parallel lines, visually representing the shape and path of a street or road.
+01_beat_align	55.572	56.815	1.243	0.1			
+09_metaphoric_m	56.815	57.815	1.0	0.9	get	Both hands, with palms facing up and slightly inward, start out to the sides and move inwards towards the center of the body while closing from an open shape into a grasping motion.	To receive, obtain, or take something, representing the action of 'getting'.
+01_beat_align	57.815	59.99	2.175	0.1			
+09_metaphoric_m	59.99	60.99	1.0	0.9	also	A two-handed symmetric gesture. Both hands, in a relaxed, open shape with palms facing upwards, start close together in front of the chest. They then move smoothly and simultaneously outwards to the sides in an expansive, presenting motion.	This gesture is used to present a broad idea, concept, or space. It signifies inclusiveness, encompassing a wide range, or introducing a significant additional element to the conversation.
+01_beat_align	60.99	62.941	1.951	0.1			
+01_beat_align	63.941	70.139	6.198	0.1			
+04_deictic_h	70.139	71.388	1.249	0.4	sometimes	The right hand, with the index finger extended, moves forward in a short pointing motion away from the body. The left hand remains stationary near the waist.	The gesture indicates a direction, emphasizing the concept of moving ahead or progressing.
+06_iconic_m	71.174	72.174	1.0	0.6	forward	This is a bimanual, symmetrical gesture. Both hands, with a relaxed and open shape, start near the upper chest. They then move simultaneously outwards and slightly downwards in a smooth, arcing motion away from the body, ending in the space in front of the torso.	This gesture metaphorically represents bringing forth or presenting memories, as if they are objects being taken from within and shared or displayed externally.
+01_beat_align	71.388	72.644	1.256	0.1			
+04_deictic_h	72.644	73.644	1.0	0.4	this	The right hand, with an open palm facing upwards, moves in a short, smooth arc from the right side of the chest towards the center of the body. The left hand remains relatively still.	The gesture is used to point to or present something that is close to the speaker, either physically or conceptually, directing the listener's attention to it.
+01_beat_align	73.644	79.0	5.356	0.1			

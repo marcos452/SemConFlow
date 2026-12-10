@@ -1,0 +1,8 @@
+01_beat_align	0	18.789	18.789	0.1			
+01_beat_align	20.035	26.635	6.6	0.1			
+01_beat_align	28.077	32.764	4.687	0.1			
+07_iconic_h	32.764	34.889	2.125	0.7	bashed	The right hand, shaped as if gripping an object, is raised to the right side of the body and then performs a swift, forceful downward arc towards the center, mimicking the action of striking something. The left hand remains relatively still by the side.	The gesture illustrates the physical act of hitting or striking something forcefully, representing the word 'bashed'.
+01_beat_align	34.889	35.758	0.869	0.1			
+01_beat_align	36.758	38.602	1.844	0.1			
+01_beat_align	40.452	44.469	4.017	0.1			
+01_beat_align	46.619	48.0	1.381	0.1			

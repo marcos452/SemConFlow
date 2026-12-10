@@ -1,0 +1,19 @@
+01_beat_align	0	8.577	8.577	0.1			
+02_deictic_l	8.577	10.994	2.417	0.2	go	The speaker raises their right hand to shoulder level on their right side. They extend their index finger, pointing upwards, with the palm facing left. This gesture marks the first item in a spoken list, followed by extending the middle and ring fingers for subsequent items.	This gesture is used to enumerate or list items. The extension of the first finger corresponds to the first item in the list, "Thanksgiving."
+01_beat_align	10.994	13.494	2.5	0.1			
+01_beat_align	15.389	20.244	4.855	0.1			
+01_beat_align	22.318	25.077	2.759	0.1			
+01_beat_align	27.509	27.806	0.297	0.1			
+01_beat_align	29.139	30.994	1.855	0.1			
+03_deictic_m	30.994	32.908	1.914	0.3	extremely	The right hand, with a flat shape and palm facing the body, makes a sharp, quick horizontal movement across the chest from right to left, while the left hand remains at the side.	The sharp, quick movement acts as a beat gesture, adding emphasis and intensity to the spoken word, highlighting its extreme nature.
+01_beat_align	32.908	38.077	5.169	0.1			
+01_beat_align	41.306	41.514	0.208	0.1			
+03_deictic_m	41.514	42.931	1.417	0.3	I	The right hand, with fingers curled into a loose fist and the thumb resting on top, moves inward to tap the center of the chest. The left arm remains relaxed at the side.	This gesture points to the speaker, reinforcing the first-person pronoun 'I' and emphasizing self-reference.
+01_beat_align	42.931	50.327	7.396	0.1			
+03_deictic_m	50.327	51.859	1.532	0.3	enjoy	A two-handed symmetrical gesture. Both hands, with open palms facing upwards and forwards, move from near the center of the chest outwards in a broad, arcing motion.	This gesture iconically represents the act of presenting or revealing something to an audience, as one would do in a 'show'.
+01_beat_align	51.859	58.514	6.655	0.1			
+08_metaphoric_l	58.514	61.702	3.188	0.8	I	A one-handed gesture is made with the left hand, which moves from the speaker's side inward to rest on their upper chest. The hand is relaxed with slightly curled fingers, palm facing the body.	This is a deictic gesture for self-reference, pointing to the speaker to mean 'I', 'me', or 'my'. It emphasizes a personal statement, feeling, or opinion.
+01_beat_align	61.702	61.994	0.292	0.1			
+01_beat_align	63.827	64.556	0.729	0.1			
+08_metaphoric_l	64.556	66.285	1.729	0.8	sometimes	The right hand, held open at shoulder height with the palm facing forward, performs a small, quick side-to-side waving motion from the wrist. The left hand remains still.	The gesture adds rhythmic emphasis to the word, highlighting it as a point of qualification or typicality in the discourse.
+01_beat_align	66.285	71.0	4.715	0.1			

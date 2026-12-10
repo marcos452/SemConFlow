@@ -1,0 +1,12 @@
+01_beat_align	0	6.449	6.449	0.1			
+04_deictic_h	6.449	7.598	1.149	0.4	ther	The right hand, with a slightly open or pointing shape, sweeps from the right side of the body towards the left at chest level. The left hand remains relaxed at the side.	This is a pointing gesture used to refer to a third party ('they') who is not physically present, establishing them in the conversational space.
+01_beat_align	7.598	15.764	8.166	0.1			
+04_deictic_h	15.764	16.88	1.116	0.4	me	Both hands, with open palms facing inward, move simultaneously from the sides of the chest to touch the center of the chest.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	16.88	30.161	13.281	0.1			
+09_metaphoric_m	30.161	31.87	1.709	0.9	pressed	Both hands, with palms facing forward, start near the chest and push forward in a short, sharp, symmetrical motion.	The gesture literally depicts the action of pressing or pushing against a surface.
+01_beat_align	31.87	37.452	5.582	0.1			
+01_beat_align	38.684	52.514	13.83	0.1			
+01_beat_align	53.904	65.827	11.923	0.1			
+01_beat_align	67.208	68.452	1.244	0.1			
+06_iconic_m	68.452	69.819	1.367	0.6	cold	Both arms are raised to the upper chest level, bent at the elbows. The hands, likely in fists, are held close to the body as the arms and upper torso perform a rapid, trembling or shaking motion, mimicking shivering.	To represent the physical sensation of being cold or shivering.
+01_beat_align	69.819	77.0	7.181	0.1			

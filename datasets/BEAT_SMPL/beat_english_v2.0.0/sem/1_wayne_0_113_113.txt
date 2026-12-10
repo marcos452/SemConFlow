@@ -1,0 +1,6 @@
+01_beat_align	0	22.244	22.244	0.1			
+01_beat_align	22.952	26.556	3.604	0.1			
+10_metaphoric_h	26.556	27.056	0.5	1.0	my	The right hand, with a slightly cupped shape and palm facing inward, moves from in front of the right side of the body to the center of the chest. The left hand remains relatively still in front of the body.	To indicate oneself or possession.
+01_beat_align	27.056	37.16	10.104	0.1			
+07_iconic_h	37.16	38.035	0.875	0.7	loud	The speaker performs a right-handed gesture. With a relaxed, open hand and palm facing upwards, they make a short, outward sweeping motion to the right, starting from near the right side of the chest.	The gesture emphasizes the word 'anything' by metaphorically representing a wide, open category or a range of possibilities.
+01_beat_align	38.035	41.0	2.965	0.1			

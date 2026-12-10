@@ -1,0 +1,16 @@
+01_beat_align	0	1.285	1.285	0.1			
+01_beat_align	4.327	21.035	16.708	0.1			
+09_metaphoric_m	21.035	22.764	1.729	0.9	game	A two-handed symmetric gesture where both hands, with thumbs pointing up and fingers curled, move inwards to meet in front of the chest, with the thumbs touching.	This is the American Sign Language (ASL) sign for "game" or "challenge," representing two opposing sides coming together to compete.
+01_beat_align	22.764	24.744	1.98	0.1			
+05_iconic_l	24.744	26.811	2.067	0.5	but	The right arm is raised abruptly, with the elbow bent, bringing the hand up near the right side of the head in a quick, flicking motion away from the body. Simultaneously, the left hand is placed firmly on the left hip.	This gesture conveys a sense of frustration, exasperation, or dismissal, as if brushing aside a previous idea or statement to introduce a strong counterpoint.
+01_beat_align	26.811	32.181	5.37	0.1			
+07_iconic_h	32.181	33.919	1.738	0.7	flustered	The gesture begins with the left hand being raised quickly to chest height, palm facing forward in a 'stop' or 'wait' motion. This is immediately followed by both arms being lowered and moved slightly out to the sides with palms turned upwards, concluding in a questioning or uncertain shrug-like posture.	The combination of a defensive 'stop' gesture followed by an uncertain, open-palmed shrug conveys a state of being suddenly overwhelmed, confused, and unsure of what to do next, which is characteristic of being flustered.
+01_beat_align	33.919	38.91	4.991	0.1			
+04_deictic_h	38.91	40.264	1.354	0.4	find	The figure raises its left hand to shoulder height, to the left of its body. The hand is open with the palm facing forward, in a presentational or indicating motion.	This gesture indicates a location, directing the listener's attention to the area on the left where something can be found.
+01_beat_align	40.264	42.806	2.542	0.1			
+02_deictic_l	42.806	44.288	1.482	0.2	left	The right hand is raised to chest height with the index finger extended in a pointing gesture, while the other fingers are curled. The palm faces down as the hand points forward and slightly to the left. The left hand remains relaxed at the side.	The gesture indicates a specific location or direction, pointing to something within the conceptual space being discussed (the room).
+01_beat_align	44.288	54.931	10.643	0.1			
+05_iconic_l	54.931	57.431	2.5	0.5	room	The right hand, with an open palm facing forward and slightly to the left, moves from near the right side of the chest outward to the right in a smooth, presentational arc. The left hand remains relaxed at the side.	This gesture serves to present or introduce the concept of the 'path game', adding emphasis to the noun phrase.
+01_beat_align	57.431	58.077	0.646	0.1			
+01_beat_align	59.827	62.744	2.917	0.1			
+01_beat_align	64.544	65.0	0.456	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	76.535	76.535	0.1			
+09_metaphoric_m	76.535	77.215	0.68	0.9	however	A bimanual, symmetrical gesture where both open hands, with palms facing forward and slightly up, sweep outwards and upwards from the center of the body to about waist height.	This gesture is used to introduce a contrasting point or an alternative idea, visually setting it apart from what was previously said. It signals a shift in the discourse.
+01_beat_align	77.215	81.561	4.346	0.1			
+09_metaphoric_m	81.561	82.561	1.0	0.9	However		
+01_beat_align	82.561	89.0	6.439	0.1			

@@ -1,0 +1,11 @@
+01_beat_align	0	5.311	5.311	0.1			
+01_beat_align	6.311	14.557	8.246	0.1			
+01_beat_align	15.306	21.39	6.084	0.1			
+01_beat_align	23.177	29.324	6.147	0.1			
+01_beat_align	30.035	36.898	6.863	0.1			
+08_metaphoric_l	36.898	37.898	1.0	0.8	Thanksgiving	This is a two-handed, symmetrical gesture. Both hands, held in a flat shape with fingers together, start near the chin with palms facing inward towards each other. They then move forward and slightly downward in a short, arc-like motion.	This gesture is the American Sign Language (ASL) sign for "thank you." The movement from the mouth forward metaphorically represents the act of giving thanks or offering words of gratitude.
+01_beat_align	37.898	60.098	22.2	0.1			
+01_beat_align	62.089	64.683	2.594	0.1			
+09_metaphoric_m	64.683	66.098	1.415	0.9	tense	Both hands are raised to shoulder level, positioned in front of the body. The fingers are spread and curled into a claw-like shape with palms facing each other. The hands then move slightly and sharply inwards, as if clenching, and hold the position rigidly.	The gesture physically embodies the feeling of being tense, stressed, or tightly wound, as if one's muscles are clenching.
+01_beat_align	66.098	70.558	4.46	0.1			
+01_beat_align	71.139	73.41	2.271	0.1			

@@ -1,0 +1,8 @@
+01_beat_align	0	7.708	7.708	0.1			
+10_metaphoric_h	7.708	8.709	1.001	1.0	not	The head shakes from side to side once, turning to its left and then to its right.	This is a conventional gesture used to signify negation, disagreement, or refusal, directly reinforcing the spoken word.
+01_beat_align	8.709	13.035	4.326	0.1			
+01_beat_align	14.441	25.265	10.824	0.1			
+01_beat_align	26.265	33.323	7.058	0.1			
+01_beat_align	34.619	36.501	1.882	0.1			
+01_beat_align	37.785	39.663	1.878	0.1			
+01_beat_align	41.764	63	21.236	0.1			

@@ -1,0 +1,14 @@
+01_beat_align	0	16.014	16.014	0.1			
+01_beat_align	17.553	32.389	14.836	0.1			
+07_iconic_h	32.389	34.431	2.042	0.7	masks	Both hands move symmetrically from a low, wide position upwards and inwards to frame the lower part of the face. The hands are open with palms facing the speaker, as if outlining or placing an object over the mouth and nose area.	This gesture iconically represents putting on or wearing a face mask, directly illustrating the object being named.
+01_beat_align	34.431	38.306	3.875	0.1			
+01_beat_align	39.639	43.16	3.521	0.1			
+01_beat_align	44.921	45.889	0.968	0.1			
+06_iconic_m	45.889	47.681	1.792	0.6	places	The right hand, with fingers loosely curled and palm facing down and slightly left, makes a small, quick downward flicking motion in the lower right gesture space.	This gesture serves to add emphasis to the word, marking it as an important point in the utterance.
+01_beat_align	47.681	58.76	11.079	0.1			
+07_iconic_h	58.76	59.76	1.0	0.7	happy	The speaker brings both hands up and inwards, clasping them together over the center of the chest.	This gesture signifies a deeply felt, sincere emotion. Placing the hands over the heart area emphasizes the genuineness and contentment associated with the feeling of happiness.
+01_beat_align	59.76	61.827	2.067	0.1			
+07_iconic_h	61.827	62.764	0.937	0.7	amazing	Starting with arms crossed over the chest, both hands simultaneously move outwards and slightly upwards to the sides in a broad, expansive, and symmetrical motion.	This gesture metaphorically represents something large, grand, or impressive, emphasizing the scale of the feeling of amazement or the quality of the subject being described.
+01_beat_align	62.764	64.202	1.438	0.1			
+10_metaphoric_h	64.202	65.727	1.525	1.0	different	A two-handed symmetric gesture. Both hands start close together in front of the chest, with palms facing each other. They then move horizontally outwards and apart from each other.	The gesture of moving the hands apart metaphorically represents separation, distinction, or variety, reinforcing the meaning of 'different'.
+01_beat_align	65.727	70.0	4.273	0.1			

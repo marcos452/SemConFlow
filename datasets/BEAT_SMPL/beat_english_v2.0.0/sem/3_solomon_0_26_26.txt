@@ -1,0 +1,30 @@
+01_beat_align	0	3.024	3.024	0.1			
+04_deictic_h	3.024	4.024	1.0	0.4	I	A one-handed gesture is performed with the right hand. The index finger is extended, pointing towards the speaker's own chest, while the other fingers are loosely curled. The hand moves from a slightly forward position to make contact with or point at the center of the chest.	This is a self-referential gesture, used to indicate the speaker themselves.
+01_beat_align	4.024	4.414	0.39	0.1			
+09_metaphoric_m	4.414	5.414	1.0	0.9	highly	A one-handed gesture is performed with the right hand. Starting near the right shoulder with the index finger extended and pointing upwards and the palm facing inwards, the hand moves vertically upwards to about head level.	The upward movement metaphorically represents a high level or a large amount on a vertical scale, reinforcing the intensity of the word 'highly'.
+01_beat_align	5.414	10.598	5.184	0.1			
+09_metaphoric_m	10.598	11.867	1.269	0.9	completely	Both hands, with palms facing upwards, start apart at chest level and move symmetrically inwards in a smooth, arcing motion, coming to rest near the center of the chest.	This gesture metaphorically represents the idea of totality or wholeness, as if gathering all elements together into a single, complete unit, thus emphasizing the word 'completely'.
+01_beat_align	11.867	12.822	0.955	0.1			
+04_deictic_h	12.822	13.822	1.0	0.4	you	The right hand, with the index finger extended in a pointing shape, moves forward from a position near the right side of the chest. The palm is oriented downwards. The left hand remains relatively still by the side.	This is a pointing gesture used to refer to the person being addressed, singling them out as the subject of the utterance.
+01_beat_align	13.822	17.79	3.968	0.1			
+06_iconic_m	17.79	18.79	1.0	0.6	not	A one-handed gesture is performed with the right hand. The hand, held in a flat shape with the palm facing forward, makes a single, quick, horizontal sweeping motion from right to left across the front of the body. The left hand is held up but remains relatively stationary.	This gesture signifies negation, dismissal, or refusal, visually 'wiping away' or pushing aside an idea.
+01_beat_align	18.79	25.6	6.81	0.1			
+06_iconic_m	25.6	26.764	1.164	0.6	Moves	A two-handed, asymmetrical gesture is performed. The right hand, initially held near the forehead with the palm facing forward, moves forward and slightly downward. Simultaneously, the left hand, starting from a resting position at the side, moves forward and upward with the palm also facing forward. Both hands move into the space in front of the torso.	The gesture visually represents a transition or progression, as if pushing the concept or narrative forward to the next point.
+01_beat_align	26.764	30.349	3.585	0.1			
+01_beat_align	31.349	34.535	3.186	0.1			
+07_iconic_h	34.535	35.223	0.688	0.7	masked	A two-handed symmetrical gesture where both hands, with palms facing upwards, move slightly forward and outward from the lower chest.	The gesture visually represents the act of asking a question or making a request.
+01_beat_align	35.223	37.969	2.746	0.1			
+03_deictic_m	37.969	38.969	1.0	0.3	out	The right hand, with an open palm facing upwards, sweeps outwards from the center of the body to the right. The left hand remains relatively still near the waist.	The gesture illustrates the direction 'out,' indicating movement away from a central location or the act of putting something out.
+01_beat_align	38.969	39.929	0.96	0.1			
+07_iconic_h	39.929	41.389	1.46	0.7	jumping	A unimanual gesture is performed with the right hand. Starting around chest level with the index finger extended, the hand makes a quick, sharp downward motion, ending near the waist. The left hand remains stationary by the side.	The gesture visually depicts the downward trajectory of the action of 'jumping into' something, illustrating the movement being described.
+01_beat_align	41.389	49.314	7.925	0.1			
+09_metaphoric_m	49.314	50.314	1.0	0.9	back	The gesture is performed with the right hand. Starting with the hand raised to about shoulder height in front of the body, with the palm facing forward and fingers slightly curled, the hand moves straight back. The left hand remains inactive by the side.	The gesture visually represents the concept of moving backward or returning to a previous location.
+01_beat_align	50.314	52.69	2.376	0.1			
+06_iconic_m	52.69	53.69	1.0	0.6	masked	Both hands are held up in front of the chest, palms facing upwards and slightly inwards, with fingers loosely curled. They perform a small, symmetric upward and forward movement, as if presenting a question or request.	This gesture visually represents the act of asking, pleading, or making a request, as if holding out one's hands to receive something (in this case, an answer or information).
+01_beat_align	53.69	56.77	3.08	0.1			
+07_iconic_h	56.77	57.77	1.0	0.7	loop	The right hand, with the index finger extended, moves in a small, quick circular motion in the air in front of the right shoulder. The left hand remains relatively still near the left shoulder.	The gesture visually represents the concept of a 'loop' or a circular path, directly illustrating the spoken word.
+01_beat_align	57.77	60.264	2.494	0.1			
+06_iconic_m	60.264	61.264	1.0	0.6	running	This is a two-handed, symmetrical gesture where both arms, bent at the elbow with loosely closed fists, swing back and forth in an alternating motion. The hands move in an arc from beside the hips up towards the chest, mimicking the arm movement of a person running.	The gesture depicts the physical action of running.
+01_beat_align	61.264	61.532	0.268	0.1			
+05_iconic_l	61.532	62.532	1.0	0.5	same	A bimanual, symmetrical gesture. Both hands, with index fingers extended forward and thumbs pointing up, start apart at chest level. They then move horizontally inward to meet at the midline of the body, with the index fingers touching or nearly touching.	This gesture visually represents two things coming together to become one or to show they are alike, reinforcing the concept of sameness or identity.
+01_beat_align	62.532	82	19.468	0.1			

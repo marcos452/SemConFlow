@@ -1,0 +1,9 @@
+01_beat_align	0	5.208	5.208	0.1			
+04_deictic_h	5.208	6.208	1.0	0.4	our	The right hand, with the palm facing inward toward the body, sweeps in a small arc from the right shoulder area towards the center of the chest. The left hand remains down by the side.	This gesture indicates possession or belonging to the speaker and their group, signifying 'us' or 'ours'.
+01_beat_align	6.208	20.166	13.958	0.1			
+07_iconic_h	20.166	21.166	1.0	0.7	two	The right hand is raised to shoulder level with the palm facing forward. The index and middle fingers are extended upwards in a 'V' shape, while the other fingers are held down by the thumb. The hand is held stationary.	The gesture represents the number two, indicating a quantity.
+01_beat_align	21.166	37.077	15.911	0.1			
+07_iconic_h	37.077	38.077	1.0	0.7	hat	Both hands are used symmetrically. They start near the shoulders and move upwards and inwards, coming together just above the head. The palms face downwards with the fingers slightly curved, mimicking the action of placing a hat on the head.	The gesture illustrates the object 'hat' by performing the action of putting one on.
+01_beat_align	38.077	41.753	3.676	0.1			
+09_metaphoric_m	41.753	42.753	1.0	0.9	not	The right hand, with a relaxed and slightly open shape and palm facing downwards, performs a quick horizontal swipe from right to left in front of the chest. The left hand remains stationary at the side.	This gesture is a common emblem for negation, denial, or refusal, directly reinforcing the verbal statement.
+01_beat_align	42.753	81.0	38.247	0.1			

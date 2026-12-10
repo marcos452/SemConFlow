@@ -1,0 +1,42 @@
+01_beat_align	0	0.827	0.827	0.1			
+04_deictic_h	0.827	2.411	1.584	0.4	my	A static, two-handed gesture where both hands are clasped together with fingers interlaced, held in front of the upper chest.	This is a self-referential gesture, indicating the speaker. By bringing the hands to the chest, it emphasizes personal ownership, feeling, or something held dear, reinforcing the concept of 'mine'.
+01_beat_align	2.411	2.994	0.583	0.1			
+01_beat_align	4.306	8.119	3.813	0.1			
+04_deictic_h	8.119	8.619	0.5	0.4	my	The right hand, with a flat palm facing the body, moves inward to touch the center of the chest. The left hand remains stationary, held out to the side with the palm facing up.	This gesture indicates self-reference or possession, corresponding to the word 'my'.
+01_beat_align	8.619	8.827	0.208	0.1			
+09_metaphoric_m	8.827	9.452	0.625	0.9	world	Both hands, with fingers slightly spread, start close together in front of the chest and move outwards and slightly downwards in a symmetrical arc, as if outlining the shape of a large sphere.	The gesture visually represents the globe or the entire planet, emphasizing the scale and scope of the concept being discussed.
+01_beat_align	9.452	9.869	0.417	0.1			
+01_beat_align	11.035	16.806	5.771	0.1			
+07_iconic_h	16.806	18.776	1.97	0.7	interesting	Both hands are held symmetrically in front of the lower torso, with palms facing upwards and fingers slightly curled. As the word is spoken, the hands move slightly outwards and upwards in a small, expressive motion.	This gesture is used for emphasis, highlighting the word 'interesting'. The upward-facing palms and outward movement can be interpreted as presenting or offering an idea or concept for consideration, adding weight to the adjective.
+01_beat_align	18.776	19.639	0.863	0.1			
+10_metaphoric_h	19.639	20.862	1.223	1.0	most	The right hand, in a loose fist or C-shape with the palm facing inwards, makes a small, quick upward and inward movement near the right shoulder. The left hand remains relaxed at the side.	The gesture serves to add emphasis to the word it accompanies, marking it as significant in the utterance.
+01_beat_align	20.862	20.994	0.132	0.1			
+10_metaphoric_h	20.994	21.744	0.75	1.0	impressive	A right-handed gesture where the hand, in a loose fist shape with the palm facing inward, is held up near the right shoulder and makes a small, emphatic forward movement.	The gesture adds emphasis to the word, conveying a strong sense of positive approval or being genuinely impressed by something.
+01_beat_align	21.744	24.931	3.187	0.1			
+07_iconic_h	24.931	26.285	1.354	0.7	incredible	The right hand is raised to the side of the head with the palm facing inwards, while the left hand is held lower, around the shoulder. Both hands, with fingers seemingly spread, move slightly upwards and backwards in a gesture of astonishment.	This gesture expresses surprise, disbelief, or being overwhelmed, as if the speaker's mind is 'blown' by the concept being described. It strongly reinforces the meaning of the word 'incredible'.
+01_beat_align	26.285	27.244	0.959	0.1			
+10_metaphoric_h	27.244	28.369	1.125	1.0	best	The right hand forms a thumbs-up gesture, with the thumb pointing upwards and the palm facing inwards. It starts near the right shoulder and moves slightly forward and up in a quick, affirmative motion. The left hand is open and moves slightly outwards simultaneously.	This is a conventional thumbs-up gesture, used to signify approval, agreement, or that something is good or the best.
+01_beat_align	28.369	29.994	1.625	0.1			
+10_metaphoric_h	29.994	31.181	1.187	1.0	only	The right hand, with an open palm facing upwards, moves slightly forward and to the left from a starting position near the right shoulder. The left hand remains relaxed at the side.	This gesture visually represents the concept of openness, generality, or a lack of specificity, aligning with the meaning of 'anything'.
+01_beat_align	31.181	35.931	4.75	0.1			
+07_iconic_h	35.931	36.806	0.875	0.7	packed	Both hands, with palms facing each other and fingers slightly curved, start at the sides of the torso and move inwards simultaneously, as if compressing or gathering something into a compact space in front of the body.	The gesture illustrates the concept of being full or tightly filled, like a crowded space or a full container.
+06_iconic_m	36.827	37.931	1.104	0.6	brim	A bimanual, symmetrical gesture where both hands, with fingers spread, start near the head and move outwards and slightly downwards in an arc, as if tracing the edge of a large, round object like a hat.	This gesture visually represents the shape and extent of a brim, outlining its circular form.
+01_beat_align	36.806	38.244	1.438	0.1			
+09_metaphoric_m	38.244	39.285	1.041	0.9	people	With both hands moving symmetrically, the speaker sweeps their open, palm-up hands outwards and slightly downwards in a broad arc, starting from in front of the chest and moving out to the sides.	The gesture indicates a large, collective group of individuals or the general public, encompassing a wide area.
+01_beat_align	39.285	39.827	0.542	0.1			
+09_metaphoric_m	39.827	41.16	1.333	0.9	amazing	The right hand, held in a relaxed, slightly open shape with the palm facing inwards, performs a small, quick outward flick away from the right hip. The left hand remains stationary at the side.	This gesture serves to add emphasis to the word 'amazing', marking it as a significant point in the utterance.
+01_beat_align	41.16	41.577	0.417	0.1			
+07_iconic_h	41.577	42.869	1.292	0.7	huge	Both hands, open with fingers spread, start near the shoulders and move symmetrically outwards and slightly downwards in a large, expansive arc, as if outlining the sides of a very large object.	The gesture visually represents something of great size, scale, or magnitude.
+01_beat_align	42.869	43.139	0.27	0.1			
+01_beat_align	44.16	45.119	0.959	0.1			
+01_beat_align	45.952	53.285	7.333	0.1			
+04_deictic_h	53.285	54.556	1.271	0.4	there	The right hand, with an open palm facing upwards, moves from a position near the right side of the chest outwards and slightly upwards to the right. The left hand holds a similar, but less active, pose on the left side.	The gesture indicates a location or direction away from the speaker, corresponding to the word 'there'.
+01_beat_align	54.556	55.139	0.583	0.1			
+07_iconic_h	55.139	56.014	0.875	0.7	smaller	Both hands are held up in front of the chest, with palms facing each other. The hands then move symmetrically towards each other, reducing the space between them.	To indicate a reduction in size or a small quantity.
+01_beat_align	56.014	58.764	2.75	0.1			
+07_iconic_h	58.764	59.494	0.73	0.7	bring	The right hand, in a relaxed, slightly open C-shape with the palm facing upwards, moves from the right hip forward and towards the center of the body in a smooth, arcing motion. The left hand remains on the hip.	The gesture visually represents the action of carrying or presenting an object, reinforcing the concept of 'bringing' something forward.
+01_beat_align	59.494	59.744	0.25	0.1			
+07_iconic_h	59.744	60.619	0.875	0.7	down	A right-handed gesture is performed. The right hand, starting from shoulder height with the palm facing forward, moves straight down to waist level.	This gesture visually represents the concept of 'down,' indicating a lower position or a downward direction, directly illustrating the spoken word.
+01_beat_align	60.619	60.889	0.27	0.1			
+01_beat_align	62.077	65.869	3.792	0.1			
+01_beat_align	66.639	73.0	6.361	0.1			

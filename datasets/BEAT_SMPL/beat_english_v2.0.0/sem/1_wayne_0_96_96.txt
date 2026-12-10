@@ -1,0 +1,5 @@
+01_beat_align	0	3.785	3.785	0.1			
+04_deictic_h	3.785	4.556	0.771	0.4	my	The right hand, with the palm facing inwards towards the body, moves from a position in front of the lower torso up to the center of the chest.	This is a deictic gesture pointing to the self, indicating possession or self-reference.
+01_beat_align	4.556	46.119	41.563	0.1			
+09_metaphoric_m	46.119	47.619	1.5	0.9	completely	Both hands, with open palms facing forward and fingers slightly spread, move symmetrically outwards and slightly upwards from shoulder level in an expansive gesture.	The gesture emphasizes totality or inclusiveness, signifying 'everything' or 'the whole thing'.
+01_beat_align	47.619	49.0	1.381	0.1			

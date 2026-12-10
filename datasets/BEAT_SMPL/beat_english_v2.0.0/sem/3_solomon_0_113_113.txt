@@ -1,0 +1,14 @@
+01_beat_align	0	4.595	4.595	0.1			
+09_metaphoric_m	4.595	5.744	1.149	0.9	many	The right hand, positioned at chest level with the palm facing up, opens from a claw-like shape by spreading the fingers outwards and upwards in a quick, expansive motion. The left hand remains relaxed at the side.	To emphasize a large quantity or a multitude of items, visually representing the idea of abundance or variety.
+01_beat_align	5.744	10.67	4.926	0.1			
+01_beat_align	11.806	14.119	2.313	0.1			
+09_metaphoric_m	14.119	15.514	1.395	0.9	noisy	Both hands are raised symmetrically to the sides of the head, near the ears. The hands are open with fingers slightly spread and tensed, and the palms face inwards towards the head. They perform a rapid, small shaking or vibrating motion in this position.	This gesture represents something that is very loud or overwhelming with sound, mimicking the physical sensation of being bombarded by noise or the instinct to cover one's ears.
+01_beat_align	15.514	15.997	0.483	0.1			
+01_beat_align	17.202	20.864	3.662	0.1			
+04_deictic_h	20.864	21.951	1.087	0.4	my	Both hands, with palms flat and facing inward, move simultaneously to touch the center of the chest.	This is a deictic gesture used for self-reference, indicating that the following statement or opinion belongs to the speaker.
+01_beat_align	21.951	31.619	9.668	0.1			
+07_iconic_h	31.619	33.431	1.812	0.7	conversation	Both hands are raised in front of the chest, with palms facing each other in a relaxed, open shape. They perform a small, alternating back-and-forth motion, suggesting a reciprocal exchange.	The gesture visually represents the give-and-take nature of a conversation, symbolizing the exchange of words or ideas between people.
+01_beat_align	33.431	38.709	5.278	0.1			
+04_deictic_h	38.709	39.709	1.0	0.4	l	The right hand, with the index finger extended in a pointing shape, moves from a neutral position to tap or point at the center of the speaker's own chest. The left hand remains relatively still, held near the right.	This is a self-referential gesture, used to indicate the speaker themselves, corresponding directly to the pronoun 'I'.
+04_deictic_h	39.784	40.784	1.0	0.4	my	Both hands, with palms facing inward towards the body, move simultaneously to touch the upper chest.	This is a deictic gesture indicating self-reference or possession, pointing to the speaker to mean 'me' or 'my'.
+01_beat_align	39.709	41.0	1.291	0.1			

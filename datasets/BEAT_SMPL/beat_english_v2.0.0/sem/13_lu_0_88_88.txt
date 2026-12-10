@@ -1,0 +1,19 @@
+01_beat_align	0	4.349	4.349	0.1			
+01_beat_align	5.349	7.629	2.28	0.1			
+06_iconic_m	7.629	8.629	1.0	0.6	get	The right hand, positioned near the right side of the head, quickly closes from a slightly open shape into a grasping fist while moving slightly downwards and inwards towards the body.	The gesture visually represents the act of acquiring, grasping, or understanding something, as if grabbing it from the air and taking possession of it.
+01_beat_align	8.629	11.231	2.602	0.1			
+01_beat_align	12.231	20.909	8.678	0.1			
+03_deictic_m	20.909	21.909	1.0	0.3	him	The right hand, with what appears to be an open or slightly cupped palm facing upwards, moves from the right side of the chest slightly forward and towards the center of the body. The left hand remains relatively stationary in a similar position on the left side.	This is a deictic gesture used to refer to a third person who is not physically present, placing them conceptually in the space in front of the speaker.
+01_beat_align	21.909	22.033	0.124	0.1			
+03_deictic_m	22.033	23.033	1.0	0.3	me	The right hand, in what appears to be a fist or pointing shape, moves from a position slightly out from the body inward to tap the center of the chest.	This gesture is a form of self-reference, indicating the speaker.
+01_beat_align	23.033	25.383	2.35	0.1			
+01_beat_align	27.014	36.089	9.075	0.1			
+03_deictic_m	36.089	37.089	1.0	0.3	around	The right hand, with the index finger extended upwards and the other fingers curled into the palm, makes a small, horizontal circular motion in the space in front of the right shoulder.	This gesture illustrates the concept of being in the vicinity or surrounding an area.
+01_beat_align	37.089	40.285	3.196	0.1			
+01_beat_align	41.431	65.72	24.289	0.1			
+02_deictic_l	65.72	66.72	1.0	0.2	Other	The left hand, held open with the palm facing up and slightly inward at chest level, makes a small, quick flick outwards to the left. The right hand remains relatively still in a relaxed, open position.	The gesture serves as an emphasis on the word, while also vaguely indicating or dismissing 'other' unspecified items or concepts.
+01_beat_align	66.72	68.284	1.564	0.1			
+05_iconic_l	68.284	69.284	1.0	0.5	lris	A bimanual, symmetrical gesture where both hands, in a relatively open or neutral shape, sweep upwards and outwards from the lower torso. The movement concludes with the hands positioned at approximately chest height, out to the sides of the body, with palms appearing to face upwards or forwards.	This gesture visually represents the act of receiving, accepting, or welcoming something being offered.
+01_beat_align	69.284	78.892	9.608	0.1			
+09_metaphoric_m	78.892	79.892	1.0	0.9	keep	Both hands are brought up in front of the chest in a symmetrical motion. The hands are shaped as if holding something, with palms facing upwards and fingers slightly curled. They make a small, gentle upward and inward movement, as if receiving or holding an object.	This gesture visually represents the act of holding, possessing, or maintaining something, reinforcing the idea of 'keeping' it.
+01_beat_align	79.892	80.0	0.108	0.1			

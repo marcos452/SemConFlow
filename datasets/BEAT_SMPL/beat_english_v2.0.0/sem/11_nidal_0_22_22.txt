@@ -1,0 +1,6 @@
+01_beat_align	0	31.16	31.16	0.1			
+01_beat_align	32.389	38.931	6.542	0.1			
+09_metaphoric_m	38.931	40.285	1.354	0.9	wacky	Both hands, held open with palms facing each other, start together in front of the chest. They then move symmetrically outwards and slightly upwards in a quick, wavy or circular motion.	The gesture visually represents something that is silly, strange, or unconventional, mirroring the meaning of 'wacky'.
+01_beat_align	40.285	77.327	37.042	0.1			
+09_metaphoric_m	77.327	78.119	0.792	0.9	fantastic	With both hands, palms facing up and fingers spread, the hands start close together in front of the chest and move outwards and slightly upwards in a symmetrical, expansive arc.	This expansive gesture emphasizes the positive and impressive quality of the word 'fantastic', conveying enthusiasm and a sense of wonder or greatness.
+01_beat_align	78.119	83.0	4.881	0.1			

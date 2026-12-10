@@ -1,0 +1,11 @@
+01_beat_align	0	4.535	4.535	0.1			
+07_iconic_h	4.535	6.262	1.727	0.7	upset	Both hands, shaped into claws with palms facing down, are held in front of the upper abdomen. They simultaneously make a short, sharp, downward and inward clenching motion.	This gesture metaphorically represents grasping or being overwhelmed by a strong negative emotion, physically embodying the feeling of frustration or being upset.
+01_beat_align	6.262	9.928	3.666	0.1			
+01_beat_align	10.928	18.341	7.413	0.1			
+01_beat_align	19.341	20.772	1.431	0.1			
+07_iconic_h	20.772	21.772	1.0	0.7	one	Both hands are brought together and clasped in front of the lower chest, with fingers interlaced. The hands remain stationary in this position.	This is a neutral or resting posture, often used when thinking, listening, or preparing to speak. It does not directly illustrate the meaning of the word itself.
+01_beat_align	21.772	33.264	11.492	0.1			
+07_iconic_h	33.264	34.73	1.466	0.7	jumping	This is a full-body gesture. The figure starts in a standing position, then bends its knees and pushes off the ground, propelling the entire body vertically upwards. After a brief moment in the air, the body returns to the starting position. The arms are held out to the sides for balance throughout the movement.	The gesture literally enacts the physical action of jumping, directly illustrating the word being spoken.
+01_beat_align	34.73	39.869	5.139	0.1			
+07_iconic_h	39.869	41.405	1.536	0.7	bring	The right hand, held in a relaxed shape with the palm facing upwards and inwards, makes a small, quick pulling motion towards the chest.	To cause something or someone to come to a place, in this case, towards the speaker.
+01_beat_align	41.405	52.0	10.595	0.1			

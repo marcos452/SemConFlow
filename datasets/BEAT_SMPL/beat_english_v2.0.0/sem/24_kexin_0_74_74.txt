@@ -1,0 +1,19 @@
+01_beat_align	0	3.035	3.035	0.1			
+03_deictic_m	3.035	4.258	1.223	0.3	me	Both hands, with open palms facing the body, move symmetrically inwards to tap the center of the chest.	The gesture indicates self-reference, pointing to the speaker to signify 'me' or 'myself'.
+01_beat_align	4.258	7.01	2.752	0.1			
+08_metaphoric_l	7.01	8.011	1.001	0.8	not	The right hand, in a thumbs-up shape, places the thumb under the chin and then flicks forward and away from the body in a quick arc. The left hand remains down at the side.	This is a conventional gesture for negation, denial, or refusal, originating from American Sign Language (ASL).
+01_beat_align	8.011	15.356	7.345	0.1			
+05_iconic_l	15.356	16.356	1.0	0.5	feel	Both hands, with open and slightly curved fingers and palms facing inward, are placed on the upper chest. They perform a small, repetitive up-and-down rubbing motion against the chest.	This gesture indicates an internal state, emotion, or sensation being experienced by the speaker, localizing the abstract concept of 'feeling' to the body.
+01_beat_align	16.356	18.238	1.882	0.1			
+05_iconic_l	18.238	19.238	1.0	0.5	understand	The right hand is raised to the side of the head, near the temple. The hand is formed into a fist with the index finger extended and pointing upwards, and the palm is oriented inwards towards the head. The index finger then performs a quick upward flicking motion.	This gesture signifies a moment of realization, an 'aha!' moment, or the act of suddenly understanding something, as if an idea has just sparked in the mind.
+01_beat_align	19.238	32.548	13.31	0.1			
+08_metaphoric_l	32.548	33.548	1.0	0.8	other	A two-handed symmetrical gesture where both hands, with palms facing up, start together in front of the chest and move outwards and slightly downwards to the sides.	The gesture presents or offers a collection of items, signifying 'the other things' or 'the rest'.
+01_beat_align	33.548	40.054	6.506	0.1			
+05_iconic_l	40.054	41.054	1.0	0.5	discussion	A two-handed symmetrical gesture where both open hands, with palms facing each other, are held in front of the chest and move in alternating, back-and-forth or circular motions.	The gesture visually represents the back-and-forth exchange of ideas or the process of working something out, which is characteristic of a discussion.
+01_beat_align	41.054	43.621	2.567	0.1			
+05_iconic_l	43.621	44.621	1.0	0.5	going	A one-handed gesture is performed with the right hand. Starting with the arms crossed over the chest, the right arm extends forward and slightly to the right, away from the body. The left arm remains in its initial crossed position.	This gesture illustrates the action of moving forward or departing, indicating a direction of travel.
+01_beat_align	44.621	47.317	2.696	0.1			
+08_metaphoric_l	47.317	48.317	1.0	0.8	anymore	A bilateral gesture where both hands, open with palms facing forward, are held up around shoulder height and push forward and outward in a sweeping motion, as if pushing something away from the body.	This gesture signifies negation, cessation, or dismissal. The act of pushing something away visually represents the concept of 'no more' or putting an end to something.
+01_beat_align	48.317	52.492	4.175	0.1			
+05_iconic_l	52.492	53.492	1.0	0.5	treated	Both hands are held together in front of the lower chest, with palms facing up and fingers slightly curled as if holding something. The hands then move slightly forward and apart in a small, presenting motion.	This gesture metaphorically represents the concept of 'handling' or 'managing' something, as if presenting an idea or a situation that has been dealt with.
+01_beat_align	53.492	70.968	17.476	0.1			

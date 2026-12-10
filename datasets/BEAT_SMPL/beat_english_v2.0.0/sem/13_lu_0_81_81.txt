@@ -1,0 +1,9 @@
+01_beat_align	0	7.577	7.577	0.1			
+04_deictic_h	7.577	7.994	0.417	0.4	our	The right hand, with a relatively flat shape and palm facing the body, starts at the right side of the chest and sweeps in a smooth arc across to the left side of the chest. The left hand remains stationary at the side.	This gesture signifies collective ownership or inclusion, representing the concept of 'belonging to us' or a group that includes the speaker.
+01_beat_align	7.994	10.44	2.446	0.1			
+01_beat_align	11.077	16.944	5.867	0.1			
+07_iconic_h	16.944	17.889	0.945	0.7	asked	A one-handed gesture where the right hand, in a relaxed, slightly cupped shape with the palm facing the body, moves upward and inward to touch the upper right chest/shoulder area.	This is a deictic gesture pointing to the self, indicating that the speaker is the one who performed the action of asking ("I asked").
+01_beat_align	17.889	21.13	3.241	0.1			
+01_beat_align	22.13	40.035	17.905	0.1			
+04_deictic_h	40.035	40.577	0.542	0.4	you	The right hand, with the index finger extended and palm facing down, makes a short, forward pointing motion from the right side of the chest. The left hand remains relaxed at the side.	The gesture directly indicates the person being addressed, emphasizing 'you'.
+01_beat_align	40.577	74.0	33.423	0.1			

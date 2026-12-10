@@ -1,0 +1,7 @@
+01_beat_align	0	2.669	2.669	0.1			
+04_deictic_h	2.669	3.669	1.0	0.4	me	The speaker uses their right hand, with the index finger extended and other fingers curled in, to point towards their own chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	3.669	8.639	4.97	0.1			
+07_iconic_h	8.639	9.728	1.089	0.7	repeatedly	The right hand, with fingers loosely curled, performs a small, repeated circular motion in the space to the right of the torso at waist level, with the palm oriented downwards. The left hand remains relatively still by the side.	The gesture illustrates the concept of repetition or a cyclical action, mirroring the meaning of the word.
+01_beat_align	9.728	28.57	18.842	0.1			
+04_deictic_h	28.57	29.202	0.632	0.4	i	The gesture is performed with the right hand. Starting with the hand held up near the right shoulder, palm facing inwards, it makes a short, sharp, downward chopping motion away from the body. The left hand remains relatively still near the chest.	This is a common gesture for negation or refusal. The sharp downward motion emphasizes the inability or unwillingness expressed by the word "can't", as if cutting off or dismissing an action or possibility.
+01_beat_align	29.202	57.0	27.798	0.1			

@@ -1,0 +1,14 @@
+01_beat_align	0	8.16	8.16	0.1			
+01_beat_align	10.035	10.139	0.104	0.1			
+09_metaphoric_m	10.139	11.327	1.188	0.9	overtime	Both hands, with palms facing each other and fingers pointing forward, start close together in front of the chest and then move horizontally apart to the sides in a smooth, arcing motion.	The gesture visually represents the concept of time stretching or extending beyond a normal period, reinforcing the idea of continuation or an added duration.
+01_beat_align	11.327	11.452	0.125	0.1			
+06_iconic_m	11.452	12.285	0.833	0.6	go	A right-handed deictic gesture. The right hand, likely in a pointing shape, starts near the chest and moves forward and slightly to the right in a quick, definitive motion. The left arm remains stationary, crossed over the chest.	The gesture indicates a direction of movement, emphasizing the action of departing or moving away.
+01_beat_align	12.285	13.139	0.854	0.1			
+10_metaphoric_h	13.139	14.948	1.809	1.0	many	The right hand, held in front of the right side of the torso with the palm facing upwards, quickly opens from a relaxed claw shape, spreading the fingers wide. The movement is a short, outward and upward flick.	This gesture metaphorically represents a large quantity or number by spreading the fingers to encompass a larger space, reinforcing the word 'many'.
+01_beat_align	14.948	15.285	0.337	0.1			
+05_iconic_l	15.285	16.202	0.917	0.5	take	A right-handed gesture where the arm extends forward and slightly up from the body. The hand starts in a relaxed, slightly open posture and then closes into a grasping shape, as if taking hold of an object in the space directly in front of the speaker. The left hand remains inactive at the side.	The gesture literally depicts the action of taking or grabbing an object.
+01_beat_align	16.202	17.452	1.25	0.1			
+09_metaphoric_m	17.452	18.035	0.583	0.9	However	A one-handed gesture is performed with the left hand. The hand is open with fingers spread and the palm facing forward. It starts near the left shoulder and moves slightly down and to the left, as if pushing something aside.	This gesture serves to introduce a contrasting point or to set aside a previous idea, aligning with the function of the word 'however' as a discourse marker for contrast.
+01_beat_align	18.035	18.16	0.125	0.1			
+09_metaphoric_m	18.16	19.688	1.528	0.9	not	Both hands are raised to shoulder height with palms facing forward and fingers spread. They push forward and slightly outward in a quick, sharp motion, accompanied by a slight side-to-side head shake.	This gesture strongly emphasizes negation, denial, or refusal, as if pushing away or stopping an idea or accusation.
+01_beat_align	19.688	28.0	8.312	0.1			

@@ -1,0 +1,18 @@
+01_beat_align	0	21.333	21.333	0.1			
+01_beat_align	22.333	27.246	4.913	0.1			
+01_beat_align	28.246	30.063	1.817	0.1			
+10_metaphoric_h	30.063	31.063	1.0	1.0	another	The right hand, with the index finger extended and other fingers loosely curled, moves from near the right shoulder in a short, upward and outward arc to the right. The palm faces forward and slightly left.	To indicate an additional item or 'one more'.
+01_beat_align	31.063	31.631	0.568	0.1			
+03_deictic_m	31.631	32.631	1.0	0.3	hospital	The right hand, with the index and middle fingers extended and held together, draws the shape of a cross on the upper left arm near the shoulder. The left arm is held stationary.	This is the American Sign Language (ASL) sign for 'hospital', referencing the red cross symbol often associated with medical aid.
+01_beat_align	32.631	35.889	3.258	0.1			
+06_iconic_m	35.889	36.676	0.787	0.6	waiting	The right hand, with fingers slightly curled and palm facing inwards, performs a small, repetitive, circular rubbing motion on the upper right chest. The left hand is held in a similar position on the left side but remains relatively still.	This gesture often signifies impatience or anxious anticipation while waiting, as if to say "come on" or "let's go."
+01_beat_align	36.676	38.689	2.013	0.1			
+06_iconic_m	38.689	39.689	1.0	0.6	ages	The right hand, with the index finger extended upwards and other fingers curled in, performs a small, quick, looping motion forward in front of the right shoulder. The palm is oriented towards the left. The left hand remains relatively still by the side.	This gesture adds rhythmic emphasis to the word, highlighting it in the utterance.
+01_beat_align	39.689	40.635	0.946	0.1			
+01_beat_align	41.635	47.098	5.463	0.1			
+01_beat_align	48.452	49.038	0.586	0.1			
+01_beat_align	50.038	56.303	6.265	0.1			
+10_metaphoric_h	56.303	57.303	1.0	1.0	around	The right hand, with a relaxed open shape and palm facing downwards, sweeps in a horizontal arc from the left side of the body to the right, in front of the torso.	This gesture visually depicts the concept of encirclement or being in the vicinity of something, tracing a path that goes 'around' a central point.
+01_beat_align	57.303	68.334	11.031	0.1			
+03_deictic_m	68.334	69.334	1.0	0.3	basic	Both hands, with palms facing up, start close together at the lower chest level and move outwards and slightly upwards in a symmetric, presenting motion.	This gesture metaphorically presents or lays out foundational concepts, as if placing them on a table for everyone to see. It signifies introducing something fundamental or foundational.
+01_beat_align	69.334	70.0	0.666	0.1			

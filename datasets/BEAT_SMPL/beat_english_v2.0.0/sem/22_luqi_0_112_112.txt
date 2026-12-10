@@ -1,0 +1,6 @@
+01_beat_align	0	8.202	8.202	0.1			
+01_beat_align	9.202	30.742	21.54	0.1			
+04_deictic_h	30.742	31.389	0.647	0.4	I	The speaker uses their left hand, with the index finger extended and other fingers curled, to point towards the center of their own chest. The palm is oriented towards the body.	This gesture is a self-referential point, indicating the speaker themselves.
+01_beat_align	31.389	60.273	28.884	0.1			
+08_metaphoric_l	60.273	60.973	0.7	0.8	sunshine	The right hand, with fingers spread apart and palm facing down, starts near the right side of the head and moves downwards and outwards in a radiating motion.	The gesture visually represents the rays of the sun shining down.
+01_beat_align	60.973	68	7.027	0.1			

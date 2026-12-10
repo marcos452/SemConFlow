@@ -1,0 +1,7 @@
+01_beat_align	0	5.871	5.871	0.1			
+03_deictic_m	5.871	6.871	1.0	0.3	singapore	A right-handed gesture where the hand, formed into a C-shape with the palm facing down, traces the outline of a small island in the space to the right of the torso.	To represent the geographical shape of the island of Singapore.
+01_beat_align	6.871	10.213	3.342	0.1			
+09_metaphoric_m	10.213	11.213	1.0	0.9	complex	Both hands are held close together in front of the chest, palms facing each other. The fingers are slightly curled and interlace, performing a rapid and intricate wiggling or twisting motion.	The gesture visually represents the idea of intricacy, entanglement, or something having many interconnected and complicated parts, like a tangled knot.
+01_beat_align	11.213	15.751	4.538	0.1			
+07_iconic_h	15.751	16.702	0.951	0.7	lost	Both hands, with palms facing up and fingers spread, start together in front of the chest. They then move outwards and apart to the sides of the body in a symmetrical motion, as if presenting or questioning something that is no longer there.	The gesture visually represents the concept of absence, emptiness, or not knowing where something is, reinforcing the idea of something being 'lost'.
+01_beat_align	16.702	55.0	38.298	0.1			

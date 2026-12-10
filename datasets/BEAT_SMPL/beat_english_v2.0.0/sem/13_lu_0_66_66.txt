@@ -1,0 +1,9 @@
+01_beat_align	0	1.662	1.662	0.1			
+04_deictic_h	1.662	2.473	0.811	0.4	me	The right hand, with a relaxed, slightly open shape, moves from a resting position at the side of the body inwards and upwards to touch the center of the chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	2.473	6.491	4.018	0.1			
+01_beat_align	7.491	17.547	10.056	0.1			
+08_metaphoric_l	17.547	18.547	1.0	0.8	early	Both hands are raised symmetrically to shoulder height and held out to the sides with the elbows bent. The palms face upwards with the fingers spread in a classic shrugging gesture.	This shrug gesture expresses a feeling of uncertainty, helplessness, or resignation, directly illustrating the awkwardness of a situation by conveying a sense of 'what can you do?' or 'I don't know'.
+01_beat_align	18.547	25.409	6.862	0.1			
+07_iconic_h	25.409	26.409	1.0	0.7	whole	Both hands, with palms facing inwards, start apart at shoulder width and move in a large, symmetrical arc towards the center of the chest, as if outlining a large, round object.	To represent something that is complete, entire, or all-encompassing, by outlining its full shape.
+01_beat_align	26.409	29.274	2.865	0.1			
+01_beat_align	30.274	57.0	26.726	0.1			

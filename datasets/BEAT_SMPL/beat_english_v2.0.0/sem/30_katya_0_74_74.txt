@@ -1,0 +1,24 @@
+01_beat_align	0	5.358	5.358	0.1			
+07_iconic_h	5.358	6.952	1.594	0.7	repeatedly	Both hands are raised to chest level with palms facing each other. They perform a small, rapid, symmetrical circular motion, moving back and forth towards and away from each other.	The gesture visually represents the concept of repetition or something happening over and over again, mirroring the meaning of the word.
+01_beat_align	6.952	7.264	0.312	0.1			
+09_metaphoric_m	7.264	8.035	0.771	0.9	always	The right hand is raised to shoulder level with the index finger extended upwards and the palm facing left. The hand then performs a quick side-to-side shaking or wagging motion. The left hand remains relatively still.	This is a conventional gesture for negation, reinforcing the word 'not'. It signifies 'no' or disagreement.
+01_beat_align	8.035	11.841	3.806	0.1			
+04_deictic_h	11.841	12.841	1.0	0.4	sign	Both hands are raised to shoulder height in front of the body, with palms facing forward and fingers spread and pointing up. They perform a short, symmetrical outward and slightly downward pushing or waving motion.	This gesture is a form of negation or dismissal, used to emphasize the word 'no'. It's like pushing away or warding off the concept being negated, in this case, 'disrespect'.
+01_beat_align	12.841	21.654	8.813	0.1			
+10_metaphoric_h	21.654	23.119	1.465	1.0	not	The right hand is raised to shoulder height to the right of the body, with the index finger extended upwards and the palm facing forward. The hand then shakes from side to side.	This is a conventional gesture of negation or prohibition, reinforcing the negative word 'not'.
+01_beat_align	23.119	24.316	1.197	0.1			
+01_beat_align	25.316	27.391	2.075	0.1			
+09_metaphoric_m	27.391	28.391	1.0	0.9	always	The right hand, with a flat or slightly cupped palm facing downwards, moves across the body from right to left and performs a tapping motion on the left hip area. The left hand remains relatively still at the side.	This gesture mimics the action of checking a watch, thus indicating the concept of time or being late.
+01_beat_align	28.391	29.221	0.83	0.1			
+habit	29.221	31.619	2.398	0.0	11	Both hands, held in a relaxed shape with palms facing each other in front of the chest, perform a short, quick, symmetrical downward flick from the wrists.	The gesture adds emphasis to the word 'can,' highlighting the capability or possibility being asserted.
+01_beat_align	31.619	42.942	11.323	0.1			
+10_metaphoric_h	42.942	43.942	1.0	1.0	always	A right-handed gesture where the speaker taps their left wrist with an open, flat right hand, palm facing inward.	This gesture signifies 'time' by pointing to the location where a watch is typically worn, emphasizing the concept of being behind schedule or the lateness of the hour.
+01_beat_align	43.942	45.598	1.656	0.1			
+03_deictic_m	45.598	46.287	0.689	0.3	you	Both hands are raised symmetrically to shoulder height, positioned slightly out to the sides of the body. The hands are open with fingers spread, and the palms face forward, away from the speaker.	This is a deictic gesture used to indicate the listener or audience, referring to 'you' or 'you all'.
+01_beat_align	46.287	56.12	9.833	0.1			
+10_metaphoric_h	56.12	57.12	1.0	1.0	good	Both hands are raised symmetrically to approximately head height, positioned to the sides of the head. The hands are open with fingers spread, and the palms face forward, away from the body.	This gesture, often called the 'surrender' or 'hands up' gesture, can convey various meanings such as stopping, surprise, or indicating a lack of knowledge ('I don't know'). It is not a conventional gesture for 'good' and might be used here for general emphasis or to express astonishment.
+01_beat_align	57.12	59.305	2.185	0.1			
+09_metaphoric_m	59.305	60.305	1.0	0.9	selfish	Both hands, with fingers curled into a claw-like shape and palms facing the body, are brought inwards towards the center of the chest in a symmetrical pulling or grasping motion.	The gesture of pulling something towards oneself metaphorically represents the concept of selfishness, possessiveness, or keeping things for oneself.
+01_beat_align	60.305	66.262	5.957	0.1			
+07_iconic_h	66.262	67.262	1.0	0.7	attack	A bimanual, symmetrical gesture is performed. Both hands, in a claw-like shape with palms facing forward, start near the shoulders and then thrust forward and slightly downward in a quick, sharp motion.	This gesture visually represents the act of attacking or lunging forward, emphasizing the aggressive and forceful nature of the word.
+01_beat_align	67.262	69.888	2.626	0.1			

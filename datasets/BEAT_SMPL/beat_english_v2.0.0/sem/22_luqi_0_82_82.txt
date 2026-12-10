@@ -1,0 +1,36 @@
+01_beat_align	0	1.879	1.879	0.1			
+01_beat_align	2.879	5.577	2.698	0.1			
+09_metaphoric_m	5.577	7.325	1.748	0.9	2017	The speaker performs a small, quick flick forward with their left hand, which is in a relaxed shape with the palm facing inwards, at waist level near the hip, before returning it to rest on the hip.	The gesture serves to add emphasis or rhythm to the spoken word, marking it as a point of information.
+01_beat_align	7.325	10.759	3.434	0.1			
+01_beat_align	11.759	12.639	0.88	0.1			
+06_iconic_m	12.639	13.865	1.226	0.6	has	The right hand, held in a relaxed open shape with the palm facing left, moves slightly forward and down from the right shoulder area.	The gesture serves to emphasize the word 'has', highlighting the possession or characteristic being described.
+01_beat_align	13.865	16.733	2.868	0.1			
+08_metaphoric_l	16.733	17.889	1.156	0.8	someone	The right hand, with the index finger extended and palm facing down, makes a quick downward pointing motion in front of the right side of the body.	The gesture points to an unspecified person, reinforcing the word 'someone'.
+01_beat_align	17.889	20.31	2.421	0.1			
+06_iconic_m	20.31	21.31	1.0	0.6	easily	The right hand, formed into a thumbs-up shape with the palm facing inwards, is held at chest height to the right of the body. It performs a short, sharp upward and outward flick, while the left hand remains relaxed at the side.	This thumbs-up gesture signifies approval, success, or that something is good. It reinforces the idea that the task can be accomplished with ease and confidence.
+01_beat_align	21.31	23.141	1.831	0.1			
+03_deictic_m	23.141	23.785	0.644	0.3	map	A two-handed gesture where both hands, with fingers together and palms facing down, start close together in front of the chest and then move horizontally apart from each other, as if unfolding a large, flat object.	The gesture represents the action of opening or spreading out a physical map.
+01_beat_align	23.785	30.577	6.792	0.1			
+01_beat_align	31.639	42.305	10.666	0.1			
+01_beat_align	43.305	45.202	1.897	0.1			
+06_iconic_m	45.202	46.126	0.924	0.6	discussion	The speaker uses both hands in a symmetrical gesture in front of the torso. The hands, in a relaxed, open shape with palms facing each other, move in small, alternating back-and-forth or slightly circular motions.	The gesture visually represents the back-and-forth exchange of ideas, the process, or the weighing of different points that occurs during a discussion.
+01_beat_align	46.126	48.349	2.223	0.1			
+06_iconic_m	48.349	49.306	0.957	0.6	since	The right hand, with the index finger extended upwards and other fingers curled into the palm, starts near the right shoulder. The palm faces left. The hand then moves forward and slightly to the left in a small arc away from the body. The left hand remains relatively still near the left shoulder.	This is a conventional sign representing the concept of time moving forward from a specific point in the past, aligning with the meaning of "since" or "from then until now".
+09_metaphoric_m	47.51	48.16	0.65	0.9	find	The right hand, positioned near the right shoulder, forms a pointing gesture with the index finger extended upwards and the other fingers curled into a fist. The palm faces forward as the hand holds this pose.	The gesture represents the moment of discovery or having an idea, similar to a 'lightbulb moment,' signifying that something has been found or a solution has been realized.
+01_beat_align	49.306	52.721	3.415	0.1			
+03_deictic_m	52.721	53.535	0.814	0.3	we	The right hand, with the index finger extended upwards and palm facing inward, sweeps horizontally across the upper chest from right to left.	The gesture indicates a group that includes the speaker, signifying 'us' or the collective 'we'.
+06_iconic_m	53.46	54.369	0.909	0.6	chatted	Both hands are held up in front of the chest, palms facing each other. The fingers are slightly curled and wiggle back and forth in a rapid, alternating motion, mimicking the act of talking or typing.	The gesture visually represents the act of talking or rapid back-and-forth conversation, as in chatting.
+01_beat_align	53.535	54.349	0.814	0.1			
+01_beat_align	54.889	55.127	0.238	0.1			
+01_beat_align	56.127	56.421	0.294	0.1			
+01_beat_align	57.421	59.319	1.898	0.1			
+02_deictic_l	59.319	60.319	1.0	0.2	signal	The right hand, with a relaxed and slightly open shape and palm facing inwards, moves in a small arc from the right side of the torso towards the center of the chest.	The gesture points to the speaker's own body, reinforcing the concept of 'self' or 'oneself'.
+01_beat_align	60.319	60.586	0.267	0.1			
+01_beat_align	61.586	62.41	0.824	0.1			
+01_beat_align	63.716	65.21	1.494	0.1			
+06_iconic_m	65.21	66.21	1.0	0.6	worried	The figure raises its left hand, with the palm facing inward, and places it on the upper left side of its chest. The right hand remains relaxed by its side.	This is a self-soothing or protective gesture, often unconsciously performed when experiencing negative emotions like anxiety, concern, or shock. Placing the hand over the chest or heart area can signify a deep-felt emotional response.
+01_beat_align	66.21	66.64	0.43	0.1			
+01_beat_align	67.64	73.116	5.476	0.1			
+01_beat_align	74.639	74.85	0.211	0.1			
+06_iconic_m	74.85	75.306	0.456	0.6	walking	This is a full-body gesture. The legs move in an alternating stepping motion, one forward and then the other. The arms swing back and forth from the shoulders in opposition to the legs (e.g., the right arm swings forward as the left leg steps forward). The hands are in a relaxed, slightly closed position with palms facing inwards, located at the sides of the body.	The gesture directly illustrates the physical action of walking.
+01_beat_align	75.306	79	3.694	0.1			

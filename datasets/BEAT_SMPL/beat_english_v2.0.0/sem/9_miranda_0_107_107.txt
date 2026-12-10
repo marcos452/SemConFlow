@@ -1,0 +1,5 @@
+01_beat_align	0	16.321	16.321	0.1			
+07_iconic_h	16.321	17.321	1.0	0.7	nervous	Both hands are brought together in front of the lower torso, near the waist. The fingers are interlaced or rubbing against each other as the hands perform a repetitive wringing or fidgeting motion.	This gesture is a classic non-verbal indicator of anxiety, nervousness, or unease. It often serves as a self-soothing or displacement activity when someone is feeling stressed or uncomfortable.
+07_iconic_h	17.369	18.806	1.437	0.7	thought	The right hand, with the index finger extended and pointing upwards while other fingers are loosely curled, moves up to tap the right temple.	This gesture indicates the act of thinking or having an idea by pointing to the head, the location associated with the mind and cognition.
+01_beat_align	17.321	24.598	7.277	0.1			
+01_beat_align	25.598	39	13.402	0.1			

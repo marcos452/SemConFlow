@@ -1,0 +1,16 @@
+01_beat_align	0	17.369	17.369	0.1			
+08_metaphoric_l	17.369	20.202	2.833	0.8	unexplained	Both hands, with palms facing each other and fingers slightly curled, move outwards and slightly downwards from the chest area in a symmetrical motion.	The gesture visually represents the idea of something being open, unknown, or being presented for consideration without a clear answer, fitting the word 'unexplained'.
+01_beat_align	20.202	22.056	1.854	0.1			
+09_metaphoric_m	22.056	23.369	1.313	0.9	time	The right hand, with the index finger extended, moves forward and slightly to the right in a pointing motion. The left hand remains relaxed at the side.	The gesture is a deictic pointing motion, used here to refer to the abstract concept of 'time', perhaps indicating a point in the future or the progression of time.
+01_beat_align	23.369	26.702	3.333	0.1			
+02_deictic_l	26.702	28.827	2.125	0.2	we	A symmetrical two-handed gesture where both open hands, with palms facing each other, start close together in front of the chest and then move outwards and slightly downwards in a smooth arc.	This gesture is used to refer to a group that includes the speaker, creating a metaphorical space for 'us' or 'we'.
+03_deictic_m	22.827	23.764	0.937	0.3	from	The figure is in a neutral, static standing posture. Both arms are relaxed at the sides of the body, with the hands open and positioned near the hips. No gesture is performed.	This neutral stance serves as a baseline or rest position and does not convey any specific meaning related to the word 'from'.
+01_beat_align	28.827	29.369	0.542	0.1			
+01_beat_align	31.098	41.598	10.5	0.1			
+01_beat_align	43.723	47.285	3.562	0.1			
+06_iconic_m	47.285	48.66	1.375	0.6	together	A two-handed, symmetric gesture where both hands, with palms facing inward and fingers slightly cupped, move horizontally from the sides to meet in the center in front of the lower chest.	The gesture visually represents the concept of bringing separate elements into a single group or unit, signifying unity, combination, or gathering.
+01_beat_align	48.66	49.285	0.625	0.1			
+06_iconic_m	49.285	50.703	1.418	0.6	huge	Both hands, with open palms and spread fingers, start near the waist and move symmetrically outwards and upwards in a wide arc, ending at about shoulder width and height. The palms face forward throughout the movement, outlining a large shape in front of the body.	The gesture visually represents something of great size, width, or extent, directly illustrating the concept of 'huge'.
+01_beat_align	50.703	61.952	11.249	0.1			
+06_iconic_m	61.952	64.869	2.917	0.6	know	The right hand, starting near the right hip with fingers loosely curled, moves slightly forward and upward while opening into a flat, palm-up shape. The left hand remains relaxed at the side.	This is a beat gesture used for emphasis, highlighting the final word of the phrase. The open-hand shape can also subtly suggest presenting or offering the information.
+01_beat_align	64.869	67.0	2.131	0.1			

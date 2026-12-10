@@ -1,0 +1,29 @@
+01_beat_align	0	6.514	6.514	0.1			
+05_iconic_l	6.514	8.613	2.099	0.5	sob	The right hand, held with an open palm facing upwards, moves forward and slightly up from the side of the body in a single, quick motion. The left hand remains relatively still at the side.	This gesture serves as a beat, adding emphasis to the word 'sob' in the narrative without directly illustrating the action itself.
+01_beat_align	8.613	14.806	6.193	0.1			
+06_iconic_m	14.806	16.306	1.5	0.6	convert	Both hands, held in a relaxed, open C-shape with palms facing each other, move symmetrically inward in front of the chest, as if bringing two things together or enclosing a space.	The gesture visually represents the act of transformation or bringing separate elements together into a new form, aligning with the meaning of 'convert'.
+01_beat_align	16.306	20.993	4.687	0.1			
+01_beat_align	24.785	25.202	0.417	0.1			
+06_iconic_m	25.202	26.74	1.538	0.6	sorry	Both hands are raised symmetrically to shoulder height, held out to the sides with the palms facing forward and fingers spread.	This gesture conveys a sense of helplessness, surrender, or a placating apology, as if to say 'what can I do?' or 'I have nothing to hide'.
+01_beat_align	26.74	31.035	4.295	0.1			
+01_beat_align	33.784	38.119	4.335	0.1			
+06_iconic_m	38.119	40.016	1.897	0.6	blanket	Both hands, with palms facing inward and fingers slightly curled, start near the upper chest and move downward and slightly outward in a symmetrical motion, as if pulling a blanket up and wrapping it around the body.	The gesture mimes the action of wrapping oneself in a blanket, illustrating the concept of comfort and security associated with a 'safety blanket'.
+01_beat_align	40.016	45.306	5.29	0.1			
+02_deictic_l	45.306	46.327	1.021	0.2	them	The right hand, with the index finger extended and palm facing down, moves from near the chest forward and to the right in a pointing motion. The left hand remains relatively still near the chest.	The gesture points to an external location, indicating the third-party group of people being referred to as 'them'.
+01_beat_align	46.327	46.764	0.437	0.1			
+06_iconic_m	46.764	47.702	0.938	0.6	think	The right hand, formed into a loose fist, is raised to the side of the head near the temple, with the palm facing inwards. The left hand remains down by the side.	This gesture conventionally represents the act of thinking, having an idea, or concentrating, by indicating the head as the location of mental activity.
+01_beat_align	47.702	48.264	0.562	0.1			
+05_iconic_l	48.264	49.577	1.313	0.5	have	The right hand, with the palm facing inward towards the body and fingers pointing up, moves to tap the upper right side of the chest.	This gesture points to the self, indicating possession or a personal relationship. It emphasizes that the speaker is the one who 'has' the friend.
+01_beat_align	49.577	54.306	4.729	0.1			
+05_iconic_l	54.306	55.452	1.146	0.5	got	The right hand, held open with the palm facing upwards, moves slightly forward and upward from the side of the body.	The gesture visually represents the concept of having or possessing something, as if presenting it on an open palm.
+01_beat_align	55.452	59.014	3.562	0.1			
+06_iconic_m	59.014	60.759	1.745	0.6	spend	A symmetric two-handed gesture. Both hands, with palms facing up, start near the waist and move outwards and slightly upwards in an offering or distributing motion.	This gesture metaphorically represents the act of giving away or distributing a resource, in this case, money.
+01_beat_align	60.759	64.077	3.318	0.1			
+05_iconic_l	64.077	65.369	1.292	0.5	suggest	A bimanual, symmetrical gesture where both hands, with palms facing up, start close together in front of the lower torso and sweep outwards and slightly upwards in a broad, encompassing arc.	This gesture visually represents the concept of totality or a large, all-encompassing set, reinforcing the word 'everything' by outlining a large space.
+01_beat_align	65.369	66.119	0.75	0.1			
+05_iconic_l	66.119	68.075	1.956	0.5	aside	The right hand, with an open palm facing downwards and slightly towards the body, sweeps downwards and to the right, away from the body, as if pushing something to the side.	The gesture visually represents the action of setting something apart or reserving it, reinforcing the idea of saving money for later.
+01_beat_align	68.075	68.306	0.231	0.1			
+05_iconic_l	68.306	69.327	1.021	0.5	ignores	With both hands held open and palms facing forward at shoulder height, the speaker brings them down and slightly inward in a symmetrical, dismissive motion, ending with the hands near the lower torso.	The gesture of pushing something away or setting it aside visually represents the act of disregarding or dismissing something.
+01_beat_align	69.327	69.827	0.5	0.1			
+06_iconic_m	69.827	71.389	1.562	0.6	keeps	The right hand, held in a relaxed, slightly clawed shape with the palm facing inwards, performs a small, repetitive downward looping or circular motion in front of the right side of the chest.	The gesture metaphorically represents the idea of continuation or accumulation, emphasizing the ongoing and persistent nature of the action described (the debt continuing to grow).
+01_beat_align	71.389	72.0	0.611	0.1			

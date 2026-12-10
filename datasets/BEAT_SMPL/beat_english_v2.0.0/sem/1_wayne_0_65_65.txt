@@ -1,0 +1,10 @@
+01_beat_align	0	4.035	4.035	0.1			
+01_beat_align	4.702	12.202	7.5	0.1			
+07_iconic_h	12.202	12.619	0.417	0.7	come to	This is a two-handed, symmetrical gesture. Both hands, with open palms facing each other, start apart at chest level. They then move horizontally inward, coming together in front of the center of the chest.	The gesture visually represents the act of bringing things together or arriving at a central point, reinforcing the idea of reaching a conclusion, an agreement, or a state of being.
+01_beat_align	12.619	26.41	13.791	0.1			
+01_beat_align	28.306	38.744	10.438	0.1			
+09_metaphoric_m	38.744	39.514	0.77	0.9	happened	Both hands are held out in front of the body at waist level with palms facing up. The hands move slightly forward and outward in a symmetrical motion.	This gesture is often used to present a fact or situation, sometimes with a sense of questioning, uncertainty, or resignation, as in 'this is what occurred'.
+01_beat_align	39.514	42.306	2.792	0.1			
+07_iconic_h	42.306	42.994	0.688	0.7	come	The gesture is performed with the right hand. The hand, with the palm facing up and fingers curled, is held out at chest height and repeatedly pulls inward towards the body in a beckoning motion. The left arm remains relaxed at the side.	To summon or ask someone to approach or come closer.
+01_beat_align	42.994	52.66	9.666	0.1			
+01_beat_align	54.014	62.0	7.986	0.1			

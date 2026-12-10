@@ -1,0 +1,13 @@
+01_beat_align	0	9.577	9.577	0.1			
+05_iconic_l	9.577	11.145	1.568	0.5	take	The right hand, with fingers slightly curled, moves quickly upward from the waist to touch the side of the forehead in a salute-like motion, with the palm facing inward. The left hand remains at the side.	This gesture indicates a moment of realization or a decision to restart or reconsider something, as if mentally resetting or correcting a thought.
+01_beat_align	11.145	20.91	9.765	0.1			
+08_metaphoric_l	20.91	22.53	1.62	0.8	best	The right hand, positioned near the right shoulder, forms a thumbs-up gesture with the palm facing left. It then moves slightly forward and to the left in a short, affirmative motion. The left hand remains relatively still by the side.	This is a conventional thumbs-up gesture, used to signify approval, excellence, or something being of high quality, directly reinforcing the word 'best'.
+01_beat_align	22.53	31.806	9.276	0.1			
+05_iconic_l	31.806	33.202	1.396	0.5	watch	The right hand, forming a C-shape with the index finger and thumb, is brought up to the side of the face, near the right eye, with the palm facing inward. The left hand remains relatively still at the side.	This gesture iconically represents the act of looking or watching, with the hand shape mimicking an eye or the direction of sight.
+01_beat_align	33.202	36.41	3.208	0.1			
+09_metaphoric_m	36.41	38.039	1.629	0.9	after	A symmetrical two-handed gesture where both hands, open with fingers spread and palms facing forward, push outwards and slightly upwards from the center of the chest.	The gesture signifies completion or dismissal, as if pushing the preceding event (the movie) away to indicate it is finished.
+01_beat_align	38.039	38.202	0.163	0.1			
+05_iconic_l	38.202	39.327	1.125	0.5	wish	Both hands are raised symmetrically to shoulder height in front of the body. The palms face upwards and slightly inwards, with the hands in a relatively open shape. There is a slight upward and inward movement of both hands.	This gesture visually represents the abstract concept of wishing, hoping, or pleading for something. The upturned palms can signify a desire to receive or a form of supplication.
+01_beat_align	39.327	44.127	4.8	0.1			
+01_beat_align	45.127	56.764	11.637	0.1			
+01_beat_align	58.759	77.0	18.241	0.1			

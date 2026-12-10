@@ -1,0 +1,23 @@
+01_beat_align	0	9.139	9.139	0.1			
+10_metaphoric_h	9.139	10.306	1.167	1.0	tightly	Both hands are formed into fists and crossed in front of the chest, with palms facing the body. The arms and fists then squeeze inward in a short, tensing motion.	The gesture physically represents the concept of tightness, constriction, or holding something firmly and securely.
+01_beat_align	10.306	17.744	7.438	0.1			
+06_iconic_m	17.744	19.119	1.375	0.6	released	A one-handed gesture is performed with the left hand. Positioned to the left of the torso, the hand, with the palm facing upwards, moves slightly forward and outward as it opens from a relaxed state into a shape with spread fingers.	The gesture of opening the hand and spreading the fingers visually represents the act of letting go or setting something free, reinforcing the concept of being 'released' from a situation or place.
+01_beat_align	19.119	19.369	0.25	0.1			
+10_metaphoric_h	19.369	20.639	1.27	1.0	over	The right hand, with the index finger pointing up and thumb extended, is held at shoulder height and makes a small, quick upward and outward flick. The left hand remains relaxed at the side.	This gesture serves to add emphasis to the word it accompanies, marking the rhythmic beat of the speech.
+01_beat_align	20.639	23.494	2.855	0.1			
+01_beat_align	25.827	27.035	1.208	0.1			
+10_metaphoric_h	27.035	28.264	1.229	1.0	better	With both hands in a thumbs-up shape, palms facing each other in front of the chest, the speaker moves them slightly up and outwards in a symmetric motion.	The gesture is a conventional thumbs-up, signifying approval, positivity, or that something is good, reinforcing the positive evaluation in the word 'better'.
+01_beat_align	28.264	28.494	0.23	0.1			
+01_beat_align	29.389	30.452	1.063	0.1			
+07_iconic_h	30.452	31.035	0.583	0.7	allow	This is a two-handed, symmetric gesture. Both hands are open with the palms facing upwards. They start near the center of the torso at waist height and move outwards and slightly upwards in a smooth, presenting motion.	The gesture visually represents the act of permitting, offering, or presenting something, as if opening a path or giving something to the listener.
+01_beat_align	31.035	35.702	4.667	0.1			
+07_iconic_h	35.702	36.681	0.979	0.7	understand	The right hand, with the index finger extended and other fingers loosely curled, moves up to the side of the head. The tip of the index finger touches the temple, with the palm facing inwards towards the head.	This gesture points to the head, the location of the brain, to signify a mental process like thinking, knowing, or comprehending an idea.
+01_beat_align	36.681	36.91	0.229	0.1			
+01_beat_align	37.556	38.494	0.938	0.1			
+07_iconic_h	38.494	39.535	1.041	0.7	want	A symmetrical two-handed gesture where both open hands, with palms facing up and slightly forward, are raised slightly upwards and outwards from the lower chest area.	This gesture of presenting open, upturned palms often signifies offering, receiving, or presenting a desire. It visually represents the concept of wanting or asking for something.
+01_beat_align	39.535	52.16	12.625	0.1			
+08_metaphoric_l	52.16	53.264	1.104	0.8	happy	A symmetrical two-handed gesture where both arms extend outwards and slightly upwards from the body at waist level. The hands are open with the palms facing upwards and slightly forwards.	This gesture emphasizes the positive and open nature of the word 'happy', metaphorically representing the emotion as something expansive and welcoming.
+01_beat_align	53.264	60.015	6.751	0.1			
+06_iconic_m	60.015	61.577	1.562	0.6	educate	The right hand, with the palm facing upwards, moves from the right hip in a small, upward arc forward to emphasize the word. The left hand remains stationary at the side.	This gesture serves to emphasize the word 'educate', highlighting it as a key action or concept in the sentence.
+01_beat_align	61.577	61.91	0.333	0.1			
+01_beat_align	64.806	66.0	1.194	0.1			

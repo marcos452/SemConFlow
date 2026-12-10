@@ -1,0 +1,24 @@
+01_beat_align	0	2.048	2.048	0.1			
+06_iconic_m	2.048	3.048	1.0	0.6	one	The right hand, formed into a precision grip with the index finger and thumb touching, starts at shoulder height and moves downwards in a placing motion, ending around waist level. The left hand remains at rest by the side.	The gesture illustrates the action of placing a small object in a specific location.
+01_beat_align	3.048	13.796	10.748	0.1			
+09_metaphoric_m	15.254	16.254	1.0	0.9	place	Both hands, held in a relaxed, open shape with slightly curled fingers and palms facing each other, move downwards and slightly apart from a starting position in front of the chest to about waist level.	The gesture delineates a specific area or location, reinforcing the idea of a container or a defined space.
+01_beat_align	15.16	17.563	2.403	0.1			
+07_iconic_h	17.563	18.563	1.0	0.7	say	A symmetrical two-handed gesture where the hands are loosely clasped in front of the upper chest, palms facing each other. The hands make a small, subtle pulsing motion, slightly separating and rejoining.	The gesture serves to add emphasis or rhythm to the spoken word, marking it as a point of focus in the utterance.
+01_beat_align	18.563	19.782	1.219	0.1			
+04_deictic_h	19.782	20.782	1.0	0.4	my	The right hand, with a flat or slightly cupped palm facing the body, moves from the right side towards the center of the chest and makes contact with it.	This gesture points to the speaker, indicating self-reference or possession, reinforcing the meaning of 'my'.
+01_beat_align	20.782	21.407	0.625	0.1			
+09_metaphoric_m	21.407	22.407	1.0	0.9	poorly	The right hand, held in a loose, slightly open shape with the palm facing down, makes a small, shaky downward movement near the right hip. The left hand remains stationary at the side.	The gesture conveys a sense of something being done badly, weakly, or in a subpar manner, representing instability or lack of quality.
+01_beat_align	22.407	26.801	4.394	0.1			
+10_metaphoric_h	26.801	27.801	1.0	1.0	many	The left hand, held in front of the chest with the palm facing up, spreads its fingers wide apart. The right hand remains relaxed at the side.	To indicate a large quantity or number.
+01_beat_align	27.801	45.62	17.819	0.1			
+06_iconic_m	45.62	46.62	1.0	0.6	walk	This is a full-body gesture. The legs move in an alternating stepping motion, one forward then the other. The arms swing symmetrically in opposition to the legs (e.g., right arm forward with left leg forward). The hands are in a relaxed, loosely closed shape with palms oriented towards the body. The entire figure moves forward, simulating the act of walking.	The gesture directly enacts the physical process of walking, representing locomotion on foot.
+01_beat_align	46.62	46.994	0.374	0.1			
+10_metaphoric_h	46.994	48.295	1.301	1.0	everyone	A symmetric gesture is performed with both hands. Starting near the chest with palms facing upwards, the hands sweep outwards and slightly downwards in a broad, inclusive arc.	The gesture delineates a space in front of the speaker to refer to a large, inclusive group of people, signifying 'all of you' or 'all people in this context'.
+01_beat_align	48.295	51.098	2.803	0.1			
+06_iconic_m	51.098	52.723	1.625	0.6	improve	Both hands, with palms facing upwards, move simultaneously and symmetrically outwards and slightly upwards from a starting position near the waist.	The gesture presents or offers the concept of 'improvement' into the conversational space, emphasizing the idea of opening up or bringing something forward.
+01_beat_align	52.723	56.356	3.633	0.1			
+07_iconic_h	56.356	57.356	1.0	0.7	make	A bimanual, symmetrical gesture. Both hands, with fingers slightly curled and palms facing each other, are held in front of the upper chest. They make a small, simultaneous movement, pushing slightly forward and apart as if shaping or presenting something small.	This gesture visually represents the act of creating, forming, or constructing something with one's hands.
+01_beat_align	57.356	58.479	1.123	0.1			
+10_metaphoric_h	58.479	59.702	1.223	1.0	All	Both hands, with fingers slightly spread and palms facing downwards, start near the center of the body at chest level and sweep outwards and slightly downwards in a symmetric arc.	To indicate everything or the entirety of a group or concept, encompassing the whole space in front.
+01_beat_align	59.702	61.639	1.937	0.1			
+01_beat_align	62.639	66	3.361	0.1			

@@ -1,0 +1,22 @@
+01_beat_align	0	4.077	4.077	0.1			
+02_deictic_l	4.077	4.889	0.812	0.2	my	The right hand, with an open palm and fingers together, is brought inward to touch the center of the chest. The left hand remains relaxed at the side.	This is a deictic gesture pointing to the self, indicating possession or self-reference.
+01_beat_align	4.889	11.681	6.792	0.1			
+07_iconic_h	11.681	13.139	1.458	0.7	awesome	Both hands are raised symmetrically to shoulder height, positioned out to the sides. The palms face forward with fingers spread apart.	This gesture expresses excitement, enthusiasm, or celebration, reinforcing the positive meaning of the word 'awesome'.
+01_beat_align	13.139	13.66	0.521	0.1			
+06_iconic_m	13.66	15.41	1.75	0.6	decorated	A single-handed gesture is performed with the right hand while the left hand rests on the hip. The right hand, in a relaxed open shape, starts near the right shoulder with the palm facing inward. It then sweeps downward and slightly forward in a small arc, ending around waist level with the palm facing down.	The gesture indicates or presents the object or space being described as 'decorated,' sweeping over the area to show its general appearance.
+01_beat_align	15.41	15.681	0.271	0.1			
+06_iconic_m	15.681	17.41	1.729	0.6	hanging	The right hand, initially raised, forms a claw shape with the palm facing down. The hand then moves downwards in a short, deliberate motion, as if placing an object to hang from above. The left hand remains relaxed at the side.	This gesture visually represents the action of hanging something, directly illustrating the verb being spoken.
+01_beat_align	17.41	28.327	10.917	0.1			
+09_metaphoric_m	28.327	29.741	1.414	0.9	much	The right hand, initially with the index finger pointing up near the right shoulder, opens with all fingers extended and spread apart. As it opens, it moves slightly forward and to the right, with the palm turning to face upwards. The left hand remains stationary near the chest.	The gesture visually represents a large quantity or extent, emphasizing the word 'much'.
+01_beat_align	29.741	30.806	1.065	0.1			
+01_beat_align	32.631	32.931	0.3	0.1			
+06_iconic_m	32.931	34.264	1.333	0.6	big	Both hands, with palms facing each other, start close together in front of the chest and then move symmetrically outwards and slightly upwards, away from each other, as if outlining a large object.	To indicate a large size or extent.
+01_beat_align	34.264	39.369	5.105	0.1			
+06_iconic_m	39.369	42.222	2.853	0.6	hanging up	A two-handed gesture where both hands, with fingers slightly curled and palms facing each other, are held at chest level. They then move upwards in a short, symmetrical arc, as if placing items onto a line or hook.	The gesture visually depicts the action of hanging multiple items, such as clothes on a clothesline or decorations.
+01_beat_align	42.222	43.952	1.73	0.1			
+03_deictic_m	43.952	44.619	0.667	0.3	room	A two-handed symmetrical gesture. Both hands are held up in front of the chest with a flat handshape, palms facing each other. The hands then move horizontally away from each other and slightly forward, as if outlining the four walls of a box or a room.	This gesture visually represents the enclosed, box-like shape of a room.
+01_beat_align	44.619	44.91	0.291	0.1			
+03_deictic_m	44.91	46.202	1.292	0.3	lamp	A bimanual, symmetrical gesture. Both hands, with fingers slightly spread and palms facing each other, start close together in front of the upper chest. They then move outwards and upwards in a curved path, as if outlining the shape of a lampshade.	The gesture visually represents the shape of a lamp, specifically the lampshade, to illustrate the object being mentioned.
+01_beat_align	46.202	51.077	4.875	0.1			
+01_beat_align	52.369	54.764	2.395	0.1			
+01_beat_align	56.712	59.0	2.288	0.1			

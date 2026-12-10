@@ -1,0 +1,3 @@
+01_beat_align	0	68.779	68.779	0.1			
+07_iconic_h	68.779	69.952	1.173	0.7	attack	Both hands are held close together in front of the chest, shaped like claws with palms facing each other. They then thrust forward and slightly outward in a quick, sharp motion.	The gesture mimes a physical attack, like clawing or grabbing, to emphasize the aggressive and threatening nature of the action.
+01_beat_align	69.952	73.641	3.689	0.1			

@@ -1,0 +1,9 @@
+01_beat_align	0	10.902	10.902	0.1			
+01_beat_align	11.902	43.986	32.084	0.1			
+07_iconic_h	43.986	45.389	1.403	0.7	controlled	Both hands, with fingers slightly curled as if holding reins, are positioned in front of the lower torso. The hands make a small, simultaneous inward and slightly downward pulling motion.	This gesture metaphorically represents the act of managing, restraining, or holding something in check, similar to how one would control reins.
+01_beat_align	45.389	45.67	0.281	0.1			
+01_beat_align	46.67	63.389	16.719	0.1			
+06_iconic_m	63.389	65.026	1.637	0.6	computer	Both hands, with fingers slightly curled and palms facing each other, move symmetrically inwards in front of the chest, as if outlining the shape of a box or typing on a keyboard.	The gesture mimes the action of typing on a keyboard, which is iconically associated with using a computer.
+01_beat_align	65.026	66.15	1.124	0.1			
+10_metaphoric_h	66.15	67.15	1.0	1.0	side	Both hands, with open palms facing each other vertically, start near the center of the body at waist height and move horizontally outwards to their respective sides.	This gesture visually delineates the space on the left and right, illustrating the concept of being on either side of something.
+01_beat_align	67.15	69	1.85	0.1			

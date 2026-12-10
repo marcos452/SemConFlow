@@ -1,0 +1,16 @@
+01_beat_align	0	4.306	4.306	0.1			
+06_iconic_m	4.306	5.996	1.69	0.6	pain	This is a symmetrical two-handed gesture where both arms are raised outwards and upwards to shoulder level, with the elbows slightly bent. The hands are open with palms facing up, and the head is tilted slightly back.	The gesture expresses a feeling of being overwhelmed or in agony, conveying a sense of widespread or unbearable pain. It can also imply a pleading or questioning attitude towards the suffering.
+01_beat_align	5.996	20.181	14.185	0.1			
+08_metaphoric_l	20.181	22.395	2.214	0.8	guess	The right hand, held in a relaxed, slightly open shape with the palm facing down, makes a small, quick downward flick from right to left in front of the chest. The left hand remains relatively still by the side.	The gesture serves to add emphasis to the word 'quite', highlighting its significance in the sentence.
+01_beat_align	22.395	22.639	0.244	0.1			
+05_iconic_l	22.639	24.91	2.271	0.5	interesting	A symmetric two-handed gesture where both hands, with fingers slightly curled and palms facing inward, start at the upper chest. They then move in a smooth, downward and outward arc, ending around waist level.	This gesture metaphorically represents the concept of 'becoming' or unfolding into a new identity. The expansive motion suggests revealing or presenting the full self or the range of possibilities one can embody.
+01_beat_align	24.91	26.202	1.292	0.1			
+01_beat_align	27.497	31.181	3.684	0.1			
+03_deictic_m	31.181	33.535	2.354	0.3	scary	The right hand is held flat and placed over the left side of the chest, near the heart, with the palm facing inward. The hand remains still in this position while the left arm hangs relaxed at the side.	Placing a hand over the heart is a conventional gesture used to convey sincerity, heartfelt emotion, or deep appreciation. In this context, it underscores the genuineness of the speaker's admiration.
+01_beat_align	33.535	33.806	0.271	0.1			
+01_beat_align	35.285	38.744	3.459	0.1			
+05_iconic_l	38.744	40.931	2.187	0.5	feeling	The right hand, with the thumb and index finger nearly touching in a delicate shape, moves inward to tap the right side of the chest. The left hand is held stationary to the side.	The gesture indicates an internal state or emotion by pointing to the chest, which is culturally understood as the location of feelings. It signifies self-reference to an emotional experience.
+01_beat_align	40.931	41.035	0.104	0.1			
+06_iconic_m	41.035	42.504	1.469	0.6	understand	The speaker uses their right hand to make a pointing gesture. With the index finger extended and other fingers curled into the palm, the hand moves forward and slightly to the right from a starting position at the right side of the torso. The palm is oriented downwards.	This pointing gesture is used to single out a specific concept or idea for the listener's focus, metaphorically indicating 'this is the point to be understood.'
+01_beat_align	42.504	49.785	7.281	0.1			
+01_beat_align	51.639	63.0	11.361	0.1			

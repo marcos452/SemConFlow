@@ -1,0 +1,13 @@
+01_beat_align	0	6.411	6.411	0.1			
+08_metaphoric_l	6.411	8.139	1.728	0.8	fantastic	Both hands, with fingers spread and slightly curled, start close together in front of the chest, palms facing each other. They then move symmetrically outwards and slightly upwards in a quick, expansive motion.	The gesture emphasizes the grand or impressive quality of something, conveying excitement and admiration for the subject being described as 'fantastic'.
+01_beat_align	8.139	9.659	1.52	0.1			
+09_metaphoric_m	9.659	10.139	0.48	0.9	many	Both hands, with palms facing upwards and fingers initially curled, start close together in front of the chest. They then move outwards and slightly upwards in a symmetric motion as the fingers spread wide.	To indicate a large quantity or a multitude of items, visually representing the concept of 'many'.
+01_beat_align	10.139	18.035	7.896	0.1			
+07_iconic_h	18.035	20.285	2.25	0.7	surmises	Both hands are raised to chest level with palms facing each other and fingers slightly curled. They move symmetrically outwards and slightly upwards in a small, expansive gesture.	The gesture metaphorically presents or offers an idea or thought for consideration, aligning with the concept of making a guess or a surmise.
+01_beat_align	20.285	30.389	10.104	0.1			
+06_iconic_m	30.389	31.135	0.746	0.6	teaches	Both hands, held with palms facing upwards, move symmetrically outwards and slightly upwards from the lower chest area.	This gesture metaphorically represents the act of presenting or offering information and knowledge, as if giving something from the self (or the book) to the audience.
+01_beat_align	31.135	48.947	17.812	0.1			
+08_metaphoric_l	48.947	49.947	1.0	0.8	dying	A two-handed gesture where both hands, in a loose, claw-like shape with palms facing the body, clutch at the upper torso and chest area. The right hand actively moves inward to this position while the left hand is already there. The body posture simultaneously slumps forward slightly.	This gesture pantomimes the act of being fatally wounded or suffering a sudden, fatal medical event (like a heart attack), visually representing the physical distress associated with dying.
+01_beat_align	49.947	54.306	4.359	0.1			
+08_metaphoric_l	54.306	54.701	0.395	0.8	love	A bimanual, symmetrical gesture where both open hands move from the sides of the body upwards and inwards to cross over the chest, with palms facing inward towards the body.	This gesture signifies affection, sincerity, and love by placing the hands over the heart, the symbolic center of emotions.
+01_beat_align	54.701	71.264	16.563	0.1			

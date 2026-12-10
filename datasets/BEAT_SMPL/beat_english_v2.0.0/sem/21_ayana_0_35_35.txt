@@ -1,0 +1,11 @@
+01_beat_align	0	3.162	3.162	0.1			
+01_beat_align	5.66	7.389	1.729	0.1			
+01_beat_align	8.994	18.926	9.932	0.1			
+07_iconic_h	18.926	19.926	1.0	0.7	never	The right hand, held flat with the palm facing forward, makes a sharp, horizontal sweeping motion from right to left across the front of the chest. The left hand is held up at shoulder level but remains relatively still.	This gesture is a strong form of negation or refusal, emphasizing the absolute finality of the word 'never'. It acts as a definitive 'no'.
+01_beat_align	19.926	23.076	3.15	0.1			
+07_iconic_h	23.076	24.076	1.0	0.7	never	The right hand, held in a flat or blade-like shape, performs a quick, sharp, diagonal swipe from the lower right across the body to the upper left. The left hand remains relatively still near the chest.	The gesture strongly emphasizes the negative concept of 'never,' conveying a sense of finality, refusal, or complete negation.
+01_beat_align	24.076	29.855	5.779	0.1			
+01_beat_align	31.431	35.991	4.56	0.1			
+01_beat_align	37.369	42.077	4.708	0.1			
+07_iconic_h	42.077	43.077	1.0	0.7	hills	The right hand, with fingers slightly curled and palm facing downwards, moves upwards from waist level in a series of small, undulating arcs, as if tracing the shape of rolling hills. The left hand remains at the side.	The gesture visually depicts the shape of hills, tracing their rolling, upward contour.
+01_beat_align	43.077	66.0	22.923	0.1			

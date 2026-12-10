@@ -1,0 +1,31 @@
+01_beat_align	0	4.02	4.02	0.1			
+01_beat_align	5.02	12.181	7.161	0.1			
+01_beat_align	13.264	13.493	0.229	0.1			
+07_iconic_h	13.493	14.493	1.0	0.7	not	The right hand, held open with the palm facing forward, performs a single, quick horizontal swipe from right to left across the front of the body at chest level.	This is a common emblematic gesture for negation, denial, or refusal, directly reinforcing the spoken word.
+01_beat_align	14.493	15.238	0.745	0.1			
+07_iconic_h	15.238	16.097	0.859	0.7	got	The right hand, positioned in front of the right side of the chest with the palm facing inward, closes its fingers into a grasping shape, as if taking hold of something. The left hand remains relatively still by the side.	The gesture visually represents the act of receiving, obtaining, or taking possession of something, reinforcing the meaning of the word 'got'.
+01_beat_align	16.097	16.384	0.287	0.1			
+09_metaphoric_m	16.384	17.244	0.86	0.9	free	The left hand, held open with a relaxed palm facing up, moves slightly forward and upward from a position near the left shoulder.	This gesture of an open, offering hand represents the concept of something being freely available or the idea of freedom itself.
+01_beat_align	17.244	18.518	1.274	0.1			
+10_metaphoric_h	18.518	19.518	1.0	1.0	roughly	With both hands held open and palms facing down in front of the body, the speaker performs a quick, symmetrical, side-to-side wiggling or shaking motion.	This gesture indicates approximation, uncertainty, or something that is not exact or precise, often used with terms like 'about' or 'so-so'.
+01_beat_align	19.518	25.014	5.496	0.1			
+07_iconic_h	25.014	25.827	0.813	0.7	visually	A small, right-handed gesture where the open, relaxed hand moves in a slight upward arc to the right of the torso, with the palm facing inwards.	This gesture adds emphasis to the word 'usually', marking it as a key part of the utterance and helping to maintain the rhythm of speech.
+01_beat_align	25.827	26.804	0.977	0.1			
+07_iconic_h	26.804	29.035	2.231	0.7	show	The left hand, with an open palm facing upwards and slightly forwards, moves from a position near the left hip outwards to the side in a presenting or offering motion.	This gesture visually represents the act of presenting or revealing something, aligning with the verbal utterance 'show'.
+01_beat_align	29.035	30.691	1.656	0.1			
+07_iconic_h	30.691	31.514	0.823	0.7	show	A one-handed gesture is performed with the left hand. The left hand is raised to chest level, held in front of the body with the palm facing up and slightly forward. The fingers are open and slightly curled. The right arm remains relaxed at the side.	The gesture visually represents the act of presenting or offering something for viewing, directly illustrating the meaning of the word 'show'.
+01_beat_align	31.514	32.832	1.318	0.1			
+04_deictic_h	32.832	33.577	0.745	0.4	my	The right hand, with a relatively flat shape and palm facing inwards, moves from a resting position at the side up to the center of the chest. The left hand remains at the side.	This gesture indicates the speaker themselves, reinforcing the possessive pronoun "my" by pointing to the self.
+01_beat_align	33.577	38.26	4.683	0.1			
+04_deictic_h	38.26	39.26	1.0	0.4	I	A right-handed gesture where the hand, in a relaxed, slightly open shape, moves from the side of the body inward to the center of the chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	39.26	40.041	0.781	0.1			
+09_metaphoric_m	40.041	41.041	1.0	0.9	constantly	Both hands are raised symmetrically to shoulder height, positioned on either side of the body. The hands are open with fingers spread, and the palms face forward, away from the body. They are held in this position to emphasize the word.	The gesture emphasizes the continuous, persistent, and ongoing nature of an action or state, as if holding a space or idea in front of the body.
+01_beat_align	41.041	41.249	0.208	0.1			
+07_iconic_h	41.249	42.369	1.12	0.7	showing	A symmetrical two-handed gesture where both hands, with open palms facing forward and fingers spread, move outwards and slightly upwards from the chest area in a broad, expansive motion.	The gesture visually represents the act of presenting or revealing something to a wide audience, emphasizing the scale and openness of the action.
+01_beat_align	42.369	50.023	7.654	0.1			
+04_deictic_h	50.023	51.023	1.0	0.4	crush	Both hands, held with palms facing each other in front of the chest, move symmetrically inward and clench as if squeezing and crushing an invisible object between them.	The gesture visually depicts the action of compressing something with force, causing it to break or be destroyed.
+01_beat_align	51.023	52.787	1.764	0.1			
+10_metaphoric_h	52.787	53.556	0.769	1.0	everything	A two-handed symmetric gesture where both hands, with palms facing up, start close together in front of the chest and then sweep outwards and slightly downwards in a broad, encompassing arc.	This gesture visually represents the concept of totality, a wide range, or an all-encompassing set, reinforcing the meaning of the word 'everything'.
+01_beat_align	53.556	54.094	0.538	0.1			
+10_metaphoric_h	54.094	55.114	1.02	1.0	disappered	Both hands, with fingers spread and palms facing forward, start in front of the chest and move quickly outwards and slightly downwards to the sides in a symmetrical motion.	To vanish, go away, or cease to be present, often with a sense of finality or suddenness.
+01_beat_align	55.114	59.434	4.32	0.1			

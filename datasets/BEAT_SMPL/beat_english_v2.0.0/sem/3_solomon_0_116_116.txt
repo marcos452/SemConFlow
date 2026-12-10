@@ -1,0 +1,17 @@
+01_beat_align	0	5.859	5.859	0.1			
+09_metaphoric_m	5.859	7.16	1.301	0.9	never	The right hand, with the index finger extended and palm facing down, performs a quick side-to-side wagging or slicing motion in front of the chest.	This is a common emblematic gesture for negation, prohibition, or refusal, emphasizing the word 'never'.
+01_beat_align	7.16	16.507	9.347	0.1			
+06_iconic_m	16.507	17.91	1.403	0.6	attempting	The right hand, held in a loose, slightly grasping shape with the palm facing inwards, moves slightly forward and upward in a small, tentative arc in front of the lower torso. The left hand remains still at the side.	The small, hesitant forward reach visually represents the concept of making an effort or trying to initiate an action, aligning with the word 'attempting'.
+01_beat_align	17.91	18.588	0.678	0.1			
+09_metaphoric_m	18.588	19.848	1.26	0.9	never	The figure uncrosses its arms from in front of the chest in a symmetric, bilateral motion. Both open hands, with palms facing downwards and slightly forward, sweep outwards and downwards to the sides of the body in a definitive gesture.	This gesture strongly reinforces the negation expressed by the word 'never,' metaphorically pushing away or dismissing a concept or possibility.
+01_beat_align	19.848	24.859	5.011	0.1			
+04_deictic_h	24.859	25.859	1.0	0.4	that	The right hand, with a relaxed, open-palm shape facing upwards, moves slightly forward and to the right from a position in front of the chest. The left hand remains relatively stationary.	The gesture is used to point to or indicate a specific object, idea, or location being discussed, singling it out for attention.
+01_beat_align	25.859	28.597	2.738	0.1			
+09_metaphoric_m	28.597	29.597	1.0	0.9	vague	The speaker raises their right hand to shoulder level, with an open palm and slightly spread fingers facing forward. The hand then oscillates back and forth horizontally in front of the right side of their body. The left hand remains stationary at their side.	The wobbly, indecisive motion of the hand visually represents the concept of something being unclear, uncertain, or 'in-between', directly illustrating the idea of vagueness.
+01_beat_align	29.597	45.91	16.313	0.1			
+06_iconic_m	45.91	46.91	1.0	0.6	shot	The right hand, shaped like a gun with the index finger extended, starts near the right hip and performs a quick, sharp thrust forward, mimicking the action of shooting. The left hand remains stationary at the side.	To represent the action of shooting a gun.
+01_beat_align	46.91	50.423	3.513	0.1			
+06_iconic_m	50.423	51.639	1.216	0.6	feel	The speaker places their right hand, with a relaxed and open palm, flat against their upper chest. The left hand is held in a similar position but slightly lower on the chest.	This gesture localizes the abstract concept of 'feeling' to the self, specifically the chest/heart area, indicating an internal state, emotion, or personal experience.
+01_beat_align	51.639	61.417	9.778	0.1			
+09_metaphoric_m	61.417	62.785	1.368	0.9	before	The right hand, starting from a position near the right hip, makes a small, quick upward and forward flicking motion. The left hand remains stationary near the left hip.	This gesture serves as a beat, adding emphasis to the word and marking the start of the utterance or a point in the discourse.
+01_beat_align	62.785	76.0	13.215	0.1			

@@ -1,0 +1,27 @@
+01_beat_align	0	0.202	0.202	0.1			
+04_deictic_h	0.202	1.369	1.167	0.4	I	The speaker raises their right hand to chest level, with the index finger extended and pointing upwards. The hand moves slightly towards the center of the chest in a self-referential pointing motion.	The gesture indicates the speaker themselves, reinforcing the pronoun 'I'.
+01_beat_align	1.369	3.944	2.575	0.1			
+08_metaphoric_l	3.944	4.944	1.0	0.8	birthday	Using both hands symmetrically, the hands start together in front of the chest with palms facing each other. They then move apart and down in a circular arc, as if tracing the outline of a round object like a cake, before returning to the starting position.	The gesture mimes the shape of a round birthday cake.
+01_beat_align	4.944	13.069	8.125	0.1			
+01_beat_align	15.452	16.723	1.271	0.1			
+09_metaphoric_m	16.723	17.494	0.771	0.9	probably	A symmetric two-handed gesture. Both hands, with palms facing the chest, start near the upper chest and move slightly outwards and downwards in a small shrugging motion.	The gesture expresses uncertainty or a lack of definite knowledge, consistent with the word 'probably'.
+01_beat_align	17.494	19.426	1.932	0.1			
+09_metaphoric_m	19.426	20.181	0.755	0.9	but	The right hand, with an open palm facing left, performs a quick outward flick to the right, away from the body. The left hand remains stationary at the side.	The gesture acts as a discourse marker, metaphorically pushing aside the previous statement to introduce a contrasting point.
+01_beat_align	20.181	21.06	0.879	0.1			
+07_iconic_h	21.06	21.91	0.85	0.7	flowers	Both hands are used symmetrically. The hands, with fingers slightly curved and coming together to a point, are brought together in front of the chest, with palms facing each other. They then move slightly upwards and outwards, mimicking the shape and blooming of a flower or holding a bouquet.	The gesture visually represents the object being discussed, 'flowers', either by mimicking the shape of a flower blooming or the act of holding a bouquet.
+01_beat_align	21.91	24.139	2.229	0.1			
+05_iconic_l	24.139	24.848	0.709	0.5	world	A two-handed symmetrical gesture. Starting with open hands held in front of the upper chest with palms facing each other, both hands sweep outwards and downwards in a large, encompassing arc, ending at about waist height to the sides of the body.	The gesture visually represents something large, round, and all-encompassing, like a globe, to signify the concept of 'the world'.
+01_beat_align	24.848	32.605	7.757	0.1			
+01_beat_align	33.605	35.108	1.503	0.1			
+08_metaphoric_l	35.108	36.108	1.0	0.8	sympathy	Both hands, with open palms facing the body, move symmetrically inwards and slightly upwards to rest on the upper chest, over the heart area.	To express a heartfelt feeling of concern, compassion, or sincerity. Placing the hands over the heart indicates that the emotion is genuine.
+08_metaphoric_l	36.202	37.202	1.0	0.8	congratulations	This is a two-handed, symmetrical gesture where both hands, with palms facing each other, move inwards from the sides to meet and clap or clasp together in the neutral space in front of the chest.	The gesture represents clapping, a common social sign of approval, praise, or congratulations.
+01_beat_align	36.108	38.175	2.067	0.1			
+05_iconic_l	38.175	39.056	0.881	0.5	argue	Both hands are raised symmetrically to chest level, held out to the sides of the body. The palms face each other with fingers spread, and they perform a small, repetitive, agitated up-and-down and slightly back-and-forth motion from the wrists.	This gesture conveys a sense of exasperation, questioning, or emphatically making a point, as if to say 'What are you talking about?' or presenting one's case in a debate.
+01_beat_align	39.056	45.112	6.056	0.1			
+01_beat_align	45.91	54.026	8.116	0.1			
+01_beat_align	55.41	59.508	4.098	0.1			
+08_metaphoric_l	59.508	60.717	1.209	0.8	I think	The right hand, with the index finger extended and pointing upwards, moves to the right side of the head and taps the temple. The left hand is held stationary near the chest.	The gesture indicates the act of thinking or having a thought by pointing to the head, the location of the brain.
+01_beat_align	60.717	66.681	5.964	0.1			
+09_metaphoric_m	66.681	68.407	1.726	0.9	flower	The right hand, with the thumb and index finger touching and other fingers curled, is brought up to the right cheek. It then performs a small, repetitive twisting motion at that location, with the palm facing inwards. The left hand remains on the hip.	This is a conventional gesture indicating that something is delicious or tastes good, mimicking the act of savoring a flavor.
+07_iconic_h	61.189	62.189	1.0	0.7	very	Both hands, held symmetrically in front of the chest with palms facing upwards, start with fingertips touching. The hands then move slightly upwards and outwards while the fingers spread apart, mimicking the action of a flower blooming.	This gesture visually represents a flower opening its petals, directly illustrating the word being spoken.
+01_beat_align	68.407	69.0	0.593	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	26.619	26.619	0.1			
+06_iconic_m	26.619	27.264	0.645	0.6	happening	A two-handed symmetrical gesture where both hands, open with fingers spread, start in front of the chest and move outwards and slightly downwards to the sides. The palms face outwards and slightly up.	The gesture visually represents an event unfolding or being presented, indicating something that is currently taking place or coming into being.
+01_beat_align	27.264	27.573	0.309	0.1			
+06_iconic_m	27.573	28.202	0.629	0.6	going	With both hands held up in front of the chest in a relaxed, open shape with palms facing each other, the speaker makes a short, symmetrical forward and slightly outward pushing motion.	The gesture indicates progression or moving forward to the next topic or point in the discourse.
+01_beat_align	28.202	97.0	68.798	0.1			

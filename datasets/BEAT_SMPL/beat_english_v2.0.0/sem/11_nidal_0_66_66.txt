@@ -1,0 +1,8 @@
+01_beat_align	0	12.369	12.369	0.1			
+06_iconic_m	12.369	14.869	2.5	0.6	entire	Both hands, with open palms facing inwards, start close together in front of the chest and move outwards and downwards in a symmetrical, arcing motion, as if outlining a large, encompassing shape.	The gesture visually represents something large, complete, or all-encompassing, reinforcing the concept of wholeness conveyed by the word 'entire'.
+01_beat_align	14.869	25.619	10.75	0.1			
+01_beat_align	30.348	58.66	28.312	0.1			
+01_beat_align	62.471	67.264	4.793	0.1			
+01_beat_align	70.494	71.264	0.77	0.1			
+01_beat_align	75.056	80.931	5.875	0.1			
+01_beat_align	84.133	85.0	0.867	0.1			

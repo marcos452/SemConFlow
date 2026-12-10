@@ -1,0 +1,11 @@
+01_beat_align	0	12.556	12.556	0.1			
+01_beat_align	14.181	14.639	0.458	0.1			
+06_iconic_m	14.639	16.202	1.563	0.6	crosses	The right arm, bent at the elbow with the hand in a relaxed, slightly open shape, moves horizontally from the right side of the body across the chest to the left. The left arm remains relatively still at the side.	The gesture literally illustrates the action of moving across a boundary, in this case, the midline of the body.
+01_beat_align	16.202	18.327	2.125	0.1			
+08_metaphoric_l	20.181	21.556	1.375	0.8	few	The right hand is raised to shoulder height with the palm facing left. The fingers, initially slightly extended, sequentially curl inwards towards the palm, starting with the pinky finger. The left arm remains relaxed at the side.	The gesture visually represents counting a small, specific quantity, reinforcing the idea of 'a few'.
+01_beat_align	20.119	31.764	11.645	0.1			
+01_beat_align	33.577	34.244	0.667	0.1			
+01_beat_align	35.701	36.556	0.855	0.1			
+01_beat_align	37.827	42.619	4.792	0.1			
+01_beat_align	44.74	47.244	2.504	0.1			
+01_beat_align	50.741	59.0	8.259	0.1			

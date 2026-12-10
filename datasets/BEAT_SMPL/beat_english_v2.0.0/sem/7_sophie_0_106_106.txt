@@ -1,0 +1,5 @@
+01_beat_align	0	7.379	7.379	0.1			
+07_iconic_h	7.379	8.379	1.0	0.7	walking	The gesture involves the entire body. The legs perform an alternating stepping motion, while the arms swing back and forth symmetrically at the sides of the body. The hands are loosely closed with palms facing inwards.	The gesture visually represents the physical act of walking.
+01_beat_align	8.379	12.357	3.978	0.1			
+01_beat_align	13.357	21.003	7.646	0.1			
+01_beat_align	22.003	44	21.997	0.1			

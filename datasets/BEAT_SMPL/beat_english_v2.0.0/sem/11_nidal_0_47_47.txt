@@ -1,0 +1,10 @@
+01_beat_align	0	8.014	8.014	0.1			
+09_metaphoric_m	8.014	9.556	1.542	0.9	Firstly	Both hands, held with palms facing upwards and fingers slightly curled, move symmetrically from a position near the waist slightly upwards and outwards in a small, presenting motion.	This gesture is used to introduce the first point in a list or argument, signaling the start of an enumeration and structuring the discourse.
+01_beat_align	9.556	20.389	10.833	0.1			
+01_beat_align	23.285	23.619	0.334	0.1			
+09_metaphoric_m	23.619	24.889	1.27	0.9	Secondly	The gesture is performed with the right hand, while the left hand rests near the hip. The right hand is held at waist height in front of the body, with the index finger and thumb pinched together and the palm facing left. Coinciding with the word, the hand makes a small, sharp downward flick.	The gesture serves to emphasize the word 'Secondly,' marking it as the second point in a list or argument and adding structure to the discourse.
+01_beat_align	24.889	40.494	15.605	0.1			
+09_metaphoric_m	40.494	41.244	0.75	0.9	Finally	This is a bimanual, symmetrical gesture. Both hands, initially held together in front of the chest, move apart and slightly downwards in a smooth arc. The hands appear to be open with the palms oriented upwards and outwards, ending on either side of the lower torso.	The gesture emphasizes a conclusion or the presentation of a final point, as if to say 'here it is' or 'at last'.
+01_beat_align	41.244	55.452	14.208	0.1			
+01_beat_align	56.306	66.889	10.583	0.1			
+01_beat_align	67.702	73.0	5.298	0.1			

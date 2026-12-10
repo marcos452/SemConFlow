@@ -1,0 +1,27 @@
+01_beat_align	0	11.346	11.346	0.1			
+01_beat_align	12.661	13.312	0.651	0.1			
+09_metaphoric_m	13.312	13.952	0.64	0.9	One	A one-handed gesture is performed with the right hand. The hand is formed into a fist with the index finger extended and pointing upwards. Starting from a position in front of the right side of the chest, the hand moves slightly forward and up in a short, deliberate motion. The palm faces towards the left.	This gesture represents the number one, used for counting or indicating the first item in a list.
+01_beat_align	13.952	14.556	0.604	0.1			
+07_iconic_h	14.556	15.846	1.29	0.7	walking	This is a full-body gesture where the arms and legs mimic the motion of walking. The arms, with relaxed hands and palms facing the body, swing alternately back and forth at the sides. Simultaneously, the legs move in an alternating stepping motion, with the right arm moving forward with the left leg, and vice versa.	The gesture visually represents the physical act of walking, directly illustrating the spoken word.
+01_beat_align	15.846	18.743	2.897	0.1			
+09_metaphoric_m	18.743	19.743	1.0	0.9	Soon	The right hand is held up in front of the right shoulder, with the palm facing inward. The index finger is extended upwards while the other fingers are curled into the palm. The thumb repeatedly flicks against the side of the index finger in a quick, short motion.	This gesture is a conventional way to indicate a short, imminent period of time, meaning 'in a moment' or 'soon'.
+01_beat_align	19.743	21.152	1.409	0.1			
+06_iconic_m	21.152	21.952	0.8	0.6	sound	A two-handed gesture where both hands are flat with palms facing each other. The hands are positioned in front of the chest, with the right hand slightly above the left. The right hand moves down to tap the left hand twice.	This is the American Sign Language (ASL) sign for "school". The gesture is thought to represent a teacher clapping their hands to get the attention of their students.
+03_deictic_m	21.943	22.681	0.738	0.3	gunfire	This is a two-handed gesture. Both hands form a C-shape, as if holding a long gun like a rifle. The hands are brought up in front of the chest, with the right hand positioned behind the left. The entire upper torso then makes a short, sharp movement backward, simulating the recoil from a shot.	The gesture mimes the action of firing a long gun, visually representing the concept of gunfire.
+01_beat_align	21.952	23.47	1.518	0.1			
+01_beat_align	24.47	24.94	0.47	0.1			
+06_iconic_m	24.94	25.94	1.0	0.6	shoot	This is a two-handed gesture. The right hand is raised to shoulder height, positioned near the right cheek as if holding the stock of a rifle and pulling the trigger. The left arm is extended forward, with the hand positioned as if supporting the barrel of the rifle. The entire upper body then jerks backward slightly, mimicking the recoil from a shot.	The gesture mimes the action of aiming and firing a long gun, such as a rifle or shotgun.
+01_beat_align	25.94	27.742	1.802	0.1			
+06_iconic_m	27.742	28.742	1.0	0.6	scared	Both hands are raised symmetrically to shoulder height in front of the body. The hands are open with fingers spread wide, and the palms face forward in a defensive or startled posture.	The gesture represents a state of fear, being startled, or a defensive reaction to a perceived threat, as if to ward something off.
+01_beat_align	28.742	32.798	4.056	0.1			
+01_beat_align	33.798	40.988	7.19	0.1			
+01_beat_align	41.988	42.925	0.937	0.1			
+06_iconic_m	42.925	43.925	1.0	0.6	small	Both hands, with palms facing each other and fingers slightly curved, are held in front of the chest. They move closer together, as if to delineate a small, compact space between them.	The gesture visually represents the concept of something being of a small size or quantity.
+01_beat_align	43.925	53.022	9.097	0.1			
+01_beat_align	54.16	58.54	4.38	0.1			
+06_iconic_m	58.54	59.54	1.0	0.6	moving	Both hands, with palms facing up, are held together in front of the lower chest. They then move downwards and slightly outwards in a quick, symmetrical motion.	This gesture can signify letting go, dismissal, or the idea of something being moved away or no longer being present, complementing the word "moving".
+01_beat_align	59.54	59.942	0.402	0.1			
+09_metaphoric_m	59.942	60.942	1.0	0.9	errors	A two-handed symmetrical gesture. Both hands start in front of the chest, palms facing each other. They then move outwards and slightly downwards in a smooth arc, ending wider apart at a lower chest level.	This gesture is commonly used to signify a mistake, a blunder, or an 'oops' moment, as if brushing away the error.
+01_beat_align	60.942	66.056	5.114	0.1			
+06_iconic_m	66.056	67.155	1.099	0.6	car	The speaker uses both hands in a symmetric motion. The hands are shaped as if gripping a steering wheel, held up in front of the chest with palms facing forward. They then make small, alternating turning motions, simulating the act of driving.	The gesture represents the action of driving a car.
+01_beat_align	67.155	68.963	1.808	0.1			

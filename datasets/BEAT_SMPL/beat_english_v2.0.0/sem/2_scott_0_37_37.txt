@@ -1,0 +1,14 @@
+01_beat_align	0	2.014	2.014	0.1			
+02_deictic_l	2.014	2.994	0.98	0.2	university	A one-handed gesture is performed with the right hand. Starting with an open handshape near the right side of the head, palm facing forward, the hand sweeps in a large, horizontal, counter-clockwise arc in front of the upper body, moving slightly upward as it travels to the left side. The non-dominant left hand is held stationary in a similar open shape near the left shoulder.	This is the American Sign Language (ASL) sign for 'university,' representing the concept of a higher-level educational institution. The sweeping, upward motion can be interpreted as moving to a higher level of learning.
+01_beat_align	2.994	14.952	11.958	0.1			
+01_beat_align	16.119	17.41	1.291	0.1			
+08_metaphoric_l	17.41	19.098	1.688	0.8	cheap	With both hands held open and palms facing down, the figure makes a symmetrical, downward sweeping motion, starting from the upper chest and ending around the waist.	The downward motion metaphorically represents lowering or pushing down a price or value, indicating that something is of low cost or quality.
+01_beat_align	19.098	23.16	4.062	0.1			
+07_iconic_h	23.16	24.785	1.625	0.7	size	This is a two-handed symmetrical gesture. Both hands, with palms facing each other, start close together in front of the chest and then move horizontally apart.	The gesture visually represents the concept of dimension or extent, specifically indicating a large or wide area.
+01_beat_align	24.785	25.285	0.5	0.1			
+07_iconic_h	25.285	26.952	1.667	0.7	five	The right hand is raised to shoulder height in front of the body, with the palm facing forward and all five fingers extended and spread apart.	The gesture visually represents the number five, reinforcing the spoken word.
+01_beat_align	26.952	44.577	17.625	0.1			
+05_iconic_l	44.577	46.702	2.125	0.5	chain	Both hands, with fingers curved in a C-shape and palms facing each other, move symmetrically from the sides of the chest towards the center. They meet in the middle and interlock their fingers, mimicking the linking of a chain.	The gesture visually represents the physical object of a chain by showing how its links connect.
+01_beat_align	46.702	58.66	11.958	0.1			
+05_iconic_l	58.66	61.514	2.854	0.5	lived	The speaker performs a right-handed gesture. With an open hand, palm facing inward towards the body, they make a quick, small downward patting motion on their upper right chest.	This gesture points to the self, grounding the action of "living" in a specific place to the speaker's own personal experience and identity. It emphasizes the personal nature of the statement.
+01_beat_align	61.514	64.0	2.486	0.1			

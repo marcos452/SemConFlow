@@ -1,0 +1,36 @@
+01_beat_align	0	6.119	6.119	0.1			
+01_beat_align	7.119	8.391	1.272	0.1			
+01_beat_align	12.202	17.38	5.178	0.1			
+07_iconic_h	17.38	18.38	1.0	0.7	learn	This is a two-handed gesture. The non-dominant (left) hand is held stationary in front of the body with an open, upward-facing palm. The dominant (right) hand, with fingers together, starts at the non-dominant palm, then moves upward towards the forehead while closing the fingers to meet the thumb, as if gathering something from the palm and placing it in the head.	The gesture signifies the act of acquiring knowledge or information, as if taking it from a source (like a book, represented by the flat hand) and putting it into one's mind (the forehead).
+01_beat_align	18.38	22.554	4.174	0.1			
+01_beat_align	24.598	25.081	0.483	0.1			
+10_metaphoric_h	25.081	26.081	1.0	1.0	also	The right hand, with fingers slightly curled and palm facing left, is held in front of the right chest and performs a small, quick downward flick. The left hand remains relatively still in a similar position on the left side.	This gesture serves to add emphasis to the word, marking it as an important part of the utterance.
+01_beat_align	26.081	28.106	2.025	0.1			
+10_metaphoric_h	28.106	29.106	1.0	1.0	fun	A symmetrical two-handed gesture where both hands, with open palms facing upwards, are held out to the sides at waist level and move slightly upwards and outwards in a presenting or shrugging motion.	The gesture presents the concept of 'fun' as something open, available, or self-evident, similar to a shrug that might mean 'what can you do?' or 'it is what it is'.
+01_beat_align	29.106	29.994	0.888	0.1			
+01_beat_align	30.827	31.63	0.803	0.1			
+10_metaphoric_h	31.63	32.63	1.0	1.0	latest	A bimanual, symmetrical gesture. Both hands start in front of the upper chest and move outwards and slightly downwards in a smooth, sweeping motion, ending at the sides of the body.	The gesture emphasizes the positive quality of the word 'nice', as if presenting or revealing something pleasant or expansive.
+10_metaphoric_h	32.676	33.676	1.0	1.0	episode	A bimanual symmetrical gesture where both hands are raised to shoulder height, positioned out to the sides. The hands are open with palms facing forward and fingers spread. They perform a small, quick outward flicking motion.	This gesture acts as an emphasis beat, highlighting the addition of a new point or piece of information, in line with the word 'also'. It can also carry a slight connotation of presenting or offering this new information.
+01_beat_align	32.63	33.725	1.095	0.1			
+04_deictic_h	33.725	34.725	1.0	0.4	my	A two-handed gesture where the dominant right hand, with an open palm facing inward, moves to touch the center of the chest. The non-dominant left hand performs a similar, but smaller and less distinct, motion towards the left side of the chest.	This is a deictic gesture indicating self-reference, corresponding to the possessive pronoun 'my'.
+01_beat_align	34.725	35.61	0.885	0.1			
+09_metaphoric_m	35.61	36.61	1.0	0.9	sometimes	Both hands are held up in front of the chest, palms facing upwards. They move in a small, alternating up-and-down motion, as if weighing or balancing two things.	The gesture visually represents the concept of weighing options or possibilities, fitting the meaning of 'sometimes' as something that occurs on some occasions but not others. It conveys a sense of uncertainty or intermittence.
+01_beat_align	36.61	37.28	0.67	0.1			
+06_iconic_m	37.28	38.28	1.0	0.6	use	The speaker performs the gesture with their right hand, holding it up in front of their right shoulder. The hand is in an 'L' shape with the index finger pointing up and the thumb out, palm facing left. The hand makes a small, sharp downward and upward movement, coinciding with the spoken word. The left hand is relaxed by the side.	The gesture serves to add emphasis to the word 'use', highlighting it as a key part of the utterance.
+10_metaphoric_h	38.334	39.334	1.0	1.0	clothes	Both hands, with open palms facing the body and slightly curved fingers, start at the upper chest and move downwards along the sides of the torso.	The gesture outlines the area of the body covered by clothing, specifically a shirt or torso garment, to represent the concept of 'clothes'.
+01_beat_align	38.28	39.998	1.718	0.1			
+10_metaphoric_h	39.998	40.998	1.0	1.0	inside	The right hand, with a slightly cupped shape and fingers together, moves from the right side of the body horizontally inward towards the center of the chest. The palm is oriented towards the body. The left hand remains relatively still near the left shoulder.	This gesture visually represents the concept of being within a container or boundary, using the speaker's own torso as a reference for that container.
+01_beat_align	40.998	42.995	1.997	0.1			
+10_metaphoric_h	42.995	43.995	1.0	1.0	most	The right hand, with an open palm facing upwards, sweeps from the center of the body outwards to the right. The left hand remains relatively still near the chest.	This sweeping gesture visually represents a large quantity or a broad, encompassing category, reinforcing the meaning of 'most'.
+01_beat_align	43.995	45.139	1.144	0.1			
+10_metaphoric_h	45.139	46.139	1.0	1.0	cart	The right hand, shaped as if holding a small, flat object between the thumb and fingers, is held up at chest level on the right side of the body. The palm faces towards the left. The hand moves slightly forward and to the left in a small, presenting motion. The left hand remains relaxed at the side.	The gesture mimes holding and presenting a small, rectangular object, such as a card.
+01_beat_align	46.139	46.702	0.563	0.1			
+01_beat_align	47.702	48.596	0.894	0.1			
+01_beat_align	49.596	55.319	5.723	0.1			
+01_beat_align	56.619	57.546	0.927	0.1			
+07_iconic_h	57.546	58.546	1.0	0.7	surf	The right hand, held open with the palm facing downwards, makes a continuous side-to-side wavy motion in front of the chest, moving from left to right. The left hand is held stationary at chest level with the palm facing up.	The gesture mimes the action of riding waves on a surfboard, directly representing the act of surfing.
+01_beat_align	58.546	58.973	0.427	0.1			
+01_beat_align	60.598	67.194	6.596	0.1			
+10_metaphoric_h	67.194	68.035	0.841	1.0	energy	Both hands are raised to shoulder height, positioned slightly out to the sides of the body. The hands are open with fingers spread, and the palms face forward. The hands then shake or vibrate rapidly in a small, energetic motion.	The gesture visually represents the concept of 'energy' as a vibrant, active, or buzzing force.
+10_metaphoric_h	68.089	69.089	1.0	1.0	inside	Both hands, with palms facing each other, move symmetrically inward from the sides to meet in front of the chest.	To indicate that something is contained within a boundary or space.
+01_beat_align	68.035	74.35	6.315	0.1			

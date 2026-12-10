@@ -1,0 +1,3 @@
+01_beat_align	0	76.154	76.154	0.1			
+09_metaphoric_m	76.154	77.154	1.0	0.9	full	A two-handed symmetrical gesture where both hands are held up at chest level, palms facing forward with fingers spread. The hands then push forward slightly and simultaneously.	This gesture iconically represents the action of presenting or offering something to the listener or audience, aligning with the concept of 'bringing' something forward.
+01_beat_align	77.154	89.0	11.846	0.1			

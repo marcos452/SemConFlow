@@ -1,0 +1,22 @@
+01_beat_align	0	9.389	9.389	0.1			
+01_beat_align	10.41	10.702	0.292	0.1			
+08_metaphoric_l	10.702	12.031	1.329	0.8	get	The right hand, starting near the hip, quickly jerks upwards and slightly forward to about chest height, seemingly forming a fist as it moves. The left hand remains still at the side.	The gesture emphasizes the concept of speed or quickness, with the rapid motion of the hand mirroring the meaning of the word.
+01_beat_align	12.031	19.41	7.379	0.1			
+07_iconic_h	19.41	21.452	2.042	0.7	fast	The right hand is raised to the side of the head, with the thumb and index finger touching to form a circle and the other fingers extended upwards. The hand then moves downwards in a short, sharp motion, while the head nods down slightly in sync. The left hand remains relaxed at the side.	This gesture metaphorically represents precision and exactness, as if carefully placing a specific idea or number. It reinforces the idea that the breaks were deliberately and precisely determined.
+01_beat_align	21.452	29.139	7.687	0.1			
+07_iconic_h	29.139	30.389	1.25	0.7	three	The right hand, held in front of the right chest, forms the number three by extending the thumb, index, and middle fingers while the palm faces left. The hand moves slightly up and forward during the gesture. The left hand remains relatively still near the center of the chest.	The gesture represents the number three, directly corresponding to the spoken word.
+01_beat_align	30.389	37.014	6.625	0.1			
+06_iconic_m	37.014	38.931	1.917	0.6	move	Both hands are brought up symmetrically in front of the upper chest, with palms facing inward towards the body, and held in a static position.	This gesture iconically represents the state of being halted or blocked, reinforcing the verbal statement about stopping.
+01_beat_align	38.931	39.264	0.333	0.1			
+01_beat_align	40.577	41.139	0.562	0.1			
+09_metaphoric_m	41.139	41.702	0.563	0.9	get	Both hands are held up in front of the chest, with palms facing inwards and fingers slightly curled. They perform a small, quick, symmetrical beckoning motion, moving slightly inwards and upwards.	The gesture mimes the action of receiving or taking something, emphasizing the concept of acquisition or obtaining.
+01_beat_align	41.702	44.577	2.875	0.1			
+01_beat_align	45.66	46.452	0.792	0.1			
+02_deictic_l	46.452	47.535	1.083	0.2	Plus	Both hands, with palms facing each other, start close together in front of the chest and then move horizontally apart from each other.	To indicate a significant length, distance, or duration.
+01_beat_align	47.535	48.577	1.042	0.1			
+01_beat_align	50.035	50.556	0.521	0.1			
+02_deictic_l	50.556	52.681	2.125	0.2	road	With both hands in front of the chest, palms facing each other, the speaker brings them together, crossing them at the wrists so the hands interlock or overlap.	The gesture metaphorically represents a blockage, intersection, or congestion, as if multiple paths or vehicles are crossing and getting stuck.
+01_beat_align	52.681	61.035	8.354	0.1			
+01_beat_align	61.764	62.014	0.25	0.1			
+08_metaphoric_l	62.014	64.369	2.355	0.8	spot	The right hand is raised to shoulder height on the right side of the body, with the palm facing forward. The thumb touches the pinky finger while the other three fingers are extended upwards, forming the number six in ASL.	The gesture represents the number six, reinforcing the spoken word.
+01_beat_align	64.369	68.0	3.631	0.1			

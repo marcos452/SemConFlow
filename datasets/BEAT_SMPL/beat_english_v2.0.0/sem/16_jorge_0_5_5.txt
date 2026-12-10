@@ -1,0 +1,7 @@
+01_beat_align	0	3.619	3.619	0.1			
+08_metaphoric_l	3.619	4.248	0.629	0.8	miss	The right hand, in what appears to be a closed or fist-like shape, performs a quick, arcing swipe from the lower right, across the front of the torso, to the upper left. The left hand remains inactive at the side.	The gesture iconically represents something passing by or being missed, conveying a sense of failure to catch or connect with something.
+01_beat_align	4.248	29.431	25.183	0.1			
+02_deictic_l	29.431	31.785	2.354	0.2	close	Both hands, held with open, slightly cupped palms facing upwards, are positioned in front of the lower torso. They move symmetrically outwards and slightly apart from each other.	The gesture metaphorically presents the concept of a 'season' as a contained or defined period of time, holding it in the space in front of the speaker.
+01_beat_align	31.785	53.945	22.16	0.1			
+08_metaphoric_l	53.945	55.619	1.674	0.8	miss	The right hand, formed into a fist with the palm facing inward, moves up to tap the right side of the chest over the heart area. The left hand remains still at the side.	This gesture emphasizes a deep, heartfelt emotion. By touching the chest/heart area, the speaker physically indicates that the feeling of 'missing' is a strong, internal, and sincere emotion.
+01_beat_align	55.619	62.0	6.381	0.1			

@@ -1,0 +1,17 @@
+01_beat_align	0	1.702	1.702	0.1			
+05_iconic_l	1.702	3.285	1.583	0.5	different	A symmetric two-handed gesture where both hands, with palms facing down, start together in front of the chest and then move horizontally apart to the sides.	This gesture metaphorically represents separation or distinction, visually reinforcing the idea of something being 'different' or set apart.
+01_beat_align	3.285	7.285	4.0	0.1			
+06_iconic_m	7.285	9.285	2.0	0.6	one	The right hand is raised to shoulder height on the right side of the body. The palm faces forward with the thumb and index finger touching to form a circle, while the middle, ring, and pinky fingers are extended upwards. The hand is held steady during the utterance.	The gesture visually represents the number seven, reinforcing the quantity being stated.
+01_beat_align	9.285	10.264	0.979	0.1			
+05_iconic_l	10.264	11.985	1.721	0.5	seven	The target word 'seven' is not present in the provided audio, so no associated gesture could be analyzed.	Not applicable as the target word is not in the speech.
+01_beat_align	11.985	15.639	3.654	0.1			
+01_beat_align	17.139	17.244	0.105	0.1			
+06_iconic_m	17.244	18.493	1.249	0.6	positive	The right hand is raised to the right side of the chest, forming a 'number one' handshape with the index finger extended upwards and the other fingers curled. The palm is oriented towards the left. The hand performs a short, sharp upward movement.	This gesture represents the number 'one' or the ordinal 'first', used to enumerate or emphasize the initial point in a sequence.
+01_beat_align	18.493	35.389	16.896	0.1			
+04_deictic_h	35.389	37.348	1.959	0.4	first	Both hands, with index fingers extended and pointing upwards, move symmetrically from shoulder level to a position high above the head.	The gesture points upwards to indicate the location of the sky, literally representing the word.
+01_beat_align	37.348	42.619	5.271	0.1			
+05_iconic_l	42.619	45.277	2.658	0.5	sky	The right hand, with a slightly cupped shape and palm facing up, makes a small, scooping motion forward and slightly upward in front of the right side of the torso. The left hand remains relaxed at the side.	The gesture metaphorically presents the 'basics of the language' as a tangible concept that can be gathered or acquired, emphasizing the idea of obtaining fundamental knowledge.
+01_beat_align	45.277	50.264	4.987	0.1			
+09_metaphoric_m	50.264	51.264	1.0	0.9	get	A one-handed gesture is performed with the right hand while the left hand rests on the right bicep. The right hand, located in front of the chest with the palm facing up, moves slightly forward and opens from a relaxed state, as if to receive something.	This gesture visually represents the act of receiving or obtaining something, directly illustrating the concept of 'getting'.
+02_deictic_l	51.327	53.077	1.75	0.2	more	A symmetric two-handed gesture. Both hands, with a relaxed, slightly cupped shape and palms facing inwards, start out to the sides of the body and sweep inwards in a gathering motion, coming to rest in front of the chest.	The gesture metaphorically represents an increase in quantity or bringing things together, signifying 'more' by showing a motion of accumulation or gathering.
+01_beat_align	51.264	53.0	1.736	0.1			

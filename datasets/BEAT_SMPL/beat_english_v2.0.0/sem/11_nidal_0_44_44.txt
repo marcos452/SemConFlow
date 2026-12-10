@@ -1,0 +1,3 @@
+01_beat_align	0	9.952	9.952	0.1			
+02_deictic_l	9.952	10.41	0.458	0.2	they	A symmetrical two-handed gesture where both open hands, with palms facing upwards, sweep outwards from the center of the body to the sides.	The gesture indicates a group of people or entities separate from the speaker, referring to them in a general, non-specific location.
+01_beat_align	10.41	75.535	65.125	0.1			

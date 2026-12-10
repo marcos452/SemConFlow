@@ -1,0 +1,10 @@
+01_beat_align	0	16.288	16.288	0.1			
+09_metaphoric_m	16.288	17.288	1.0	0.9	however	A bimanual, symmetrical gesture where both hands, with palms facing each other in front of the chest, move outwards and slightly downwards to the sides of the body. As they move, the palms rotate to face downwards.	This gesture is used to introduce a contrasting point or to set aside a previous idea. The outward motion metaphorically clears a space or separates two different concepts, reinforcing the transitional and contrastive nature of the word.
+01_beat_align	17.288	20.327	3.039	0.1			
+06_iconic_m	20.327	21.056	0.729	0.6	above	The right hand, held flat with the palm facing downwards, moves straight up from waist level to head level.	To indicate a position or location that is higher than a reference point.
+01_beat_align	21.056	25.889	4.833	0.1			
+06_iconic_m	25.889	26.869	0.98	0.6	party	A two-handed symmetrical gesture where both hands, with fingers spread, start in front of the chest. They then move outwards and slightly downwards in a sweeping arc, ending at the sides of the body with palms facing down and slightly forward.	The gesture outlines a large, inclusive space, likely representing the concept of a large gathering of people, such as at a party.
+01_beat_align	26.869	64.649	37.78	0.1			
+09_metaphoric_m	64.649	65.494	0.845	0.9	soon	A one-handed gesture performed with the right hand. The hand is held up in front of the chest, with the thumb and index finger pinched together and the other fingers curled, palm facing left. The index finger repeatedly flicks forward and upward against the thumb in a quick, short motion, while the left hand remains stationary.	The gesture indicates that something will happen in a short amount of time or in the near future.
+01_beat_align	65.494	66.827	1.333	0.1			
+01_beat_align	67.619	72	4.381	0.1			

@@ -1,0 +1,7 @@
+01_beat_align	0	12.644	12.644	0.1			
+04_deictic_h	12.644	13.644	1.0	0.4	me	Both hands, with palms facing inward towards the body, move from a slightly outstretched position to tap the center of the chest simultaneously.	This is a deictic gesture used to refer to oneself, the speaker.
+01_beat_align	13.644	47.492	33.848	0.1			
+10_metaphoric_h	47.492	48.492	1.0	1.0	All	A bimanual, symmetrical gesture where both open hands sweep outwards and slightly upwards from the center of the chest to the sides of the body, with palms oriented forward.	This gesture visually represents the concept of totality or inclusiveness, encompassing everything or everyone being referred to.
+01_beat_align	48.492	49.202	0.71	0.1			
+07_iconic_h	49.202	50.485	1.283	0.7	relax	Both hands, in a relaxed posture, move simultaneously downwards and slightly outwards from in front of the lower torso to rest at the sides of the body.	The gesture physically represents the act of releasing tension and settling into a calm or relaxed state.
+01_beat_align	50.485	57	6.515	0.1			

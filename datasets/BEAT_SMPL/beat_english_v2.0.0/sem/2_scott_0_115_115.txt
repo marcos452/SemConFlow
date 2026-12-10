@@ -1,0 +1,7 @@
+01_beat_align	0	23.75	23.75	0.1			
+10_metaphoric_h	23.75	25.452	1.702	1.0	anything	A two-handed, symmetric gesture where both arms are raised upward and outward from the sides of the body. The hands are open with palms facing forward, reaching a position slightly above shoulder height.	This expansive and open gesture expresses a strong, positive emotion such as joy, celebration, or great affection, amplifying the sentiment of the word 'love'.
+01_beat_align	25.452	39.931	14.479	0.1			
+07_iconic_h	39.931	41.247	1.316	0.7	do	Both hands, with palms facing up and fingers relaxed, move symmetrically outwards and slightly upwards from the sides of the body in a shrugging or presenting motion.	This gesture conveys a sense of questioning, uncertainty, or an appeal for options, as in 'what is possible?' or 'what are the choices?'.
+01_beat_align	41.247	59.035	17.788	0.1			
+07_iconic_h	59.035	61.119	2.084	0.7	no	A symmetrical gesture where both arms, previously hanging relaxed at the sides, are suddenly and forcefully pulled straight down and slightly back. The movement originates from the shoulders, which also tense and drop, creating a full upper-body expression of tension and release.	This gesture conveys a strong sense of frustration, exasperation, or giving up. It's a physical manifestation of being overwhelmed or fed up with a situation.
+01_beat_align	61.119	65.0	3.881	0.1			

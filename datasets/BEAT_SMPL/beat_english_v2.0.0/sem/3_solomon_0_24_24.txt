@@ -1,0 +1,16 @@
+01_beat_align	0	3.431	3.431	0.1			
+09_metaphoric_m	3.431	4.264	0.833	0.9	happy	The right hand, held in a relaxed shape with the palm facing inwards, performs a small, quick upward flick from the wrist in front of the right chest. The left hand remains relatively still.	This gesture serves to add emphasis or stress to the word being spoken.
+01_beat_align	4.264	4.884	0.62	0.1			
+03_deictic_m	4.884	5.884	1.0	0.3	out	The right hand, starting near the right side of the chest with fingers loosely curled and palm facing inwards, moves forward and to the right, away from the body. As it moves, the fingers extend and the palm rotates to face downwards, ending in a pointing or open-hand shape away from the body. The left hand remains relatively still near the chest.	The gesture depicts the action of moving something from an enclosed or personal space to an external one, literally 'putting it out'.
+01_beat_align	5.884	16.056	10.172	0.1			
+01_beat_align	17.352	23.491	6.139	0.1			
+01_beat_align	24.491	24.824	0.333	0.1			
+03_deictic_m	24.824	25.824	1.0	0.3	but	The right hand, with the palm facing upwards, moves from the right hip area up and out to the right side of the chest in a single fluid motion. The left hand remains relatively stationary at the side.	The gesture introduces a contrasting point or an exception, signaling a shift in the discourse and emphasizing the word 'but'.
+01_beat_align	25.824	36.151	10.327	0.1			
+01_beat_align	36.827	40.904	4.077	0.1			
+09_metaphoric_m	40.904	41.904	1.0	0.9	love	A two-handed symmetrical gesture where both hands move from the sides towards the center of the chest, crossing over the heart area with palms facing the body.	This gesture signifies a deep, sincere, or heartfelt emotion by physically indicating the heart, the metaphorical center of feelings like love and affection.
+01_beat_align	41.904	43.955	2.051	0.1			
+06_iconic_m	43.955	44.955	1.0	0.6	one	The left hand is raised to the upper chest level, forming a "one" handshape with the index finger pointing upwards and the palm facing to the right. The hand makes a slight upward flick to emphasize the count. The right hand remains in a relaxed, slightly open position at a similar height.	The gesture represents the number one, used for counting or enumeration.
+01_beat_align	44.955	51.521	6.566	0.1			
+01_beat_align	53.556	69.294	15.738	0.1			
+01_beat_align	70.294	78	7.706	0.1			

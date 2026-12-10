@@ -1,0 +1,9 @@
+01_beat_align	0	2.314	2.314	0.1			
+09_metaphoric_m	2.314	3.314	1.0	0.9	nightmare	A symmetric two-handed gesture where both hands, with fingers spread, start near the shoulders with palms facing forward. They then push forward and outward in a sharp, quick motion, as if warding something off or pushing it away.	This gesture metaphorically represents pushing away or rejecting something unpleasant and frightening, conveying a strong sense of aversion to the concept of a nightmare.
+01_beat_align	3.314	7.16	3.846	0.1			
+09_metaphoric_m	7.16	8.489	1.329	0.9	hectic	Both hands are held up in front of the chest, with palms facing each other and fingers loosely spread. They perform a rapid, alternating, back-and-forth shaking or wiggling motion, moving quickly and somewhat erratically.	The gesture visually represents a state of being busy, chaotic, and full of frantic, disorganized activity, reinforcing the meaning of the word 'hectic'.
+01_beat_align	8.489	28.528	20.039	0.1			
+01_beat_align	30.597	34.308	3.711	0.1			
+01_beat_align	35.681	44.043	8.362	0.1			
+01_beat_align	45.264	45.38	0.116	0.1			
+01_beat_align	46.38	64.0	17.62	0.1			

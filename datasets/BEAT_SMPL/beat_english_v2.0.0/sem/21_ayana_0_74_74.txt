@@ -1,0 +1,6 @@
+01_beat_align	0	5.062	5.062	0.1			
+09_metaphoric_m	5.062	6.43	1.368	0.9	repeatedly	Both hands, held in a loose claw shape with palms facing each other, perform small, rapid, alternating circular motions in front of the chest.	The gesture visually represents the concept of something happening over and over again in a cycle, reinforcing the meaning of 'repeatedly'.
+01_beat_align	6.43	19.514	13.084	0.1			
+10_metaphoric_h	19.514	20.514	1.0	1.0	okay	The right hand is raised to the side of the head with an open palm and spread fingers facing forward. The hand then pivots side-to-side at the wrist in a waving motion. The left arm remains down at the side.	This is a conventional wave gesture, typically used as a friendly greeting (like "hello") or farewell. In this context, it serves to initiate communication in a friendly and open manner.
+01_beat_align	20.514	34.605	14.091	0.1			
+01_beat_align	35.605	54.0	18.395	0.1			

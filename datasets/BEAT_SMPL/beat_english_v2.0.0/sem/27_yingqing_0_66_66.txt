@@ -1,0 +1,10 @@
+01_beat_align	0	20.285	20.285	0.1			
+10_metaphoric_h	20.285	21.223	0.938	1.0	free	Both hands, initially held close together in front of the upper chest, move symmetrically outwards and slightly downwards, away from the center of the body.	This gesture mimes the action of breaking chains or pushing away constraints, visually representing the concept of liberation or becoming free.
+01_beat_align	21.223	27.66	6.437	0.1			
+01_beat_align	29.311	39.529	10.218	0.1			
+01_beat_align	40.529	55.264	14.735	0.1			
+01_beat_align	57.369	61.764	4.395	0.1			
+01_beat_align	63.223	74.785	11.562	0.1			
+10_metaphoric_h	74.785	75.66	0.875	1.0	sports	With both hands in a loose, claw-like shape and palms facing inwards and slightly up, the speaker makes a symmetrical, outward arcing motion away from the hips, as if to encompass a large category.	The gesture delineates a conceptual space, indicating a broad category or a wide variety of items, in this case, 'all kinds of sports'.
+01_beat_align	75.66	75.994	0.334	0.1			
+01_beat_align	77.702	78.567	0.865	0.1			

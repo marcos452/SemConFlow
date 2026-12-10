@@ -1,0 +1,13 @@
+01_beat_align	0	14.352	14.352	0.1			
+08_metaphoric_l	14.352	15.352	1.0	0.8	best	The right hand forms a thumbs-up shape, with the palm oriented towards the left. The hand starts near the right shoulder and moves slightly forward and upward. The left hand remains stationary at the side.	This is a conventional thumbs-up gesture, used to signify approval, excellence, or that something is the 'best'.
+01_beat_align	15.352	22.077	6.725	0.1			
+05_iconic_l	22.077	23.702	1.625	0.5	put	The right hand, with the palm facing upwards, moves slightly forward and up from its resting position near the right hip. The left hand remains relatively still.	This gesture metaphorically represents the action of offering or placing something, in this context, placing a smile on someone's face.
+01_beat_align	23.702	25.764	2.062	0.1			
+01_beat_align	26.994	31.41	4.416	0.1			
+09_metaphoric_m	31.41	32.931	1.521	0.9	something	The right hand, held in a relaxed, slightly cupped shape with the palm facing up, makes a small, quick upward and forward flicking motion from a starting position near the right hip. The left hand remains relatively still at the side.	The gesture represents an unspecified object, action, or concept, metaphorically 'holding' or presenting the abstract 'thing' being referred to.
+01_beat_align	32.931	40.931	8.0	0.1			
+05_iconic_l	40.931	43.351	2.42	0.5	ask	Both hands are held up in front of the chest, with palms facing each other in a relaxed, open shape. They move in small, rhythmic up-and-down motions, synchronized with the speaker's words.	This gesture serves to emphasize the rhythm and flow of speech, adding emphasis to the spoken words without conveying a specific meaning on its own.
+01_beat_align	43.351	45.222	1.871	0.1			
+09_metaphoric_m	45.222	47.099	1.877	0.9	but	The right hand, held up near the head with fingers loosely curled in an 'OK'-like shape and palm facing left, performs a single, small, quick downward flick.	This is a beat gesture used to add emphasis to the word, highlighting the introduction of a contrasting point or exception.
+01_beat_align	47.099	47.692	0.593	0.1			
+05_iconic_l	47.692	49.327	1.635	0.5	grin	The right hand, formed into a fist with the palm facing inward, is held near the right hip and performs a quick, sharp clenching or tensing motion. The left hand remains relaxed at the side.	This gesture emphasizes the act of enduring or steeling oneself against a challenge, representing determination and fortitude, as in the phrase 'grin and bear it'.

@@ -1,0 +1,5 @@
+01_beat_align	0	48.952	48.952	0.1			
+06_iconic_m	48.952	50.035	1.083	0.6	alone	The right hand, with the index finger extended upwards and the palm facing left, makes small, repeated circular motions in front of the right side of the chest. The left hand remains relatively still by the side.	The gesture signifies the concept of being single, by oneself, or the number one. It is the American Sign Language (ASL) sign for 'alone' or 'only'.
+01_beat_align	50.035	60.494	10.459	0.1			
+06_iconic_m	60.494	61.494	1.0	0.6	5000	This is a two-handed gesture. The left hand is held up, forming a '5' handshape with all fingers extended and spread, and the palm facing forward. Simultaneously, the right hand, held in front of the chest, forms a '0' handshape by touching the tip of the index finger to the tip of the thumb to create a circle.	This gesture visually represents the number 5000, with the left hand indicating the digit '5' and the right hand representing the 'thousand' place value or the subsequent zeros.
+01_beat_align	61.494	76.0	14.506	0.1			

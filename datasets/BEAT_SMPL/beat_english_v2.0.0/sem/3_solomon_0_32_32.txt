@@ -1,0 +1,16 @@
+01_beat_align	0	0.638	0.638	0.1			
+04_deictic_h	0.638	1.638	1.0	0.4	l	Both hands, with palms facing inward towards the body, move simultaneously to touch the center of the chest.	This is a deictic gesture indicating self-reference or possession, pointing to the speaker themselves.
+01_beat_align	1.638	7.049	5.411	0.1			
+07_iconic_h	7.049	8.049	1.0	0.7	three	The right hand is raised to shoulder height in front of the right side of the chest. The thumb, index, and middle fingers are extended upwards with the palm facing forward, while the ring and pinky fingers are curled down. The left hand remains relatively still near the center of the chest.	The gesture represents the number three, used for counting or indicating a quantity.
+01_beat_align	8.049	33.795	25.746	0.1			
+06_iconic_m	33.795	35.014	1.219	0.6	not	The head shakes from side to side. In sync with the head movement, the right hand, held open with the palm facing forward at chest level, also sweeps from side to side. The left hand remains relaxed at the side.	This combination of a head shake and a side-to-side hand wave is a conventional gesture for negation, meaning 'no' or 'not'.
+01_beat_align	35.014	37.37	2.356	0.1			
+07_iconic_h	37.37	39.077	1.707	0.7	10	Both hands are raised to chest level, palms facing forward with all ten fingers extended and spread. The hands move slightly forward and apart as they open, then hold the position.	The gesture visually represents the number ten, emphasizing the specific quantity or time being mentioned.
+01_beat_align	39.077	41.432	2.355	0.1			
+01_beat_align	42.432	46.332	3.9	0.1			
+04_deictic_h	46.332	47.332	1.0	0.4	l	The right hand, with an open palm facing upwards, moves slightly up and forward from the right side of the torso in a gentle presenting motion. The left hand remains relaxed at the side.	This gesture emphasizes the positive feeling of 'liking' something, metaphorically presenting the emotion as something open, sincere, and positive.
+01_beat_align	47.332	50.202	2.87	0.1			
+04_deictic_h	50.202	51.683	1.481	0.4	everyone	A two-handed, symmetric gesture where both hands, with palms facing upwards and slightly inwards, sweep from the sides towards the center of the body in a broad, inclusive arc at chest level.	The gesture visually gathers or encompasses a space, representing the concept of "all people" or "the entire group" being included.
+01_beat_align	51.683	64.327	12.644	0.1			
+06_iconic_m	64.327	65.327	1.0	0.6	together	This is a two-handed, symmetrical gesture. Both hands, with palms facing each other, start apart in front of the chest and move horizontally inward to meet at the midline.	The gesture visually represents the concept of bringing separate elements into a single, unified group or entity.
+01_beat_align	65.327	79	13.673	0.1			

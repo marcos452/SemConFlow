@@ -1,0 +1,12 @@
+01_beat_align	0	0.676	0.676	0.1			
+01_beat_align	2.535	16.472	13.937	0.1			
+09_metaphoric_m	16.472	17.472	1.0	0.9	most	Both hands, with fingers spread and palms facing inwards, start close together in front of the upper chest and move symmetrically outwards and slightly upwards in an arc.	This gesture visually represents a large quantity or a wide scope, emphasizing the inclusiveness or magnitude of the word 'most'.
+01_beat_align	17.472	20.889	3.417	0.1			
+09_metaphoric_m	20.889	22.389	1.5	0.9	incredible	The right hand, with the index finger extended upwards and the other fingers curled, moves sharply upwards from shoulder level to a position above the head. The palm faces forward. The left hand remains relaxed by the side.	This gesture emphasizes the extreme positive quality of the subject, using the upward motion to signify 'number one', 'top-tier', or something of great importance or excellence.
+01_beat_align	22.389	23.081	0.692	0.1			
+09_metaphoric_m	23.081	24.081	1.0	0.9	best	The right hand, positioned near the right shoulder, forms a thumbs-up gesture with the thumb pointing upward and the palm facing inward. The hand makes a short, sharp upward and slightly forward movement. The left hand remains relaxed at the side.	This is a conventional thumbs-up gesture, used to signify approval, agreement, or that something is good, directly reinforcing the spoken word 'best'.
+01_beat_align	24.081	33.577	9.496	0.1			
+07_iconic_h	33.577	35.103	1.526	0.7	huge	Both hands, with fingers spread and curved in a C-shape and palms facing each other, start at chest level and move outwards and slightly downwards, as if outlining a large, round object.	The gesture illustrates the concept of something being very large in size or scale.
+01_beat_align	35.103	49.942	14.839	0.1			
+07_iconic_h	49.942	50.942	1.0	0.7	down	The right hand, held in a relaxed, open shape with the palm facing downwards, moves from chest height down towards the waist in a single, deliberate motion.	The gesture visually represents the concept of lowering or decreasing, reinforcing the idea of reducing the price.
+01_beat_align	50.942	59.0	8.058	0.1			

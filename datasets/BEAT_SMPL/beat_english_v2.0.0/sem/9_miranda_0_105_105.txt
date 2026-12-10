@@ -1,0 +1,10 @@
+01_beat_align	0	19.963	19.963	0.1			
+01_beat_align	20.963	31.871	10.908	0.1			
+04_deictic_h	31.871	32.639	0.768	0.4	left	The left hand, starting near the left hip, moves horizontally outwards to the left, away from the body.	To indicate the direction 'left'.
+01_beat_align	32.639	40.504	7.865	0.1			
+01_beat_align	41.504	42.882	1.378	0.1			
+01_beat_align	43.882	44.347	0.465	0.1			
+07_iconic_h	44.347	46.032	1.685	0.7	got	The right hand, with fingers in a pincer-like shape, moves towards the mouth, while the left hand is held statically in a similar position nearby. The gesture is performed in front of the speaker's chin and mouth area.	The gesture points to the mouth, indicating the location where a small object was found or is stuck, reinforcing the idea of having acquired or discovered something in the teeth.
+01_beat_align	46.032	48.611	2.579	0.1			
+07_iconic_h	48.611	49.285	0.674	0.7	scars	The right hand, with fingers slightly spread and curved, moves downwards along the right side of the face in a scratching or tracing motion, with the palm oriented towards the cheek.	The gesture visually represents scars on the face by tracing their location and shape.
+01_beat_align	49.285	54	4.715	0.1			

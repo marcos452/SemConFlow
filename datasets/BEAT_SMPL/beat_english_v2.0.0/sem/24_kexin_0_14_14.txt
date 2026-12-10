@@ -1,0 +1,15 @@
+01_beat_align	0	17.633	17.633	0.1			
+06_iconic_m	17.633	18.633	1.0	0.6	connection	Both hands, with the index finger and thumb of each hand forming a circle, start separated in front of the chest. They then move towards each other and interlock, mimicking the linking of two chains.	The gesture visually represents the act of joining two separate elements, symbolizing a link or relationship.
+01_beat_align	18.633	23.158	4.525	0.1			
+09_metaphoric_m	23.158	24.158	1.0	0.9	exciting	Both hands, held with palms facing inwards, start at the lower chest and move upwards and outwards in a quick, expansive motion.	This gesture metaphorically represents a feeling of enthusiasm or energy rising and expanding from within the body, conveying a sense of positive anticipation or excitement.
+01_beat_align	24.158	27.077	2.919	0.1			
+09_metaphoric_m	27.077	28.55	1.473	0.9	more	A two-handed gesture performed in front of the upper chest. The right hand, with fingers and thumb bunched together into a point facing upwards, repeatedly taps the palm of the stationary left hand, which is held open against the chest.	This gesture metaphorically represents gathering or accumulating things into a single group, reinforcing the concept of an increased quantity or a collection.
+01_beat_align	28.55	35.142	6.592	0.1			
+06_iconic_m	35.142	36.142	1.0	0.6	down	The right hand, held in a relaxed, open shape with the palm facing downwards, moves in a straight line from chest height down to waist level. The left hand remains stationary at the side.	The gesture visually represents the direction 'down', reinforcing the spoken word.
+01_beat_align	36.142	37.099	0.957	0.1			
+04_deictic_h	37.099	38.099	1.0	0.4	me	The right hand, with a flat palm facing inward, moves from a position slightly away from the body to tap the center of the chest.	This gesture is a form of self-reference, indicating the speaker themselves.
+01_beat_align	38.099	58.411	20.312	0.1			
+04_deictic_h	58.411	59.411	1.0	0.4	me	The right hand, with a flat or slightly cupped shape and palm facing inward, moves towards and touches the center of the chest.	This gesture points to the speaker, indicating self-reference.
+01_beat_align	59.411	67.94	8.529	0.1			
+04_deictic_h	67.94	68.94	1.0	0.4	I	The right hand, shaped with the index finger extended, points towards the center of the chest. The left hand remains relatively still in a similar position near the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	68.94	89.0	20.06	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	14.202	14.202	0.1			
+07_iconic_h	14.202	15.056	0.854	0.7	drawing	A two-handed gesture where the non-dominant (left) hand is held up with the palm facing forward, acting as an imaginary surface. The dominant (right) hand, with the index finger extended and other fingers curled, moves as if drawing or writing on the palm of the left hand. The gesture is performed in front of the chest.	The gesture mimes the action of drawing or writing on a surface, representing the concept of creating an image or text.
+01_beat_align	15.056	16.712	1.656	0.1			
+09_metaphoric_m	16.712	17.712	1.0	0.9	best	The left hand forms a thumbs-up shape, with the thumb extended upwards and the other fingers curled into a fist. The hand, with the palm facing towards the body, moves upward from waist level to chest level.	This is a conventional thumbs-up gesture, commonly used to signify approval, agreement, or that something is good or the 'best'. It directly reinforces the spoken word.
+01_beat_align	17.712	38.0	20.288	0.1			

@@ -1,0 +1,7 @@
+01_beat_align	0	11.174	11.174	0.1			
+01_beat_align	12.174	29.212	17.038	0.1			
+01_beat_align	30.723	41.083	10.36	0.1			
+07_iconic_h	41.083	42.083	1.0	0.7	driving	Both hands are held up in front of the chest, shaped as if gripping a steering wheel with palms facing down. They move in small, alternating circular motions, mimicking the action of turning a steering wheel.	The gesture represents the physical act of operating a vehicle's steering wheel.
+01_beat_align	42.083	59.522	17.439	0.1			
+01_beat_align	60.522	63.469	2.947	0.1			
+01_beat_align	64.785	74.0	9.215	0.1			

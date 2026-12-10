@@ -1,0 +1,23 @@
+01_beat_align	0	3.452	3.452	0.1			
+01_beat_align	5.679	9.556	3.877	0.1			
+05_iconic_l	9.556	10.785	1.229	0.5	come	With both hands moving symmetrically, palms facing up and slightly inward, the gesturer makes a short, beckoning motion, pulling the hands from a wider position at lower chest level inward towards the center of the body.	This gesture visually represents the act of 'coming' or being invited/brought towards the speaker, reinforcing the verbal message.
+01_beat_align	10.785	11.077	0.292	0.1			
+01_beat_align	12.369	13.764	1.395	0.1			
+01_beat_align	14.869	15.014	0.145	0.1			
+01_beat_align	16.139	16.744	0.605	0.1			
+06_iconic_m	16.744	18.452	1.708	0.6	standing	The figure adopts a neutral, static pose with both arms hanging down naturally at the sides. The hands are relaxed and positioned near the hips with palms facing inwards.	The gesture literally represents the state of being upright and stationary, embodying the concept of 'standing'.
+01_beat_align	18.452	18.619	0.167	0.1			
+01_beat_align	19.889	20.889	1.0	0.1			
+01_beat_align	23.016	24.577	1.561	0.1			
+01_beat_align	25.937	28.452	2.515	0.1			
+01_beat_align	30.242	31.827	1.585	0.1			
+02_deictic_l	31.827	34.077	2.25	0.2	me	The right hand, with a flat palm facing inward and fingers pointing up, moves from the side to tap the center of the chest. The left hand remains relaxed at the side.	This gesture is a self-referential point, indicating the speaker and reinforcing the pronoun 'me'.
+01_beat_align	34.077	34.41	0.333	0.1			
+02_deictic_l	34.41	37.369	2.959	0.2	Yokohama	The right hand, held in a relaxed shape near the right shoulder with the palm facing inwards, performs a short, quick beat forward and slightly to the right. The left hand remains relatively still near the chest.	This gesture serves as a rhythmic beat to add emphasis to the place name 'Yokohama', marking it as a key piece of information in the sentence.
+01_beat_align	37.369	39.306	1.937	0.1			
+01_beat_align	41.599	43.556	1.957	0.1			
+01_beat_align	44.91	45.306	0.396	0.1			
+08_metaphoric_l	45.306	46.327	1.021	0.8	happy	Both hands are raised symmetrically to about chest level, positioned in front of the body. The palms are oriented upwards and slightly forwards, with the hands in a relaxed, open shape. The hands make a small, gentle upward and outward movement.	This gesture of presenting open, upturned palms often signifies openness, sincerity, and the offering of a feeling. In this context, it visually reinforces the spoken emotion of happiness, as if openly sharing or displaying it.
+01_beat_align	46.327	46.702	0.375	0.1			
+01_beat_align	48.16	50.494	2.334	0.1			
+01_beat_align	52.457	53.0	0.543	0.1			

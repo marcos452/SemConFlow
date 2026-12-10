@@ -1,0 +1,7 @@
+01_beat_align	0	28.889	28.889	0.1			
+06_iconic_m	28.889	30.577	1.688	0.6	spend	The right hand, starting near the right hip with a loosely cupped shape, moves forward and slightly upward in a quick flicking motion, with the fingers spreading open as if releasing something. The left hand is held stationary at shoulder height in a separate, open-palm gesture.	This gesture mimics the physical act of handing over or flicking away money (like coins), visually representing the concept of disbursing funds or paying for something.
+01_beat_align	30.577	31.285	0.708	0.1			
+08_metaphoric_l	31.285	33.806	2.521	0.8	everything	A one-handed gesture is performed with the right hand. Starting from the right side of the body at waist level, the hand, in a relaxed, slightly open shape with the palm facing up, sweeps in a broad arc across the front of the body to the left.	The broad, sweeping gesture visually represents the concept of 'everything,' suggesting a large, all-encompassing quantity or a wide range of items.
+01_beat_align	33.806	61.91	28.104	0.1			
+06_iconic_m	61.91	63.702	1.792	0.6	intelligently	The right hand, with the index finger extended and pointing upwards, moves to the right side of the head and taps the temple area once.	This gesture points to the head, the location of the brain, to metaphorically represent the concept of thinking, intelligence, or having a smart idea.
+01_beat_align	63.702	64.0	0.298	0.1			

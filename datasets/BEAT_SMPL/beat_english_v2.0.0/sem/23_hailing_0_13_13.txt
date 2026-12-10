@@ -1,0 +1,18 @@
+01_beat_align	0	7.931	7.931	0.1			
+01_beat_align	9.66	10.462	0.802	0.1			
+09_metaphoric_m	10.462	11.462	1.0	0.9	already	Both hands, held with palms facing each other in front of the upper chest, perform a short, symmetrical downward and slightly outward flick, ending around waist level.	This gesture emphasizes completion, finality, or that something is finished and in the past. It can convey a sense of 'it's done' or 'that's it'.
+01_beat_align	11.462	13.155	1.693	0.1			
+04_deictic_h	13.155	14.155	1.0	0.4	those	The speaker performs the gesture with their left hand. Starting at chest level to the left, with an open palm facing upwards and slightly to the right, they make a small, quick flicking motion upwards and outwards, away from the body. The right hand remains relatively still by the side.	This gesture is used to indicate or refer to specific items or concepts that are distant from the speaker, either physically or conceptually.
+01_beat_align	14.155	14.526	0.371	0.1			
+04_deictic_h	14.526	15.526	1.0	0.4	mind	The right hand, with the index finger extended and the other fingers loosely curled, moves up to the right temple and taps it once.	This gesture points to the head, the location of the brain, to metaphorically represent the concept of the 'mind' or 'thinking'.
+01_beat_align	15.526	23.65	8.124	0.1			
+06_iconic_m	23.65	24.806	1.156	0.6	ponds	Both hands, with palms facing down, move symmetrically outwards and slightly downwards from the center of the body, as if outlining two separate, rounded shapes on a horizontal surface in front of the speaker.	The gesture outlines the shape and location of two separate ponds.
+01_beat_align	24.806	26.257	1.451	0.1			
+01_beat_align	27.473	71.022	43.549	0.1			
+09_metaphoric_m	71.022	72.022	1.0	0.9	grateful	A one-handed gesture is performed with the left hand. The hand, open with fingers together, is brought up to the chest. The palm faces inward towards the body, and the hand comes to rest over the heart area. The right hand remains stationary at the side.	Placing a hand over the heart is a conventional gesture used to express sincerity, deep emotion, or honesty. In this context, it strongly conveys a feeling of heartfelt gratitude and appreciation.
+01_beat_align	72.022	75.209	3.187	0.1			
+09_metaphoric_m	75.209	76.472	1.263	0.9	amazing	This is a two-handed symmetrical gesture where both open hands, with palms facing upwards, move outwards and slightly upwards from the chest area.	The gesture visually represents something large, grand, or impressive, conveying a sense of wonder, awe, or positivity that aligns with the word 'amazing'.
+01_beat_align	76.472	88.083	11.611	0.1			
+07_iconic_h	88.083	89.083	1.0	0.7	big	A two-handed symmetrical gesture where both hands, with fingers spread and palms facing each other, start in front of the chest and move outwards and slightly upwards, away from each other.	To indicate a large size or quantity.
+01_beat_align	89.083	93.163	4.08	0.1			
+habit	93.163	94.163	1.0	0.0	11	The right hand is raised to shoulder level with the index finger extended upwards and the palm facing forward. The hand then performs a slight, repetitive up-and-down bouncing motion. The left hand remains relaxed at the side.	This gesture is often used for emphasis, to make a point, or to signal an idea or a moment of realization.

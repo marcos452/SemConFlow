@@ -1,0 +1,3 @@
+01_beat_align	0	4.802	4.802	0.1			
+07_iconic_h	4.802	5.848	1.046	0.7	smoking	The right hand, with the index and middle fingers extended and held together as if holding a cigarette, is brought up to the mouth and then moves slightly away and down. The left hand is held stationary at the side.	This gesture pantomimes the act of smoking a cigarette, representing the action itself.
+01_beat_align	5.848	43.0	37.152	0.1			

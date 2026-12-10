@@ -1,0 +1,3 @@
+01_beat_align	0	33.056	33.056	0.1			
+07_iconic_h	33.056	34.202	1.146	0.7	huge	A two-handed, symmetrical gesture where both arms are raised upwards and outwards, ending wide apart at approximately head height. The hands are open with fingers spread, and the palms face forward.	This gesture visually represents something of a very large size or scale, illustrating the concept of 'huge'.
+01_beat_align	34.202	45.0	10.798	0.1			

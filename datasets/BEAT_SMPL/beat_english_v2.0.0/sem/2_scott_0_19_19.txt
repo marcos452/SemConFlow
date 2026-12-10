@@ -1,0 +1,13 @@
+01_beat_align	0	7.056	7.056	0.1			
+07_iconic_h	7.056	10.327	3.271	0.7	time	The speaker brings their left arm across their torso and taps their left wrist with their right index finger, as if pointing to or checking a wristwatch.	This is a conventional gesture that iconically represents a watch, directly referring to the concept of 'time'.
+01_beat_align	10.327	12.119	1.792	0.1			
+07_iconic_h	12.119	13.181	1.062	0.7	straight	Both hands, with palms facing each other and fingers pointing forward, are held in front of the torso and then move forward in a straight, parallel motion away from the body.	To indicate a direct, forward path or direction without deviation.
+01_beat_align	13.181	30.681	17.5	0.1			
+08_metaphoric_l	30.681	32.806	2.125	0.8	nothing	The right hand, which was previously raised, moves downwards and slightly towards the center of the body in a smooth arc. The hand shape is relaxed with an open palm facing upwards.	This gesture emphasizes the concept of nullity or insignificance, as if dismissing or setting something aside.
+01_beat_align	32.806	34.535	1.729	0.1			
+01_beat_align	36.556	36.785	0.229	0.1			
+01_beat_align	39.494	49.535	10.041	0.1			
+07_iconic_h	49.535	51.13	1.595	0.7	sounded	Both hands, with open palms and spread fingers, move symmetrically outwards and slightly upwards from shoulder level. The palms are oriented forward.	This gesture iconically represents largeness or great size, emphasizing the superlative adjective 'biggest'.
+01_beat_align	51.13	58.707	7.577	0.1			
+03_deictic_m	58.707	59.707	1.0	0.3	biggest	The right hand is raised to approximately head level with an open palm and extended fingers facing forward. It makes a slight upward and outward motion.	This gesture visually represents a large size or scale, emphasizing the superlative quality of the word 'biggest'.
+01_beat_align	59.707	69.0	9.293	0.1			

@@ -1,0 +1,21 @@
+01_beat_align	0	1.785	1.785	0.1			
+05_iconic_l	1.785	4.03	2.245	0.5	super	The right hand is raised to the side of the mouth. The index finger and thumb are brought together to form a circle, while the remaining three fingers are extended upwards. The palm is oriented towards the left. The hand holds this position briefly.	This is a conventional gesture, often called a "chef's kiss," used to signify that something is delicious, perfect, or excellent, directly emphasizing the quality of the food being described.
+01_beat_align	4.03	5.285	1.255	0.1			
+06_iconic_m	5.285	6.494	1.209	0.6	terrified	The speaker crosses both arms over their chest in a static, self-hugging posture, with the hands resting on the opposite upper arms.	This gesture conveys a sense of vulnerability, self-protection, and defensiveness, physically representing the feeling of being scared or uncomfortable by creating a barrier.
+01_beat_align	6.494	8.785	2.291	0.1			
+02_deictic_l	8.785	10.844	2.059	0.2	feel	The left hand, with a relaxed and slightly cupped shape, moves up and in to touch the upper left chest over the heart area, with the palm facing the body. The head also bows slightly forward.	This gesture signifies a sincere, internal, or heartfelt emotion. By placing the hand over the heart, the speaker physically represents the abstract concept of 'feeling' as originating from within themselves.
+01_beat_align	10.844	13.119	2.275	0.1			
+07_iconic_h	13.119	15.556	2.437	0.7	intelligent	The right hand, with fingers together and slightly cupped, is placed over the stomach. It then performs a small, circular rubbing motion. The left arm remains relaxed at the side.	This is a conventional gesture used to indicate the feeling of hunger, directly referencing the stomach where the sensation is felt.
+01_beat_align	15.556	16.181	0.625	0.1			
+01_beat_align	18.952	21.619	2.667	0.1			
+07_iconic_h	21.619	23.014	1.395	0.7	went	Both hands, with fingers slightly curled and palms facing each other, start close together in front of the chest and move symmetrically outwards to the sides.	This gesture mimes the action of parting or opening something, like a set of double doors or curtains, to illustrate the action being described.
+01_beat_align	23.014	28.931	5.917	0.1			
+01_beat_align	32.764	43.056	10.292	0.1			
+01_beat_align	43.91	49.702	5.792	0.1			
+04_deictic_h	49.702	51.056	1.354	0.4	opening	A symmetrical two-handed gesture where both hands, with palms facing each other and fingers pointing upwards, move inwards to meet in front of the upper chest.	This gesture points towards the speaker's own body, indicating self-reference. It emphasizes that the accompanying statement is about the speaker's personal identity.
+01_beat_align	51.056	52.681	1.625	0.1			
+08_metaphoric_l	52.681	55.184	2.503	0.8	but	No gesture is associated with this word as it is not present in the audio.	N/A
+01_beat_align	55.184	56.181	0.997	0.1			
+01_beat_align	57.494	72.66	15.166	0.1			
+07_iconic_h	72.66	74.285	1.625	0.7	look	The right hand is raised towards the face, with the index and middle fingers extended in a 'V' shape. The fingertips are pointed directly at the gesturer's own eyes, with the palm facing inward.	This gesture iconically represents the act of looking or seeing, drawing attention to the eyes as the source of sight.
+01_beat_align	74.285	78.0	3.715	0.1			

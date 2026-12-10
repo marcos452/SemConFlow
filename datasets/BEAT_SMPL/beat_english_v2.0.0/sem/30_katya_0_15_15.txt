@@ -1,0 +1,28 @@
+01_beat_align	0	3.66	3.66	0.1			
+07_iconic_h	3.66	4.785	1.125	0.7	moving	Both hands, with fingers loosely together and palms facing each other, start in front of the chest and move symmetrically outwards and slightly downwards in a smooth, arcing motion.	The gesture visually represents the concept of people dispersing or moving from a central location to other places.
+01_beat_align	4.785	14.931	10.146	0.1			
+07_iconic_h	14.931	16.97	2.039	0.7	live	Both hands are held in front of the lower chest, with open palms facing upwards and slightly towards each other. They make a small, symmetric outward and upward movement.	This gesture is used to emphasize the concept of existence or residing in a place, presenting the idea of 'living'.
+01_beat_align	16.97	21.931	4.961	0.1			
+06_iconic_m	21.931	23.264	1.333	0.6	amazing	Both hands, with palms facing inwards, start close together in front of the lower chest. They then move symmetrically upwards and outwards in a smooth, expansive motion, ending around shoulder level.	This gesture conveys a strong sense of awe, wonder, or being very impressed. The expansive, upward motion metaphorically represents the greatness or magnitude of the feeling or the thing being described as 'amazing'.
+01_beat_align	23.264	25.577	2.313	0.1			
+07_iconic_h	25.577	26.889	1.312	0.7	away	The right hand, with the index finger extended, starts near the right side of the chest and moves forward and to the right, away from the body. The left hand remains relatively still near the center of the chest.	The gesture directly illustrates the concept of moving something to a different, more distant location from the speaker.
+01_beat_align	26.889	30.994	4.105	0.1			
+07_iconic_h	30.994	32.202	1.208	0.7	move	The right hand, with the index finger extended and palm facing down, makes a sweeping motion from left to right across the front of the body. The left hand remains relatively still near the chest.	The gesture visually represents the act of relocating or changing location from one place to another.
+01_beat_align	32.202	36.202	4.0	0.1			
+07_iconic_h	36.202	37.681	1.479	0.7	leave	The right hand, held in a relaxed, palm-down orientation near the center of the body, moves outward and to the right, away from the body. The left hand remains relatively still near the chest.	The gesture visually represents the act of departing or moving away from the current location.
+01_beat_align	37.681	38.306	0.625	0.1			
+10_metaphoric_h	38.306	40.014	1.708	1.0	nobody	Both hands, with open palms facing up, move symmetrically from the sides of the body upwards and inwards, crossing over each other in front of the chest in a scooping motion.	The gesture emphasizes the concept of 'none' or 'zero', indicating a complete absence or lack of people.
+01_beat_align	40.014	46.389	6.375	0.1			
+01_beat_align	49.244	52.514	3.27	0.1			
+07_iconic_h	52.514	53.389	0.875	0.7	feel	Both open hands, with palms facing the body, move inwards to touch the upper chest symmetrically.	This gesture locates an internal state or emotion within the self, often pointing to the chest or heart area as the source of the feeling.
+01_beat_align	53.389	53.514	0.125	0.1			
+09_metaphoric_m	53.514	54.66	1.146	0.9	comfortable	A symmetric gesture where both hands, in a relaxed, slightly clawed shape with palms facing the body, move in a small, inward and downward arc in front of the chest.	This gesture metaphorically represents the feeling of comfort or settling in, as if one is wrapping themselves in a blanket or feeling at ease in their own space.
+01_beat_align	54.66	55.369	0.709	0.1			
+07_iconic_h	55.369	56.577	1.208	0.7	transition	The right hand, with the index finger extended upwards and palm facing inwards, moves in a smooth arc from the right shoulder area across the body to the left. The left hand remains relatively still near the left side of the torso.	The gesture visually represents the act of moving from one point or state to another, directly illustrating the concept of a transition or change.
+01_beat_align	56.577	63.306	6.729	0.1			
+09_metaphoric_m	63.306	64.119	0.813	0.9	steadily	With both hands held open and palms facing each other in front of the chest, the speaker makes a smooth, controlled downward and slightly outward motion, as if gently placing or pressing something down.	The gesture visually represents the concept of steadiness, control, and a smooth, unwavering progression.
+01_beat_align	64.119	66.577	2.458	0.1			
+01_beat_align	74.244	82.306	8.062	0.1			
+07_iconic_h	82.306	83.431	1.125	0.7	little	A one-handed gesture is performed with the left hand. The thumb and index finger are brought close together to form a pinching shape, with the palm facing upwards. The hand is held in front of the left side of the torso and makes a small, subtle movement.	The gesture visually represents the concept of something being small in size or quantity.
+08_metaphoric_l	79.994	81.827	1.833	0.8	go	A static, symmetric pose is held where both hands are clasped together with fingers interlocked, positioned in front of the upper chest.	This gesture typically conveys nervousness, defensiveness, or hesitation. In the context of the word 'go', it could imply a reluctance or inability to proceed.
+01_beat_align	83.431	93.0	9.569	0.1			

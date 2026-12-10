@@ -1,0 +1,11 @@
+01_beat_align	0	4.035	4.035	0.1			
+09_metaphoric_m	4.035	4.932	0.897	0.9	angry	Both hands are raised simultaneously from the sides to the upper chest level. As they move upwards, they clench into tight fists with the palms facing towards the body. The movement is sharp and tense, culminating in a pose with both fists held firmly in front of the upper torso.	This gesture strongly conveys the emotion of anger, frustration, or aggression. The clenched fists are a common, almost universal sign of being ready for a conflict or expressing intense displeasure.
+01_beat_align	4.932	26.119	21.187	0.1			
+09_metaphoric_m	26.119	26.556	0.437	0.9	angry	Both hands are clasped together in front of the chest. They then move up slightly before making a sharp, forceful downward chopping motion, ending around the lower chest.	This gesture expresses strong frustration, anger, or exasperation, as if slamming one's fists down in the air.
+01_beat_align	26.556	55.764	29.208	0.1			
+06_iconic_m	55.764	56.764	1.0	0.6	boundaries	A symmetric, two-handed gesture where both hands, starting near the hips, move outwards and slightly upwards in a short, definitive arc, as if delineating a space or setting a limit on either side of the body.	This gesture visually represents the act of setting or defining limits, reinforcing the concept of 'boundaries' by creating a physical space around the speaker.
+01_beat_align	56.764	57.202	0.438	0.1			
+09_metaphoric_m	57.202	57.827	0.625	0.9	states	Both hands, with palms facing each other, start close together in front of the chest. They then move symmetrically outwards and slightly downwards in a smooth arc, as if outlining a large, encompassing space.	The gesture delineates a large, contained area, likely representing the collective entity of 'states' as a whole nation or a large geographical region.
+01_beat_align	57.827	68.415	10.588	0.1			
+09_metaphoric_m	68.415	69.415	1.0	0.9	However	This is a two-handed, symmetric gesture. Both hands, with palms facing upwards, start near the waist and move outwards and upwards in a smooth, open motion, ending at about chest height and wider than the shoulders.	The gesture introduces a contrasting point or a shift in the conversation, setting aside the previous statement to present a new one. It can also imply weighing two different ideas.
+01_beat_align	69.415	78	8.585	0.1			

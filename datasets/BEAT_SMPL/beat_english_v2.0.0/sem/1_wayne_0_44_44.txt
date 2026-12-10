@@ -1,0 +1,3 @@
+01_beat_align	0	3.514	3.514	0.1			
+04_deictic_h	3.514	4.341	0.827	0.4	first	The right hand is raised to approximately head height, positioned in front of the right shoulder. The hand shape is a 'one' handshape, with the index finger extended and pointing upwards and the other fingers curled into the palm. The palm is oriented forward, away from the body. The left hand is held lower, near the waist.	This gesture visually represents the number one or the ordinal 'first', directly illustrating the spoken word.
+01_beat_align	4.341	58.0	53.659	0.1			

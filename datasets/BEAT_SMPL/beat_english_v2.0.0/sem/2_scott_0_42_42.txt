@@ -1,0 +1,17 @@
+01_beat_align	0	1.056	1.056	0.1			
+08_metaphoric_l	1.056	2.327	1.271	0.8	Realistically	Both hands are raised symmetrically to shoulder height and spread apart, with palms facing forward in an open posture.	This gesture emphasizes a pragmatic or honest assessment of a situation, as if laying out the facts openly for consideration.
+01_beat_align	2.327	10.431	8.104	0.1			
+06_iconic_m	10.431	11.41	0.979	0.6	offer	This is a bimanual, symmetrical gesture where both open hands, with palms facing up, move forward and slightly upward from the sides of the body to a position in front of the torso.	The gesture signifies presenting or giving something, whether a physical object or an abstract concept like help or a suggestion. It conveys openness and the act of making something available.
+01_beat_align	11.41	12.181	0.771	0.1			
+05_iconic_l	12.181	13.306	1.125	0.5	fun	The right hand, held in a relaxed, slightly open shape with the palm facing down, makes a small, quick upward and forward flicking motion from its starting position near the right hip. The left hand remains stationary at the side.	This gesture serves to add emphasis to the word 'fun', marking it as an important part of the utterance.
+01_beat_align	13.306	20.119	6.813	0.1			
+01_beat_align	21.16	21.327	0.167	0.1			
+07_iconic_h	21.327	22.452	1.125	0.7	go	The right hand, with the thumb extended and fingers loosely curled, starts in front of the right side of the chest with the palm facing left. It then moves forward and slightly to the right, away from the body. The left hand remains resting on the hip.	The gesture indicates movement away from the speaker or the current location, reinforcing the concept of departing or heading to another place.
+01_beat_align	22.452	23.785	1.333	0.1			
+01_beat_align	24.639	25.306	0.667	0.1			
+06_iconic_m	25.306	26.035	0.729	0.6	going	The right hand, held open with fingers together, starts near the right side of the chest with the palm facing down and slightly inward. It then moves forward and slightly to the right, away from the body. The left hand remains relatively still, held up near the left shoulder.	This gesture indicates forward movement or progression, pointing in the direction of travel.
+01_beat_align	26.035	26.32	0.285	0.1			
+01_beat_align	27.32	27.639	0.319	0.1			
+10_metaphoric_h	27.639	28.91	1.271	1.0	after	With both hands held in front of the chest, palms facing inwards and fingers loosely curled, the speaker makes a small, quick forward flicking motion, primarily with the right hand, while the left hand makes a smaller, similar movement.	The gesture serves to add emphasis to the word 'after', marking it as a key part of the temporal sequence being described.
+01_beat_align	28.91	36.41	7.5	0.1			
+01_beat_align	38.139	39.0	0.861	0.1			

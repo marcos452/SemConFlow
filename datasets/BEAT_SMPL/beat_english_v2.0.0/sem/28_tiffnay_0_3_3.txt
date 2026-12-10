@@ -1,0 +1,7 @@
+01_beat_align	0	48.005	48.005	0.1			
+10_metaphoric_h	48.005	49.005	1.0	1.0	full	Both hands, with fingers spread and slightly curled in a claw-like shape, start close together in front of the lower chest. They then move symmetrically outwards and slightly upwards, as if outlining a large, round shape or indicating an expanding volume.	The gesture visually represents something expanding to its capacity, such as a full stomach or a container being filled, to signify the state of being 'full'.
+01_beat_align	49.005	60.827	11.822	0.1			
+04_deictic_h	60.827	61.702	0.875	0.4	center	Both hands, with palms facing each other, move symmetrically inward from the sides to meet in front of the chest, defining a central point.	To indicate a central point, location, or the middle of something.
+01_beat_align	61.702	62.587	0.885	0.1			
+04_deictic_h	62.587	63.587	1.0	0.4	left	The left hand, starting from a position near the center of the chest, moves horizontally to the left side of the body. The right hand remains stationary near the chest.	To indicate the direction or location 'left'.
+01_beat_align	63.587	80.0	16.413	0.1			

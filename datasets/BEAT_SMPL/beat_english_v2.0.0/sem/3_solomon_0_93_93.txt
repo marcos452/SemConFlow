@@ -1,0 +1,5 @@
+01_beat_align	0	31.383	31.383	0.1			
+06_iconic_m	31.383	32.16	0.777	0.6	smile	Both hands are used symmetrically. The index finger and thumb on each hand are extended to form a 'C' shape, while the other fingers are curled. The hands are positioned on either side of the lower face, with palms facing inwards. They move upwards and outwards, tracing the shape of a smile.	The gesture visually represents the shape of a smile, directly illustrating the word being spoken.
+01_beat_align	32.16	40.889	8.729	0.1			
+03_deictic_m	40.889	41.645	0.756	0.3	away	The speaker performs a bimanual, symmetrical gesture. Starting with both hands near the lower torso, they push both hands outwards and slightly upwards, away from the body, with palms facing outwards.	The gesture visually represents the action of pushing or moving something away from the self, reinforcing the verbal message.
+01_beat_align	41.645	62.0	20.355	0.1			

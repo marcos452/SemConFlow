@@ -1,0 +1,10 @@
+01_beat_align	0	14.809	14.809	0.1			
+10_metaphoric_h	14.809	15.809	1.0	1.0	straight	The right hand, with the index finger extended in a pointing gesture and the palm facing left, moves forward in a straight line away from the body. The left hand remains relatively still by the side in a loose fist.	The gesture visually represents the concept of moving forward in a direct, straight line, indicating a path or direction.
+01_beat_align	15.809	20.076	4.267	0.1			
+04_deictic_h	20.076	21.556	1.48	0.4	countryside	Both hands, with open palms facing downwards, start in front of the chest and sweep outwards and slightly downwards in a symmetrical motion, as if outlining a wide, flat area.	The gesture depicts a wide, expansive landscape, representing the vastness or topography of the countryside.
+01_beat_align	21.556	26.567	5.011	0.1			
+07_iconic_h	26.567	27.567	1.0	0.7	go	The right hand, with the index finger extended in a pointing gesture, moves forward and slightly upward from the side of the body, pointing away from the speaker. The left hand remains stationary.	To move in the direction indicated by the pointing finger.
+01_beat_align	27.567	35.143	7.576	0.1			
+01_beat_align	36.056	52.73	16.674	0.1			
+10_metaphoric_h	52.73	53.931	1.201	1.0	largest	Both hands, with fingers spread and palms facing each other, start close together in front of the chest and move outwards and slightly upwards in a symmetric, expansive motion, as if outlining a large object.	To indicate something of great size or scale.
+01_beat_align	53.931	76	22.069	0.1			

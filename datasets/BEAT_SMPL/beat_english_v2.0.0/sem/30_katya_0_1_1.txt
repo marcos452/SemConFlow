@@ -1,0 +1,32 @@
+01_beat_align	0	9.202	9.202	0.1			
+04_deictic_h	9.202	10.014	0.812	0.4	I	The right hand, with the index finger extended, points towards the speaker's own chest. The palm is oriented inwards, facing the body.	The gesture indicates the speaker themselves, reinforcing the pronoun 'I'.
+01_beat_align	10.014	15.014	5.0	0.1			
+01_beat_align	17.514	17.91	0.396	0.1			
+01_beat_align	19.556	20.514	0.958	0.1			
+05_iconic_l	20.514	22.181	1.667	0.5	getting	The speaker uses both hands in a symmetrical motion, bringing them up and in towards the chest. The hands are slightly cupped with palms facing upwards, as if to receive or gather something.	This gesture visually represents the act of acquiring, receiving, or taking possession of something, directly illustrating the word 'getting'.
+01_beat_align	22.181	22.494	0.313	0.1			
+08_metaphoric_l	22.494	23.806	1.312	0.8	important	Both hands, with fingers together and thumbs extended to form an 'F' handshape, start near the lower chest with palms facing each other. They move upwards and outwards in a symmetrical circular motion, meeting at the top to form a circle.	This is the American Sign Language (ASL) sign for 'important', signifying something of significance or value.
+09_metaphoric_m	23.764	24.806	1.042	0.9	completing	Both hands, initially open with palms facing inwards and held apart at chest level, move symmetrically towards the center of the body, closing into fists as they meet in front of the chest.	The gesture of bringing the hands together and closing them into fists metaphorically represents gathering elements and finalizing them, signifying the act of finishing or concluding something.
+01_beat_align	23.806	27.556	3.75	0.1			
+06_iconic_m	27.556	28.639	1.083	0.6	feel	Both hands, with fingers slightly curled and palms facing the body, move symmetrically inwards towards the center of the chest.	The gesture indicates an internal state or emotion, pointing to the self (specifically the chest/heart area) as the location of the feeling.
+01_beat_align	28.639	29.181	0.542	0.1			
+07_iconic_h	29.181	30.056	0.875	0.7	go	Both hands, held open with palms facing forward, start near the chest and then push forward in a short, sharp, symmetrical motion.	This gesture reinforces the command to move forward or away, urging the listener to depart or proceed in the indicated direction.
+01_beat_align	30.056	30.285	0.229	0.1			
+01_beat_align	31.493	32.994	1.501	0.1			
+07_iconic_h	32.994	34.056	1.062	0.7	organize	Both hands are held up in front of the chest, with palms facing each other and fingers slightly cupped. They perform a small, symmetrical, alternating shuffling motion, as if arranging or sorting small objects between them.	The gesture visually represents the act of arranging, sorting, or putting things in order.
+01_beat_align	34.056	35.952	1.896	0.1			
+01_beat_align	37.452	38.994	1.542	0.1			
+01_beat_align	41.091	41.764	0.673	0.1			
+09_metaphoric_m	41.764	43.077	1.313	0.9	sunshine	Both hands, with fingers spread wide, move symmetrically upward and outward from the center of the body to about shoulder height, with palms facing forward.	The gesture visually represents the rays of the sun spreading out, illustrating the concept of 'shining'.
+01_beat_align	43.077	47.619	4.542	0.1			
+07_iconic_h	47.619	49.389	1.77	0.7	spend	With both hands open and palms facing inwards, the speaker brings them from the sides of the chest towards the center in a gathering motion. The right hand moves more prominently, crossing over to the left side of the chest.	This gesture metaphorically represents gathering or holding a resource (in this case, time) close to oneself before allocating or using it, emphasizing the personal nature of the expenditure.
+01_beat_align	49.389	51.514	2.125	0.1			
+07_iconic_h	51.514	52.66	1.146	0.7	move	A one-handed gesture is performed with the right hand. Starting near the right side of the chest, the hand makes a short, quick, downward flicking motion. The left hand remains relatively still near the center of the chest.	This gesture serves to emphasize the word 'move', adding a sense of immediacy or marking the start of an action.
+10_metaphoric_h	52.119	53.077	0.958	1.0	much	The speaker uses both hands symmetrically. The hands, with palms facing upwards, start close together in front of the lower chest and then move outwards and slightly upwards in an expansive, arcing motion.	This gesture visually represents a large quantity, size, or volume, illustrating the concept of 'much'.
+01_beat_align	52.66	58.41	5.75	0.1			
+06_iconic_m	58.41	59.577	1.167	0.6	listen	The right hand, in a cupped shape with the palm facing forward, is brought up to the right ear. The left hand remains in a relaxed position at the side.	The gesture mimes the action of cupping one's ear to hear better, directly illustrating the concept of listening.
+01_beat_align	59.577	60.014	0.437	0.1			
+06_iconic_m	60.014	62.024	2.01	0.6	watch	The right hand is raised to the right eye. The index finger and thumb are brought together to form a circle, while the other fingers are curled. The palm faces towards the left. The hand moves slightly forward and away from the eye. The left hand is held stationary near the chest.	This gesture iconically represents the act of looking or watching, as if looking through a lens, binoculars, or simply focusing one's vision.
+01_beat_align	62.024	63.702	1.678	0.1			
+09_metaphoric_m	63.702	64.785	1.083	0.9	just	Both hands, with palms facing up and slightly inwards, are held at waist level. They move slightly upwards and outwards in a small, symmetrical shrugging motion, accompanied by a slight rise of the shoulders.	The gesture emphasizes the word 'just' to mean 'simply' or 'that's all,' conveying a sense of helplessness, resignation, or that the action happens without a complex reason.
+01_beat_align	64.785	65	0.215	0.1			

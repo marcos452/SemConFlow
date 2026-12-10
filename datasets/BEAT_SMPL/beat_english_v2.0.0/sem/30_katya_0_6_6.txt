@@ -1,0 +1,20 @@
+01_beat_align	0	6.639	6.639	0.1			
+07_iconic_h	6.639	9.202	2.563	0.7	miss	A bimanual, symmetric gesture where both hands, with open palms facing forward and fingers spread, move upwards and outwards from the center of the chest.	This expansive gesture is used to present or emphasize the concept of 'simple things', as if laying them out in the open for easy understanding.
+01_beat_align	9.202	12.244	3.042	0.1			
+01_beat_align	13.952	15.452	1.5	0.1			
+01_beat_align	17.519	24.806	7.287	0.1			
+07_iconic_h	24.806	25.785	0.979	0.7	most	Both hands, with fingers slightly curled and palms facing each other, start in front of the chest and move outwards and slightly upwards in a symmetric, expansive arc.	The gesture visually represents a large quantity, extent, or the superlative degree, aligning with the meaning of 'most'.
+10_metaphoric_h	23.577	24.785	1.208	1.0	leave	Both hands, with fingers curled and palms facing each other, start close together in front of the chest. They then move sharply and symmetrically outwards to the sides.	The gesture signifies separation or departure, as in 'splitting up' or leaving a situation, by metaphorically representing the act of breaking away.
+01_beat_align	25.785	34.431	8.646	0.1			
+01_beat_align	36.806	38.514	1.708	0.1			
+07_iconic_h	38.514	39.223	0.709	0.7	leave	The right hand, with an open palm and slightly spread fingers, performs a pushing or waving away motion. It starts near the right shoulder and moves forward and across the body to the left, with the palm facing away from the body.	To depart, go away, or be dismissed.
+04_deictic_h	39.244	40.356	1.112	0.4	abroad	With both hands held open and palms facing upwards, the speaker makes a symmetrical, expansive, sweeping motion outwards and slightly upwards from the center of the body.	The gesture creates a sense of a large, open, and all-encompassing space, visually representing the concept of 'everywhere' or a vast area, which aligns with the meaning of 'abroad'.
+01_beat_align	39.223	45.494	6.271	0.1			
+07_iconic_h	45.494	47.014	1.52	0.7	two	The right hand, held in a flat shape with the palm facing inward, taps the right side of the chest once. The left hand is held in a similar, relatively static position on the left side.	The gesture indicates the speaker, corresponding to the pronoun 'my' and signifying self-reference or possession.
+01_beat_align	47.014	48.181	1.167	0.1			
+04_deictic_h	48.181	48.931	0.75	0.4	me	The right hand, with the index finger extended and palm facing inward, moves from the right shoulder area to point towards the center of the chest.	To refer to oneself, the speaker.
+01_beat_align	48.931	58.119	9.188	0.1			
+01_beat_align	60.271	62.681	2.41	0.1			
+01_beat_align	63.994	69.327	5.333	0.1			
+07_iconic_h	69.327	71.502	2.175	0.7	get	A two-handed gesture where both hands, shaped as if gently holding an object with palms facing inward, are brought together in front of the chest.	This gesture visually represents the act of holding, containing, or preserving something, which directly illustrates the concept of 'keeping'.
+01_beat_align	71.502	80	8.498	0.1			

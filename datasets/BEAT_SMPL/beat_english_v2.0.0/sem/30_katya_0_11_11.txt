@@ -1,0 +1,29 @@
+01_beat_align	0	1.702	1.702	0.1			
+04_deictic_h	1.702	3.369	1.667	0.4	my	Both hands are held close together in front of the upper chest, with palms facing inward. They make a slight, subtle movement towards the body.	The gesture indicates possession or self-reference, emphasizing that the subject of the sentence ("house") belongs to the speaker.
+01_beat_align	3.369	8.41	5.041	0.1			
+04_deictic_h	8.41	11.119	2.709	0.4	such	Both hands, with open palms facing upwards and slightly inwards, move symmetrically outwards and slightly upwards from the lower chest area in a presenting motion.	This gesture is used to introduce or present a set of examples, visually laying them out for the audience. It reinforces the idea of 'for instance' or 'like these things'.
+10_metaphoric_h	7.386	8.386	1.0	1.0	fashion magazines inspirational books etc	A bimanual and symmetrical gesture where both hands, with palms facing forward, sweep outwards and slightly upwards from the waist area to the sides of the body.	This gesture visually represents a wide range or a large collection of items, reinforcing the idea that the spoken list is just an example from a broader category, as indicated by "etc."
+01_beat_align	11.119	13.535	2.416	0.1			
+04_deictic_h	13.535	15.285	1.75	0.4	room	Both hands, with open palms facing each other, start together in front of the chest and move symmetrically outwards to the sides, as if outlining the boundaries of a space.	The gesture outlines a physical space, representing the enclosure or area of the room being discussed.
+01_beat_align	15.285	18.535	3.25	0.1			
+10_metaphoric_h	18.535	20.139	1.604	1.0	some	Both hands, with fingers slightly curled and palms facing upwards, move symmetrically and slightly apart from a starting position near the chest.	The gesture visually represents holding or presenting an indefinite quantity, reinforcing the meaning of 'some' as a certain amount or portion of something.
+01_beat_align	20.139	20.827	0.688	0.1			
+10_metaphoric_h	20.827	23.119	2.292	1.0	such	Both hands, with open palms facing upwards and fingers slightly curled, are held in front of the body at waist level. They move symmetrically outwards and slightly upwards in a small arc.	The gesture serves to introduce or present the examples that are about to be listed, in this case, 'mass problems'.
+01_beat_align	23.119	26.931	3.812	0.1			
+01_beat_align	29.633	34.16	4.527	0.1			
+10_metaphoric_h	34.16	34.91	0.75	1.0	latest	The speaker uses both hands, holding them in front of the chest with palms facing upwards. They perform a small, symmetrical outward and inward beat-like motion, with the right hand slightly higher than the left.	This gesture serves to add emphasis to the word 'latest', highlighting it as a key piece of information.
+01_beat_align	34.91	38.994	4.084	0.1			
+04_deictic_h	38.994	39.785	0.791	0.4	I	The speaker brings their right hand, with fingers slightly curled, towards the center of their chest. The palm is oriented towards the body. The left hand makes a smaller, similar motion simultaneously.	This is a self-referential gesture, pointing to oneself to emphasize the first-person pronoun 'I'.
+01_beat_align	39.785	43.369	3.584	0.1			
+08_metaphoric_l	43.369	45.285	1.916	0.8	fashion	A bimanual, symmetrical gesture where both hands, with fingers slightly curled, move simultaneously in an outward and slightly upward arc from the upper chest to the sides at shoulder level. The palms face generally upwards throughout the movement.	The expansive, outward gesture emphasizes the broad and presentational nature of the concept of 'fashion', as if unveiling or showcasing it.
+01_beat_align	45.285	46.827	1.542	0.1			
+01_beat_align	49.014	50.535	1.521	0.1			
+01_beat_align	52.014	54.556	2.542	0.1			
+01_beat_align	55.577	62.681	7.104	0.1			
+07_iconic_h	62.681	64.764	2.083	0.7	surf	The right hand, with the index and middle fingers extended in a 'V' shape and the palm facing down, moves from right to left in front of the chest in a smooth, wavy motion. The left hand remains relatively still near the left side of the chest.	The gesture visually represents the action of surfing on a wave, used here to illustrate the concept of 'surfing' the internet.
+01_beat_align	64.764	68.452	3.688	0.1			
+10_metaphoric_h	68.452	70.285	1.833	1.0	some	The right hand, held in a relaxed, slightly cupped shape with the palm facing upwards, makes a small, scooping motion upwards and inwards near the right side of the waist. The left hand remains relatively still.	The gesture visually represents holding or gathering an indefinite, small quantity of something, reinforcing the word 'some'.
+01_beat_align	70.285	72.306	2.021	0.1			
+01_beat_align	73.827	74.41	0.583	0.1			
+09_metaphoric_m	74.41	76.744	2.334	0.9	healthier	Both hands, with open palms and spread fingers, move symmetrically outwards and slightly upwards from shoulder level. The palms face forward throughout the gesture.	The expansive, open gesture emphasizes the positive and encompassing state of being 'healthier,' suggesting vitality and well-being.
+01_beat_align	76.744	78.0	1.256	0.1			

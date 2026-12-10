@@ -1,0 +1,6 @@
+01_beat_align	0	1.942	1.942	0.1			
+04_deictic_h	1.942	2.942	1.0	0.4	my	The right hand, with a flat palm facing inward, moves from the side to touch the center of the chest.	This gesture indicates possession or self-reference, signifying 'belonging to me'.
+01_beat_align	2.942	9.181	6.239	0.1			
+01_beat_align	10.661	41.982	31.321	0.1			
+06_iconic_m	41.982	43.373	1.391	0.6	mountain	A one-handed gesture is performed with the right hand. The hand, with fingers spread and slightly curved and the palm facing downwards, starts in front of the right shoulder. It then moves upwards and to the left in a large arc, as if outlining the side of a large, peaked object.	This gesture visually depicts the shape of a mountain, illustrating the object being referred to in the speech.
+01_beat_align	43.373	80.0	36.627	0.1			

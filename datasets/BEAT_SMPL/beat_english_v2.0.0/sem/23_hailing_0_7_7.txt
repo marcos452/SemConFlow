@@ -1,0 +1,21 @@
+01_beat_align	0	1.372	1.372	0.1			
+habit	1.372	2.372	1.0	0.0	good	The left hand is raised to the chest, formed into a thumbs-up shape with the palm facing the body. It then performs a small, quick upward and downward motion.	A conventional gesture indicating approval, agreement, or that something is good.
+01_beat_align	2.372	7.251	4.879	0.1			
+09_metaphoric_m	7.251	8.251	1.0	0.9	first	The speaker performs the gesture with their left hand. Starting from their side, they raise their hand slightly, forming a fist with the index finger extended upwards, palm facing inwards. The movement is a short, definitive upward flick.	The gesture visually represents the number 'one' or the ordinal 'first', emphasizing the initial point in a sequence or list.
+01_beat_align	8.251	8.426	0.175	0.1			
+07_iconic_h	8.426	9.426	1.0	0.7			
+01_beat_align	9.426	23.301	13.875	0.1			
+09_metaphoric_m	23.301	24.301	1.0	0.9	good	This is a bimanual, symmetrical gesture. Both hands, with palms appearing to face upwards, move simultaneously from the lower torso in an outward and upward arc, ending around chest level and away from the body.	This expansive and open gesture suggests positivity, acceptance, or presenting something as satisfactory. It can convey a sense of 'everything is fine' or 'it's all good'.
+01_beat_align	24.301	31.177	6.876	0.1			
+04_deictic_h	31.177	32.118	0.941	0.4	you	The right hand, with the index finger extended in a pointing shape and the palm facing down, moves forward from the right side of the chest to point towards the listener.	This gesture is used to indicate the person being addressed, the listener.
+01_beat_align	32.118	47.889	15.771	0.1			
+04_deictic_h	47.889	48.889	1.0	0.4	I	The right hand, with fingers slightly curled, moves from a low central position up to tap the center of the chest. The left hand remains relatively still near the starting position.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	48.889	55.422	6.533	0.1			
+09_metaphoric_m	55.422	56.785	1.363	0.9	prefer	The right hand, with a relatively flat shape and palm facing inwards towards the left, makes a short, smooth horizontal movement from the right side of the chest towards the center.	This gesture metaphorically brings the preferred item or concept closer to the self, indicating personal choice, liking, or acceptance.
+01_beat_align	56.785	64.284	7.499	0.1			
+07_iconic_h	64.284	65.284	1.0	0.7	cook	This is a two-handed gesture. The left hand forms a C-shape with the palm facing up, held stationary at waist level as if holding a bowl. The right hand, with a loose grip as if holding a utensil, performs a continuous circular stirring motion above the left hand.	The gesture mimes the action of stirring ingredients in a bowl, representing the act of cooking.
+01_beat_align	65.284	65.608	0.324	0.1			
+09_metaphoric_m	65.608	66.608	1.0	0.9	friends	A bimanual, symmetrical gesture where both hands, with palms facing each other, start slightly apart in front of the chest. They then move towards each other and clasp, interlocking the fingers.	This gesture visually represents the concept of a strong bond, connection, and unity, which are core aspects of friendship.
+01_beat_align	66.608	78.08	11.472	0.1			
+habit	78.08	79.08	1.0	0.0	11	The right hand, with the index finger extended upwards and the palm facing the body, is held at chest level and then moves slightly upwards.	This gesture could be deictic, pointing to something above the speaker. It could also be iconic for the number 'one' or metaphoric for a concept like 'God', 'heaven', or 'increase'.
+01_beat_align	79.08	80.0	0.92	0.1			

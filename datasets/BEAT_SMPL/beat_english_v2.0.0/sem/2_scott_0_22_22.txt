@@ -1,0 +1,7 @@
+01_beat_align	0	1.431	1.431	0.1			
+01_beat_align	2.931	5.077	2.146	0.1			
+01_beat_align	6.702	12.952	6.25	0.1			
+01_beat_align	14.681	30.702	16.021	0.1			
+10_metaphoric_h	30.702	33.556	2.854	1.0	actor	A symmetric, two-handed gesture where both open hands, with palms facing forward, push outwards and slightly downwards from the chest area to the sides of the body.	The gesture metaphorically places 'the present' in the immediate space in front of the speaker, signifying the here and now, and presenting it as the current topic.
+01_beat_align	33.556	35.267	1.711	0.1			
+01_beat_align	36.267	70.0	33.733	0.1			

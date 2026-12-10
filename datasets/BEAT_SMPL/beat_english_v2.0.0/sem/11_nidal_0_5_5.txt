@@ -1,0 +1,10 @@
+01_beat_align	0	1.952	1.952	0.1			
+01_beat_align	9.452	21.619	12.167	0.1			
+01_beat_align	22.876	27.556	4.68	0.1			
+01_beat_align	28.431	43.994	15.563	0.1			
+04_deictic_h	43.994	44.785	0.791	0.4	me	Both hands, with palms facing inward, move symmetrically from the sides of the body to tap the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker ('I' or 'me').
+01_beat_align	44.785	57.202	12.417	0.1			
+04_deictic_h	57.202	58.369	1.167	0.4	myself	This is a two-handed, symmetric gesture. Both hands, with fingers together and palms facing the body, are brought inward to tap the center of the chest.	The gesture points to the speaker's own body, reinforcing the self-referential nature of the word 'myself'.
+01_beat_align	58.369	89.327	30.958	0.1			
+04_deictic_h	89.327	90.598	1.271	0.4	myself	With both hands in a loose fist shape, palms facing inward, the speaker symmetrically taps their chest.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	90.598	109.0	18.402	0.1			

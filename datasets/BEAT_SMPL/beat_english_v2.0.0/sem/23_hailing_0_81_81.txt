@@ -1,0 +1,10 @@
+01_beat_align	0	0.155	0.155	0.1			
+01_beat_align	1.155	3.232	2.077	0.1			
+01_beat_align	4.232	4.915	0.683	0.1			
+01_beat_align	5.915	7.107	1.192	0.1			
+01_beat_align	8.014	17.369	9.355	0.1			
+06_iconic_m	17.369	18.369	1.0	0.6	ask	The right hand, with the palm facing upwards in a slightly cupped shape, moves slightly forward and upward from the waist area. The left hand remains relatively still by the side.	This gesture visually represents the act of asking, requesting, or posing a question, as if asking for something to be given or for information.
+01_beat_align	18.369	20.942	2.573	0.1			
+01_beat_align	21.942	35.486	13.544	0.1			
+01_beat_align	36.722	61.957	25.235	0.1			
+01_beat_align	63.285	67.0	3.715	0.1			

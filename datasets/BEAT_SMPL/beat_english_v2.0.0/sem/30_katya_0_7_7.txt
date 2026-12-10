@@ -1,0 +1,22 @@
+01_beat_align	0	9.869	9.869	0.1			
+07_iconic_h	9.869	10.494	0.625	0.7	going	Both hands, held in a relaxed, open shape with palms facing down and slightly inward, start in front of the upper chest and push forward and slightly outward in a symmetric motion.	The gesture indicates forward movement or progression, suggesting the idea of 'moving on' or 'proceeding'.
+01_beat_align	10.494	14.869	4.375	0.1			
+01_beat_align	16.431	19.806	3.375	0.1			
+01_beat_align	20.639	24.827	4.188	0.1			
+05_iconic_l	24.827	25.994	1.167	0.5	learn	A two-handed gesture. The non-dominant (left) hand is held flat with the palm facing up in front of the body. The dominant (right) hand starts with an open shape, palm down, over the left palm. It then moves upward toward the forehead while the fingers close together, as if grabbing information from the flat hand and putting it into the mind.	This gesture visually represents the act of taking knowledge (from a source like a book, represented by the flat hand) and absorbing it into the mind (represented by the movement to the head). It signifies the concept of learning.
+01_beat_align	25.994	27.785	1.791	0.1			
+10_metaphoric_h	27.785	28.744	0.959	1.0	good	The right hand forms a thumbs-up gesture, with the thumb pointing upwards and the other fingers curled into a fist. The palm is oriented towards the left. The hand is held in front of the right side of the chest and makes a slight upward movement.	This is a conventional gesture indicating approval, agreement, or that something is positive or well done.
+01_beat_align	28.744	31.91	3.166	0.1			
+05_iconic_l	31.91	33.014	1.104	0.5	cooking	This is a two-handed, symmetrical gesture. Both hands, with palms facing each other in a slightly cupped or open shape, perform a circular stirring motion in front of the chest.	The gesture mimes the action of stirring something in a pot or bowl, directly representing the act of cooking or preparing food.
+01_beat_align	33.014	35.889	2.875	0.1			
+04_deictic_h	35.889	36.764	0.875	0.4	you	The right hand is raised to chest level with the index finger extended and pointing forward, while the other fingers are curled. The palm is oriented downwards. The left hand remains relaxed at the side.	To indicate the person being addressed, singling them out from others.
+01_beat_align	36.764	37.535	0.771	0.1			
+10_metaphoric_h	37.535	38.306	0.771	1.0	costly	The speaker performs the gesture with their right hand held up in front of their right shoulder, palm facing left. The thumb repeatedly rubs back and forth against the tips of the index and middle fingers, while the other fingers are curled. The left hand remains relatively still by the side.	This is a conventional gesture for 'money' or 'expensive', directly illustrating the concept of something having a high cost.
+01_beat_align	38.306	54.931	16.625	0.1			
+06_iconic_m	54.931	55.389	0.458	0.6	spend	A two-handed symmetric gesture. Both hands, with palms facing upwards and fingers slightly spread, start near the upper chest and move outwards and slightly downwards away from the body in a smooth arc.	The gesture visually represents the act of distributing or giving away a resource, such as money, signifying its expenditure.
+01_beat_align	55.389	61.869	6.48	0.1			
+07_iconic_h	61.869	63.202	1.333	0.7	cooking	A two-handed gesture where the non-dominant left hand is held stationary and cupped in front of the body as if holding a bowl, while the dominant right hand, with a loose grip, performs a circular stirring motion above the left hand.	The gesture mimes the action of stirring ingredients in a bowl, representing the act of cooking or food preparation.
+01_beat_align	63.202	63.389	0.187	0.1			
+01_beat_align	65.07	68.014	2.944	0.1			
+10_metaphoric_h	68.014	68.807	0.793	1.0	very	Both hands, with fingers spread and palms facing each other, start close together in front of the chest and then move sharply outwards and slightly upwards in a symmetrical motion.	This gesture acts as an intensifier, visually representing the concept of 'very' by showing expansion or a large area, emphasizing the degree of the following adjective 'big'.
+01_beat_align	68.807	72	3.193	0.1			

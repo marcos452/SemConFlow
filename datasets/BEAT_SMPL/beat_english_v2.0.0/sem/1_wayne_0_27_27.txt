@@ -1,0 +1,27 @@
+01_beat_align	0	6.192	6.192	0.1			
+09_metaphoric_m	6.192	7.192	1.0	0.9	interesting	Both hands are brought together in front of the upper chest, with the fingers interlaced in a clasped position. The hands remain stationary in this pose.	This gesture often signifies contemplation, thoughtfulness, or consideration. It suggests the speaker is pondering the subject at hand.
+01_beat_align	7.192	13.661	6.469	0.1			
+05_iconic_l	13.661	15.264	1.603	0.5	overlooked	Both hands, with fingers spread and palms facing upwards and outwards, move simultaneously from the upper chest outwards and slightly upwards to shoulder level in a quick, dismissive or presenting motion.	The gesture visually represents the idea of casting something aside or presenting it as unimportant, reinforcing the meaning of being ignored or neglected.
+01_beat_align	15.264	20.895	5.631	0.1			
+08_metaphoric_l	20.895	21.895	1.0	0.8	different	A bimanual, symmetrical gesture. Both hands, with index fingers extended upwards and other fingers curled, start close together in front of the chest, palms facing each other. The hands then move horizontally apart to the sides of the body.	This gesture visually represents the concept of separation or distinction, signifying that two or more things are not the same.
+01_beat_align	21.895	23.931	2.036	0.1			
+01_beat_align	25.098	25.264	0.166	0.1			
+01_beat_align	27.146	27.75	0.604	0.1			
+09_metaphoric_m	27.75	28.472	0.722	0.9	present	Both hands, with palms facing up and fingers slightly curled, are held together in front of the lower chest. They then move slightly forward in a small, presenting motion.	To offer or show something, representing the concept of 'the present' as a tangible item being held and offered.
+01_beat_align	28.472	28.869	0.397	0.1			
+01_beat_align	29.651	29.882	0.231	0.1			
+01_beat_align	30.882	33.264	2.382	0.1			
+09_metaphoric_m	33.264	34.882	1.618	0.9	different role		
+01_beat_align	34.882	39.431	4.549	0.1			
+09_metaphoric_m	39.431	40.452	1.021	0.9	different		
+01_beat_align	40.452	40.965	0.513	0.1			
+01_beat_align	41.965	52.744	10.779	0.1			
+09_metaphoric_m	52.744	53.824	1.08	0.9	change	With both hands held in front of the chest, palms facing each other and fingers slightly curled, the speaker moves them simultaneously and symmetrically outwards to the sides.	This gesture metaphorically represents the concept of change or transformation, where the hands moving apart signifies a shift or divergence from a previous state.
+01_beat_align	53.824	54.142	0.318	0.1			
+09_metaphoric_m	54.142	54.702	0.56	0.9	throughout	Both hands are raised to chest level, held close together with palms facing inwards. They perform a small, repetitive, and slightly oscillating movement, as if holding and manipulating a small, delicate object between them.	This gesture metaphorically 'holds' or contains the concept being discussed, presenting it for consideration. It often accompanies explanation or elaboration.
+01_beat_align	54.702	57.744	3.042	0.1			
+01_beat_align	59.229	61.133	1.904	0.1			
+01_beat_align	62.133	64.035	1.902	0.1			
+01_beat_align	64.785	65.016	0.231	0.1			
+06_iconic_m	65.016	66.016	1.0	0.6	open	A two-handed symmetrical gesture where both hands, with fingers spread and palms facing forward, start close together in front of the upper chest and move outwards and slightly upwards, away from each other.	The gesture visually represents the action of opening something, such as curtains or a space, signifying making something accessible or revealing what is inside.
+01_beat_align	66.016	76.083	10.067	0.1			

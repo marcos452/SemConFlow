@@ -1,0 +1,24 @@
+01_beat_align	0	6.869	6.869	0.1			
+09_metaphoric_m	6.869	8.354	1.485	0.9	example	A symmetrical two-handed gesture where both open hands, with palms facing upwards, move outwards and slightly upwards from the waist area.	The gesture metaphorically 'presents' or 'offers' the forthcoming example, signifying that something is being introduced for consideration.
+10_metaphoric_h	8.439	9.327	0.888	1.0	studying	The right hand, held in a relaxed, slightly cupped shape with the palm facing up, starts near the right hip. It then moves in a small arc upwards and across the body to the chest level, as if turning the page of a book. The left hand remains stationary at the side.	The gesture represents the act of reading a book, a common activity associated with studying.
+01_beat_align	8.354	14.035	5.681	0.1			
+09_metaphoric_m	14.035	14.702	0.667	0.9	away	A right-handed gesture where the hand, in a relaxed, slightly open shape, starts near the right hip and moves horizontally away from the body to the right in a sweeping motion. The left hand remains still by the side.	This gesture physically represents the concept of moving something away or indicating a direction away from the self, reinforcing the verbal message.
+01_beat_align	14.702	20.77	6.068	0.1			
+09_metaphoric_m	20.77	21.77	1.0	0.9	awful	A two-handed symmetrical gesture where both hands, with palms facing down, move downwards and slightly outwards from the waist area in a short, sharp motion, as if pushing something down and away.	This gesture metaphorically pushes away or dismisses something unpleasant, reinforcing the strong negative sentiment of the word 'awful'. It conveys rejection and disapproval.
+01_beat_align	21.77	29.744	7.974	0.1			
+10_metaphoric_h	29.744	30.264	0.52	1.0	food	The right hand, with the fingers and thumb brought together to a point, moves towards the mouth and taps twice in that location. The left hand remains relaxed at the side.	This gesture pantomimes the act of eating, representing the concept of 'food'.
+01_beat_align	30.264	32.285	2.021	0.1			
+09_metaphoric_m	32.285	33.452	1.167	0.9	Especially	The right hand, with the thumb and index finger pinched together and the other fingers curled, makes a small, sharp upward and forward motion near the right shoulder. The left hand remains relaxed at the side.	The gesture emphasizes a specific point or detail, singling it out as particularly important or precise.
+10_metaphoric_h	33.479	34.479	1.0	1.0	spaghettis	This is a two-handed symmetric gesture. The hands, with fingers curled as if holding something, start near the upper chest with palms facing each other. They then move downwards and slightly outwards in a wavy, spiraling motion.	The gesture visually represents the long, dangling strands of spaghetti, mimicking their shape and how they might be eaten.
+01_beat_align	33.452	39.622	6.17	0.1			
+07_iconic_h	39.622	40.622	1.0	0.7	around	The speaker uses both hands in an asymmetric gesture. The right hand is raised to shoulder level with the palm facing down and makes a small, horizontal circular motion. The left hand is held lower, near the waist, and performs a similar, smaller circular motion.	The gesture visually depicts the concept of encirclement or moving in a circular path, directly illustrating the meaning of 'around'.
+01_beat_align	40.622	46.994	6.372	0.1			
+09_metaphoric_m	46.994	47.994	1.0	0.9	decision	Both hands, with palms facing up, start near the hips and move symmetrically upwards and slightly outwards, as if weighing two objects.	The gesture metaphorically represents the act of weighing two different options or possibilities, which is central to the concept of making a decision. It suggests a process of consideration and evaluation.
+01_beat_align	47.994	48.255	0.261	0.1			
+09_metaphoric_m	48.255	49.255	1.0	0.9	time	With both hands, the speaker performs a symmetrical gesture. Starting with hands in a relaxed, slightly cupped shape in front of the lower torso, palms facing each other, they sweep both hands outwards and slightly upwards in a broad, expansive arc.	The gesture visually represents a large quantity or a wide scope, reinforcing the meaning of 'most' by encompassing a large space.
+01_beat_align	49.255	58.105	8.85	0.1			
+10_metaphoric_h	58.105	58.722	0.617	1.0	now	A symmetric two-handed gesture where both hands, with palms facing down, make a short, sharp downward and slightly outward motion from waist level.	This gesture adds emphasis to the word "now," grounding the statement in the immediate present moment.
+01_beat_align	58.722	59.792	1.07	0.1			
+01_beat_align	60.702	62.181	1.479	0.1			
+04_deictic_h	62.181	63.119	0.938	0.4	me	The right hand, with fingers curled in and palm facing inward, moves from the right side of the body to tap the center of the chest.	This gesture is a form of self-reference, pointing to the speaker to emphasize the pronoun 'me'.
+01_beat_align	63.119	70.633	7.514	0.1			

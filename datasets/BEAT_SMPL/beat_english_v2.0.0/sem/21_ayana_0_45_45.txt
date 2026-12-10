@@ -1,0 +1,7 @@
+01_beat_align	0	2.41	2.41	0.1			
+07_iconic_h	2.41	3.919	1.509	0.7	listening	The right hand, with a cupped shape, is brought up to the side of the head, with the palm facing the right ear, mimicking the action of trying to hear something more clearly.	The gesture visually represents the act of listening, emphasizing the auditory experience mentioned in the speech.
+01_beat_align	3.919	11.827	7.908	0.1			
+07_iconic_h	11.827	14.639	2.812	0.7	relax	A symmetric, two-handed gesture where both arms, initially raised near the shoulders, drop smoothly downwards and slightly outwards to rest at the sides of the body. The hands are in a relaxed, open posture. Simultaneously, the head and upper torso tilt back and to the left.	The gesture physically embodies the concept of 'relaxing' by mimicking the release of tension in the body, signifying a state of ease and letting go.
+01_beat_align	14.639	34.133	19.494	0.1			
+07_iconic_h	34.133	35.133	1.0	0.7	cute	Both hands are raised symmetrically to shoulder level, positioned in front of the upper chest. The hands are open with fingers slightly curled into a claw-like shape, palms facing inwards towards the body. The fingers wiggle slightly as the upper body leans forward and the head tilts down.	This gesture mimics the paws of a small animal to express that something is adorable or endearing, or to act in a playful, 'cute' manner.
+01_beat_align	35.133	43.0	7.867	0.1			

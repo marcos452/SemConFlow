@@ -1,0 +1,546 @@
+ 10-15 17:37:42 | {'a_encoder': None,
+ 'a_fix_pre': False,
+ 'a_pre_encoder': None,
+ 'acc': 1,
+ 'acc_weight': 0.0,
+ 'additional_data': False,
+ 'adv_weight': 20.0,
+ 'ali_weight': 0.0,
+ 'amsgrad': False,
+ 'apex': False,
+ 'asmr': 0.0,
+ 'atcont': 0.0,
+ 'atmr': 0.0,
+ 'aud_prob': 1.0,
+ 'audio_dims': 1,
+ 'audio_f': 256,
+ 'audio_fps': 16000,
+ 'audio_norm': False,
+ 'audio_raw': 'None',
+ 'audio_rep': 'onset+amplitude',
+ 'audio_sr': 16000,
+ 'batch_size': 128,
+ 'beat_align': True,
+ 'benchmark': True,
+ 'cache_only': False,
+ 'cache_path': 'datasets/beat_smplx_en_emage/',
+ 'cf': 0.0,
+ 'cfg': 'configs/sc_model_config.yaml',
+ 'ch': 0.0,
+ 'cl': 0.0,
+ 'clean_final_seconds': 0,
+ 'clean_first_seconds': 0,
+ 'code_dim': 128,
+ 'commit': 0.02,
+ 'config': '/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/configs/holisem_shortcut_rvqvae.yaml',
+ 'csv_name': 'a2g_0',
+ 'cu': 0.0,
+ 'cudnn_enabled': True,
+ 'd_lr_weight': 0.2,
+ 'd_name': None,
+ 'data_path': './datasets/BEAT_SMPL/beat_english_v2.0.0/',
+ 'data_path_1': './datasets/',
+ 'dataset': 'beat_sem',
+ 'ddp': False,
+ 'debug': False,
+ 'decay_epochs': 500,
+ 'decay_rate': 0.1,
+ 'decode_fusion': None,
+ 'depth': 3,
+ 'deterministic': True,
+ 'dilation_growth_rate': 3,
+ 'disable_filtering': False,
+ 'div_reg_weight': 0.0,
+ 'down_s': 2,
+ 'down_t': 2,
+ 'downs_t': [3],
+ 'dropout_prob': 0.3,
+ 'e_name': 'VAESKConv',
+ 'e_path': 'weights/AESKConv_240_100.bin',
+ 'emb_width': 512,
+ 'emo_rep': None,
+ 'emotion_dims': 8,
+ 'emotion_f': 0,
+ 'epoch_stage': 0,
+ 'epochs': 1000,
+ 'eval_model': 'motion_representation',
+ 'f_encoder': None,
+ 'f_fix_pre': False,
+ 'f_pre_encoder': None,
+ 'fac_prob': 1.0,
+ 'facial_dims': 100,
+ 'facial_f': 0,
+ 'facial_fps': 15,
+ 'facial_norm': False,
+ 'facial_rep': 'smplxflame_30',
+ 'fid_weight': 0.0,
+ 'finger_net': 'original',
+ 'freeze_wordembed': True,
+ 'fsmr': 0.0,
+ 'ftmr': 0.0,
+ 'fusion_mode': 'sum',
+ 'g_name': 'CaMN',
+ 'gap_weight': 0.0,
+ 'gpus': [0, 1, 2, 3],
+ 'grad_norm': 0.99,
+ 'hidden_size': 300,
+ 'hvqvae_multipliers': [1],
+ 'id_rep': 'onehot',
+ 'input_context': 'both',
+ 'is_train': True,
+ 'ita_weight': 0.0,
+ 'iwa_weight': 0.0,
+ 'joint_channel': 3,
+ 'kld_aud_weight': 0.0,
+ 'kld_fac_weight': 0.0,
+ 'kld_weight': 0.0,
+ 'l': 4,
+ 'l_bins': 512,
+ 'l_mu': 0.99,
+ 'levels': 1,
+ 'lf': 0.0,
+ 'lh': 0.0,
+ 'll': 0.0,
+ 'loader_workers': 0,
+ 'local_rank': 0,
+ 'log_period': 10,
+ 'loss_contrastive_neg_weight': 0.005,
+ 'loss_contrastive_pos_weight': 0.2,
+ 'loss_gan_weight': 5.0,
+ 'loss_kld_weight': 0.1,
+ 'loss_physical_weight': 0.0,
+ 'loss_reg_weight': 0.05,
+ 'loss_regression_weight': 70.0,
+ 'lr_base': 0.0002,
+ 'lr_min': 1e-07,
+ 'lr_policy': 'step',
+ 'lu': 0.0,
+ 'm_conv': 1.0,
+ 'm_decoder': None,
+ 'm_encoder': None,
+ 'm_fix_pre': False,
+ 'm_pre_encoder': None,
+ 'mean_pose_path': './mean_std/poses_mean.npy',
+ 'mean_trans_path': './mean_std/trans_v_mean.npy',
+ 'model': 'camn',
+ 'momentum': 0.8,
+ 'motion_f': 0,
+ 'msmr': 0.0,
+ 'mtmr': 0.0,
+ 'mu': 0.99,
+ 'multi_length_training': [1.0],
+ 'n_layer': 4,
+ 'n_poses': 34,
+ 'n_pre_poses': 4,
+ 'name': '1015_173742_holisem_shortcut_rvqvae',
+ 'nb_code': 1024,
+ 'nesterov': True,
+ 'new_cache': True,
+ 'no_adv_epoch': 999,
+ 'notes': '',
+ 'num_quantizers': 6,
+ 'opt': 'adam',
+ 'opt_betas': [0.5, 0.999],
+ 'ori_joints': 'beat_smplx_joints',
+ 'out_path': './outputs/audio2pose/',
+ 'pos_encoding_type': 'sin',
+ 'pos_prob': 1.0,
+ 'pose_dims': 330,
+ 'pose_fps': 30,
+ 'pose_length': 128,
+ 'pose_norm': True,
+ 'pose_rep': 'smplxflame_30',
+ 'pre_frames': 4,
+ 'pre_type': 'zero',
+ 'pretrain': False,
+ 'project': 's2g',
+ 'quantize_dropout_prob': 0.2,
+ 'queue_size': 1024,
+ 'random_seed': 2021,
+ 'rank': 0,
+ 'rec_aud_weight': 0.0,
+ 'rec_fac_weight': 0.0,
+ 'rec_pos_weight': 0.0,
+ 'rec_txt_weight': 0.0,
+ 'rec_ver_weight': 0.0,
+ 'rec_weight': 1.0,
+ 'render_concurrent_num': 64,
+ 'render_tmp_img_filetype': 'bmp',
+ 'render_video_fps': 30,
+ 'render_video_height': 720,
+ 'render_video_width': 1920,
+ 'root_path': './',
+ 'root_weight': 1.0,
+ 'rot6d': True,
+ 'sample_length': 34,
+ 'sem_rep': None,
+ 'shared_codebook': False,
+ 'sparse': 1,
+ 'speaker_dims': 4,
+ 'speaker_f': 0,
+ 'speaker_id': 'onehot',
+ 'stat': 'ts',
+ 'std_pose_path': './mean_std/poses_std.npy',
+ 'std_trans_path': './mean_std/trans_v_std.npy',
+ 'stride': 20,
+ 'stride_t': 2,
+ 'strides_t': [2],
+ 't_encoder': None,
+ 't_fix_pre': False,
+ 't_pre_encoder': 'fasttext',
+ 'tar_joints': 'beat_smplx_full',
+ 'test_ckpt': './ckpt/new_540_shortcut.bin',
+ 'test_data_path': '/datasets/trinity/test/',
+ 'test_length': 128,
+ 'test_period': 20,
+ 'train_data_path': '/datasets/trinity/train/',
+ 'train_trans': True,
+ 'trainer': 'hosem',
+ 'training_speakers': [1,
+                       2,
+                       3,
+                       4,
+                       5,
+                       6,
+                       7,
+                       8,
+                       9,
+                       10,
+                       11,
+                       12,
+                       13,
+                       14,
+                       15,
+                       16,
+                       17,
+                       18,
+                       19,
+                       20,
+                       21,
+                       22,
+                       23,
+                       24,
+                       25,
+                       26,
+                       27,
+                       28,
+                       29,
+                       30],
+ 'tsmr': 0.0,
+ 'ttmr': 0.0,
+ 'txt_prob': 1.0,
+ 'use_amass': False,
+ 'use_aug': False,
+ 'use_bottleneck': True,
+ 'use_motionclip': False,
+ 'use_trans': True,
+ 'vae_codebook_size': 256,
+ 'vae_grow': [1, 1, 2, 1],
+ 'vae_layer': 4,
+ 'vae_length': 240,
+ 'vae_quantizer_lambda': 1.0,
+ 'vae_test_dim': 330,
+ 'vae_test_len': 32,
+ 'vae_test_stride': 20,
+ 'val_data_path': '/datasets/trinity/val/',
+ 'variational': False,
+ 'vel': 1,
+ 'vel_weight': 0.0,
+ 'vq_act': 'relu',
+ 'vq_norm': False,
+ 'vqvae_ckpt': None,
+ 'vqvae_face_path': './ckpt/net_200000_face.pth',
+ 'vqvae_hands_path': './ckpt/net_300000_hands.pth',
+ 'vqvae_latent_scale': 5.0,
+ 'vqvae_lower_path': './ckpt/net_210000_lower.pth',
+ 'vqvae_lower_trans_path': './ckpt/net_300000_lower_trans.pth',
+ 'vqvae_reverse_decoder_dilation': True,
+ 'vqvae_squeeze_scale': 4,
+ 'vqvae_upper_path': './ckpt/net_119000_upper.pth',
+ 'warmup_epochs': 0,
+ 'warmup_lr': 0.0005,
+ 'wei_weight': 0.0,
+ 'weight_decay': 0.0,
+ 'width': 512,
+ 'word_cache': False,
+ 'word_dims': 300,
+ 'word_f': 0,
+ 'word_index_num': 5793,
+ 'word_rep': 'textgrid',
+ 'world_size': 1,
+ 'z_type': 'speaker'}
+ 10-15 17:37:42 | # ------------ 1015_173742_holisem_shortcut_rvqvae ----------- #
+ 10-15 17:37:42 | PyTorch version: 2.6.0+cu124
+ 10-15 17:37:42 | CUDA version: 12.4
+ 10-15 17:37:42 | 4 GPUs
+ 10-15 17:37:42 | Random Seed: 2021
+ 10-15 17:37:45 | Audio bit rate: 16000
+ 10-15 17:37:45 | Reading data './datasets/BEAT_SMPL/beat_english_v2.0.0/'...
+ 10-15 17:37:45 | Creating the dataset cache...
+ 10-15 17:37:45 | [34m# ---- Building cache for Pose   10_kieks_0_104_104 ---- #[0m
+ 10-15 17:37:46 | # ---- Building cache for Facial 10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-15 17:37:46 | # ---- Building cache for Audio  10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-15 17:37:48 | # ---- Building cache for Word   10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-15 17:37:48 | # ---- file found for Word   10_kieks_0_104_104, prepare json file ---- #
+ 10-15 17:37:48 | # ---- Building cache for Emo    10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-15 17:37:48 | # ---- Building cache for Sem    10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-15 17:37:48 | audio: 66s, pose: 65s, facial: 65s
+ 10-15 17:37:48 | reduce to 65s, ignore 1s
+ 10-15 17:37:48 | pose from frame 0 to 1950, length 128
+ 10-15 17:37:48 | 92 clips is expected with stride 20
+ 10-15 17:37:48 | audio from frame 0 to 1040000, length 68266
+ 10-15 17:37:50 | [34m# ---- Building cache for Pose   11_nidal_0_100_100 ---- #[0m
+ 10-15 17:37:50 | # ---- Building cache for Facial 11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-15 17:37:50 | # ---- Building cache for Audio  11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-15 17:37:51 | # ---- Building cache for Word   11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-15 17:37:51 | # ---- file found for Word   11_nidal_0_100_100, prepare json file ---- #
+ 10-15 17:37:51 | # ---- Building cache for Emo    11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-15 17:37:51 | # ---- Building cache for Sem    11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-15 17:37:51 | audio: 94s, pose: 93s, facial: 93s
+ 10-15 17:37:51 | reduce to 93s, ignore 1s
+ 10-15 17:37:51 | pose from frame 0 to 2790, length 128
+ 10-15 17:37:51 | 134 clips is expected with stride 20
+ 10-15 17:37:51 | audio from frame 0 to 1488000, length 68266
+ 10-15 17:37:52 | [34m# ---- Building cache for Pose   11_nidal_0_101_101 ---- #[0m
+ 10-15 17:37:52 | # ---- Building cache for Facial 11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-15 17:37:52 | # ---- Building cache for Audio  11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-15 17:37:53 | # ---- Building cache for Word   11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-15 17:37:53 | # ---- file found for Word   11_nidal_0_101_101, prepare json file ---- #
+ 10-15 17:37:53 | # ---- Building cache for Emo    11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-15 17:37:53 | # ---- Building cache for Sem    11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-15 17:37:53 | audio: 92s, pose: 91s, facial: 91s
+ 10-15 17:37:53 | reduce to 91s, ignore 1s
+ 10-15 17:37:53 | pose from frame 0 to 2730, length 128
+ 10-15 17:37:53 | 131 clips is expected with stride 20
+ 10-15 17:37:53 | audio from frame 0 to 1456000, length 68266
+ 10-15 17:37:53 | [34m# ---- Building cache for Pose   11_nidal_0_102_102 ---- #[0m
+ 10-15 17:37:53 | # ---- Building cache for Facial 11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-15 17:37:53 | # ---- Building cache for Audio  11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-15 17:37:54 | # ---- Building cache for Word   11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-15 17:37:54 | # ---- file found for Word   11_nidal_0_102_102, prepare json file ---- #
+ 10-15 17:37:54 | # ---- Building cache for Emo    11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-15 17:37:54 | # ---- Building cache for Sem    11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-15 17:37:54 | audio: 80s, pose: 79s, facial: 79s
+ 10-15 17:37:54 | reduce to 79s, ignore 1s
+ 10-15 17:37:54 | pose from frame 0 to 2370, length 128
+ 10-15 17:37:54 | 113 clips is expected with stride 20
+ 10-15 17:37:54 | audio from frame 0 to 1264000, length 68266
+ 10-15 17:37:55 | [34m# ---- Building cache for Pose   11_nidal_0_104_104 ---- #[0m
+ 10-15 17:37:55 | # ---- Building cache for Facial 11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-15 17:37:55 | # ---- Building cache for Audio  11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-15 17:37:56 | # ---- Building cache for Word   11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-15 17:37:56 | # ---- file found for Word   11_nidal_0_104_104, prepare json file ---- #
+ 10-15 17:37:56 | # ---- Building cache for Emo    11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-15 17:37:56 | # ---- Building cache for Sem    11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-15 17:37:56 | audio: 98s, pose: 97s, facial: 97s
+ 10-15 17:37:56 | reduce to 97s, ignore 1s
+ 10-15 17:37:56 | pose from frame 0 to 2910, length 128
+ 10-15 17:37:56 | 140 clips is expected with stride 20
+ 10-15 17:37:56 | audio from frame 0 to 1552000, length 68266
+ 10-15 17:37:56 | [34m# ---- Building cache for Pose   11_nidal_0_105_105 ---- #[0m
+ 10-15 17:37:56 | # ---- Building cache for Facial 11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-15 17:37:56 | # ---- Building cache for Audio  11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-15 17:37:58 | # ---- Building cache for Word   11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-15 17:37:58 | # ---- file found for Word   11_nidal_0_105_105, prepare json file ---- #
+ 10-15 17:37:58 | # ---- Building cache for Emo    11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-15 17:37:58 | # ---- Building cache for Sem    11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-15 17:37:58 | audio: 84s, pose: 83s, facial: 83s
+ 10-15 17:37:58 | reduce to 83s, ignore 1s
+ 10-15 17:37:58 | pose from frame 0 to 2490, length 128
+ 10-15 17:37:58 | 119 clips is expected with stride 20
+ 10-15 17:37:58 | audio from frame 0 to 1328000, length 68266
+ 10-15 17:37:58 | [34m# ---- Building cache for Pose   11_nidal_0_106_106 ---- #[0m
+ 10-15 17:37:58 | # ---- Building cache for Facial 11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-15 17:37:58 | # ---- Building cache for Audio  11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-15 17:37:59 | # ---- Building cache for Word   11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-15 17:37:59 | # ---- file found for Word   11_nidal_0_106_106, prepare json file ---- #
+ 10-15 17:37:59 | # ---- Building cache for Emo    11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-15 17:37:59 | # ---- Building cache for Sem    11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-15 17:37:59 | audio: 64s, pose: 63s, facial: 63s
+ 10-15 17:37:59 | reduce to 63s, ignore 1s
+ 10-15 17:37:59 | pose from frame 0 to 1890, length 128
+ 10-15 17:37:59 | 89 clips is expected with stride 20
+ 10-15 17:37:59 | audio from frame 0 to 1008000, length 68266
+ 10-15 17:37:59 | [34m# ---- Building cache for Pose   11_nidal_0_107_107 ---- #[0m
+ 10-15 17:37:59 | # ---- Building cache for Facial 11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-15 17:37:59 | # ---- Building cache for Audio  11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-15 17:38:00 | # ---- Building cache for Word   11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-15 17:38:00 | # ---- file found for Word   11_nidal_0_107_107, prepare json file ---- #
+ 10-15 17:38:00 | # ---- Building cache for Emo    11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-15 17:38:00 | # ---- Building cache for Sem    11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-15 17:38:00 | audio: 66s, pose: 65s, facial: 65s
+ 10-15 17:38:00 | reduce to 65s, ignore 1s
+ 10-15 17:38:00 | pose from frame 0 to 1950, length 128
+ 10-15 17:38:00 | 92 clips is expected with stride 20
+ 10-15 17:38:00 | audio from frame 0 to 1040000, length 68266
+ 10-15 17:38:00 | [34m# ---- Building cache for Pose   11_nidal_0_108_108 ---- #[0m
+ 10-15 17:38:00 | # ---- Building cache for Facial 11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-15 17:38:00 | # ---- Building cache for Audio  11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-15 17:38:01 | # ---- Building cache for Word   11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-15 17:38:01 | # ---- file found for Word   11_nidal_0_108_108, prepare json file ---- #
+ 10-15 17:38:01 | # ---- Building cache for Emo    11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-15 17:38:01 | # ---- Building cache for Sem    11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-15 17:38:01 | audio: 84s, pose: 83s, facial: 83s
+ 10-15 17:38:01 | reduce to 83s, ignore 1s
+ 10-15 17:38:01 | pose from frame 0 to 2490, length 128
+ 10-15 17:38:01 | 119 clips is expected with stride 20
+ 10-15 17:38:01 | audio from frame 0 to 1328000, length 68266
+ 10-15 17:38:02 | [34m# ---- Building cache for Pose   11_nidal_0_109_109 ---- #[0m
+ 10-15 17:38:02 | # ---- Building cache for Facial 11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-15 17:38:02 | # ---- Building cache for Audio  11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-15 17:38:03 | # ---- Building cache for Word   11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-15 17:38:03 | # ---- file found for Word   11_nidal_0_109_109, prepare json file ---- #
+ 10-15 17:38:03 | # ---- Building cache for Emo    11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-15 17:38:03 | # ---- Building cache for Sem    11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-15 17:38:03 | audio: 62s, pose: 61s, facial: 61s
+ 10-15 17:38:03 | reduce to 61s, ignore 1s
+ 10-15 17:38:03 | pose from frame 0 to 1830, length 128
+ 10-15 17:38:03 | 86 clips is expected with stride 20
+ 10-15 17:38:03 | audio from frame 0 to 976000, length 68266
+ 10-15 17:38:03 | [34m# ---- Building cache for Pose   11_nidal_0_110_110 ---- #[0m
+ 10-15 17:38:03 | # ---- Building cache for Facial 11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-15 17:38:03 | # ---- Building cache for Audio  11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-15 17:38:04 | # ---- Building cache for Word   11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-15 17:38:04 | # ---- file found for Word   11_nidal_0_110_110, prepare json file ---- #
+ 10-15 17:38:04 | # ---- Building cache for Emo    11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-15 17:38:04 | # ---- Building cache for Sem    11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-15 17:38:04 | audio: 67s, pose: 66s, facial: 66s
+ 10-15 17:38:04 | reduce to 66s, ignore 1s
+ 10-15 17:38:04 | pose from frame 0 to 1980, length 128
+ 10-15 17:38:04 | 93 clips is expected with stride 20
+ 10-15 17:38:04 | audio from frame 0 to 1056000, length 68266
+ 10-15 17:38:04 | [34m# ---- Building cache for Pose   11_nidal_0_112_112 ---- #[0m
+ 10-15 17:38:04 | # ---- Building cache for Facial 11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-15 17:38:04 | # ---- Building cache for Audio  11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-15 17:38:05 | # ---- Building cache for Word   11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-15 17:38:05 | # ---- file found for Word   11_nidal_0_112_112, prepare json file ---- #
+ 10-15 17:38:05 | # ---- Building cache for Emo    11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-15 17:38:05 | # ---- Building cache for Sem    11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-15 17:38:05 | audio: 82s, pose: 81s, facial: 81s
+ 10-15 17:38:05 | reduce to 81s, ignore 1s
+ 10-15 17:38:05 | pose from frame 0 to 2430, length 128
+ 10-15 17:38:05 | 116 clips is expected with stride 20
+ 10-15 17:38:05 | audio from frame 0 to 1296000, length 68266
+ 10-15 17:38:06 | [34m# ---- Building cache for Pose   11_nidal_0_113_113 ---- #[0m
+ 10-15 17:38:06 | # ---- Building cache for Facial 11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-15 17:38:06 | # ---- Building cache for Audio  11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-15 17:38:07 | # ---- Building cache for Word   11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-15 17:38:07 | # ---- file found for Word   11_nidal_0_113_113, prepare json file ---- #
+ 10-15 17:38:07 | # ---- Building cache for Emo    11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-15 17:38:07 | # ---- Building cache for Sem    11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-15 17:38:07 | audio: 69s, pose: 68s, facial: 68s
+ 10-15 17:38:07 | reduce to 68s, ignore 1s
+ 10-15 17:38:07 | pose from frame 0 to 2040, length 128
+ 10-15 17:38:07 | 96 clips is expected with stride 20
+ 10-15 17:38:07 | audio from frame 0 to 1088000, length 68266
+ 10-15 17:38:07 | [34m# ---- Building cache for Pose   11_nidal_0_114_114 ---- #[0m
+ 10-15 17:38:07 | # ---- Building cache for Facial 11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-15 17:38:07 | # ---- Building cache for Audio  11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-15 17:38:08 | # ---- Building cache for Word   11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-15 17:38:08 | # ---- file found for Word   11_nidal_0_114_114, prepare json file ---- #
+ 10-15 17:38:08 | # ---- Building cache for Emo    11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-15 17:38:08 | # ---- Building cache for Sem    11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-15 17:38:08 | audio: 57s, pose: 56s, facial: 56s
+ 10-15 17:38:08 | reduce to 56s, ignore 1s
+ 10-15 17:38:08 | pose from frame 0 to 1680, length 128
+ 10-15 17:38:08 | 78 clips is expected with stride 20
+ 10-15 17:38:08 | audio from frame 0 to 896000, length 68266
+ 10-15 17:38:08 | [34m# ---- Building cache for Pose   11_nidal_0_115_115 ---- #[0m
+ 10-15 17:38:08 | # ---- Building cache for Facial 11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-15 17:38:08 | # ---- Building cache for Audio  11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-15 17:38:09 | # ---- Building cache for Word   11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-15 17:38:09 | # ---- file found for Word   11_nidal_0_115_115, prepare json file ---- #
+ 10-15 17:38:09 | # ---- Building cache for Emo    11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-15 17:38:09 | # ---- Building cache for Sem    11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-15 17:38:09 | audio: 98s, pose: 97s, facial: 97s
+ 10-15 17:38:09 | reduce to 97s, ignore 1s
+ 10-15 17:38:09 | pose from frame 0 to 2910, length 128
+ 10-15 17:38:09 | 140 clips is expected with stride 20
+ 10-15 17:38:09 | audio from frame 0 to 1552000, length 68266
+ 10-15 17:38:10 | [34m# ---- Building cache for Pose   11_nidal_0_116_116 ---- #[0m
+ 10-15 17:38:10 | # ---- Building cache for Facial 11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-15 17:38:10 | # ---- Building cache for Audio  11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-15 17:38:11 | # ---- Building cache for Word   11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-15 17:38:11 | # ---- file found for Word   11_nidal_0_116_116, prepare json file ---- #
+ 10-15 17:38:11 | # ---- Building cache for Emo    11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-15 17:38:11 | # ---- Building cache for Sem    11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-15 17:38:11 | audio: 109s, pose: 108s, facial: 108s
+ 10-15 17:38:11 | reduce to 108s, ignore 1s
+ 10-15 17:38:11 | pose from frame 0 to 3240, length 128
+ 10-15 17:38:11 | 156 clips is expected with stride 20
+ 10-15 17:38:11 | audio from frame 0 to 1728000, length 68266
+ 10-15 17:38:11 | [34m# ---- Building cache for Pose   11_nidal_0_117_117 ---- #[0m
+ 10-15 17:38:12 | # ---- Building cache for Facial 11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-15 17:38:12 | # ---- Building cache for Audio  11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-15 17:38:12 | # ---- Building cache for Word   11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-15 17:38:12 | # ---- file found for Word   11_nidal_0_117_117, prepare json file ---- #
+ 10-15 17:38:12 | # ---- Building cache for Emo    11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-15 17:38:12 | # ---- Building cache for Sem    11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-15 17:38:12 | audio: 51s, pose: 50s, facial: 50s
+ 10-15 17:38:12 | reduce to 50s, ignore 1s
+ 10-15 17:38:12 | pose from frame 0 to 1500, length 128
+ 10-15 17:38:12 | 69 clips is expected with stride 20
+ 10-15 17:38:12 | audio from frame 0 to 800000, length 68266
+ 10-15 17:38:12 | [34m# ---- Building cache for Pose   11_nidal_0_118_118 ---- #[0m
+ 10-15 17:38:13 | # ---- Building cache for Facial 11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-15 17:38:13 | # ---- Building cache for Audio  11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-15 17:38:13 | # ---- Building cache for Word   11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-15 17:38:13 | # ---- file found for Word   11_nidal_0_118_118, prepare json file ---- #
+ 10-15 17:38:13 | # ---- Building cache for Emo    11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-15 17:38:13 | # ---- Building cache for Sem    11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-15 17:38:13 | audio: 54s, pose: 53s, facial: 53s
+ 10-15 17:38:13 | reduce to 53s, ignore 1s
+ 10-15 17:38:13 | pose from frame 0 to 1590, length 128
+ 10-15 17:38:13 | 74 clips is expected with stride 20
+ 10-15 17:38:13 | audio from frame 0 to 848000, length 68266
+ 10-15 17:38:13 | [34m# ---- Building cache for Pose   11_nidal_0_17_17 ---- #[0m
+ 10-15 17:38:14 | # ---- Building cache for Facial 11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-15 17:38:14 | # ---- Building cache for Audio  11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-15 17:38:15 | # ---- Building cache for Word   11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-15 17:38:15 | # ---- file found for Word   11_nidal_0_17_17, prepare json file ---- #
+ 10-15 17:38:15 | # ---- Building cache for Emo    11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-15 17:38:15 | # ---- Building cache for Sem    11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-15 17:38:15 | audio: 93s, pose: 92s, facial: 92s
+ 10-15 17:38:15 | reduce to 92s, ignore 1s
+ 10-15 17:38:15 | pose from frame 0 to 2760, length 128
+ 10-15 17:38:15 | 132 clips is expected with stride 20
+ 10-15 17:38:15 | audio from frame 0 to 1472000, length 68266
+ 10-15 17:38:15 | [34m# ---- Building cache for Pose   11_nidal_0_18_18 ---- #[0m
+ 10-15 17:38:15 | # ---- Building cache for Facial 11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-15 17:38:15 | # ---- Building cache for Audio  11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-15 17:38:17 | # ---- Building cache for Word   11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-15 17:38:17 | # ---- file found for Word   11_nidal_0_18_18, prepare json file ---- #
+ 10-15 17:38:17 | # ---- Building cache for Emo    11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-15 17:38:17 | # ---- Building cache for Sem    11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-15 17:38:17 | audio: 82s, pose: 81s, facial: 81s
+ 10-15 17:38:17 | reduce to 81s, ignore 1s
+ 10-15 17:38:17 | pose from frame 0 to 2430, length 128
+ 10-15 17:38:17 | 116 clips is expected with stride 20
+ 10-15 17:38:17 | audio from frame 0 to 1296000, length 68266
+ 10-15 17:38:17 | [34m# ---- Building cache for Pose   11_nidal_0_19_19 ---- #[0m
+ 10-15 17:38:17 | # ---- Building cache for Facial 11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-15 17:38:17 | # ---- Building cache for Audio  11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-15 17:38:18 | # ---- Building cache for Word   11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-15 17:38:18 | # ---- file found for Word   11_nidal_0_19_19, prepare json file ---- #
+ 10-15 17:38:18 | # ---- Building cache for Emo    11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-15 17:38:18 | # ---- Building cache for Sem    11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-15 17:38:18 | audio: 96s, pose: 95s, facial: 95s
+ 10-15 17:38:18 | reduce to 95s, ignore 1s
+ 10-15 17:38:18 | pose from frame 0 to 2850, length 128
+ 10-15 17:38:18 | 137 clips is expected with stride 20
+ 10-15 17:38:18 | audio from frame 0 to 1520000, length 68266
+ 10-15 17:38:19 | [34m# ---- Building cache for Pose   11_nidal_0_20_20 ---- #[0m
+ 10-15 17:38:19 | # ---- Building cache for Facial 11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-15 17:38:19 | # ---- Building cache for Audio  11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-15 17:38:20 | # ---- Building cache for Word   11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-15 17:38:20 | # ---- file found for Word   11_nidal_0_20_20, prepare json file ---- #
+ 10-15 17:38:20 | # ---- Building cache for Emo    11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-15 17:38:20 | # ---- Building cache for Sem    11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-15 17:38:20 | audio: 80s, pose: 79s, facial: 79s
+ 10-15 17:38:20 | reduce to 79s, ignore 1s
+ 10-15 17:38:20 | pose from frame 0 to 2370, length 128
+ 10-15 17:38:20 | 113 clips is expected with stride 20
+ 10-15 17:38:20 | audio from frame 0 to 1264000, length 68266
+ 10-15 17:38:20 | [34m# ---- Building cache for Pose   11_nidal_0_21_21 ---- #[0m
+ 10-15 17:38:20 | # ---- Building cache for Facial 11_nidal_0_21_21 and Pose 11_nidal_0_21_21 ---- #
+ 10-15 17:38:20 | # ---- Building cache for Audio  11_nidal_0_21_21 and Pose 11_nidal_0_21_21 ---- #

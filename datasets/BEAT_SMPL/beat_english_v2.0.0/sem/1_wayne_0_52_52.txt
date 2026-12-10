@@ -1,0 +1,5 @@
+01_beat_align	0	0.886	0.886	0.1			
+09_metaphoric_m	0.886	1.702	0.816	0.9	listen	The left hand is raised to the side of the head, near the ear. The hand is cupped with the palm facing the head, as if to catch a sound. The right hand remains relaxed at the side.	This gesture mimes the action of trying to hear something more clearly, directly representing the act of listening or paying close attention to a sound.
+01_beat_align	1.702	35.106	33.404	0.1			
+07_iconic_h	35.106	36.106	1.0	0.7	happy	A symmetrical, bimanual gesture where both hands, held open with palms facing upwards, move slightly up and out from a starting position in front of the chest.	This gesture conveys a sense of openness, positivity, and contentment, metaphorically presenting or offering the feeling of happiness.
+01_beat_align	36.106	42.0	5.894	0.1			

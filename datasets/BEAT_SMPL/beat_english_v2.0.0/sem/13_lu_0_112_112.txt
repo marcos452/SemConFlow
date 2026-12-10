@@ -1,0 +1,31 @@
+01_beat_align	0	9.532	9.532	0.1			
+09_metaphoric_m	9.532	10.532	1.0	0.9	crazy	Both hands are raised symmetrically to approximately waist height, held out to the sides of the body with the elbows bent. The palms are oriented upwards in a presentational or questioning posture.	This gesture is used to present an idea or a situation for consideration, often with a sense of bewilderment, questioning, or disbelief, as if to say "Can you believe this?" It emphasizes the unbelievable or nonsensical nature of the situation being described as "crazy."
+01_beat_align	10.532	12.113	1.581	0.1			
+01_beat_align	12.806	13.276	0.47	0.1			
+01_beat_align	14.276	14.519	0.243	0.1			
+03_deictic_m	14.519	15.243	0.724	0.3	station	Both hands, with palms facing each other and fingers together, start close together in front of the chest and then move horizontally apart to about shoulder-width.	The gesture outlines a flat, wide area, likely representing the platform of a station.
+01_beat_align	15.243	22.5	7.257	0.1			
+09_metaphoric_m	22.5	24.056	1.556	0.9	noisy	The speaker raises both hands symmetrically to chest level with palms facing up and fingers spread. The hands then move slightly inwards towards the center and back outwards in a small, fluid motion, accompanied by a slight shrug.	This gesture emphasizes sincerity, honesty, or the presentation of an undeniable fact. The open, upturned palms convey openness and truthfulness.
+01_beat_align	24.056	26.612	2.556	0.1			
+09_metaphoric_m	26.612	27.285	0.673	0.9	noisy	Both hands are raised symmetrically to shoulder height, positioned out to the sides with elbows bent. The hands, with fingers spread and palms facing forward, move slightly up and outward in a quick, subtle shaking or vibrating motion.	This gesture resembles a shrug of exasperation or confusion, often used to express a sentiment like "What is all this?" or "I don't know what to do about this." In the context of "noisy," it conveys being overwhelmed or perplexed by the sound.
+01_beat_align	27.285	27.46	0.175	0.1			
+01_beat_align	28.46	36.844	8.384	0.1			
+01_beat_align	37.844	37.972	0.128	0.1			
+09_metaphoric_m	37.972	38.639	0.667	0.9	noise	Both hands are raised to the sides of the head, near the ears. The hands are open with fingers spread, palms facing forward. They perform a rapid, symmetrical shaking or vibrating motion.	The gesture represents the concept of loud, overwhelming sound or 'noise' by mimicking the sensation of vibration near the ears.
+01_beat_align	38.639	38.994	0.355	0.1			
+01_beat_align	39.992	43.694	3.702	0.1			
+09_metaphoric_m	43.694	44.694	1.0	0.9	loud	Both hands, with fingers spread and slightly curved, start near the shoulders with palms facing forward. They then move outwards and slightly upwards in a symmetric, expansive motion.	The gesture visually represents sound waves expanding outwards, signifying something is large in volume or making a loud noise.
+01_beat_align	44.694	46.155	1.461	0.1			
+01_beat_align	47.155	50.001	2.846	0.1			
+09_metaphoric_m	50.001	51.001	1.0	0.9	uncomfortable	With both hands open and palms facing forward at shoulder height, the person performs a quick, symmetrical shrug, raising both shoulders up towards the ears.	The gesture expresses a feeling of unease, uncertainty, or awkwardness, physically manifesting the state of being uncomfortable.
+01_beat_align	51.001	55.952	4.951	0.1			
+06_iconic_m	55.952	57.077	1.125	0.6	crawling	With both hands open and palms facing down in front of the body, the speaker performs an alternating forward paddling motion, mimicking the movement of hands while crawling on the ground.	To represent the action of moving on one's hands and knees.
+01_beat_align	57.077	57.186	0.109	0.1			
+06_iconic_m	57.186	58.186	1.0	0.6	thousands	With both hands raised to about shoulder height and held slightly out to the sides, the speaker pushes them forward and slightly down in a quick, symmetrical motion. The hands are open with palms facing forward.	The gesture emphasizes the large quantity implied by the word 'thousands,' conveying a sense of scale and magnitude.
+01_beat_align	58.186	61.193	3.007	0.1			
+03_deictic_m	61.193	62.369	1.176	0.3	Ascension	The right hand, with an open palm and fingers spread, moves smoothly upward from chest level to a position above the head. The left hand remains lower, near the chest, also with an open palm.	This gesture visually depicts the act of rising or moving to a higher position, directly illustrating the literal meaning of the word 'ascension'.
+01_beat_align	62.369	64.094	1.725	0.1			
+09_metaphoric_m	64.094	65.094	1.0	0.9	extremely	The right hand, held in a relaxed, slightly cupped shape with the palm facing up and slightly inward, performs a small, quick outward flick from the wrist at waist level to the right of the body. The left hand remains stationary near the hip.	The gesture serves to add emphasis to the word, marking it as significant in the utterance.
+01_beat_align	65.094	67.256	2.162	0.1			
+01_beat_align	68.256	68.955	0.699	0.1			
+09_metaphoric_m	68.955	69.955	1.0	0.9	uncomfortable		

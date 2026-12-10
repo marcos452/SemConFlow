@@ -1,0 +1,8 @@
+01_beat_align	0	26.369	26.369	0.1			
+04_deictic_h	26.369	26.952	0.583	0.4	I	The right hand, with what appears to be an extended index finger, moves from a lower position upwards and inwards to point at the center of the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	26.952	31.66	4.708	0.1			
+01_beat_align	32.619	43.85	11.231	0.1			
+06_iconic_m	43.85	44.85	1.0	0.6	cried	Both hands are raised symmetrically to the face, near the eyes. The hands are slightly cupped with palms facing inwards, and they perform a small, repetitive rubbing or dabbing motion as the head tilts slightly forward.	The gesture pantomimes the act of wiping tears from one's eyes, directly representing the act of crying and conveying sadness or distress.
+01_beat_align	44.85	51.428	6.578	0.1			
+04_deictic_h	51.428	52.16	0.732	0.4	my	A two-handed, symmetrical gesture where both open hands, with palms facing inward, move from in front of the body to touch the chest.	The gesture indicates possession or self-reference, pointing to the speaker themselves.
+01_beat_align	52.16	70.056	17.896	0.1			

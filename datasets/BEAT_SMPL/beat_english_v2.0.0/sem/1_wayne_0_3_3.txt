@@ -1,0 +1,21 @@
+01_beat_align	0	1.702	1.702	0.1			
+09_metaphoric_m	1.702	2.473	0.771	0.9	5	Both hands, with palms facing inward, move from a position slightly in front of the body to touch the upper chest.	The gesture indicates self-reference, corresponding to the possessive pronoun 'my'.
+01_beat_align	2.473	13.306	10.833	0.1			
+09_metaphoric_m	13.306	13.91	0.604	0.9	I think	The right hand, with the index finger extended and pointing upwards, moves from the chest area to tap the right temple. The left hand remains relatively still near the chest.	This gesture indicates the act of thinking, cognition, or having an idea by pointing to the head, the location associated with the mind.
+01_beat_align	13.91	17.431	3.521	0.1			
+04_deictic_h	17.431	17.702	0.271	0.4	Never	The right hand, held open with the palm facing forward, makes a single, sharp, horizontal sweeping motion from left to right across the front of the body at shoulder height. This is accompanied by a side-to-side headshake.	This gesture is a strong form of negation, indicating refusal, prohibition, or denial, equivalent to saying 'no' or 'never'.
+09_metaphoric_m	2.886	3.452	0.566	0.9	I	Both hands are brought together and held stationary in front of the lower chest. The fingers are slightly curled, with the fingertips of both hands pointing towards each other.	This gesture indicates the speaker, referring to oneself.
+01_beat_align	17.702	24.223	6.521	0.1			
+01_beat_align	24.849	35.388	10.539	0.1			
+03_deictic_m	35.388	35.722	0.334	0.3	I	The right hand, with the index finger extended, moves from a position slightly away from the body to tap or point at the center of the chest. The left hand is held stationary near the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	35.722	47.327	11.605	0.1			
+01_beat_align	48.832	54.348	5.516	0.1			
+01_beat_align	56.952	60.041	3.089	0.1			
+06_iconic_m	60.041	60.806	0.765	0.6	seen	The right hand, with the index and middle fingers extended in a 'V' shape and palm facing down, starts near the right eye and moves forward and away from the face. The left hand remains relatively still near the waist.	This gesture represents the act of seeing, with the two fingers symbolizing the eyes and the forward motion indicating the line of sight.
+01_beat_align	60.806	61.461	0.655	0.1			
+09_metaphoric_m	61.461	62.461	1.0	0.9	background	This is a two-handed symmetrical gesture. Both hands, held in a relaxed, slightly cupped shape with palms facing inwards, start in front of the chest and sweep outwards and backwards to the sides of the body.	The gesture visually represents the concept of a 'background' by delineating a space behind or to the side of the main area of focus, as if pushing something into that less prominent space.
+01_beat_align	62.461	69.286	6.825	0.1			
+03_deictic_m	69.286	70.202	0.916	0.3	my	The speaker brings their right hand, with a flat palm facing their body, to tap their own chest. The left hand makes a similar, smaller gesture towards the chest simultaneously.	The gesture indicates self-reference, corresponding directly to the word 'my' and signifying possession or personal identity.
+01_beat_align	70.202	70.848	0.646	0.1			
+08_metaphoric_l	70.848	72.014	1.166	0.8	others	The speaker performs a gesture with their right hand. Starting near their right hip with a relaxed, pointing handshape and palm facing down, they make a short, quick sweep to the right and slightly forward.	The gesture points away from the speaker to an abstract location, indicating the group of 'others' being referred to.
+01_beat_align	72.014	72.852	0.838	0.1			

@@ -1,0 +1,4 @@
+01_beat_align	0	6.541	6.541	0.1			
+01_beat_align	7.931	43.014	35.083	0.1			
+07_iconic_h	43.014	44.511	1.497	0.7	dragged	Both hands are raised to the upper chest with palms facing each other and fingers curled. The right hand then moves horizontally from left to right across the chest, while the left hand makes a smaller, similar motion, creating a pulling or dragging action.	The gesture visually represents the action of pulling or dragging something across a surface.
+01_beat_align	44.511	45	0.489	0.1			

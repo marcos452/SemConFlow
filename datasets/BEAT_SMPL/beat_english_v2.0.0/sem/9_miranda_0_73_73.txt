@@ -1,0 +1,4 @@
+01_beat_align	0	20.784	20.784	0.1			
+09_metaphoric_m	16.894	17.894	1.0	0.9	really	A two-handed symmetrical gesture where both open hands, with palms facing forward and fingers spread, are held up around shoulder height. The hands execute a quick, small outward and inward flicking or shaking motion.	This gesture adds emphasis, suggesting that the action is lighthearted, casual, and done solely for enjoyment.
+01_beat_align	21.784	29.034	7.25	0.1			
+01_beat_align	29.702	43	13.298	0.1			

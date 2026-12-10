@@ -1,0 +1,7 @@
+01_beat_align	0	4.164	4.164	0.1			
+07_iconic_h	4.164	5.164	1.0	0.7	most	Both hands are raised symmetrically to shoulder height, positioned out to the sides. The palms face forward with the fingers spread. The hands make a slight upward and outward movement.	This gesture visually emphasizes the superlative nature of the word 'most', metaphorically presenting a large quantity or an all-encompassing concept.
+01_beat_align	5.164	6.683	1.519	0.1			
+01_beat_align	8.369	11.847	3.478	0.1			
+07_iconic_h	11.847	12.847	1.0	0.7	30	The right hand, held up at shoulder height with the palm facing forward, performs a short, quick downward flick. The left hand remains stationary near the chest.	The gesture serves to add emphasis to the number being stated, marking it as a significant quantity.
+01_beat_align	12.847	21.609	8.762	0.1			
+01_beat_align	23.514	38.0	14.486	0.1			

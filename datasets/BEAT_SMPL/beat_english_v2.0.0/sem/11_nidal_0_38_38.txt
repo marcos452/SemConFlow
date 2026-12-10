@@ -1,0 +1,5 @@
+01_beat_align	0	48.082	48.082	0.1			
+06_iconic_m	48.082	49.452	1.37	0.6	huge	A symmetrical two-handed gesture where the hands start near the hips and move outwards and slightly upwards in a smooth, expansive arc, as if outlining the sides of a very large object in front of the body.	The gesture visually represents and emphasizes the concept of large size, great extent, or significant magnitude.
+01_beat_align	49.452	75.389	25.937	0.1			
+01_beat_align	76.598	80.285	3.687	0.1			
+01_beat_align	81.764	84.0	2.236	0.1			

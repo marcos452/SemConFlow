@@ -1,0 +1,31 @@
+01_beat_align	0	11.702	11.702	0.1			
+09_metaphoric_m	11.702	12.869	1.167	0.9	answer	Both hands are held up in front of the chest, with palms facing each other. They then move slowly and smoothly apart horizontally.	This gesture metaphorically represents the concept of slowness or drawing something out over time, mirroring the word being spoken.
+01_beat_align	12.869	14.785	1.916	0.1			
+01_beat_align	15.827	16.535	0.708	0.1			
+04_deictic_h	16.535	16.994	0.459	0.4	slowly	The left hand, with a flat palm facing downwards, moves slowly and deliberately in a horizontal path from left to right across the front of the body at waist level. The right hand remains stationary at the side.	To indicate that something is happening or should be done at a slow pace.
+01_beat_align	16.994	20.035	3.041	0.1			
+04_deictic_h	20.035	20.785	0.75	0.4	but	The right hand, held in a relaxed shape with the index finger slightly extended, makes a short, sharp jab forward and to the left from a starting position near the right hip. The palm is oriented towards the left. The left hand remains still by the side.	This gesture serves as an emphasis marker, highlighting the contrast or opposition introduced by the word "but." It draws attention to the following point.
+01_beat_align	20.785	27.369	6.584	0.1			
+04_deictic_h	27.369	27.994	0.625	0.4	you	The right hand, with the index finger extended in a pointing gesture and the palm facing down, moves forward from the chest to point directly at the listener. The left hand remains relatively still near the chest.	To indicate or single out the person being addressed (the listener).
+01_beat_align	27.994	32.952	4.958	0.1			
+04_deictic_h	32.952	33.827	0.875	0.4	that	The left hand, with the index finger extended in a pointing shape and the palm oriented downwards, makes a short, definitive pointing motion forward and to the left from a starting position near the center of the body. The right hand remains relatively still near the right hip.	This is a pointing gesture used to indicate or single out a specific object, person, or location being referred to by the word "that". It serves to direct the listener's attention.
+01_beat_align	33.827	34.764	0.937	0.1			
+07_iconic_h	34.764	36.035	1.271	0.7	anyone	Both hands, with palms facing up and slightly inward, start close together in front of the upper abdomen and sweep outwards and slightly upwards in a symmetric arc.	The gesture visually represents the concept of inclusiveness or generality, encompassing a wide, non-specific group of people, which aligns with the meaning of 'anyone'.
+01_beat_align	36.035	36.723	0.688	0.1			
+01_beat_align	37.785	40.098	2.313	0.1			
+07_iconic_h	40.098	41.035	0.937	0.7	large	A two-handed symmetrical gesture where both hands, with fingers curved as if holding a large ball, start close together in front of the chest and move outwards in a wide arc, outlining a large, round shape.	To indicate something of great size, volume, or extent.
+01_beat_align	41.035	41.889	0.854	0.1			
+08_metaphoric_l	41.889	42.869	0.98	0.8	far	A one-handed gesture is performed with the right hand. Starting from a resting position near the waist, the right hand, with the index finger extended, moves up to tap the side of the head at the temple. The left hand remains stationary.	This gesture points to the head, the metaphorical location of the mind, to signify the cognitive process of understanding or grasping a concept.
+01_beat_align	42.869	47.535	4.666	0.1			
+08_metaphoric_l	47.535	48.327	0.792	0.8	understand	The right hand, with the index finger extended and other fingers curled, moves up to the right temple. The index finger points directly at the temple with the palm facing inwards towards the head, while the left hand remains stationary near the waist.	The gesture indicates thinking, knowledge, or comprehension by pointing to the head, the metaphorical location of the mind.
+01_beat_align	48.327	50.785	2.458	0.1			
+08_metaphoric_l	50.785	52.369	1.584	0.8	their	Both hands, with palms facing up and fingers spread, move symmetrically outwards and slightly upwards from the chest area in an open, presenting motion.	The gesture indicates a general, non-specific group of people or a conceptual space belonging to them, presenting this abstract idea for consideration.
+01_beat_align	52.369	55.452	3.083	0.1			
+03_deictic_m	55.452	56.556	1.104	0.3	helpful	The right hand is formed into a thumbs-up shape, with the palm oriented towards the body. The hand moves slightly upwards and forwards from the side of the body to the front of the right chest. The left hand remains stationary at the side.	This is a conventional thumbs-up gesture, indicating positivity, approval, or agreement. It reinforces the positive connotation of the word 'helpful'.
+01_beat_align	56.556	62.556	6.0	0.1			
+09_metaphoric_m	62.556	63.619	1.063	0.9	draining	A one-handed gesture performed with the right hand. The hand is shaped as if holding a cup or container, held near the right hip with the palm facing downwards. The hand then tips forward and down, rotating at the wrist in a pouring motion.	This gesture mimes the action of pouring something out of a container, visually representing the act of draining.
+01_beat_align	63.619	64.223	0.604	0.1			
+04_deictic_h	64.223	64.931	0.708	0.4	he	The left hand, in a relaxed and slightly open shape, moves from the side of the body slightly forward and to the left in a small outward motion.	To refer to a third person who is not present, indicating their location in the conversational space.
+01_beat_align	64.931	66.202	1.271	0.1			
+07_iconic_h	66.202	67.535	1.333	0.7	before	Both hands are held up in front of the chest, palms facing each other with fingers extended. They make a small, repeated motion of moving slightly apart and then back together, as if outlining the edges of a flat, rectangular object.	The gesture represents a piece of paper or a stack of papers, physically illustrating the object being mentioned.
+01_beat_align	67.535	75.0	7.465	0.1			

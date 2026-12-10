@@ -1,0 +1,6 @@
+01_beat_align	0	4.181	4.181	0.1			
+09_metaphoric_m	4.181	5.409	1.228	0.9	friendly	Both hands are brought together symmetrically in front of the chest. The palms face each other, and the fingers gently interlock or overlap as the hands meet.	This gesture metaphorically represents coming together, unity, or a positive connection, reinforcing the idea of being welcoming and amicable.
+01_beat_align	5.409	14.858	9.449	0.1			
+01_beat_align	15.639	36.999	21.36	0.1			
+06_iconic_m	36.999	37.999	1.0	0.6	anger	The right hand is clenched into a fist and raised to shoulder level in front of the body, with the palm facing inward. The fist is then shaken back and forth, while the left arm remains at the side.	This gesture is a conventional expression of anger, frustration, or a threat. Shaking a clenched fist often signifies a strong negative emotion and can be interpreted as a sign of aggression or defiance.
+01_beat_align	37.999	48.0	10.001	0.1			

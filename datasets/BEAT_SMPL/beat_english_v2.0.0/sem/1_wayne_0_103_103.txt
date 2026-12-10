@@ -1,0 +1,13 @@
+01_beat_align	0	12.681	12.681	0.1			
+01_beat_align	13.794	19.973	6.179	0.1			
+06_iconic_m	19.973	21.523	1.55	0.6	across	The right hand, with the index finger extended in a pointing shape and the palm facing down, moves horizontally from the right side of the body to the left, tracing a line in the space in front of the speaker. The left hand remains relatively still.	This gesture visually represents the concept of moving from one side to another, illustrating the path of movement across a space like a road.
+01_beat_align	21.523	35.785	14.262	0.1			
+06_iconic_m	35.785	38.119	2.334	0.6			
+01_beat_align	38.119	51.794	13.675	0.1			
+01_beat_align	53.285	54.327	1.042	0.1			
+09_metaphoric_m	54.327	55.327	1.0	0.9	nervous	Both hands are brought together in front of the lower torso, where they engage in a repetitive wringing or rubbing motion against each other.	This gesture is a common non-verbal indicator of anxiety, stress, or nervousness, often performed as a self-soothing action.
+01_beat_align	55.327	57.202	1.875	0.1			
+06_iconic_m	57.202	58.509	1.307	0.6	ignored	Both hands are raised symmetrically to shoulder height in front of the body. The hands are open with fingers spread, and the palms face forward, away from the speaker, in a static, warding-off pose.	This is a conventional gesture universally understood to mean "stop," "halt," or "stay back." It functions as a command to cease an action or movement.
+01_beat_align	58.509	58.689	0.18	0.1			
+09_metaphoric_m	58.689	59.689	1.0	0.9	stop	A symmetric two-handed gesture where both hands are raised to shoulder level in front of the body. The hands are open with fingers spread, and the palms face forward, away from the body.	This gesture is a conventional emblem used to command someone to halt, cease an action, or wait.
+01_beat_align	59.689	69.0	9.311	0.1			

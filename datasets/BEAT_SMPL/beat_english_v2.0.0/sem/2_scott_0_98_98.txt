@@ -1,0 +1,14 @@
+01_beat_align	0	8.216	8.216	0.1			
+05_iconic_l	8.216	9.216	1.0	0.5	went	The right hand, with the index finger extended and pointing forward, moves from near the right side of the chest forward and slightly to the right in a smooth arc. The left hand remains relatively still at the side.	This gesture visually represents the action of moving or traveling from one point to another, away from the speaker, illustrating the concept of 'going'.
+01_beat_align	9.216	14.736	5.52	0.1			
+01_beat_align	15.736	17.734	1.998	0.1			
+06_iconic_m	17.734	18.734	1.0	0.6	surprised	Both hands are raised symmetrically in a quick, outward and upward motion to shoulder level. The hands are open with the palms facing forward.	The gesture emphasizes the feeling of surprise or astonishment, as if being taken aback by unexpected information.
+01_beat_align	18.734	18.854	0.12	0.1			
+08_metaphoric_l	18.854	19.854	1.0	0.8	all	This is a two-handed gesture. Both hands, with palms facing upwards, move from the center of the body outwards and slightly downwards in a broad, sweeping arc. The right hand starts closer to the chest and has a more pronounced movement than the left.	The gesture visually represents the concept of inclusiveness, totality, or a collective group, encompassing everything in the space defined by the hand movement.
+01_beat_align	19.854	20.264	0.41	0.1			
+08_metaphoric_l	20.264	21.264	1.0	0.8	far	A right-handed gesture where the arm, initially bent at the elbow, extends forward and away from the body. The hand is shaped as if pointing with the index finger, indicating a location distant from the speaker.	This gesture visually represents the concept of distance, pointing towards a location that is far away.
+01_beat_align	21.264	33.721	12.457	0.1			
+07_iconic_h	33.721	34.721	1.0	0.7	huge	A two-handed symmetric gesture where both arms are raised to shoulder level and spread wide apart, with open hands and palms facing forward. The hands move outwards from the body, creating a large space between them to illustrate a significant size.	The gesture visually represents something of great size, scale, or magnitude.
+01_beat_align	34.721	34.871	0.15	0.1			
+06_iconic_m	34.871	35.871	1.0	0.6	happen	Both hands are raised symmetrically from around waist level to shoulder height, moving upwards and outwards. The palms face upwards with the fingers open.	The gesture visually represents something coming into being, being presented, or questioning 'what is happening?' It signifies an event unfolding or an idea being offered.
+01_beat_align	35.871	43.0	7.129	0.1			

@@ -1,0 +1,17 @@
+01_beat_align	0	3.431	3.431	0.1			
+04_deictic_h	3.431	4.494	1.063	0.4	my	Both hands, with open palms facing inward and fingers pointing upward, move symmetrically from a position slightly away from the body to touch the upper chest.	The gesture indicates self-reference or possession, pointing to the speaker to emphasize 'me' or 'my'.
+01_beat_align	4.494	20.79	16.296	0.1			
+09_metaphoric_m	20.79	21.889	1.099	0.9	probably	A symmetric, two-handed gesture where both hands, with palms facing upwards, are raised slightly up and out from the sides of the body in a small shrug-like motion.	This gesture, a form of a shrug, indicates uncertainty, speculation, or a lack of definite knowledge, which aligns with the word 'probably'.
+01_beat_align	21.889	26.728	4.839	0.1			
+06_iconic_m	26.728	27.764	1.036	0.6	walking	The entire body engages in a simulated walking motion. The legs move in an alternating stepping pattern, with one leg moving forward while the other is back. Simultaneously, the arms swing in opposition to the legs, with the right arm moving forward with the left leg, and the left arm moving forward with the right leg. The hands are in a relaxed shape with palms facing inward.	The gesture directly represents the physical act of walking.
+01_beat_align	27.764	34.081	6.317	0.1			
+09_metaphoric_m	34.081	34.764	0.683	0.9	Why	The right hand, with fingers spread and palm facing upwards, moves from the side of the body slightly upwards and forwards. The left hand remains relatively still at the side.	This gesture indicates a question, expressing confusion or a request for an explanation, synonymous with asking 'why?' or 'what?'.
+01_beat_align	34.764	37.661	2.897	0.1			
+04_deictic_h	37.661	39.869	2.208	0.4	I	Both hands, with palms facing inward, move symmetrically from the sides towards the center of the chest.	The gesture indicates the speaker, reinforcing the pronoun 'I'.
+01_beat_align	39.869	57.327	17.458	0.1			
+09_metaphoric_m	57.327	58.285	0.958	0.9	feelings	Both hands, with fingers slightly spread and curled and palms facing the chest, move symmetrically inwards and upwards to touch the upper chest area.	This gesture points to the chest, the metaphorical location of emotions, to signify something internal, personal, or related to one's emotional state.
+01_beat_align	58.285	59.199	0.914	0.1			
+09_metaphoric_m	59.199	60.199	1.0	0.9	alas	A symmetrical gesture where both hands, with palms facing upwards, are raised slightly outwards from the sides of the body in a shrugging motion.	This gesture expresses resignation, regret, or helplessness, reinforcing the sentiment of the word 'alas'.
+01_beat_align	60.199	64.4	4.201	0.1			
+09_metaphoric_m	64.4	65.264	0.864	0.9	Awful	A bimanual and symmetrical gesture where both open hands, with palms facing upwards and outwards, start in front of the lower chest and push outwards and slightly downwards to the sides, as if pushing something unpleasant away.	This gesture conveys a strong sense of negativity, disgust, or rejection, physically representing the act of pushing away something undesirable.
+01_beat_align	65.264	75	9.736	0.1			

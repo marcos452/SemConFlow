@@ -1,0 +1,8 @@
+01_beat_align	0	4.779	4.779	0.1			
+01_beat_align	31.681	32.26	0.579	0.1			
+10_metaphoric_h	32.26	33.514	1.254	1.0	all	The left hand, with an open palm and spread fingers facing downwards, makes a large, sweeping arc from left to right in front of the body, moving from shoulder height down to waist level. The right hand remains stationary at the side.	This sweeping gesture visually represents the concept of inclusiveness, totality, or a wide range, encompassing everything within the space it covers.
+01_beat_align	33.514	33.806	0.292	0.1			
+10_metaphoric_h	41.78	42.618	0.838	1.0	almost	A one-handed gesture is performed with the right hand. Starting from a relaxed position at the side, the right hand, with a slightly cupped shape and palm facing inwards, moves quickly upwards and towards the center of the chest, stopping just short of touching it.	This gesture visually represents the concept of nearness or being very close to something without quite reaching it, thereby illustrating the meaning of 'almost'.
+01_beat_align	41.827	44.619	2.792	0.1			
+01_beat_align	53.306	54.047	0.741	0.1			
+01_beat_align	54.827	56.926	2.099	0.1			

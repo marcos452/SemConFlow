@@ -1,0 +1,8 @@
+01_beat_align	0	7.202	7.202	0.1			
+01_beat_align	8.139	16.681	8.542	0.1			
+07_iconic_h	16.681	17.994	1.313	0.7	comfort	Both hands, with palms facing inwards, move symmetrically from the sides towards the center of the chest in a gathering or embracing motion.	The gesture of bringing something towards the chest metaphorically represents embracing or internalizing the feeling of comfort.
+01_beat_align	17.994	24.639	6.645	0.1			
+06_iconic_m	24.639	26.535	1.896	0.6	ugly	Both hands are raised symmetrically in front of the face, palms facing inwards. The fingers are spread and slightly bent into a claw-like shape. The hands move inwards towards the face and then slightly recoil, with a tensing motion in the fingers.	The gesture expresses a strong sense of self-disgust, revulsion, or shame about one's appearance, as if wanting to hide or recoil from one's own face.
+01_beat_align	26.535	30.926	4.391	0.1			
+04_deictic_h	30.926	32.41	1.484	0.4	no	A symmetrical two-handed gesture where the forearms are crossed in front of the upper chest. The hands, in a relatively closed shape, perform a slight, repetitive up-and-down movement.	This gesture signifies negation, refusal, or disagreement, creating a metaphorical barrier to reinforce the verbal 'no'.
+01_beat_align	32.41	77.0	44.59	0.1			

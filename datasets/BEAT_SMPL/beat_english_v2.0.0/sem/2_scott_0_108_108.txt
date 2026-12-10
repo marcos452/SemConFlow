@@ -1,0 +1,6 @@
+01_beat_align	0	13.21	13.21	0.1			
+07_iconic_h	13.21	13.931	0.721	0.7	picture	The right hand is raised to shoulder level, with the index finger and thumb extended to form an 'L' shape, creating a frame. The palm faces forward, and the hand is held stationary. The left hand remains resting at the side.	The gesture visually represents the shape of a picture or a frame, reinforcing the word being spoken.
+01_beat_align	13.931	24.889	10.958	0.1			
+01_beat_align	25.765	44.29	18.525	0.1			
+10_metaphoric_h	44.29	45.035	0.745	1.0	everyone	A two-handed symmetrical gesture where both hands, with palms facing forward and fingers spread, start near the shoulders and sweep outwards and slightly downwards in a broad arc.	To indicate a large, inclusive group of people, encompassing all individuals present or being referred to.
+01_beat_align	45.035	47.0	1.965	0.1			

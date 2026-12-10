@@ -1,0 +1,3 @@
+01_beat_align	0	34.535	34.535	0.1			
+05_iconic_l	34.535	35.494	0.959	0.5	back	The speaker makes a right-handed gesture, pointing with the index finger over the right shoulder in a quick backward motion. The palm is oriented towards the left, and the gesture takes place at shoulder level.	The gesture indicates the direction 'back' or 'behind' relative to the speaker.
+01_beat_align	35.494	48.0	12.506	0.1			

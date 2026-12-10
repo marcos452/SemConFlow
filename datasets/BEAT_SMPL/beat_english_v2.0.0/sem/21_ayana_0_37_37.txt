@@ -1,0 +1,15 @@
+01_beat_align	0	2.594	2.594	0.1			
+07_iconic_h	2.594	3.594	1.0	0.7	one	The right hand is raised to shoulder height with the index finger pointing up and the palm facing forward, while the other fingers are closed. The hand is held in this position to emphasize the number. The left hand is held lower, around chest level, with a relaxed, slightly open posture.	The gesture represents the number one, emphasizing singularity.
+01_beat_align	3.594	14.114	10.52	0.1			
+07_iconic_h	14.114	15.114	1.0	0.7	first	The right hand is raised to head height, with the index finger extended upwards and the palm facing inward, while the other fingers are closed. The left hand remains at the side.	The gesture represents the number one, corresponding to the word 'first' and indicating the beginning of a list or the first point in an argument.
+01_beat_align	15.114	16.579	1.465	0.1			
+01_beat_align	17.579	20.33	2.751	0.1			
+07_iconic_h	20.33	21.33	1.0	0.7	five	The right hand is raised to shoulder level, to the right of the head. The hand is open with all five fingers extended and spread apart, and the palm faces forward. The gesture is held statically.	The gesture represents the quantity five by displaying five fingers.
+01_beat_align	21.33	21.653	0.323	0.1			
+07_iconic_h	21.653	22.744	1.091	0.7	Second	Both hands are raised symmetrically to about chest height, with palms facing upwards and slightly inwards. The hands then move slightly up and outwards in a small, presenting motion.	The gesture is used for enumeration, introducing the second point in a list.
+01_beat_align	22.744	25.627	2.883	0.1			
+07_iconic_h	25.627	26.627	1.0	0.7	five	The right hand, initially with fingers slightly curled, moves forward and upward in front of the right chest. It opens into a flat hand with all five fingers extended and spread apart. The palm faces forward towards the viewer, and the fingers point upwards.	The gesture visually represents the number five, emphasizing the quantity being discussed.
+01_beat_align	26.627	43.946	17.319	0.1			
+01_beat_align	45.369	47.402	2.033	0.1			
+07_iconic_h	47.402	48.827	1.425	0.7	40	Both hands, with palms facing up and fingers slightly spread, start near the chest and move slightly upwards and outwards in a symmetrical motion.	The gesture presents or offers a concept, in this case, emphasizing a minimum value or a baseline amount.
+01_beat_align	48.827	55.0	6.173	0.1			

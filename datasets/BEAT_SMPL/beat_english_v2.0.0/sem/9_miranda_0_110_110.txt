@@ -1,0 +1,14 @@
+01_beat_align	0	2.17	2.17	0.1			
+04_deictic_h	2.17	3.17	1.0	0.4	I	The right hand moves from a resting position up to the center of the chest, pointing towards the speaker's own body.	This gesture indicates self-reference, identifying the speaker.
+01_beat_align	3.17	4.91	1.74	0.1			
+01_beat_align	6.052	6.337	0.285	0.1			
+06_iconic_m	6.337	7.077	0.74	0.6	huge	A symmetrical, two-handed gesture where both hands, with fingers spread and palms facing each other, start in front of the chest and move outwards and slightly upwards, away from the body.	The gesture illustrates the concept of largeness, size, or great magnitude, visually outlining a large space or object.
+07_iconic_h	7.035	7.91	0.875	0.7	drop	Both hands, held with palms facing downwards at shoulder height, move downwards simultaneously and quickly.	The gesture illustrates the physical action of dropping or releasing something, letting it fall downwards.
+01_beat_align	7.077	15.812	8.735	0.1			
+01_beat_align	17.098	17.229	0.131	0.1			
+07_iconic_h	17.229	17.848	0.619	0.7	drop	Both hands, held with fingers loosely curled, start near the shoulders and then move sharply downwards and slightly outwards to about waist level in a symmetric motion.	The gesture visually represents the action of dropping or letting something fall.
+01_beat_align	17.848	19.753	1.905	0.1			
+06_iconic_m	19.753	20.753	1.0	0.6	look	The speaker uses both hands symmetrically. Starting with open palms facing upwards near the chest, they push both hands forward and slightly outward in a presenting motion.	The gesture directs the listener's attention forward, as if presenting something to be looked at, meaning 'look at this' or 'here is what I'm talking about'.
+01_beat_align	20.753	27.327	6.574	0.1			
+09_metaphoric_m	27.327	28.968	1.641	0.9	feeling	Both hands, with palms facing upwards and slightly cupped, move symmetrically from the lower abdomen up to the stomach area in a gentle lifting motion.	The gesture indicates an internal, visceral sensation located in the stomach or gut area, often associated with emotions or 'gut feelings'.
+01_beat_align	28.968	43	14.032	0.1			

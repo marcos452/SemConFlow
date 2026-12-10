@@ -1,0 +1,10 @@
+01_beat_align	0	1.083	1.083	0.1			
+07_iconic_h	1.083	2.056	0.973	0.7	one	A right-handed gesture where the hand is raised to shoulder height. The index finger is extended upwards while the other fingers are curled into the palm, with the thumb resting over them. The palm faces forward.	This gesture represents the number one or a single unit.
+01_beat_align	2.056	2.65	0.594	0.1			
+09_metaphoric_m	2.65	3.65	1.0	0.9	never	The right hand is raised to the side of the head with an open palm, fingers together, and facing forward. The hand then performs a quick side-to-side shaking motion. The left hand remains resting on the hip.	This is a conventional gesture of negation, denial, or refusal, strongly reinforcing the negative meaning of the word.
+01_beat_align	3.65	5.742	2.092	0.1			
+07_iconic_h	5.742	6.742	1.0	0.7	listen	The right hand is raised to the side of the head, with the palm cupped and facing the right ear, as if to funnel sound or indicate the act of hearing.	This gesture directly represents the act of listening, paying attention to a sound, or trying to hear something more clearly.
+01_beat_align	6.742	16.605	9.863	0.1			
+01_beat_align	17.605	34.17	16.565	0.1			
+01_beat_align	35.17	39.275	4.105	0.1			
+01_beat_align	40.66	45.0	4.34	0.1			

@@ -1,0 +1,6 @@
+01_beat_align	0	8.952	8.952	0.1			
+09_metaphoric_m	8.952	10.248	1.296	0.9	yes	The figure performs a single, sharp head nod, tilting the head down and then back up. The hands remain stationary at the sides.	This is a conventional gesture for affirmation or agreement, reinforcing the spoken word.
+01_beat_align	10.248	42.16	31.912	0.1			
+05_iconic_l	42.16	43.494	1.334	0.5	catches	Both hands, with fingers curled into a claw-like shape and palms facing each other, move quickly and symmetrically inwards in front of the upper chest, as if grabbing or catching something.	The gesture visually represents the action of being caught or grabbed, emphasizing the word's literal meaning.
+01_beat_align	43.494	50.577	7.083	0.1			
+01_beat_align	52.119	66.0	13.881	0.1			

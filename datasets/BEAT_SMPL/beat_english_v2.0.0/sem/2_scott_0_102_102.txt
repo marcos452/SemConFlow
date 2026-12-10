@@ -1,0 +1,10 @@
+01_beat_align	0	9.417	9.417	0.1			
+05_iconic_l	9.417	10.139	0.722	0.5	decided	The right hand, with the palm facing down, makes a short, sharp downward and slightly forward chopping or placing motion at waist level. The left hand remains still at the side.	This gesture emphasizes the finality and firmness of the decision, as if metaphorically putting the matter to rest or setting it in stone.
+01_beat_align	10.139	10.699	0.56	0.1			
+06_iconic_m	10.699	11.699	1.0	0.6	scare	Both hands are raised to shoulder height, held close to the body. The hands are open with fingers spread and slightly curled, resembling claws, with the palms facing forward. They then thrust forward and slightly outward in a quick, sharp motion.	This gesture pantomimes the action of startling or frightening someone, like a monster jumping out.
+01_beat_align	11.699	16.73	5.031	0.1			
+05_iconic_l	16.73	17.73	1.0	0.5	freaking	With both hands moving symmetrically, the speaker performs a quick, sharp upward and outward flick. The hands, with fingers spread, start near the waist and end at shoulder height, with palms facing forward.	This gesture adds strong emphasis and a sense of exasperation or frustration to the word, intensifying its meaning.
+01_beat_align	17.73	27.556	9.826	0.1			
+01_beat_align	29.71	46.323	16.613	0.1			
+09_metaphoric_m	46.323	47.323	1.0	0.9	but	The speaker performs a small, quick push forward and slightly downward with their right open hand, palm facing forward, in front of their chest.	The gesture acts as a rhythmic beat to emphasize the introduction of a contrasting point or a turn in the discourse.
+01_beat_align	47.323	51.0	3.677	0.1			

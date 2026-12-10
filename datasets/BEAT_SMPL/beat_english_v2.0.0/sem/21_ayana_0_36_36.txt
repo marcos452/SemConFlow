@@ -1,0 +1,8 @@
+01_beat_align	0	4.285	4.285	0.1			
+07_iconic_h	4.285	5.534	1.249	0.7	biggest	Both hands are raised to shoulder height with fingers spread. They move symmetrically outwards and slightly upwards in a large, expansive arc, as if outlining a large object in front of the body.	To emphasize the large size or scale of something.
+01_beat_align	5.534	12.658	7.124	0.1			
+07_iconic_h	12.658	13.658	1.0	0.7	walk	This is a full-body gesture. The arms, with relaxed hands and palms facing inwards, swing alternately back and forth from the shoulders. Simultaneously, the legs move in a reciprocal stepping motion, mimicking a walking gait.	The gesture physically represents the action of walking.
+01_beat_align	13.658	14.863	1.205	0.1			
+01_beat_align	15.863	42.45	26.587	0.1			
+07_iconic_h	42.45	43.785	1.335	0.7	show	Both hands, with palms facing up, start near the center of the body and sweep outwards and slightly upwards in a symmetrical, presenting motion.	To present or indicate a general area or environment, inviting the audience to look at what is being offered or displayed.
+01_beat_align	43.785	45.0	1.215	0.1			

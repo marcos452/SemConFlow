@@ -1,0 +1,7 @@
+01_beat_align	0	2.31	2.31	0.1			
+04_deictic_h	2.31	3.31	1.0	0.4	l	The left hand starts near the left shoulder, moves straight up, and then makes a sharp turn to the right, tracing the shape of the letter 'L' in the air in front of the body. The right hand remains relaxed at the side.	The gesture visually represents the letter 'L'.
+01_beat_align	3.31	35.899	32.589	0.1			
+09_metaphoric_m	35.899	36.899	1.0	0.9	next	The right hand, starting from a clasped position in front of the chest, moves forward and to the right in a smooth, sweeping motion. The hand appears open with the palm facing upwards and slightly inwards. The left hand remains stationary near the chest.	The gesture indicates a transition or progression, moving the focus to the subsequent topic or item.
+01_beat_align	36.899	44.327	7.428	0.1			
+09_metaphoric_m	44.327	45.744	1.417	0.9	something	The right hand, with fingers loosely curled, performs a small, repetitive circular or stirring motion above the stationary, upward-facing palm of the left hand. The gesture is located in the central space in front of the lower chest.	The gesture metaphorically represents the act of creating, manipulating, or considering an undefined thing or action, as if mixing ingredients or working on a small object.
+01_beat_align	45.744	48.0	2.256	0.1			

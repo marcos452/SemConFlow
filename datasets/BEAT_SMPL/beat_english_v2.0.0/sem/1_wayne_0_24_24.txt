@@ -1,0 +1,4 @@
+01_beat_align	0	37.744	37.744	0.1			
+01_beat_align	38.285	53.764	15.479	0.1			
+habit	53.764	55.66	1.896	0.0	11	The right hand is raised to the side of the head, near the temple. The hand is formed into a gun shape, with the index finger extended and pointing towards the head, and the thumb raised. The left hand is held stationary near the chest.	This is an iconic gesture representing the act of shooting oneself. It is often used metaphorically to express extreme frustration, exasperation, or to imply that an idea or situation is foolish or doomed to fail.
+01_beat_align	55.66	64.0	8.34	0.1			

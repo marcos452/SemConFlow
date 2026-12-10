@@ -1,0 +1,7 @@
+01_beat_align	0	20.139	20.139	0.1			
+08_metaphoric_l	20.139	20.785	0.646	0.8	spreading	Both hands, with fingers spread, start close together in front of the chest with palms facing each other. They then move symmetrically and horizontally outwards to the sides of the body.	To illustrate the action of something expanding, moving apart, or covering a wider area.
+01_beat_align	20.785	35.056	14.271	0.1			
+04_deictic_h	35.056	35.327	0.271	0.4	me	Both hands, with palms facing inwards towards the chest, move symmetrically from a slightly outstretched position to touch the center of the chest.	This is a deictic gesture used to refer to oneself, indicating 'I' or 'me'.
+01_beat_align	35.327	73.431	38.104	0.1			
+01_beat_align	73.994	84.181	10.187	0.1			
+01_beat_align	85.785	86.0	0.215	0.1			

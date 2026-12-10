@@ -1,0 +1,17 @@
+01_beat_align	0	1.181	1.181	0.1			
+08_metaphoric_l	1.181	3.056	1.875	0.8	not	The right hand, with a relaxed and open palm facing forward, makes a small, brief pushing or waving motion away from the body to the right, while the head simultaneously shakes slightly from side to side.	This gesture, particularly the head shake, is a classic emblem for negation, reinforcing the negative word 'not'.
+01_beat_align	3.056	21.244	18.188	0.1			
+06_iconic_m	21.244	23.525	2.281	0.6	feel	The speaker crosses their arms, placing their right hand on their left upper chest and their left hand on their right upper chest, with palms facing inward.	This self-hug gesture, with hands placed on the chest, emphasizes an internal state or personal emotion, directly corresponding to the word 'feel'.
+01_beat_align	23.525	27.389	3.864	0.1			
+08_metaphoric_l	27.389	28.869	1.48	0.8	future	The speaker performs a one-handed gesture with their right hand. Starting with a flat hand, palm facing up near the right shoulder, they push their hand forward and slightly to the left in a smooth arc, moving it away from their body into the space in front of them.	This gesture uses the space in front of the speaker to represent a time that is yet to come. The forward motion metaphorically indicates 'the future' as something ahead in time.
+01_beat_align	28.869	29.452	0.583	0.1			
+05_iconic_l	29.452	30.889	1.437	0.5	strive	A right-handed gesture where the hand, in a relaxed posture, moves forward and slightly upward from the side of the body into the space in front of the torso. The left hand remains stationary at the side.	The forward pushing or reaching motion metaphorically represents the effort, forward movement, and ambition associated with the act of striving towards a goal.
+01_beat_align	30.889	31.077	0.188	0.1			
+05_iconic_l	31.077	32.41	1.333	0.5	Leave	With both hands, the speaker performs a symmetrical outward pushing motion. The hands, held open with palms facing forward and slightly up, start near the shoulders and move away from the body to the sides.	The gesture visually represents the act of pushing something or someone away, reinforcing the command to 'leave'.
+01_beat_align	32.41	32.931	0.521	0.1			
+08_metaphoric_l	32.931	34.389	1.458	0.8	cute	Both hands, with palms facing upwards and slightly inwards, move symmetrically from the sides of the body towards the center in a small, gentle arc at lower chest level.	The gesture mimes holding or presenting a small, delicate, or precious object, often used to emphasize the quality of being small and adorable.
+01_beat_align	34.389	36.285	1.896	0.1			
+07_iconic_h	36.285	37.879	1.594	0.7	scrolling	The right hand is held up in front of the right side of the chest with the index finger extended upwards and the other fingers curled. The hand then performs a small, repetitive up-and-down flicking motion, while the left hand remains relatively still near the center of the chest.	The gesture mimics the physical action of using a finger to scroll through content on a touchscreen device, such as a smartphone or tablet.
+01_beat_align	37.879	52.264	14.385	0.1			
+05_iconic_l	52.264	54.123	1.859	0.5	liked	Both hands, with palms facing up and slightly inward, are held in front of the lower chest. They make a small, symmetric upward and inward motion, as if cradling or presenting something to oneself.	The gesture metaphorically represents the act of receiving and embracing the feeling of being liked, bringing it inward towards the self.
+01_beat_align	54.123	60.0	5.877	0.1			

@@ -1,0 +1,8 @@
+01_beat_align	0	15.634	15.634	0.1			
+04_deictic_h	15.634	16.634	1.0	0.4	I	The right hand moves from a neutral position at the side inwards towards the center of the chest in a pointing motion. The left hand remains stationary at the side.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	16.634	20.111	3.477	0.1			
+01_beat_align	21.111	28.517	7.406	0.1			
+01_beat_align	31.327	36.208	4.881	0.1			
+01_beat_align	37.285	40.921	3.636	0.1			
+10_metaphoric_h	40.921	41.921	1.0	1.0	awful	Both hands, open with fingers spread and palms facing forward, push outwards and slightly downwards from the upper chest area in a symmetrical motion, as if pushing something away.	This gesture conveys strong rejection, disgust, or negativity, as if physically pushing away something unpleasant or repulsive.
+01_beat_align	41.921	44	2.079	0.1			

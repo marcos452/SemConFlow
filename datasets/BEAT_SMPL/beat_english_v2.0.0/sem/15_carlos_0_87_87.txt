@@ -1,0 +1,4 @@
+01_beat_align	0	34.16	34.16	0.1			
+01_beat_align	36.056	58.889	22.833	0.1			
+02_deictic_l	58.889	60.535	1.646	0.2	ourselves	A two-handed symmetric gesture where both hands, held in a relaxed, open shape with palms facing up, move in a small arc upwards and outwards from the waist area.	This gesture is used to refer to the speaker and their group (the collective self), presenting the concept for consideration.
+01_beat_align	60.535	90	29.465	0.1			

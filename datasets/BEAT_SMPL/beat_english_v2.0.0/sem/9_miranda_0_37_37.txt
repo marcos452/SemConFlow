@@ -1,0 +1,11 @@
+01_beat_align	0	0.83	0.83	0.1			
+habit	0.83	2.431	1.601	0.0	12	Both hands, with open palms facing forward, start near the head and push outwards and slightly downwards in a symmetrical motion.	This gesture can signify pushing something away, presenting an idea, or expressing surprise or a 'ta-da' moment.
+01_beat_align	2.431	5.415	2.984	0.1			
+07_iconic_h	5.415	6.415	1.0	0.7	one	The right hand is raised to shoulder level with the palm facing forward. The index finger is extended upwards while the other fingers are curled into the palm, forming the sign for the number '1'. The left hand remains resting at the side.	The gesture visually represents and emphasizes the number one, indicating singularity or a count of one.
+01_beat_align	6.415	11.328	4.913	0.1			
+10_metaphoric_h	11.328	12.119	0.791	1.0	best	Both hands are raised symmetrically from a low position upwards and outwards to shoulder level. The hands are open with fingers spread, and the palms face forward.	The expansive and open gesture emphasizes the superlative quality of "best," conveying a sense of greatness, importance, or the ultimate choice.
+01_beat_align	12.119	16.855	4.736	0.1			
+07_iconic_h	16.855	17.855	1.0	0.7	first	The right hand is raised to shoulder height in front of the body. The hand is formed into a fist with the index finger extended and pointing upwards, and the palm facing forward. The hand is held stationary in this position.	This gesture represents the number one, used here to signify the first item in a sequence or list.
+01_beat_align	17.855	23.633	5.778	0.1			
+01_beat_align	24.633	36.515	11.882	0.1			
+01_beat_align	38.577	58	19.423	0.1			

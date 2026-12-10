@@ -1,0 +1,1111 @@
+ 10-14 17:17:05 | {'a_encoder': None,
+ 'a_fix_pre': False,
+ 'a_pre_encoder': None,
+ 'acc': 1,
+ 'acc_weight': 0.0,
+ 'additional_data': False,
+ 'adv_weight': 20.0,
+ 'ali_weight': 0.0,
+ 'amsgrad': False,
+ 'apex': False,
+ 'asmr': 0.0,
+ 'atcont': 0.0,
+ 'atmr': 0.0,
+ 'aud_prob': 1.0,
+ 'audio_dims': 1,
+ 'audio_f': 256,
+ 'audio_fps': 16000,
+ 'audio_norm': False,
+ 'audio_raw': 'None',
+ 'audio_rep': 'onset+amplitude',
+ 'audio_sr': 16000,
+ 'batch_size': 128,
+ 'beat_align': True,
+ 'benchmark': True,
+ 'cache_only': False,
+ 'cache_path': 'datasets/beat_smplx_en_emage/',
+ 'cf': 0.0,
+ 'cfg': 'configs/sc_model_config.yaml',
+ 'ch': 0.0,
+ 'cl': 0.0,
+ 'clean_final_seconds': 0,
+ 'clean_first_seconds': 0,
+ 'code_dim': 128,
+ 'commit': 0.02,
+ 'config': '/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/configs/holisem_shortcut_rvqvae.yaml',
+ 'csv_name': 'a2g_0',
+ 'cu': 0.0,
+ 'cudnn_enabled': True,
+ 'd_lr_weight': 0.2,
+ 'd_name': None,
+ 'data_path': './datasets/BEAT_SMPL/beat_english_v2.0.0/',
+ 'data_path_1': './datasets/',
+ 'dataset': 'beat_sem',
+ 'ddp': False,
+ 'debug': False,
+ 'decay_epochs': 500,
+ 'decay_rate': 0.1,
+ 'decode_fusion': None,
+ 'depth': 3,
+ 'deterministic': True,
+ 'dilation_growth_rate': 3,
+ 'disable_filtering': False,
+ 'div_reg_weight': 0.0,
+ 'down_s': 2,
+ 'down_t': 2,
+ 'downs_t': [3],
+ 'dropout_prob': 0.3,
+ 'e_name': 'VAESKConv',
+ 'e_path': 'weights/AESKConv_240_100.bin',
+ 'emb_width': 512,
+ 'emo_rep': None,
+ 'emotion_dims': 8,
+ 'emotion_f': 0,
+ 'epoch_stage': 0,
+ 'epochs': 1000,
+ 'eval_model': 'motion_representation',
+ 'f_encoder': None,
+ 'f_fix_pre': False,
+ 'f_pre_encoder': None,
+ 'fac_prob': 1.0,
+ 'facial_dims': 100,
+ 'facial_f': 0,
+ 'facial_fps': 15,
+ 'facial_norm': False,
+ 'facial_rep': 'smplxflame_30',
+ 'fid_weight': 0.0,
+ 'finger_net': 'original',
+ 'freeze_wordembed': True,
+ 'fsmr': 0.0,
+ 'ftmr': 0.0,
+ 'fusion_mode': 'sum',
+ 'g_name': 'CaMN',
+ 'gap_weight': 0.0,
+ 'gpus': [0, 1, 2, 3],
+ 'grad_norm': 0.99,
+ 'hidden_size': 300,
+ 'hvqvae_multipliers': [1],
+ 'id_rep': 'onehot',
+ 'input_context': 'both',
+ 'is_train': True,
+ 'ita_weight': 0.0,
+ 'iwa_weight': 0.0,
+ 'joint_channel': 3,
+ 'kld_aud_weight': 0.0,
+ 'kld_fac_weight': 0.0,
+ 'kld_weight': 0.0,
+ 'l': 4,
+ 'l_bins': 512,
+ 'l_mu': 0.99,
+ 'levels': 1,
+ 'lf': 0.0,
+ 'lh': 0.0,
+ 'll': 0.0,
+ 'loader_workers': 0,
+ 'local_rank': 0,
+ 'log_period': 10,
+ 'loss_contrastive_neg_weight': 0.005,
+ 'loss_contrastive_pos_weight': 0.2,
+ 'loss_gan_weight': 5.0,
+ 'loss_kld_weight': 0.1,
+ 'loss_physical_weight': 0.0,
+ 'loss_reg_weight': 0.05,
+ 'loss_regression_weight': 70.0,
+ 'lr_base': 0.0002,
+ 'lr_min': 1e-07,
+ 'lr_policy': 'step',
+ 'lu': 0.0,
+ 'm_conv': 1.0,
+ 'm_decoder': None,
+ 'm_encoder': None,
+ 'm_fix_pre': False,
+ 'm_pre_encoder': None,
+ 'mean_pose_path': './mean_std/poses_mean.npy',
+ 'mean_trans_path': './mean_std/trans_v_mean.npy',
+ 'model': 'camn',
+ 'momentum': 0.8,
+ 'motion_f': 0,
+ 'msmr': 0.0,
+ 'mtmr': 0.0,
+ 'mu': 0.99,
+ 'multi_length_training': [1.0],
+ 'n_layer': 4,
+ 'n_poses': 34,
+ 'n_pre_poses': 4,
+ 'name': '1014_171704_holisem_shortcut_rvqvae',
+ 'nb_code': 1024,
+ 'nesterov': True,
+ 'new_cache': True,
+ 'no_adv_epoch': 999,
+ 'notes': '',
+ 'num_quantizers': 6,
+ 'opt': 'adam',
+ 'opt_betas': [0.5, 0.999],
+ 'ori_joints': 'beat_smplx_joints',
+ 'out_path': './outputs/audio2pose/',
+ 'pos_encoding_type': 'sin',
+ 'pos_prob': 1.0,
+ 'pose_dims': 330,
+ 'pose_fps': 30,
+ 'pose_length': 128,
+ 'pose_norm': True,
+ 'pose_rep': 'smplxflame_30',
+ 'pre_frames': 4,
+ 'pre_type': 'zero',
+ 'pretrain': False,
+ 'project': 's2g',
+ 'quantize_dropout_prob': 0.2,
+ 'queue_size': 1024,
+ 'random_seed': 2021,
+ 'rank': 0,
+ 'rec_aud_weight': 0.0,
+ 'rec_fac_weight': 0.0,
+ 'rec_pos_weight': 0.0,
+ 'rec_txt_weight': 0.0,
+ 'rec_ver_weight': 0.0,
+ 'rec_weight': 1.0,
+ 'render_concurrent_num': 64,
+ 'render_tmp_img_filetype': 'bmp',
+ 'render_video_fps': 30,
+ 'render_video_height': 720,
+ 'render_video_width': 1920,
+ 'root_path': './',
+ 'root_weight': 1.0,
+ 'rot6d': True,
+ 'sample_length': 34,
+ 'sem_rep': 'info',
+ 'shared_codebook': False,
+ 'sparse': 1,
+ 'speaker_dims': 4,
+ 'speaker_f': 0,
+ 'speaker_id': 'onehot',
+ 'stat': 'ts',
+ 'std_pose_path': './mean_std/poses_std.npy',
+ 'std_trans_path': './mean_std/trans_v_std.npy',
+ 'stride': 20,
+ 'stride_t': 2,
+ 'strides_t': [2],
+ 't_encoder': None,
+ 't_fix_pre': False,
+ 't_pre_encoder': 'fasttext',
+ 'tar_joints': 'beat_smplx_full',
+ 'test_ckpt': './ckpt/new_540_shortcut.bin',
+ 'test_data_path': '/datasets/trinity/test/',
+ 'test_length': 128,
+ 'test_period': 20,
+ 'train_data_path': '/datasets/trinity/train/',
+ 'train_trans': True,
+ 'trainer': 'hosem',
+ 'training_speakers': [1,
+                       2,
+                       3,
+                       4,
+                       5,
+                       6,
+                       7,
+                       8,
+                       9,
+                       10,
+                       11,
+                       12,
+                       13,
+                       14,
+                       15,
+                       16,
+                       17,
+                       18,
+                       19,
+                       20,
+                       21,
+                       22,
+                       23,
+                       24,
+                       25,
+                       26,
+                       27,
+                       28,
+                       29,
+                       30],
+ 'tsmr': 0.0,
+ 'ttmr': 0.0,
+ 'txt_prob': 1.0,
+ 'use_amass': False,
+ 'use_aug': False,
+ 'use_bottleneck': True,
+ 'use_motionclip': False,
+ 'use_trans': True,
+ 'vae_codebook_size': 256,
+ 'vae_grow': [1, 1, 2, 1],
+ 'vae_layer': 4,
+ 'vae_length': 240,
+ 'vae_quantizer_lambda': 1.0,
+ 'vae_test_dim': 330,
+ 'vae_test_len': 32,
+ 'vae_test_stride': 20,
+ 'val_data_path': '/datasets/trinity/val/',
+ 'variational': False,
+ 'vel': 1,
+ 'vel_weight': 0.0,
+ 'vq_act': 'relu',
+ 'vq_norm': False,
+ 'vqvae_ckpt': None,
+ 'vqvae_face_path': './ckpt/net_200000_face.pth',
+ 'vqvae_hands_path': './ckpt/net_300000_hands.pth',
+ 'vqvae_latent_scale': 5.0,
+ 'vqvae_lower_path': './ckpt/net_210000_lower.pth',
+ 'vqvae_lower_trans_path': './ckpt/net_300000_lower_trans.pth',
+ 'vqvae_reverse_decoder_dilation': True,
+ 'vqvae_squeeze_scale': 4,
+ 'vqvae_upper_path': './ckpt/net_119000_upper.pth',
+ 'warmup_epochs': 0,
+ 'warmup_lr': 0.0005,
+ 'wei_weight': 0.0,
+ 'weight_decay': 0.0,
+ 'width': 512,
+ 'word_cache': False,
+ 'word_dims': 300,
+ 'word_f': 0,
+ 'word_index_num': 5793,
+ 'word_rep': 'textgrid',
+ 'world_size': 1,
+ 'z_type': 'speaker'}
+ 10-14 17:17:05 | # ------------ 1014_171704_holisem_shortcut_rvqvae ----------- #
+ 10-14 17:17:05 | PyTorch version: 2.6.0+cu124
+ 10-14 17:17:05 | CUDA version: 12.4
+ 10-14 17:17:05 | 4 GPUs
+ 10-14 17:17:05 | Random Seed: 2021
+ 10-14 17:17:08 | Audio bit rate: 16000
+ 10-14 17:17:08 | Reading data './datasets/BEAT_SMPL/beat_english_v2.0.0/'...
+ 10-14 17:17:08 | Creating the dataset cache...
+ 10-14 17:18:56 | [34m# ---- Building cache for Pose   10_kieks_0_104_104 ---- #[0m
+ 10-14 17:18:57 | # ---- Building cache for Facial 10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-14 17:18:57 | # ---- Building cache for Audio  10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-14 17:19:01 | # ---- Building cache for Word   10_kieks_0_104_104 and Pose 10_kieks_0_104_104 ---- #
+ 10-14 17:19:01 | # ---- file not found for Word   10_kieks_0_104_104, skip all files with the same id ---- #
+ 10-14 17:19:01 | [34m# ---- Building cache for Pose   11_nidal_0_100_100 ---- #[0m
+ 10-14 17:19:01 | # ---- Building cache for Facial 11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-14 17:19:01 | # ---- Building cache for Audio  11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-14 17:19:02 | # ---- Building cache for Word   11_nidal_0_100_100 and Pose 11_nidal_0_100_100 ---- #
+ 10-14 17:19:02 | # ---- file not found for Word   11_nidal_0_100_100, skip all files with the same id ---- #
+ 10-14 17:19:02 | [34m# ---- Building cache for Pose   11_nidal_0_101_101 ---- #[0m
+ 10-14 17:19:02 | # ---- Building cache for Facial 11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-14 17:19:02 | # ---- Building cache for Audio  11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-14 17:19:03 | # ---- Building cache for Word   11_nidal_0_101_101 and Pose 11_nidal_0_101_101 ---- #
+ 10-14 17:19:03 | # ---- file not found for Word   11_nidal_0_101_101, skip all files with the same id ---- #
+ 10-14 17:19:03 | [34m# ---- Building cache for Pose   11_nidal_0_102_102 ---- #[0m
+ 10-14 17:19:04 | # ---- Building cache for Facial 11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-14 17:19:04 | # ---- Building cache for Audio  11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-14 17:19:05 | # ---- Building cache for Word   11_nidal_0_102_102 and Pose 11_nidal_0_102_102 ---- #
+ 10-14 17:19:05 | # ---- file not found for Word   11_nidal_0_102_102, skip all files with the same id ---- #
+ 10-14 17:19:05 | [34m# ---- Building cache for Pose   11_nidal_0_104_104 ---- #[0m
+ 10-14 17:19:05 | # ---- Building cache for Facial 11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-14 17:19:05 | # ---- Building cache for Audio  11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-14 17:19:06 | # ---- Building cache for Word   11_nidal_0_104_104 and Pose 11_nidal_0_104_104 ---- #
+ 10-14 17:19:06 | # ---- file not found for Word   11_nidal_0_104_104, skip all files with the same id ---- #
+ 10-14 17:19:06 | [34m# ---- Building cache for Pose   11_nidal_0_105_105 ---- #[0m
+ 10-14 17:19:06 | # ---- Building cache for Facial 11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-14 17:19:06 | # ---- Building cache for Audio  11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-14 17:19:07 | # ---- Building cache for Word   11_nidal_0_105_105 and Pose 11_nidal_0_105_105 ---- #
+ 10-14 17:19:07 | # ---- file not found for Word   11_nidal_0_105_105, skip all files with the same id ---- #
+ 10-14 17:19:07 | [34m# ---- Building cache for Pose   11_nidal_0_106_106 ---- #[0m
+ 10-14 17:19:07 | # ---- Building cache for Facial 11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-14 17:19:07 | # ---- Building cache for Audio  11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-14 17:19:08 | # ---- Building cache for Word   11_nidal_0_106_106 and Pose 11_nidal_0_106_106 ---- #
+ 10-14 17:19:08 | # ---- file not found for Word   11_nidal_0_106_106, skip all files with the same id ---- #
+ 10-14 17:19:08 | [34m# ---- Building cache for Pose   11_nidal_0_107_107 ---- #[0m
+ 10-14 17:19:08 | # ---- Building cache for Facial 11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-14 17:19:08 | # ---- Building cache for Audio  11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-14 17:19:09 | # ---- Building cache for Word   11_nidal_0_107_107 and Pose 11_nidal_0_107_107 ---- #
+ 10-14 17:19:09 | # ---- file not found for Word   11_nidal_0_107_107, skip all files with the same id ---- #
+ 10-14 17:19:09 | [34m# ---- Building cache for Pose   11_nidal_0_108_108 ---- #[0m
+ 10-14 17:19:09 | # ---- Building cache for Facial 11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-14 17:19:09 | # ---- Building cache for Audio  11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-14 17:19:10 | # ---- Building cache for Word   11_nidal_0_108_108 and Pose 11_nidal_0_108_108 ---- #
+ 10-14 17:19:10 | # ---- file not found for Word   11_nidal_0_108_108, skip all files with the same id ---- #
+ 10-14 17:19:10 | [34m# ---- Building cache for Pose   11_nidal_0_109_109 ---- #[0m
+ 10-14 17:19:10 | # ---- Building cache for Facial 11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-14 17:19:10 | # ---- Building cache for Audio  11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-14 17:19:11 | # ---- Building cache for Word   11_nidal_0_109_109 and Pose 11_nidal_0_109_109 ---- #
+ 10-14 17:19:11 | # ---- file not found for Word   11_nidal_0_109_109, skip all files with the same id ---- #
+ 10-14 17:19:11 | [34m# ---- Building cache for Pose   11_nidal_0_110_110 ---- #[0m
+ 10-14 17:19:11 | # ---- Building cache for Facial 11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-14 17:19:11 | # ---- Building cache for Audio  11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-14 17:19:12 | # ---- Building cache for Word   11_nidal_0_110_110 and Pose 11_nidal_0_110_110 ---- #
+ 10-14 17:19:12 | # ---- file not found for Word   11_nidal_0_110_110, skip all files with the same id ---- #
+ 10-14 17:19:12 | [34m# ---- Building cache for Pose   11_nidal_0_112_112 ---- #[0m
+ 10-14 17:19:12 | # ---- Building cache for Facial 11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-14 17:19:12 | # ---- Building cache for Audio  11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-14 17:19:13 | # ---- Building cache for Word   11_nidal_0_112_112 and Pose 11_nidal_0_112_112 ---- #
+ 10-14 17:19:13 | # ---- file not found for Word   11_nidal_0_112_112, skip all files with the same id ---- #
+ 10-14 17:19:13 | [34m# ---- Building cache for Pose   11_nidal_0_113_113 ---- #[0m
+ 10-14 17:19:13 | # ---- Building cache for Facial 11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-14 17:19:13 | # ---- Building cache for Audio  11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-14 17:19:14 | # ---- Building cache for Word   11_nidal_0_113_113 and Pose 11_nidal_0_113_113 ---- #
+ 10-14 17:19:14 | # ---- file not found for Word   11_nidal_0_113_113, skip all files with the same id ---- #
+ 10-14 17:19:14 | [34m# ---- Building cache for Pose   11_nidal_0_114_114 ---- #[0m
+ 10-14 17:19:14 | # ---- Building cache for Facial 11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-14 17:19:14 | # ---- Building cache for Audio  11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-14 17:19:15 | # ---- Building cache for Word   11_nidal_0_114_114 and Pose 11_nidal_0_114_114 ---- #
+ 10-14 17:19:15 | # ---- file not found for Word   11_nidal_0_114_114, skip all files with the same id ---- #
+ 10-14 17:19:15 | [34m# ---- Building cache for Pose   11_nidal_0_115_115 ---- #[0m
+ 10-14 17:19:15 | # ---- Building cache for Facial 11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-14 17:19:15 | # ---- Building cache for Audio  11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-14 17:19:17 | # ---- Building cache for Word   11_nidal_0_115_115 and Pose 11_nidal_0_115_115 ---- #
+ 10-14 17:19:17 | # ---- file not found for Word   11_nidal_0_115_115, skip all files with the same id ---- #
+ 10-14 17:19:17 | [34m# ---- Building cache for Pose   11_nidal_0_116_116 ---- #[0m
+ 10-14 17:19:17 | # ---- Building cache for Facial 11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-14 17:19:17 | # ---- Building cache for Audio  11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-14 17:19:18 | # ---- Building cache for Word   11_nidal_0_116_116 and Pose 11_nidal_0_116_116 ---- #
+ 10-14 17:19:18 | # ---- file not found for Word   11_nidal_0_116_116, skip all files with the same id ---- #
+ 10-14 17:19:18 | [34m# ---- Building cache for Pose   11_nidal_0_117_117 ---- #[0m
+ 10-14 17:19:18 | # ---- Building cache for Facial 11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-14 17:19:18 | # ---- Building cache for Audio  11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-14 17:19:19 | # ---- Building cache for Word   11_nidal_0_117_117 and Pose 11_nidal_0_117_117 ---- #
+ 10-14 17:19:19 | # ---- file not found for Word   11_nidal_0_117_117, skip all files with the same id ---- #
+ 10-14 17:19:19 | [34m# ---- Building cache for Pose   11_nidal_0_118_118 ---- #[0m
+ 10-14 17:19:19 | # ---- Building cache for Facial 11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-14 17:19:19 | # ---- Building cache for Audio  11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-14 17:19:20 | # ---- Building cache for Word   11_nidal_0_118_118 and Pose 11_nidal_0_118_118 ---- #
+ 10-14 17:19:20 | # ---- file not found for Word   11_nidal_0_118_118, skip all files with the same id ---- #
+ 10-14 17:19:20 | [34m# ---- Building cache for Pose   11_nidal_0_17_17 ---- #[0m
+ 10-14 17:19:20 | # ---- Building cache for Facial 11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-14 17:19:20 | # ---- Building cache for Audio  11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-14 17:19:21 | # ---- Building cache for Word   11_nidal_0_17_17 and Pose 11_nidal_0_17_17 ---- #
+ 10-14 17:19:21 | # ---- file not found for Word   11_nidal_0_17_17, skip all files with the same id ---- #
+ 10-14 17:19:21 | [34m# ---- Building cache for Pose   11_nidal_0_18_18 ---- #[0m
+ 10-14 17:19:21 | # ---- Building cache for Facial 11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-14 17:19:21 | # ---- Building cache for Audio  11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-14 17:19:22 | # ---- Building cache for Word   11_nidal_0_18_18 and Pose 11_nidal_0_18_18 ---- #
+ 10-14 17:19:22 | # ---- file not found for Word   11_nidal_0_18_18, skip all files with the same id ---- #
+ 10-14 17:19:22 | [34m# ---- Building cache for Pose   11_nidal_0_19_19 ---- #[0m
+ 10-14 17:19:22 | # ---- Building cache for Facial 11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-14 17:19:22 | # ---- Building cache for Audio  11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-14 17:19:23 | # ---- Building cache for Word   11_nidal_0_19_19 and Pose 11_nidal_0_19_19 ---- #
+ 10-14 17:19:23 | # ---- file not found for Word   11_nidal_0_19_19, skip all files with the same id ---- #
+ 10-14 17:19:23 | [34m# ---- Building cache for Pose   11_nidal_0_20_20 ---- #[0m
+ 10-14 17:19:24 | # ---- Building cache for Facial 11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-14 17:19:24 | # ---- Building cache for Audio  11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-14 17:19:25 | # ---- Building cache for Word   11_nidal_0_20_20 and Pose 11_nidal_0_20_20 ---- #
+ 10-14 17:19:25 | # ---- file not found for Word   11_nidal_0_20_20, skip all files with the same id ---- #
+ 10-14 17:19:25 | [34m# ---- Building cache for Pose   11_nidal_0_21_21 ---- #[0m
+ 10-14 17:19:25 | # ---- Building cache for Facial 11_nidal_0_21_21 and Pose 11_nidal_0_21_21 ---- #
+ 10-14 17:19:25 | # ---- Building cache for Audio  11_nidal_0_21_21 and Pose 11_nidal_0_21_21 ---- #
+ 10-14 17:19:26 | # ---- Building cache for Word   11_nidal_0_21_21 and Pose 11_nidal_0_21_21 ---- #
+ 10-14 17:19:26 | # ---- file not found for Word   11_nidal_0_21_21, skip all files with the same id ---- #
+ 10-14 17:19:26 | [34m# ---- Building cache for Pose   11_nidal_0_22_22 ---- #[0m
+ 10-14 17:19:26 | # ---- Building cache for Facial 11_nidal_0_22_22 and Pose 11_nidal_0_22_22 ---- #
+ 10-14 17:19:26 | # ---- Building cache for Audio  11_nidal_0_22_22 and Pose 11_nidal_0_22_22 ---- #
+ 10-14 17:19:27 | # ---- Building cache for Word   11_nidal_0_22_22 and Pose 11_nidal_0_22_22 ---- #
+ 10-14 17:19:27 | # ---- file not found for Word   11_nidal_0_22_22, skip all files with the same id ---- #
+ 10-14 17:19:27 | [34m# ---- Building cache for Pose   11_nidal_0_23_23 ---- #[0m
+ 10-14 17:19:27 | # ---- Building cache for Facial 11_nidal_0_23_23 and Pose 11_nidal_0_23_23 ---- #
+ 10-14 17:19:27 | # ---- Building cache for Audio  11_nidal_0_23_23 and Pose 11_nidal_0_23_23 ---- #
+ 10-14 17:19:28 | # ---- Building cache for Word   11_nidal_0_23_23 and Pose 11_nidal_0_23_23 ---- #
+ 10-14 17:19:28 | # ---- file not found for Word   11_nidal_0_23_23, skip all files with the same id ---- #
+ 10-14 17:19:28 | [34m# ---- Building cache for Pose   11_nidal_0_24_24 ---- #[0m
+ 10-14 17:19:28 | # ---- Building cache for Facial 11_nidal_0_24_24 and Pose 11_nidal_0_24_24 ---- #
+ 10-14 17:19:28 | # ---- Building cache for Audio  11_nidal_0_24_24 and Pose 11_nidal_0_24_24 ---- #
+ 10-14 17:19:29 | # ---- Building cache for Word   11_nidal_0_24_24 and Pose 11_nidal_0_24_24 ---- #
+ 10-14 17:19:29 | # ---- file not found for Word   11_nidal_0_24_24, skip all files with the same id ---- #
+ 10-14 17:19:29 | [34m# ---- Building cache for Pose   11_nidal_0_25_25 ---- #[0m
+ 10-14 17:19:29 | # ---- Building cache for Facial 11_nidal_0_25_25 and Pose 11_nidal_0_25_25 ---- #
+ 10-14 17:19:29 | # ---- Building cache for Audio  11_nidal_0_25_25 and Pose 11_nidal_0_25_25 ---- #
+ 10-14 17:19:31 | # ---- Building cache for Word   11_nidal_0_25_25 and Pose 11_nidal_0_25_25 ---- #
+ 10-14 17:19:31 | # ---- file not found for Word   11_nidal_0_25_25, skip all files with the same id ---- #
+ 10-14 17:19:31 | [34m# ---- Building cache for Pose   11_nidal_0_26_26 ---- #[0m
+ 10-14 17:19:31 | # ---- Building cache for Facial 11_nidal_0_26_26 and Pose 11_nidal_0_26_26 ---- #
+ 10-14 17:19:31 | # ---- Building cache for Audio  11_nidal_0_26_26 and Pose 11_nidal_0_26_26 ---- #
+ 10-14 17:19:32 | # ---- Building cache for Word   11_nidal_0_26_26 and Pose 11_nidal_0_26_26 ---- #
+ 10-14 17:19:32 | # ---- file not found for Word   11_nidal_0_26_26, skip all files with the same id ---- #
+ 10-14 17:19:32 | [34m# ---- Building cache for Pose   11_nidal_0_27_27 ---- #[0m
+ 10-14 17:19:32 | # ---- Building cache for Facial 11_nidal_0_27_27 and Pose 11_nidal_0_27_27 ---- #
+ 10-14 17:19:32 | # ---- Building cache for Audio  11_nidal_0_27_27 and Pose 11_nidal_0_27_27 ---- #
+ 10-14 17:19:33 | # ---- Building cache for Word   11_nidal_0_27_27 and Pose 11_nidal_0_27_27 ---- #
+ 10-14 17:19:33 | # ---- file not found for Word   11_nidal_0_27_27, skip all files with the same id ---- #
+ 10-14 17:19:33 | [34m# ---- Building cache for Pose   11_nidal_0_28_28 ---- #[0m
+ 10-14 17:19:33 | # ---- Building cache for Facial 11_nidal_0_28_28 and Pose 11_nidal_0_28_28 ---- #
+ 10-14 17:19:33 | # ---- Building cache for Audio  11_nidal_0_28_28 and Pose 11_nidal_0_28_28 ---- #
+ 10-14 17:19:34 | # ---- Building cache for Word   11_nidal_0_28_28 and Pose 11_nidal_0_28_28 ---- #
+ 10-14 17:19:34 | # ---- file not found for Word   11_nidal_0_28_28, skip all files with the same id ---- #
+ 10-14 17:19:34 | [34m# ---- Building cache for Pose   11_nidal_0_29_29 ---- #[0m
+ 10-14 17:19:35 | # ---- Building cache for Facial 11_nidal_0_29_29 and Pose 11_nidal_0_29_29 ---- #
+ 10-14 17:19:35 | # ---- Building cache for Audio  11_nidal_0_29_29 and Pose 11_nidal_0_29_29 ---- #
+ 10-14 17:19:36 | # ---- Building cache for Word   11_nidal_0_29_29 and Pose 11_nidal_0_29_29 ---- #
+ 10-14 17:19:36 | # ---- file not found for Word   11_nidal_0_29_29, skip all files with the same id ---- #
+ 10-14 17:19:36 | [34m# ---- Building cache for Pose   11_nidal_0_30_30 ---- #[0m
+ 10-14 17:19:36 | # ---- Building cache for Facial 11_nidal_0_30_30 and Pose 11_nidal_0_30_30 ---- #
+ 10-14 17:19:36 | # ---- Building cache for Audio  11_nidal_0_30_30 and Pose 11_nidal_0_30_30 ---- #
+ 10-14 17:19:37 | # ---- Building cache for Word   11_nidal_0_30_30 and Pose 11_nidal_0_30_30 ---- #
+ 10-14 17:19:37 | # ---- file not found for Word   11_nidal_0_30_30, skip all files with the same id ---- #
+ 10-14 17:19:37 | [34m# ---- Building cache for Pose   11_nidal_0_31_31 ---- #[0m
+ 10-14 17:19:37 | # ---- Building cache for Facial 11_nidal_0_31_31 and Pose 11_nidal_0_31_31 ---- #
+ 10-14 17:19:37 | # ---- Building cache for Audio  11_nidal_0_31_31 and Pose 11_nidal_0_31_31 ---- #
+ 10-14 17:19:38 | # ---- Building cache for Word   11_nidal_0_31_31 and Pose 11_nidal_0_31_31 ---- #
+ 10-14 17:19:38 | # ---- file not found for Word   11_nidal_0_31_31, skip all files with the same id ---- #
+ 10-14 17:19:38 | [34m# ---- Building cache for Pose   11_nidal_0_32_32 ---- #[0m
+ 10-14 17:19:38 | # ---- Building cache for Facial 11_nidal_0_32_32 and Pose 11_nidal_0_32_32 ---- #
+ 10-14 17:19:38 | # ---- Building cache for Audio  11_nidal_0_32_32 and Pose 11_nidal_0_32_32 ---- #
+ 10-14 17:19:40 | # ---- Building cache for Word   11_nidal_0_32_32 and Pose 11_nidal_0_32_32 ---- #
+ 10-14 17:19:40 | # ---- file not found for Word   11_nidal_0_32_32, skip all files with the same id ---- #
+ 10-14 17:19:40 | [34m# ---- Building cache for Pose   11_nidal_0_33_33 ---- #[0m
+ 10-14 17:19:40 | # ---- Building cache for Facial 11_nidal_0_33_33 and Pose 11_nidal_0_33_33 ---- #
+ 10-14 17:19:40 | # ---- Building cache for Audio  11_nidal_0_33_33 and Pose 11_nidal_0_33_33 ---- #
+ 10-14 17:19:41 | # ---- Building cache for Word   11_nidal_0_33_33 and Pose 11_nidal_0_33_33 ---- #
+ 10-14 17:19:41 | # ---- file not found for Word   11_nidal_0_33_33, skip all files with the same id ---- #
+ 10-14 17:19:41 | [34m# ---- Building cache for Pose   11_nidal_0_34_34 ---- #[0m
+ 10-14 17:19:41 | # ---- Building cache for Facial 11_nidal_0_34_34 and Pose 11_nidal_0_34_34 ---- #
+ 10-14 17:19:41 | # ---- Building cache for Audio  11_nidal_0_34_34 and Pose 11_nidal_0_34_34 ---- #
+ 10-14 17:19:42 | # ---- Building cache for Word   11_nidal_0_34_34 and Pose 11_nidal_0_34_34 ---- #
+ 10-14 17:19:42 | # ---- file not found for Word   11_nidal_0_34_34, skip all files with the same id ---- #
+ 10-14 17:19:42 | [34m# ---- Building cache for Pose   11_nidal_0_35_35 ---- #[0m
+ 10-14 17:19:42 | # ---- Building cache for Facial 11_nidal_0_35_35 and Pose 11_nidal_0_35_35 ---- #
+ 10-14 17:19:42 | # ---- Building cache for Audio  11_nidal_0_35_35 and Pose 11_nidal_0_35_35 ---- #
+ 10-14 17:19:43 | # ---- Building cache for Word   11_nidal_0_35_35 and Pose 11_nidal_0_35_35 ---- #
+ 10-14 17:19:43 | # ---- file not found for Word   11_nidal_0_35_35, skip all files with the same id ---- #
+ 10-14 17:19:43 | [34m# ---- Building cache for Pose   11_nidal_0_36_36 ---- #[0m
+ 10-14 17:19:43 | # ---- Building cache for Facial 11_nidal_0_36_36 and Pose 11_nidal_0_36_36 ---- #
+ 10-14 17:19:43 | # ---- Building cache for Audio  11_nidal_0_36_36 and Pose 11_nidal_0_36_36 ---- #
+ 10-14 17:19:44 | # ---- Building cache for Word   11_nidal_0_36_36 and Pose 11_nidal_0_36_36 ---- #
+ 10-14 17:19:44 | # ---- file not found for Word   11_nidal_0_36_36, skip all files with the same id ---- #
+ 10-14 17:19:44 | [34m# ---- Building cache for Pose   11_nidal_0_37_37 ---- #[0m
+ 10-14 17:19:44 | # ---- Building cache for Facial 11_nidal_0_37_37 and Pose 11_nidal_0_37_37 ---- #
+ 10-14 17:19:44 | # ---- Building cache for Audio  11_nidal_0_37_37 and Pose 11_nidal_0_37_37 ---- #
+ 10-14 17:19:45 | # ---- Building cache for Word   11_nidal_0_37_37 and Pose 11_nidal_0_37_37 ---- #
+ 10-14 17:19:45 | # ---- file not found for Word   11_nidal_0_37_37, skip all files with the same id ---- #
+ 10-14 17:19:45 | [34m# ---- Building cache for Pose   11_nidal_0_38_38 ---- #[0m
+ 10-14 17:19:45 | # ---- Building cache for Facial 11_nidal_0_38_38 and Pose 11_nidal_0_38_38 ---- #
+ 10-14 17:19:45 | # ---- Building cache for Audio  11_nidal_0_38_38 and Pose 11_nidal_0_38_38 ---- #
+ 10-14 17:19:46 | # ---- Building cache for Word   11_nidal_0_38_38 and Pose 11_nidal_0_38_38 ---- #
+ 10-14 17:19:46 | # ---- file not found for Word   11_nidal_0_38_38, skip all files with the same id ---- #
+ 10-14 17:19:46 | [34m# ---- Building cache for Pose   11_nidal_0_39_39 ---- #[0m
+ 10-14 17:19:46 | # ---- Building cache for Facial 11_nidal_0_39_39 and Pose 11_nidal_0_39_39 ---- #
+ 10-14 17:19:46 | # ---- Building cache for Audio  11_nidal_0_39_39 and Pose 11_nidal_0_39_39 ---- #
+ 10-14 17:19:48 | # ---- Building cache for Word   11_nidal_0_39_39 and Pose 11_nidal_0_39_39 ---- #
+ 10-14 17:19:48 | # ---- file not found for Word   11_nidal_0_39_39, skip all files with the same id ---- #
+ 10-14 17:19:48 | [34m# ---- Building cache for Pose   11_nidal_0_40_40 ---- #[0m
+ 10-14 17:19:48 | # ---- Building cache for Facial 11_nidal_0_40_40 and Pose 11_nidal_0_40_40 ---- #
+ 10-14 17:19:48 | # ---- Building cache for Audio  11_nidal_0_40_40 and Pose 11_nidal_0_40_40 ---- #
+ 10-14 17:19:49 | # ---- Building cache for Word   11_nidal_0_40_40 and Pose 11_nidal_0_40_40 ---- #
+ 10-14 17:19:49 | # ---- file not found for Word   11_nidal_0_40_40, skip all files with the same id ---- #
+ 10-14 17:19:49 | [34m# ---- Building cache for Pose   11_nidal_0_41_41 ---- #[0m
+ 10-14 17:19:49 | # ---- Building cache for Facial 11_nidal_0_41_41 and Pose 11_nidal_0_41_41 ---- #
+ 10-14 17:19:49 | # ---- Building cache for Audio  11_nidal_0_41_41 and Pose 11_nidal_0_41_41 ---- #
+ 10-14 17:19:50 | # ---- Building cache for Word   11_nidal_0_41_41 and Pose 11_nidal_0_41_41 ---- #
+ 10-14 17:19:50 | # ---- file not found for Word   11_nidal_0_41_41, skip all files with the same id ---- #
+ 10-14 17:19:50 | [34m# ---- Building cache for Pose   11_nidal_0_42_42 ---- #[0m
+ 10-14 17:19:50 | # ---- Building cache for Facial 11_nidal_0_42_42 and Pose 11_nidal_0_42_42 ---- #
+ 10-14 17:19:50 | # ---- Building cache for Audio  11_nidal_0_42_42 and Pose 11_nidal_0_42_42 ---- #
+ 10-14 17:19:51 | # ---- Building cache for Word   11_nidal_0_42_42 and Pose 11_nidal_0_42_42 ---- #
+ 10-14 17:19:51 | # ---- file not found for Word   11_nidal_0_42_42, skip all files with the same id ---- #
+ 10-14 17:19:51 | [34m# ---- Building cache for Pose   11_nidal_0_43_43 ---- #[0m
+ 10-14 17:19:51 | # ---- Building cache for Facial 11_nidal_0_43_43 and Pose 11_nidal_0_43_43 ---- #
+ 10-14 17:19:51 | # ---- Building cache for Audio  11_nidal_0_43_43 and Pose 11_nidal_0_43_43 ---- #
+ 10-14 17:19:52 | # ---- Building cache for Word   11_nidal_0_43_43 and Pose 11_nidal_0_43_43 ---- #
+ 10-14 17:19:52 | # ---- file not found for Word   11_nidal_0_43_43, skip all files with the same id ---- #
+ 10-14 17:19:52 | [34m# ---- Building cache for Pose   11_nidal_0_44_44 ---- #[0m
+ 10-14 17:19:52 | # ---- Building cache for Facial 11_nidal_0_44_44 and Pose 11_nidal_0_44_44 ---- #
+ 10-14 17:19:52 | # ---- Building cache for Audio  11_nidal_0_44_44 and Pose 11_nidal_0_44_44 ---- #
+ 10-14 17:19:53 | # ---- Building cache for Word   11_nidal_0_44_44 and Pose 11_nidal_0_44_44 ---- #
+ 10-14 17:19:53 | # ---- file not found for Word   11_nidal_0_44_44, skip all files with the same id ---- #
+ 10-14 17:19:53 | [34m# ---- Building cache for Pose   11_nidal_0_45_45 ---- #[0m
+ 10-14 17:19:53 | # ---- Building cache for Facial 11_nidal_0_45_45 and Pose 11_nidal_0_45_45 ---- #
+ 10-14 17:19:53 | # ---- Building cache for Audio  11_nidal_0_45_45 and Pose 11_nidal_0_45_45 ---- #
+ 10-14 17:19:54 | # ---- Building cache for Word   11_nidal_0_45_45 and Pose 11_nidal_0_45_45 ---- #
+ 10-14 17:19:54 | # ---- file not found for Word   11_nidal_0_45_45, skip all files with the same id ---- #
+ 10-14 17:19:54 | [34m# ---- Building cache for Pose   11_nidal_0_46_46 ---- #[0m
+ 10-14 17:19:54 | # ---- Building cache for Facial 11_nidal_0_46_46 and Pose 11_nidal_0_46_46 ---- #
+ 10-14 17:19:54 | # ---- Building cache for Audio  11_nidal_0_46_46 and Pose 11_nidal_0_46_46 ---- #
+ 10-14 17:19:55 | # ---- Building cache for Word   11_nidal_0_46_46 and Pose 11_nidal_0_46_46 ---- #
+ 10-14 17:19:55 | # ---- file not found for Word   11_nidal_0_46_46, skip all files with the same id ---- #
+ 10-14 17:19:55 | [34m# ---- Building cache for Pose   11_nidal_0_47_47 ---- #[0m
+ 10-14 17:19:55 | # ---- Building cache for Facial 11_nidal_0_47_47 and Pose 11_nidal_0_47_47 ---- #
+ 10-14 17:19:55 | # ---- Building cache for Audio  11_nidal_0_47_47 and Pose 11_nidal_0_47_47 ---- #
+ 10-14 17:19:56 | # ---- Building cache for Word   11_nidal_0_47_47 and Pose 11_nidal_0_47_47 ---- #
+ 10-14 17:19:56 | # ---- file not found for Word   11_nidal_0_47_47, skip all files with the same id ---- #
+ 10-14 17:19:56 | [34m# ---- Building cache for Pose   11_nidal_0_48_48 ---- #[0m
+ 10-14 17:19:56 | # ---- Building cache for Facial 11_nidal_0_48_48 and Pose 11_nidal_0_48_48 ---- #
+ 10-14 17:19:56 | # ---- Building cache for Audio  11_nidal_0_48_48 and Pose 11_nidal_0_48_48 ---- #
+ 10-14 17:19:57 | # ---- Building cache for Word   11_nidal_0_48_48 and Pose 11_nidal_0_48_48 ---- #
+ 10-14 17:19:57 | # ---- file not found for Word   11_nidal_0_48_48, skip all files with the same id ---- #
+ 10-14 17:19:57 | [34m# ---- Building cache for Pose   11_nidal_0_49_49 ---- #[0m
+ 10-14 17:19:57 | # ---- Building cache for Facial 11_nidal_0_49_49 and Pose 11_nidal_0_49_49 ---- #
+ 10-14 17:19:57 | # ---- Building cache for Audio  11_nidal_0_49_49 and Pose 11_nidal_0_49_49 ---- #
+ 10-14 17:19:58 | # ---- Building cache for Word   11_nidal_0_49_49 and Pose 11_nidal_0_49_49 ---- #
+ 10-14 17:19:58 | # ---- file not found for Word   11_nidal_0_49_49, skip all files with the same id ---- #
+ 10-14 17:19:58 | [34m# ---- Building cache for Pose   11_nidal_0_50_50 ---- #[0m
+ 10-14 17:19:58 | # ---- Building cache for Facial 11_nidal_0_50_50 and Pose 11_nidal_0_50_50 ---- #
+ 10-14 17:19:58 | # ---- Building cache for Audio  11_nidal_0_50_50 and Pose 11_nidal_0_50_50 ---- #
+ 10-14 17:19:59 | # ---- Building cache for Word   11_nidal_0_50_50 and Pose 11_nidal_0_50_50 ---- #
+ 10-14 17:19:59 | # ---- file not found for Word   11_nidal_0_50_50, skip all files with the same id ---- #
+ 10-14 17:19:59 | [34m# ---- Building cache for Pose   11_nidal_0_51_51 ---- #[0m
+ 10-14 17:19:59 | # ---- Building cache for Facial 11_nidal_0_51_51 and Pose 11_nidal_0_51_51 ---- #
+ 10-14 17:19:59 | # ---- Building cache for Audio  11_nidal_0_51_51 and Pose 11_nidal_0_51_51 ---- #
+ 10-14 17:20:00 | # ---- Building cache for Word   11_nidal_0_51_51 and Pose 11_nidal_0_51_51 ---- #
+ 10-14 17:20:00 | # ---- file not found for Word   11_nidal_0_51_51, skip all files with the same id ---- #
+ 10-14 17:20:00 | [34m# ---- Building cache for Pose   11_nidal_0_52_52 ---- #[0m
+ 10-14 17:20:00 | # ---- Building cache for Facial 11_nidal_0_52_52 and Pose 11_nidal_0_52_52 ---- #
+ 10-14 17:20:00 | # ---- Building cache for Audio  11_nidal_0_52_52 and Pose 11_nidal_0_52_52 ---- #
+ 10-14 17:20:00 | # ---- Building cache for Word   11_nidal_0_52_52 and Pose 11_nidal_0_52_52 ---- #
+ 10-14 17:20:00 | # ---- file not found for Word   11_nidal_0_52_52, skip all files with the same id ---- #
+ 10-14 17:20:00 | [34m# ---- Building cache for Pose   11_nidal_0_53_53 ---- #[0m
+ 10-14 17:20:01 | # ---- Building cache for Facial 11_nidal_0_53_53 and Pose 11_nidal_0_53_53 ---- #
+ 10-14 17:20:01 | # ---- Building cache for Audio  11_nidal_0_53_53 and Pose 11_nidal_0_53_53 ---- #
+ 10-14 17:20:01 | # ---- Building cache for Word   11_nidal_0_53_53 and Pose 11_nidal_0_53_53 ---- #
+ 10-14 17:20:01 | # ---- file not found for Word   11_nidal_0_53_53, skip all files with the same id ---- #
+ 10-14 17:20:01 | [34m# ---- Building cache for Pose   11_nidal_0_54_54 ---- #[0m
+ 10-14 17:20:01 | # ---- Building cache for Facial 11_nidal_0_54_54 and Pose 11_nidal_0_54_54 ---- #
+ 10-14 17:20:01 | # ---- Building cache for Audio  11_nidal_0_54_54 and Pose 11_nidal_0_54_54 ---- #
+ 10-14 17:20:02 | # ---- Building cache for Word   11_nidal_0_54_54 and Pose 11_nidal_0_54_54 ---- #
+ 10-14 17:20:02 | # ---- file not found for Word   11_nidal_0_54_54, skip all files with the same id ---- #
+ 10-14 17:20:02 | [34m# ---- Building cache for Pose   11_nidal_0_55_55 ---- #[0m
+ 10-14 17:20:02 | # ---- Building cache for Facial 11_nidal_0_55_55 and Pose 11_nidal_0_55_55 ---- #
+ 10-14 17:20:02 | # ---- Building cache for Audio  11_nidal_0_55_55 and Pose 11_nidal_0_55_55 ---- #
+ 10-14 17:20:03 | # ---- Building cache for Word   11_nidal_0_55_55 and Pose 11_nidal_0_55_55 ---- #
+ 10-14 17:20:03 | # ---- file not found for Word   11_nidal_0_55_55, skip all files with the same id ---- #
+ 10-14 17:20:03 | [34m# ---- Building cache for Pose   11_nidal_0_56_56 ---- #[0m
+ 10-14 17:20:03 | # ---- Building cache for Facial 11_nidal_0_56_56 and Pose 11_nidal_0_56_56 ---- #
+ 10-14 17:20:03 | # ---- Building cache for Audio  11_nidal_0_56_56 and Pose 11_nidal_0_56_56 ---- #
+ 10-14 17:20:04 | # ---- Building cache for Word   11_nidal_0_56_56 and Pose 11_nidal_0_56_56 ---- #
+ 10-14 17:20:04 | # ---- file not found for Word   11_nidal_0_56_56, skip all files with the same id ---- #
+ 10-14 17:20:04 | [34m# ---- Building cache for Pose   11_nidal_0_57_57 ---- #[0m
+ 10-14 17:20:04 | # ---- Building cache for Facial 11_nidal_0_57_57 and Pose 11_nidal_0_57_57 ---- #
+ 10-14 17:20:04 | # ---- Building cache for Audio  11_nidal_0_57_57 and Pose 11_nidal_0_57_57 ---- #
+ 10-14 17:20:05 | # ---- Building cache for Word   11_nidal_0_57_57 and Pose 11_nidal_0_57_57 ---- #
+ 10-14 17:20:05 | # ---- file not found for Word   11_nidal_0_57_57, skip all files with the same id ---- #
+ 10-14 17:20:05 | [34m# ---- Building cache for Pose   11_nidal_0_58_58 ---- #[0m
+ 10-14 17:20:05 | # ---- Building cache for Facial 11_nidal_0_58_58 and Pose 11_nidal_0_58_58 ---- #
+ 10-14 17:20:05 | # ---- Building cache for Audio  11_nidal_0_58_58 and Pose 11_nidal_0_58_58 ---- #
+ 10-14 17:20:05 | # ---- Building cache for Word   11_nidal_0_58_58 and Pose 11_nidal_0_58_58 ---- #
+ 10-14 17:20:05 | # ---- file not found for Word   11_nidal_0_58_58, skip all files with the same id ---- #
+ 10-14 17:20:05 | [34m# ---- Building cache for Pose   11_nidal_0_59_59 ---- #[0m
+ 10-14 17:20:05 | # ---- Building cache for Facial 11_nidal_0_59_59 and Pose 11_nidal_0_59_59 ---- #
+ 10-14 17:20:05 | # ---- Building cache for Audio  11_nidal_0_59_59 and Pose 11_nidal_0_59_59 ---- #
+ 10-14 17:20:06 | # ---- Building cache for Word   11_nidal_0_59_59 and Pose 11_nidal_0_59_59 ---- #
+ 10-14 17:20:06 | # ---- file not found for Word   11_nidal_0_59_59, skip all files with the same id ---- #
+ 10-14 17:20:06 | [34m# ---- Building cache for Pose   11_nidal_0_60_60 ---- #[0m
+ 10-14 17:20:06 | # ---- Building cache for Facial 11_nidal_0_60_60 and Pose 11_nidal_0_60_60 ---- #
+ 10-14 17:20:06 | # ---- Building cache for Audio  11_nidal_0_60_60 and Pose 11_nidal_0_60_60 ---- #
+ 10-14 17:20:07 | # ---- Building cache for Word   11_nidal_0_60_60 and Pose 11_nidal_0_60_60 ---- #
+ 10-14 17:20:07 | # ---- file not found for Word   11_nidal_0_60_60, skip all files with the same id ---- #
+ 10-14 17:20:07 | [34m# ---- Building cache for Pose   11_nidal_0_61_61 ---- #[0m
+ 10-14 17:20:07 | # ---- Building cache for Facial 11_nidal_0_61_61 and Pose 11_nidal_0_61_61 ---- #
+ 10-14 17:20:07 | # ---- Building cache for Audio  11_nidal_0_61_61 and Pose 11_nidal_0_61_61 ---- #
+ 10-14 17:20:08 | # ---- Building cache for Word   11_nidal_0_61_61 and Pose 11_nidal_0_61_61 ---- #
+ 10-14 17:20:08 | # ---- file not found for Word   11_nidal_0_61_61, skip all files with the same id ---- #
+ 10-14 17:20:08 | [34m# ---- Building cache for Pose   11_nidal_0_62_62 ---- #[0m
+ 10-14 17:20:08 | # ---- Building cache for Facial 11_nidal_0_62_62 and Pose 11_nidal_0_62_62 ---- #
+ 10-14 17:20:08 | # ---- Building cache for Audio  11_nidal_0_62_62 and Pose 11_nidal_0_62_62 ---- #
+ 10-14 17:20:09 | # ---- Building cache for Word   11_nidal_0_62_62 and Pose 11_nidal_0_62_62 ---- #
+ 10-14 17:20:09 | # ---- file not found for Word   11_nidal_0_62_62, skip all files with the same id ---- #
+ 10-14 17:20:09 | [34m# ---- Building cache for Pose   11_nidal_0_63_63 ---- #[0m
+ 10-14 17:20:10 | # ---- Building cache for Facial 11_nidal_0_63_63 and Pose 11_nidal_0_63_63 ---- #
+ 10-14 17:20:10 | # ---- Building cache for Audio  11_nidal_0_63_63 and Pose 11_nidal_0_63_63 ---- #
+ 10-14 17:20:10 | # ---- Building cache for Word   11_nidal_0_63_63 and Pose 11_nidal_0_63_63 ---- #
+ 10-14 17:20:10 | # ---- file not found for Word   11_nidal_0_63_63, skip all files with the same id ---- #
+ 10-14 17:20:10 | [34m# ---- Building cache for Pose   11_nidal_0_64_64 ---- #[0m
+ 10-14 17:20:11 | # ---- Building cache for Facial 11_nidal_0_64_64 and Pose 11_nidal_0_64_64 ---- #
+ 10-14 17:20:11 | # ---- Building cache for Audio  11_nidal_0_64_64 and Pose 11_nidal_0_64_64 ---- #
+ 10-14 17:20:12 | # ---- Building cache for Word   11_nidal_0_64_64 and Pose 11_nidal_0_64_64 ---- #
+ 10-14 17:20:12 | # ---- file not found for Word   11_nidal_0_64_64, skip all files with the same id ---- #
+ 10-14 17:20:12 | [34m# ---- Building cache for Pose   11_nidal_0_66_66 ---- #[0m
+ 10-14 17:20:12 | # ---- Building cache for Facial 11_nidal_0_66_66 and Pose 11_nidal_0_66_66 ---- #
+ 10-14 17:20:12 | # ---- Building cache for Audio  11_nidal_0_66_66 and Pose 11_nidal_0_66_66 ---- #
+ 10-14 17:20:13 | # ---- Building cache for Word   11_nidal_0_66_66 and Pose 11_nidal_0_66_66 ---- #
+ 10-14 17:20:13 | # ---- file not found for Word   11_nidal_0_66_66, skip all files with the same id ---- #
+ 10-14 17:20:13 | [34m# ---- Building cache for Pose   11_nidal_0_67_67 ---- #[0m
+ 10-14 17:20:13 | # ---- Building cache for Facial 11_nidal_0_67_67 and Pose 11_nidal_0_67_67 ---- #
+ 10-14 17:20:13 | # ---- Building cache for Audio  11_nidal_0_67_67 and Pose 11_nidal_0_67_67 ---- #
+ 10-14 17:20:14 | # ---- Building cache for Word   11_nidal_0_67_67 and Pose 11_nidal_0_67_67 ---- #
+ 10-14 17:20:14 | # ---- file not found for Word   11_nidal_0_67_67, skip all files with the same id ---- #
+ 10-14 17:20:14 | [34m# ---- Building cache for Pose   11_nidal_0_68_68 ---- #[0m
+ 10-14 17:20:14 | # ---- Building cache for Facial 11_nidal_0_68_68 and Pose 11_nidal_0_68_68 ---- #
+ 10-14 17:20:14 | # ---- Building cache for Audio  11_nidal_0_68_68 and Pose 11_nidal_0_68_68 ---- #
+ 10-14 17:20:14 | # ---- Building cache for Word   11_nidal_0_68_68 and Pose 11_nidal_0_68_68 ---- #
+ 10-14 17:20:14 | # ---- file not found for Word   11_nidal_0_68_68, skip all files with the same id ---- #
+ 10-14 17:20:14 | [34m# ---- Building cache for Pose   11_nidal_0_70_70 ---- #[0m
+ 10-14 17:20:15 | # ---- Building cache for Facial 11_nidal_0_70_70 and Pose 11_nidal_0_70_70 ---- #
+ 10-14 17:20:15 | # ---- Building cache for Audio  11_nidal_0_70_70 and Pose 11_nidal_0_70_70 ---- #
+ 10-14 17:20:15 | # ---- Building cache for Word   11_nidal_0_70_70 and Pose 11_nidal_0_70_70 ---- #
+ 10-14 17:20:15 | # ---- file not found for Word   11_nidal_0_70_70, skip all files with the same id ---- #
+ 10-14 17:20:15 | [34m# ---- Building cache for Pose   11_nidal_0_71_71 ---- #[0m
+ 10-14 17:20:16 | # ---- Building cache for Facial 11_nidal_0_71_71 and Pose 11_nidal_0_71_71 ---- #
+ 10-14 17:20:16 | # ---- Building cache for Audio  11_nidal_0_71_71 and Pose 11_nidal_0_71_71 ---- #
+ 10-14 17:20:16 | # ---- Building cache for Word   11_nidal_0_71_71 and Pose 11_nidal_0_71_71 ---- #
+ 10-14 17:20:16 | # ---- file not found for Word   11_nidal_0_71_71, skip all files with the same id ---- #
+ 10-14 17:20:16 | [34m# ---- Building cache for Pose   11_nidal_0_72_72 ---- #[0m
+ 10-14 17:20:16 | # ---- Building cache for Facial 11_nidal_0_72_72 and Pose 11_nidal_0_72_72 ---- #
+ 10-14 17:20:16 | # ---- Building cache for Audio  11_nidal_0_72_72 and Pose 11_nidal_0_72_72 ---- #
+ 10-14 17:20:17 | # ---- Building cache for Word   11_nidal_0_72_72 and Pose 11_nidal_0_72_72 ---- #
+ 10-14 17:20:17 | # ---- file not found for Word   11_nidal_0_72_72, skip all files with the same id ---- #
+ 10-14 17:20:17 | [34m# ---- Building cache for Pose   11_nidal_0_74_74 ---- #[0m
+ 10-14 17:20:17 | # ---- Building cache for Facial 11_nidal_0_74_74 and Pose 11_nidal_0_74_74 ---- #
+ 10-14 17:20:17 | # ---- Building cache for Audio  11_nidal_0_74_74 and Pose 11_nidal_0_74_74 ---- #
+ 10-14 17:20:18 | # ---- Building cache for Word   11_nidal_0_74_74 and Pose 11_nidal_0_74_74 ---- #
+ 10-14 17:20:18 | # ---- file not found for Word   11_nidal_0_74_74, skip all files with the same id ---- #
+ 10-14 17:20:18 | [34m# ---- Building cache for Pose   11_nidal_0_75_75 ---- #[0m
+ 10-14 17:20:18 | # ---- Building cache for Facial 11_nidal_0_75_75 and Pose 11_nidal_0_75_75 ---- #
+ 10-14 17:20:18 | # ---- Building cache for Audio  11_nidal_0_75_75 and Pose 11_nidal_0_75_75 ---- #
+ 10-14 17:20:19 | # ---- Building cache for Word   11_nidal_0_75_75 and Pose 11_nidal_0_75_75 ---- #
+ 10-14 17:20:19 | # ---- file not found for Word   11_nidal_0_75_75, skip all files with the same id ---- #
+ 10-14 17:20:19 | [34m# ---- Building cache for Pose   11_nidal_0_76_76 ---- #[0m
+ 10-14 17:20:19 | # ---- Building cache for Facial 11_nidal_0_76_76 and Pose 11_nidal_0_76_76 ---- #
+ 10-14 17:20:19 | # ---- Building cache for Audio  11_nidal_0_76_76 and Pose 11_nidal_0_76_76 ---- #
+ 10-14 17:20:20 | # ---- Building cache for Word   11_nidal_0_76_76 and Pose 11_nidal_0_76_76 ---- #
+ 10-14 17:20:20 | # ---- file not found for Word   11_nidal_0_76_76, skip all files with the same id ---- #
+ 10-14 17:20:20 | [34m# ---- Building cache for Pose   11_nidal_0_77_77 ---- #[0m
+ 10-14 17:20:20 | # ---- Building cache for Facial 11_nidal_0_77_77 and Pose 11_nidal_0_77_77 ---- #
+ 10-14 17:20:20 | # ---- Building cache for Audio  11_nidal_0_77_77 and Pose 11_nidal_0_77_77 ---- #
+ 10-14 17:20:21 | # ---- Building cache for Word   11_nidal_0_77_77 and Pose 11_nidal_0_77_77 ---- #
+ 10-14 17:20:21 | # ---- file not found for Word   11_nidal_0_77_77, skip all files with the same id ---- #
+ 10-14 17:20:21 | [34m# ---- Building cache for Pose   11_nidal_0_78_78 ---- #[0m
+ 10-14 17:20:21 | # ---- Building cache for Facial 11_nidal_0_78_78 and Pose 11_nidal_0_78_78 ---- #
+ 10-14 17:20:21 | # ---- Building cache for Audio  11_nidal_0_78_78 and Pose 11_nidal_0_78_78 ---- #
+ 10-14 17:20:22 | # ---- Building cache for Word   11_nidal_0_78_78 and Pose 11_nidal_0_78_78 ---- #
+ 10-14 17:20:22 | # ---- file not found for Word   11_nidal_0_78_78, skip all files with the same id ---- #
+ 10-14 17:20:22 | [34m# ---- Building cache for Pose   11_nidal_0_79_79 ---- #[0m
+ 10-14 17:20:22 | # ---- Building cache for Facial 11_nidal_0_79_79 and Pose 11_nidal_0_79_79 ---- #
+ 10-14 17:20:22 | # ---- Building cache for Audio  11_nidal_0_79_79 and Pose 11_nidal_0_79_79 ---- #
+ 10-14 17:20:23 | # ---- Building cache for Word   11_nidal_0_79_79 and Pose 11_nidal_0_79_79 ---- #
+ 10-14 17:20:23 | # ---- file not found for Word   11_nidal_0_79_79, skip all files with the same id ---- #
+ 10-14 17:20:23 | [34m# ---- Building cache for Pose   11_nidal_0_80_80 ---- #[0m
+ 10-14 17:20:23 | # ---- Building cache for Facial 11_nidal_0_80_80 and Pose 11_nidal_0_80_80 ---- #
+ 10-14 17:20:23 | # ---- Building cache for Audio  11_nidal_0_80_80 and Pose 11_nidal_0_80_80 ---- #
+ 10-14 17:20:24 | # ---- Building cache for Word   11_nidal_0_80_80 and Pose 11_nidal_0_80_80 ---- #
+ 10-14 17:20:24 | # ---- file not found for Word   11_nidal_0_80_80, skip all files with the same id ---- #
+ 10-14 17:20:24 | [34m# ---- Building cache for Pose   11_nidal_0_82_82 ---- #[0m
+ 10-14 17:20:24 | # ---- Building cache for Facial 11_nidal_0_82_82 and Pose 11_nidal_0_82_82 ---- #
+ 10-14 17:20:24 | # ---- Building cache for Audio  11_nidal_0_82_82 and Pose 11_nidal_0_82_82 ---- #
+ 10-14 17:20:25 | # ---- Building cache for Word   11_nidal_0_82_82 and Pose 11_nidal_0_82_82 ---- #
+ 10-14 17:20:25 | # ---- file not found for Word   11_nidal_0_82_82, skip all files with the same id ---- #
+ 10-14 17:20:25 | [34m# ---- Building cache for Pose   11_nidal_0_83_83 ---- #[0m
+ 10-14 17:20:25 | # ---- Building cache for Facial 11_nidal_0_83_83 and Pose 11_nidal_0_83_83 ---- #
+ 10-14 17:20:25 | # ---- Building cache for Audio  11_nidal_0_83_83 and Pose 11_nidal_0_83_83 ---- #
+ 10-14 17:20:26 | # ---- Building cache for Word   11_nidal_0_83_83 and Pose 11_nidal_0_83_83 ---- #
+ 10-14 17:20:26 | # ---- file not found for Word   11_nidal_0_83_83, skip all files with the same id ---- #
+ 10-14 17:20:26 | [34m# ---- Building cache for Pose   11_nidal_0_84_84 ---- #[0m
+ 10-14 17:20:26 | # ---- Building cache for Facial 11_nidal_0_84_84 and Pose 11_nidal_0_84_84 ---- #
+ 10-14 17:20:26 | # ---- Building cache for Audio  11_nidal_0_84_84 and Pose 11_nidal_0_84_84 ---- #
+ 10-14 17:20:27 | # ---- Building cache for Word   11_nidal_0_84_84 and Pose 11_nidal_0_84_84 ---- #
+ 10-14 17:20:27 | # ---- file not found for Word   11_nidal_0_84_84, skip all files with the same id ---- #
+ 10-14 17:20:27 | [34m# ---- Building cache for Pose   11_nidal_0_85_85 ---- #[0m
+ 10-14 17:20:27 | # ---- Building cache for Facial 11_nidal_0_85_85 and Pose 11_nidal_0_85_85 ---- #
+ 10-14 17:20:27 | # ---- Building cache for Audio  11_nidal_0_85_85 and Pose 11_nidal_0_85_85 ---- #
+ 10-14 17:20:28 | # ---- Building cache for Word   11_nidal_0_85_85 and Pose 11_nidal_0_85_85 ---- #
+ 10-14 17:20:28 | # ---- file not found for Word   11_nidal_0_85_85, skip all files with the same id ---- #
+ 10-14 17:20:28 | [34m# ---- Building cache for Pose   11_nidal_0_86_86 ---- #[0m
+ 10-14 17:20:28 | # ---- Building cache for Facial 11_nidal_0_86_86 and Pose 11_nidal_0_86_86 ---- #
+ 10-14 17:20:28 | # ---- Building cache for Audio  11_nidal_0_86_86 and Pose 11_nidal_0_86_86 ---- #
+ 10-14 17:20:29 | # ---- Building cache for Word   11_nidal_0_86_86 and Pose 11_nidal_0_86_86 ---- #
+ 10-14 17:20:29 | # ---- file not found for Word   11_nidal_0_86_86, skip all files with the same id ---- #
+ 10-14 17:20:29 | [34m# ---- Building cache for Pose   11_nidal_0_88_88 ---- #[0m
+ 10-14 17:20:29 | # ---- Building cache for Facial 11_nidal_0_88_88 and Pose 11_nidal_0_88_88 ---- #
+ 10-14 17:20:29 | # ---- Building cache for Audio  11_nidal_0_88_88 and Pose 11_nidal_0_88_88 ---- #
+ 10-14 17:20:30 | # ---- Building cache for Word   11_nidal_0_88_88 and Pose 11_nidal_0_88_88 ---- #
+ 10-14 17:20:30 | # ---- file not found for Word   11_nidal_0_88_88, skip all files with the same id ---- #
+ 10-14 17:20:31 | [34m# ---- Building cache for Pose   11_nidal_0_96_96 ---- #[0m
+ 10-14 17:20:31 | # ---- Building cache for Facial 11_nidal_0_96_96 and Pose 11_nidal_0_96_96 ---- #
+ 10-14 17:20:31 | # ---- Building cache for Audio  11_nidal_0_96_96 and Pose 11_nidal_0_96_96 ---- #
+ 10-14 17:20:31 | # ---- Building cache for Word   11_nidal_0_96_96 and Pose 11_nidal_0_96_96 ---- #
+ 10-14 17:20:31 | # ---- file not found for Word   11_nidal_0_96_96, skip all files with the same id ---- #
+ 10-14 17:20:31 | [34m# ---- Building cache for Pose   11_nidal_0_97_97 ---- #[0m
+ 10-14 17:20:32 | # ---- Building cache for Facial 11_nidal_0_97_97 and Pose 11_nidal_0_97_97 ---- #
+ 10-14 17:20:32 | # ---- Building cache for Audio  11_nidal_0_97_97 and Pose 11_nidal_0_97_97 ---- #
+ 10-14 17:20:32 | # ---- Building cache for Word   11_nidal_0_97_97 and Pose 11_nidal_0_97_97 ---- #
+ 10-14 17:20:32 | # ---- file not found for Word   11_nidal_0_97_97, skip all files with the same id ---- #
+ 10-14 17:20:32 | [34m# ---- Building cache for Pose   11_nidal_0_98_98 ---- #[0m
+ 10-14 17:20:32 | # ---- Building cache for Facial 11_nidal_0_98_98 and Pose 11_nidal_0_98_98 ---- #
+ 10-14 17:20:32 | # ---- Building cache for Audio  11_nidal_0_98_98 and Pose 11_nidal_0_98_98 ---- #
+ 10-14 17:20:33 | # ---- Building cache for Word   11_nidal_0_98_98 and Pose 11_nidal_0_98_98 ---- #
+ 10-14 17:20:33 | # ---- file not found for Word   11_nidal_0_98_98, skip all files with the same id ---- #
+ 10-14 17:20:33 | [34m# ---- Building cache for Pose   11_nidal_0_99_99 ---- #[0m
+ 10-14 17:20:33 | # ---- Building cache for Facial 11_nidal_0_99_99 and Pose 11_nidal_0_99_99 ---- #
+ 10-14 17:20:33 | # ---- Building cache for Audio  11_nidal_0_99_99 and Pose 11_nidal_0_99_99 ---- #
+ 10-14 17:20:34 | # ---- Building cache for Word   11_nidal_0_99_99 and Pose 11_nidal_0_99_99 ---- #
+ 10-14 17:20:34 | # ---- file not found for Word   11_nidal_0_99_99, skip all files with the same id ---- #
+ 10-14 17:20:34 | [34m# ---- Building cache for Pose   12_zhao_0_104_104 ---- #[0m
+ 10-14 17:20:35 | # ---- Building cache for Facial 12_zhao_0_104_104 and Pose 12_zhao_0_104_104 ---- #
+ 10-14 17:20:35 | # ---- Building cache for Audio  12_zhao_0_104_104 and Pose 12_zhao_0_104_104 ---- #
+ 10-14 17:20:36 | # ---- Building cache for Word   12_zhao_0_104_104 and Pose 12_zhao_0_104_104 ---- #
+ 10-14 17:20:36 | # ---- file not found for Word   12_zhao_0_104_104, skip all files with the same id ---- #
+ 10-14 17:20:36 | [34m# ---- Building cache for Pose   12_zhao_0_112_112 ---- #[0m
+ 10-14 17:20:36 | # ---- Building cache for Facial 12_zhao_0_112_112 and Pose 12_zhao_0_112_112 ---- #
+ 10-14 17:20:36 | # ---- Building cache for Audio  12_zhao_0_112_112 and Pose 12_zhao_0_112_112 ---- #
+ 10-14 17:20:37 | # ---- Building cache for Word   12_zhao_0_112_112 and Pose 12_zhao_0_112_112 ---- #
+ 10-14 17:20:37 | # ---- file not found for Word   12_zhao_0_112_112, skip all files with the same id ---- #
+ 10-14 17:20:37 | [34m# ---- Building cache for Pose   12_zhao_0_11_11 ---- #[0m
+ 10-14 17:20:37 | # ---- Building cache for Facial 12_zhao_0_11_11 and Pose 12_zhao_0_11_11 ---- #
+ 10-14 17:20:37 | # ---- Building cache for Audio  12_zhao_0_11_11 and Pose 12_zhao_0_11_11 ---- #
+ 10-14 17:20:38 | # ---- Building cache for Word   12_zhao_0_11_11 and Pose 12_zhao_0_11_11 ---- #
+ 10-14 17:20:38 | # ---- file not found for Word   12_zhao_0_11_11, skip all files with the same id ---- #
+ 10-14 17:20:38 | [34m# ---- Building cache for Pose   12_zhao_0_12_12 ---- #[0m
+ 10-14 17:20:38 | # ---- Building cache for Facial 12_zhao_0_12_12 and Pose 12_zhao_0_12_12 ---- #
+ 10-14 17:20:38 | # ---- Building cache for Audio  12_zhao_0_12_12 and Pose 12_zhao_0_12_12 ---- #
+ 10-14 17:20:39 | # ---- Building cache for Word   12_zhao_0_12_12 and Pose 12_zhao_0_12_12 ---- #
+ 10-14 17:20:39 | # ---- file not found for Word   12_zhao_0_12_12, skip all files with the same id ---- #
+ 10-14 17:20:39 | [34m# ---- Building cache for Pose   12_zhao_0_13_13 ---- #[0m
+ 10-14 17:20:39 | # ---- Building cache for Facial 12_zhao_0_13_13 and Pose 12_zhao_0_13_13 ---- #
+ 10-14 17:20:39 | # ---- Building cache for Audio  12_zhao_0_13_13 and Pose 12_zhao_0_13_13 ---- #
+ 10-14 17:20:40 | # ---- Building cache for Word   12_zhao_0_13_13 and Pose 12_zhao_0_13_13 ---- #
+ 10-14 17:20:40 | # ---- file not found for Word   12_zhao_0_13_13, skip all files with the same id ---- #
+ 10-14 17:20:40 | [34m# ---- Building cache for Pose   12_zhao_0_14_14 ---- #[0m
+ 10-14 17:20:40 | # ---- Building cache for Facial 12_zhao_0_14_14 and Pose 12_zhao_0_14_14 ---- #
+ 10-14 17:20:40 | # ---- Building cache for Audio  12_zhao_0_14_14 and Pose 12_zhao_0_14_14 ---- #
+ 10-14 17:20:41 | # ---- Building cache for Word   12_zhao_0_14_14 and Pose 12_zhao_0_14_14 ---- #
+ 10-14 17:20:41 | # ---- file not found for Word   12_zhao_0_14_14, skip all files with the same id ---- #
+ 10-14 17:20:41 | [34m# ---- Building cache for Pose   12_zhao_0_15_15 ---- #[0m
+ 10-14 17:20:41 | # ---- Building cache for Facial 12_zhao_0_15_15 and Pose 12_zhao_0_15_15 ---- #
+ 10-14 17:20:41 | # ---- Building cache for Audio  12_zhao_0_15_15 and Pose 12_zhao_0_15_15 ---- #
+ 10-14 17:20:42 | # ---- Building cache for Word   12_zhao_0_15_15 and Pose 12_zhao_0_15_15 ---- #
+ 10-14 17:20:42 | # ---- file not found for Word   12_zhao_0_15_15, skip all files with the same id ---- #
+ 10-14 17:20:42 | [34m# ---- Building cache for Pose   12_zhao_0_16_16 ---- #[0m
+ 10-14 17:20:43 | # ---- Building cache for Facial 12_zhao_0_16_16 and Pose 12_zhao_0_16_16 ---- #
+ 10-14 17:20:43 | # ---- Building cache for Audio  12_zhao_0_16_16 and Pose 12_zhao_0_16_16 ---- #
+ 10-14 17:20:44 | # ---- Building cache for Word   12_zhao_0_16_16 and Pose 12_zhao_0_16_16 ---- #
+ 10-14 17:20:44 | # ---- file not found for Word   12_zhao_0_16_16, skip all files with the same id ---- #
+ 10-14 17:20:44 | [34m# ---- Building cache for Pose   12_zhao_0_3_3 ---- #[0m
+ 10-14 17:20:44 | # ---- Building cache for Facial 12_zhao_0_3_3 and Pose 12_zhao_0_3_3 ---- #
+ 10-14 17:20:44 | # ---- Building cache for Audio  12_zhao_0_3_3 and Pose 12_zhao_0_3_3 ---- #
+ 10-14 17:20:45 | # ---- Building cache for Word   12_zhao_0_3_3 and Pose 12_zhao_0_3_3 ---- #
+ 10-14 17:20:45 | # ---- file not found for Word   12_zhao_0_3_3, skip all files with the same id ---- #
+ 10-14 17:20:45 | [34m# ---- Building cache for Pose   12_zhao_0_4_4 ---- #[0m
+ 10-14 17:20:45 | # ---- Building cache for Facial 12_zhao_0_4_4 and Pose 12_zhao_0_4_4 ---- #
+ 10-14 17:20:45 | # ---- Building cache for Audio  12_zhao_0_4_4 and Pose 12_zhao_0_4_4 ---- #
+ 10-14 17:20:46 | # ---- Building cache for Word   12_zhao_0_4_4 and Pose 12_zhao_0_4_4 ---- #
+ 10-14 17:20:46 | # ---- file not found for Word   12_zhao_0_4_4, skip all files with the same id ---- #
+ 10-14 17:20:46 | [34m# ---- Building cache for Pose   12_zhao_0_5_5 ---- #[0m
+ 10-14 17:20:46 | # ---- Building cache for Facial 12_zhao_0_5_5 and Pose 12_zhao_0_5_5 ---- #
+ 10-14 17:20:46 | # ---- Building cache for Audio  12_zhao_0_5_5 and Pose 12_zhao_0_5_5 ---- #
+ 10-14 17:20:47 | # ---- Building cache for Word   12_zhao_0_5_5 and Pose 12_zhao_0_5_5 ---- #
+ 10-14 17:20:47 | # ---- file not found for Word   12_zhao_0_5_5, skip all files with the same id ---- #
+ 10-14 17:20:47 | [34m# ---- Building cache for Pose   12_zhao_0_66_66 ---- #[0m
+ 10-14 17:20:47 | # ---- Building cache for Facial 12_zhao_0_66_66 and Pose 12_zhao_0_66_66 ---- #
+ 10-14 17:20:47 | # ---- Building cache for Audio  12_zhao_0_66_66 and Pose 12_zhao_0_66_66 ---- #
+ 10-14 17:20:48 | # ---- Building cache for Word   12_zhao_0_66_66 and Pose 12_zhao_0_66_66 ---- #
+ 10-14 17:20:48 | # ---- file not found for Word   12_zhao_0_66_66, skip all files with the same id ---- #
+ 10-14 17:20:48 | [34m# ---- Building cache for Pose   12_zhao_0_6_6 ---- #[0m
+ 10-14 17:20:48 | # ---- Building cache for Facial 12_zhao_0_6_6 and Pose 12_zhao_0_6_6 ---- #
+ 10-14 17:20:48 | # ---- Building cache for Audio  12_zhao_0_6_6 and Pose 12_zhao_0_6_6 ---- #
+ 10-14 17:20:49 | # ---- Building cache for Word   12_zhao_0_6_6 and Pose 12_zhao_0_6_6 ---- #
+ 10-14 17:20:49 | # ---- file not found for Word   12_zhao_0_6_6, skip all files with the same id ---- #
+ 10-14 17:20:49 | [34m# ---- Building cache for Pose   12_zhao_0_74_74 ---- #[0m
+ 10-14 17:20:49 | # ---- Building cache for Facial 12_zhao_0_74_74 and Pose 12_zhao_0_74_74 ---- #
+ 10-14 17:20:49 | # ---- Building cache for Audio  12_zhao_0_74_74 and Pose 12_zhao_0_74_74 ---- #
+ 10-14 17:20:50 | # ---- Building cache for Word   12_zhao_0_74_74 and Pose 12_zhao_0_74_74 ---- #
+ 10-14 17:20:50 | # ---- file not found for Word   12_zhao_0_74_74, skip all files with the same id ---- #
+ 10-14 17:20:50 | [34m# ---- Building cache for Pose   12_zhao_0_7_7 ---- #[0m
+ 10-14 17:20:50 | # ---- Building cache for Facial 12_zhao_0_7_7 and Pose 12_zhao_0_7_7 ---- #
+ 10-14 17:20:50 | # ---- Building cache for Audio  12_zhao_0_7_7 and Pose 12_zhao_0_7_7 ---- #
+ 10-14 17:20:51 | # ---- Building cache for Word   12_zhao_0_7_7 and Pose 12_zhao_0_7_7 ---- #
+ 10-14 17:20:51 | # ---- file not found for Word   12_zhao_0_7_7, skip all files with the same id ---- #
+ 10-14 17:20:51 | [34m# ---- Building cache for Pose   12_zhao_0_82_82 ---- #[0m
+ 10-14 17:20:51 | # ---- Building cache for Facial 12_zhao_0_82_82 and Pose 12_zhao_0_82_82 ---- #
+ 10-14 17:20:51 | # ---- Building cache for Audio  12_zhao_0_82_82 and Pose 12_zhao_0_82_82 ---- #
+ 10-14 17:20:52 | # ---- Building cache for Word   12_zhao_0_82_82 and Pose 12_zhao_0_82_82 ---- #
+ 10-14 17:20:52 | # ---- file not found for Word   12_zhao_0_82_82, skip all files with the same id ---- #
+ 10-14 17:20:52 | [34m# ---- Building cache for Pose   12_zhao_0_88_88 ---- #[0m
+ 10-14 17:20:52 | # ---- Building cache for Facial 12_zhao_0_88_88 and Pose 12_zhao_0_88_88 ---- #
+ 10-14 17:20:52 | # ---- Building cache for Audio  12_zhao_0_88_88 and Pose 12_zhao_0_88_88 ---- #
+ 10-14 17:20:53 | # ---- Building cache for Word   12_zhao_0_88_88 and Pose 12_zhao_0_88_88 ---- #
+ 10-14 17:20:53 | # ---- file not found for Word   12_zhao_0_88_88, skip all files with the same id ---- #
+ 10-14 17:20:53 | [34m# ---- Building cache for Pose   12_zhao_0_8_8 ---- #[0m
+ 10-14 17:20:53 | # ---- Building cache for Facial 12_zhao_0_8_8 and Pose 12_zhao_0_8_8 ---- #
+ 10-14 17:20:53 | # ---- Building cache for Audio  12_zhao_0_8_8 and Pose 12_zhao_0_8_8 ---- #
+ 10-14 17:20:54 | # ---- Building cache for Word   12_zhao_0_8_8 and Pose 12_zhao_0_8_8 ---- #
+ 10-14 17:20:54 | # ---- file not found for Word   12_zhao_0_8_8, skip all files with the same id ---- #
+ 10-14 17:20:54 | [34m# ---- Building cache for Pose   12_zhao_0_96_96 ---- #[0m
+ 10-14 17:20:55 | # ---- Building cache for Facial 12_zhao_0_96_96 and Pose 12_zhao_0_96_96 ---- #
+ 10-14 17:20:55 | # ---- Building cache for Audio  12_zhao_0_96_96 and Pose 12_zhao_0_96_96 ---- #
+ 10-14 17:20:55 | # ---- Building cache for Word   12_zhao_0_96_96 and Pose 12_zhao_0_96_96 ---- #
+ 10-14 17:20:55 | # ---- file not found for Word   12_zhao_0_96_96, skip all files with the same id ---- #
+ 10-14 17:20:55 | [34m# ---- Building cache for Pose   13_lu_0_104_104 ---- #[0m
+ 10-14 17:20:55 | # ---- Building cache for Facial 13_lu_0_104_104 and Pose 13_lu_0_104_104 ---- #
+ 10-14 17:20:55 | # ---- Building cache for Audio  13_lu_0_104_104 and Pose 13_lu_0_104_104 ---- #
+ 10-14 17:20:56 | # ---- Building cache for Word   13_lu_0_104_104 and Pose 13_lu_0_104_104 ---- #
+ 10-14 17:20:56 | # ---- file not found for Word   13_lu_0_104_104, skip all files with the same id ---- #
+ 10-14 17:20:56 | [34m# ---- Building cache for Pose   13_lu_0_112_112 ---- #[0m
+ 10-14 17:20:56 | # ---- Building cache for Facial 13_lu_0_112_112 and Pose 13_lu_0_112_112 ---- #
+ 10-14 17:20:56 | # ---- Building cache for Audio  13_lu_0_112_112 and Pose 13_lu_0_112_112 ---- #
+ 10-14 17:20:57 | # ---- Building cache for Word   13_lu_0_112_112 and Pose 13_lu_0_112_112 ---- #
+ 10-14 17:20:57 | # ---- file not found for Word   13_lu_0_112_112, skip all files with the same id ---- #
+ 10-14 17:20:57 | [34m# ---- Building cache for Pose   13_lu_0_66_66 ---- #[0m
+ 10-14 17:20:57 | # ---- Building cache for Facial 13_lu_0_66_66 and Pose 13_lu_0_66_66 ---- #
+ 10-14 17:20:57 | # ---- Building cache for Audio  13_lu_0_66_66 and Pose 13_lu_0_66_66 ---- #
+ 10-14 17:20:58 | # ---- Building cache for Word   13_lu_0_66_66 and Pose 13_lu_0_66_66 ---- #
+ 10-14 17:20:58 | # ---- file not found for Word   13_lu_0_66_66, skip all files with the same id ---- #
+ 10-14 17:20:58 | [34m# ---- Building cache for Pose   13_lu_0_6_6 ---- #[0m
+ 10-14 17:20:58 | # ---- Building cache for Facial 13_lu_0_6_6 and Pose 13_lu_0_6_6 ---- #
+ 10-14 17:20:58 | # ---- Building cache for Audio  13_lu_0_6_6 and Pose 13_lu_0_6_6 ---- #
+ 10-14 17:20:59 | # ---- Building cache for Word   13_lu_0_6_6 and Pose 13_lu_0_6_6 ---- #
+ 10-14 17:20:59 | # ---- file not found for Word   13_lu_0_6_6, skip all files with the same id ---- #
+ 10-14 17:20:59 | [34m# ---- Building cache for Pose   13_lu_0_74_74 ---- #[0m
+ 10-14 17:20:59 | # ---- Building cache for Facial 13_lu_0_74_74 and Pose 13_lu_0_74_74 ---- #
+ 10-14 17:20:59 | # ---- Building cache for Audio  13_lu_0_74_74 and Pose 13_lu_0_74_74 ---- #
+ 10-14 17:21:00 | # ---- Building cache for Word   13_lu_0_74_74 and Pose 13_lu_0_74_74 ---- #
+ 10-14 17:21:00 | # ---- file not found for Word   13_lu_0_74_74, skip all files with the same id ---- #
+ 10-14 17:21:00 | [34m# ---- Building cache for Pose   13_lu_0_7_7 ---- #[0m
+ 10-14 17:21:00 | # ---- Building cache for Facial 13_lu_0_7_7 and Pose 13_lu_0_7_7 ---- #
+ 10-14 17:21:00 | # ---- Building cache for Audio  13_lu_0_7_7 and Pose 13_lu_0_7_7 ---- #
+ 10-14 17:21:01 | # ---- Building cache for Word   13_lu_0_7_7 and Pose 13_lu_0_7_7 ---- #
+ 10-14 17:21:01 | # ---- file not found for Word   13_lu_0_7_7, skip all files with the same id ---- #
+ 10-14 17:21:01 | [34m# ---- Building cache for Pose   13_lu_0_82_82 ---- #[0m
+ 10-14 17:21:01 | # ---- Building cache for Facial 13_lu_0_82_82 and Pose 13_lu_0_82_82 ---- #
+ 10-14 17:21:01 | # ---- Building cache for Audio  13_lu_0_82_82 and Pose 13_lu_0_82_82 ---- #
+ 10-14 17:21:02 | # ---- Building cache for Word   13_lu_0_82_82 and Pose 13_lu_0_82_82 ---- #
+ 10-14 17:21:02 | # ---- file not found for Word   13_lu_0_82_82, skip all files with the same id ---- #
+ 10-14 17:21:02 | [34m# ---- Building cache for Pose   13_lu_0_88_88 ---- #[0m
+ 10-14 17:21:02 | # ---- Building cache for Facial 13_lu_0_88_88 and Pose 13_lu_0_88_88 ---- #
+ 10-14 17:21:02 | # ---- Building cache for Audio  13_lu_0_88_88 and Pose 13_lu_0_88_88 ---- #
+ 10-14 17:21:03 | # ---- Building cache for Word   13_lu_0_88_88 and Pose 13_lu_0_88_88 ---- #
+ 10-14 17:21:03 | # ---- file not found for Word   13_lu_0_88_88, skip all files with the same id ---- #
+ 10-14 17:21:03 | [34m# ---- Building cache for Pose   13_lu_0_8_8 ---- #[0m
+ 10-14 17:21:03 | # ---- Building cache for Facial 13_lu_0_8_8 and Pose 13_lu_0_8_8 ---- #
+ 10-14 17:21:03 | # ---- Building cache for Audio  13_lu_0_8_8 and Pose 13_lu_0_8_8 ---- #
+ 10-14 17:21:04 | # ---- Building cache for Word   13_lu_0_8_8 and Pose 13_lu_0_8_8 ---- #
+ 10-14 17:21:04 | # ---- file not found for Word   13_lu_0_8_8, skip all files with the same id ---- #
+ 10-14 17:21:04 | [34m# ---- Building cache for Pose   13_lu_0_96_96 ---- #[0m
+ 10-14 17:21:04 | # ---- Building cache for Facial 13_lu_0_96_96 and Pose 13_lu_0_96_96 ---- #
+ 10-14 17:21:04 | # ---- Building cache for Audio  13_lu_0_96_96 and Pose 13_lu_0_96_96 ---- #
+ 10-14 17:21:05 | # ---- Building cache for Word   13_lu_0_96_96 and Pose 13_lu_0_96_96 ---- #
+ 10-14 17:21:05 | # ---- file not found for Word   13_lu_0_96_96, skip all files with the same id ---- #
+ 10-14 17:21:05 | [34m# ---- Building cache for Pose   15_carlos_0_104_104 ---- #[0m
+ 10-14 17:21:05 | # ---- Building cache for Facial 15_carlos_0_104_104 and Pose 15_carlos_0_104_104 ---- #
+ 10-14 17:21:05 | # ---- Building cache for Audio  15_carlos_0_104_104 and Pose 15_carlos_0_104_104 ---- #
+ 10-14 17:21:06 | # ---- Building cache for Word   15_carlos_0_104_104 and Pose 15_carlos_0_104_104 ---- #
+ 10-14 17:21:06 | # ---- file not found for Word   15_carlos_0_104_104, skip all files with the same id ---- #
+ 10-14 17:21:06 | [34m# ---- Building cache for Pose   15_carlos_0_112_112 ---- #[0m
+ 10-14 17:21:06 | # ---- Building cache for Facial 15_carlos_0_112_112 and Pose 15_carlos_0_112_112 ---- #
+ 10-14 17:21:06 | # ---- Building cache for Audio  15_carlos_0_112_112 and Pose 15_carlos_0_112_112 ---- #
+ 10-14 17:21:07 | # ---- Building cache for Word   15_carlos_0_112_112 and Pose 15_carlos_0_112_112 ---- #
+ 10-14 17:21:07 | # ---- file not found for Word   15_carlos_0_112_112, skip all files with the same id ---- #
+ 10-14 17:21:07 | [34m# ---- Building cache for Pose   15_carlos_0_11_11 ---- #[0m
+ 10-14 17:21:07 | # ---- Building cache for Facial 15_carlos_0_11_11 and Pose 15_carlos_0_11_11 ---- #
+ 10-14 17:21:07 | # ---- Building cache for Audio  15_carlos_0_11_11 and Pose 15_carlos_0_11_11 ---- #
+ 10-14 17:21:08 | # ---- Building cache for Word   15_carlos_0_11_11 and Pose 15_carlos_0_11_11 ---- #
+ 10-14 17:21:08 | # ---- file not found for Word   15_carlos_0_11_11, skip all files with the same id ---- #
+ 10-14 17:21:08 | [34m# ---- Building cache for Pose   15_carlos_0_13_13 ---- #[0m
+ 10-14 17:21:08 | # ---- Building cache for Facial 15_carlos_0_13_13 and Pose 15_carlos_0_13_13 ---- #
+ 10-14 17:21:08 | # ---- Building cache for Audio  15_carlos_0_13_13 and Pose 15_carlos_0_13_13 ---- #
+ 10-14 17:21:09 | # ---- Building cache for Word   15_carlos_0_13_13 and Pose 15_carlos_0_13_13 ---- #
+ 10-14 17:21:09 | # ---- file not found for Word   15_carlos_0_13_13, skip all files with the same id ---- #
+ 10-14 17:21:09 | [34m# ---- Building cache for Pose   15_carlos_0_14_14 ---- #[0m
+ 10-14 17:21:09 | # ---- Building cache for Facial 15_carlos_0_14_14 and Pose 15_carlos_0_14_14 ---- #
+ 10-14 17:21:09 | # ---- Building cache for Audio  15_carlos_0_14_14 and Pose 15_carlos_0_14_14 ---- #
+ 10-14 17:21:10 | # ---- Building cache for Word   15_carlos_0_14_14 and Pose 15_carlos_0_14_14 ---- #
+ 10-14 17:21:10 | # ---- file not found for Word   15_carlos_0_14_14, skip all files with the same id ---- #
+ 10-14 17:21:10 | [34m# ---- Building cache for Pose   15_carlos_0_15_15 ---- #[0m
+ 10-14 17:21:10 | # ---- Building cache for Facial 15_carlos_0_15_15 and Pose 15_carlos_0_15_15 ---- #
+ 10-14 17:21:10 | # ---- Building cache for Audio  15_carlos_0_15_15 and Pose 15_carlos_0_15_15 ---- #
+ 10-14 17:21:12 | # ---- Building cache for Word   15_carlos_0_15_15 and Pose 15_carlos_0_15_15 ---- #
+ 10-14 17:21:12 | # ---- file not found for Word   15_carlos_0_15_15, skip all files with the same id ---- #
+ 10-14 17:21:12 | [34m# ---- Building cache for Pose   15_carlos_0_16_16 ---- #[0m
+ 10-14 17:21:12 | # ---- Building cache for Facial 15_carlos_0_16_16 and Pose 15_carlos_0_16_16 ---- #
+ 10-14 17:21:12 | # ---- Building cache for Audio  15_carlos_0_16_16 and Pose 15_carlos_0_16_16 ---- #
+ 10-14 17:21:13 | # ---- Building cache for Word   15_carlos_0_16_16 and Pose 15_carlos_0_16_16 ---- #
+ 10-14 17:21:13 | # ---- file not found for Word   15_carlos_0_16_16, skip all files with the same id ---- #
+ 10-14 17:21:13 | [34m# ---- Building cache for Pose   15_carlos_0_3_3 ---- #[0m
+ 10-14 17:21:13 | # ---- Building cache for Facial 15_carlos_0_3_3 and Pose 15_carlos_0_3_3 ---- #
+ 10-14 17:21:13 | # ---- Building cache for Audio  15_carlos_0_3_3 and Pose 15_carlos_0_3_3 ---- #
+ 10-14 17:21:14 | # ---- Building cache for Word   15_carlos_0_3_3 and Pose 15_carlos_0_3_3 ---- #
+ 10-14 17:21:14 | # ---- file not found for Word   15_carlos_0_3_3, skip all files with the same id ---- #
+ 10-14 17:21:14 | [34m# ---- Building cache for Pose   15_carlos_0_4_4 ---- #[0m
+ 10-14 17:21:14 | # ---- Building cache for Facial 15_carlos_0_4_4 and Pose 15_carlos_0_4_4 ---- #
+ 10-14 17:21:14 | # ---- Building cache for Audio  15_carlos_0_4_4 and Pose 15_carlos_0_4_4 ---- #
+ 10-14 17:21:14 | # ---- Building cache for Word   15_carlos_0_4_4 and Pose 15_carlos_0_4_4 ---- #
+ 10-14 17:21:14 | # ---- file not found for Word   15_carlos_0_4_4, skip all files with the same id ---- #
+ 10-14 17:21:14 | [34m# ---- Building cache for Pose   15_carlos_0_5_5 ---- #[0m
+ 10-14 17:21:14 | # ---- Building cache for Facial 15_carlos_0_5_5 and Pose 15_carlos_0_5_5 ---- #
+ 10-14 17:21:14 | # ---- Building cache for Audio  15_carlos_0_5_5 and Pose 15_carlos_0_5_5 ---- #
+ 10-14 17:21:15 | # ---- Building cache for Word   15_carlos_0_5_5 and Pose 15_carlos_0_5_5 ---- #
+ 10-14 17:21:15 | # ---- file not found for Word   15_carlos_0_5_5, skip all files with the same id ---- #
+ 10-14 17:21:15 | [34m# ---- Building cache for Pose   15_carlos_0_66_66 ---- #[0m
+ 10-14 17:21:15 | # ---- Building cache for Facial 15_carlos_0_66_66 and Pose 15_carlos_0_66_66 ---- #
+ 10-14 17:21:15 | # ---- Building cache for Audio  15_carlos_0_66_66 and Pose 15_carlos_0_66_66 ---- #
+ 10-14 17:21:16 | # ---- Building cache for Word   15_carlos_0_66_66 and Pose 15_carlos_0_66_66 ---- #
+ 10-14 17:21:16 | # ---- file not found for Word   15_carlos_0_66_66, skip all files with the same id ---- #
+ 10-14 17:21:16 | [34m# ---- Building cache for Pose   15_carlos_0_74_74 ---- #[0m
+ 10-14 17:21:16 | # ---- Building cache for Facial 15_carlos_0_74_74 and Pose 15_carlos_0_74_74 ---- #
+ 10-14 17:21:16 | # ---- Building cache for Audio  15_carlos_0_74_74 and Pose 15_carlos_0_74_74 ---- #
+ 10-14 17:21:17 | # ---- Building cache for Word   15_carlos_0_74_74 and Pose 15_carlos_0_74_74 ---- #
+ 10-14 17:21:17 | # ---- file not found for Word   15_carlos_0_74_74, skip all files with the same id ---- #
+ 10-14 17:21:17 | [34m# ---- Building cache for Pose   15_carlos_0_7_7 ---- #[0m
+ 10-14 17:21:17 | # ---- Building cache for Facial 15_carlos_0_7_7 and Pose 15_carlos_0_7_7 ---- #
+ 10-14 17:21:17 | # ---- Building cache for Audio  15_carlos_0_7_7 and Pose 15_carlos_0_7_7 ---- #
+ 10-14 17:21:18 | # ---- Building cache for Word   15_carlos_0_7_7 and Pose 15_carlos_0_7_7 ---- #
+ 10-14 17:21:18 | # ---- file not found for Word   15_carlos_0_7_7, skip all files with the same id ---- #
+ 10-14 17:21:18 | [34m# ---- Building cache for Pose   15_carlos_0_82_82 ---- #[0m
+ 10-14 17:21:18 | # ---- Building cache for Facial 15_carlos_0_82_82 and Pose 15_carlos_0_82_82 ---- #
+ 10-14 17:21:18 | # ---- Building cache for Audio  15_carlos_0_82_82 and Pose 15_carlos_0_82_82 ---- #
+ 10-14 17:21:19 | # ---- Building cache for Word   15_carlos_0_82_82 and Pose 15_carlos_0_82_82 ---- #
+ 10-14 17:21:19 | # ---- file not found for Word   15_carlos_0_82_82, skip all files with the same id ---- #
+ 10-14 17:21:19 | [34m# ---- Building cache for Pose   15_carlos_0_88_88 ---- #[0m
+ 10-14 17:21:19 | # ---- Building cache for Facial 15_carlos_0_88_88 and Pose 15_carlos_0_88_88 ---- #
+ 10-14 17:21:19 | # ---- Building cache for Audio  15_carlos_0_88_88 and Pose 15_carlos_0_88_88 ---- #
+ 10-14 17:21:20 | # ---- Building cache for Word   15_carlos_0_88_88 and Pose 15_carlos_0_88_88 ---- #
+ 10-14 17:21:20 | # ---- file not found for Word   15_carlos_0_88_88, skip all files with the same id ---- #
+ 10-14 17:21:20 | [34m# ---- Building cache for Pose   15_carlos_0_8_8 ---- #[0m
+ 10-14 17:21:21 | # ---- Building cache for Facial 15_carlos_0_8_8 and Pose 15_carlos_0_8_8 ---- #
+ 10-14 17:21:21 | # ---- Building cache for Audio  15_carlos_0_8_8 and Pose 15_carlos_0_8_8 ---- #
+ 10-14 17:21:21 | # ---- Building cache for Word   15_carlos_0_8_8 and Pose 15_carlos_0_8_8 ---- #
+ 10-14 17:21:21 | # ---- file not found for Word   15_carlos_0_8_8, skip all files with the same id ---- #
+ 10-14 17:21:21 | [34m# ---- Building cache for Pose   15_carlos_0_96_96 ---- #[0m
+ 10-14 17:21:21 | # ---- Building cache for Facial 15_carlos_0_96_96 and Pose 15_carlos_0_96_96 ---- #
+ 10-14 17:21:21 | # ---- Building cache for Audio  15_carlos_0_96_96 and Pose 15_carlos_0_96_96 ---- #
+ 10-14 17:21:22 | # ---- Building cache for Word   15_carlos_0_96_96 and Pose 15_carlos_0_96_96 ---- #
+ 10-14 17:21:22 | # ---- file not found for Word   15_carlos_0_96_96, skip all files with the same id ---- #
+ 10-14 17:21:22 | [34m# ---- Building cache for Pose   16_jorge_0_104_104 ---- #[0m
+ 10-14 17:21:22 | # ---- Building cache for Facial 16_jorge_0_104_104 and Pose 16_jorge_0_104_104 ---- #
+ 10-14 17:21:22 | # ---- Building cache for Audio  16_jorge_0_104_104 and Pose 16_jorge_0_104_104 ---- #
+ 10-14 17:21:23 | # ---- Building cache for Word   16_jorge_0_104_104 and Pose 16_jorge_0_104_104 ---- #
+ 10-14 17:21:23 | # ---- file not found for Word   16_jorge_0_104_104, skip all files with the same id ---- #
+ 10-14 17:21:23 | [34m# ---- Building cache for Pose   16_jorge_0_112_112 ---- #[0m
+ 10-14 17:21:23 | # ---- Building cache for Facial 16_jorge_0_112_112 and Pose 16_jorge_0_112_112 ---- #
+ 10-14 17:21:23 | # ---- Building cache for Audio  16_jorge_0_112_112 and Pose 16_jorge_0_112_112 ---- #
+ 10-14 17:21:23 | # ---- Building cache for Word   16_jorge_0_112_112 and Pose 16_jorge_0_112_112 ---- #
+ 10-14 17:21:23 | # ---- file not found for Word   16_jorge_0_112_112, skip all files with the same id ---- #
+ 10-14 17:21:23 | [34m# ---- Building cache for Pose   16_jorge_0_11_11 ---- #[0m
+ 10-14 17:21:24 | # ---- Building cache for Facial 16_jorge_0_11_11 and Pose 16_jorge_0_11_11 ---- #
+ 10-14 17:21:24 | # ---- Building cache for Audio  16_jorge_0_11_11 and Pose 16_jorge_0_11_11 ---- #
+ 10-14 17:21:24 | # ---- Building cache for Word   16_jorge_0_11_11 and Pose 16_jorge_0_11_11 ---- #
+ 10-14 17:21:24 | # ---- file not found for Word   16_jorge_0_11_11, skip all files with the same id ---- #
+ 10-14 17:21:24 | [34m# ---- Building cache for Pose   16_jorge_0_12_12 ---- #[0m
+ 10-14 17:21:24 | # ---- Building cache for Facial 16_jorge_0_12_12 and Pose 16_jorge_0_12_12 ---- #
+ 10-14 17:21:24 | # ---- Building cache for Audio  16_jorge_0_12_12 and Pose 16_jorge_0_12_12 ---- #
+ 10-14 17:21:25 | # ---- Building cache for Word   16_jorge_0_12_12 and Pose 16_jorge_0_12_12 ---- #
+ 10-14 17:21:25 | # ---- file not found for Word   16_jorge_0_12_12, skip all files with the same id ---- #
+ 10-14 17:21:25 | [34m# ---- Building cache for Pose   16_jorge_0_13_13 ---- #[0m
+ 10-14 17:21:25 | # ---- Building cache for Facial 16_jorge_0_13_13 and Pose 16_jorge_0_13_13 ---- #
+ 10-14 17:21:25 | # ---- Building cache for Audio  16_jorge_0_13_13 and Pose 16_jorge_0_13_13 ---- #
+ 10-14 17:21:26 | # ---- Building cache for Word   16_jorge_0_13_13 and Pose 16_jorge_0_13_13 ---- #
+ 10-14 17:21:26 | # ---- file not found for Word   16_jorge_0_13_13, skip all files with the same id ---- #
+ 10-14 17:21:26 | [34m# ---- Building cache for Pose   16_jorge_0_14_14 ---- #[0m
+ 10-14 17:21:26 | # ---- Building cache for Facial 16_jorge_0_14_14 and Pose 16_jorge_0_14_14 ---- #
+ 10-14 17:21:26 | # ---- Building cache for Audio  16_jorge_0_14_14 and Pose 16_jorge_0_14_14 ---- #
+ 10-14 17:21:27 | # ---- Building cache for Word   16_jorge_0_14_14 and Pose 16_jorge_0_14_14 ---- #
+ 10-14 17:21:27 | # ---- file not found for Word   16_jorge_0_14_14, skip all files with the same id ---- #
+ 10-14 17:21:27 | [34m# ---- Building cache for Pose   16_jorge_0_15_15 ---- #[0m
+ 10-14 17:21:27 | # ---- Building cache for Facial 16_jorge_0_15_15 and Pose 16_jorge_0_15_15 ---- #
+ 10-14 17:21:27 | # ---- Building cache for Audio  16_jorge_0_15_15 and Pose 16_jorge_0_15_15 ---- #
+ 10-14 17:21:28 | # ---- Building cache for Word   16_jorge_0_15_15 and Pose 16_jorge_0_15_15 ---- #
+ 10-14 17:21:28 | # ---- file not found for Word   16_jorge_0_15_15, skip all files with the same id ---- #
+ 10-14 17:21:28 | [34m# ---- Building cache for Pose   16_jorge_0_16_16 ---- #[0m
+ 10-14 17:21:28 | # ---- Building cache for Facial 16_jorge_0_16_16 and Pose 16_jorge_0_16_16 ---- #
+ 10-14 17:21:28 | # ---- Building cache for Audio  16_jorge_0_16_16 and Pose 16_jorge_0_16_16 ---- #
+ 10-14 17:21:28 | # ---- Building cache for Word   16_jorge_0_16_16 and Pose 16_jorge_0_16_16 ---- #
+ 10-14 17:21:28 | # ---- file not found for Word   16_jorge_0_16_16, skip all files with the same id ---- #
+ 10-14 17:21:28 | [34m# ---- Building cache for Pose   16_jorge_0_3_3 ---- #[0m
+ 10-14 17:21:29 | # ---- Building cache for Facial 16_jorge_0_3_3 and Pose 16_jorge_0_3_3 ---- #
+ 10-14 17:21:29 | # ---- Building cache for Audio  16_jorge_0_3_3 and Pose 16_jorge_0_3_3 ---- #
+ 10-14 17:21:29 | # ---- Building cache for Word   16_jorge_0_3_3 and Pose 16_jorge_0_3_3 ---- #
+ 10-14 17:21:29 | # ---- file not found for Word   16_jorge_0_3_3, skip all files with the same id ---- #
+ 10-14 17:21:29 | [34m# ---- Building cache for Pose   16_jorge_0_4_4 ---- #[0m
+ 10-14 17:21:29 | # ---- Building cache for Facial 16_jorge_0_4_4 and Pose 16_jorge_0_4_4 ---- #
+ 10-14 17:21:29 | # ---- Building cache for Audio  16_jorge_0_4_4 and Pose 16_jorge_0_4_4 ---- #
+ 10-14 17:21:30 | # ---- Building cache for Word   16_jorge_0_4_4 and Pose 16_jorge_0_4_4 ---- #
+ 10-14 17:21:30 | # ---- file not found for Word   16_jorge_0_4_4, skip all files with the same id ---- #
+ 10-14 17:21:30 | [34m# ---- Building cache for Pose   16_jorge_0_5_5 ---- #[0m
+ 10-14 17:21:30 | # ---- Building cache for Facial 16_jorge_0_5_5 and Pose 16_jorge_0_5_5 ---- #
+ 10-14 17:21:30 | # ---- Building cache for Audio  16_jorge_0_5_5 and Pose 16_jorge_0_5_5 ---- #
+ 10-14 17:21:31 | # ---- Building cache for Word   16_jorge_0_5_5 and Pose 16_jorge_0_5_5 ---- #
+ 10-14 17:21:31 | # ---- file not found for Word   16_jorge_0_5_5, skip all files with the same id ---- #
+ 10-14 17:21:31 | [34m# ---- Building cache for Pose   16_jorge_0_66_66 ---- #[0m
+ 10-14 17:21:31 | # ---- Building cache for Facial 16_jorge_0_66_66 and Pose 16_jorge_0_66_66 ---- #
+ 10-14 17:21:31 | # ---- Building cache for Audio  16_jorge_0_66_66 and Pose 16_jorge_0_66_66 ---- #
+ 10-14 17:21:32 | # ---- Building cache for Word   16_jorge_0_66_66 and Pose 16_jorge_0_66_66 ---- #
+ 10-14 17:21:32 | # ---- file not found for Word   16_jorge_0_66_66, skip all files with the same id ---- #
+ 10-14 17:21:32 | [34m# ---- Building cache for Pose   16_jorge_0_6_6 ---- #[0m
+ 10-14 17:21:32 | # ---- Building cache for Facial 16_jorge_0_6_6 and Pose 16_jorge_0_6_6 ---- #
+ 10-14 17:21:32 | # ---- Building cache for Audio  16_jorge_0_6_6 and Pose 16_jorge_0_6_6 ---- #
+ 10-14 17:21:33 | # ---- Building cache for Word   16_jorge_0_6_6 and Pose 16_jorge_0_6_6 ---- #
+ 10-14 17:21:33 | # ---- file not found for Word   16_jorge_0_6_6, skip all files with the same id ---- #
+ 10-14 17:21:33 | [34m# ---- Building cache for Pose   16_jorge_0_74_74 ---- #[0m
+ 10-14 17:21:33 | # ---- Building cache for Facial 16_jorge_0_74_74 and Pose 16_jorge_0_74_74 ---- #
+ 10-14 17:21:33 | # ---- Building cache for Audio  16_jorge_0_74_74 and Pose 16_jorge_0_74_74 ---- #
+ 10-14 17:21:33 | # ---- Building cache for Word   16_jorge_0_74_74 and Pose 16_jorge_0_74_74 ---- #
+ 10-14 17:21:33 | # ---- file not found for Word   16_jorge_0_74_74, skip all files with the same id ---- #
+ 10-14 17:21:33 | [34m# ---- Building cache for Pose   16_jorge_0_7_7 ---- #[0m
+ 10-14 17:21:33 | # ---- Building cache for Facial 16_jorge_0_7_7 and Pose 16_jorge_0_7_7 ---- #
+ 10-14 17:21:33 | # ---- Building cache for Audio  16_jorge_0_7_7 and Pose 16_jorge_0_7_7 ---- #
+ 10-14 17:21:34 | # ---- Building cache for Word   16_jorge_0_7_7 and Pose 16_jorge_0_7_7 ---- #
+ 10-14 17:21:34 | # ---- file not found for Word   16_jorge_0_7_7, skip all files with the same id ---- #
+ 10-14 17:21:34 | [34m# ---- Building cache for Pose   16_jorge_0_82_82 ---- #[0m
+ 10-14 17:21:34 | # ---- Building cache for Facial 16_jorge_0_82_82 and Pose 16_jorge_0_82_82 ---- #
+ 10-14 17:21:34 | # ---- Building cache for Audio  16_jorge_0_82_82 and Pose 16_jorge_0_82_82 ---- #
+ 10-14 17:21:35 | # ---- Building cache for Word   16_jorge_0_82_82 and Pose 16_jorge_0_82_82 ---- #
+ 10-14 17:21:35 | # ---- file not found for Word   16_jorge_0_82_82, skip all files with the same id ---- #
+ 10-14 17:21:35 | [34m# ---- Building cache for Pose   16_jorge_0_8_8 ---- #[0m
+ 10-14 17:21:35 | # ---- Building cache for Facial 16_jorge_0_8_8 and Pose 16_jorge_0_8_8 ---- #
+ 10-14 17:21:35 | # ---- Building cache for Audio  16_jorge_0_8_8 and Pose 16_jorge_0_8_8 ---- #
+ 10-14 17:21:35 | # ---- Building cache for Word   16_jorge_0_8_8 and Pose 16_jorge_0_8_8 ---- #
+ 10-14 17:21:35 | # ---- file not found for Word   16_jorge_0_8_8, skip all files with the same id ---- #
+ 10-14 17:21:35 | [34m# ---- Building cache for Pose   16_jorge_0_96_96 ---- #[0m
+ 10-14 17:21:36 | # ---- Building cache for Facial 16_jorge_0_96_96 and Pose 16_jorge_0_96_96 ---- #
+ 10-14 17:21:36 | # ---- Building cache for Audio  16_jorge_0_96_96 and Pose 16_jorge_0_96_96 ---- #
+ 10-14 17:21:48 | An error has been caught in function '<module>', process 'MainProcess' (3848), thread 'MainThread' (23438645874752):
+Traceback (most recent call last):
+
+> File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/train.py", line 262, in <module>
+    main_worker(0, 1, args, cfg)
+    │                 │     └ {'model': {'model_name': 'LSM', 'g_name': 'GestureLSM', 'do_classifier_free_guidance': False, 'guidance_scale': 2, 'n_steps':...
+    │                 └ Namespace(config='/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/configs/holisem_shortcut_rvqvae.yaml', project='s2g', s...
+    └ <function main_worker at 0x154fbb77a310>
+
+  File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/train.py", line 212, in main_worker
+    trainer = trainer_cls(rank, args, cfg)
+              │           │     │     └ {'model': {'model_name': 'LSM', 'g_name': 'GestureLSM', 'do_classifier_free_guidance': False, 'guidance_scale': 2, 'n_steps':...
+              │           │     └ Namespace(config='/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/configs/holisem_shortcut_rvqvae.yaml', project='s2g', s...
+              │           └ 0
+              └ <class 'hosem_trainer.CustomTrainer'>
+
+  File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/hosem_trainer.py", line 34, in __init__
+    super().__init__(rank, args, cfg)
+                     │     │     └ {'model': {'model_name': 'LSM', 'g_name': 'GestureLSM', 'do_classifier_free_guidance': False, 'guidance_scale': 2, 'n_steps':...
+                     │     └ Namespace(config='/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/configs/holisem_shortcut_rvqvae.yaml', project='s2g', s...
+                     └ 0
+
+  File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/train.py", line 46, in __init__
+    self.train_data_beatx = __import__(f"dataloaders.{args.dataset}", fromlist=["something"]).CustomDataset(args, "train")
+    │                                                                                                       └ Namespace(config='/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/configs/holisem_shortcut_rvqvae.yaml', project='s2g', s...
+    └ <hosem_trainer.CustomTrainer object at 0x154fbb77be20>
+
+  File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/dataloaders/beat_sem.py", line 177, in __init__
+    self.build_cache(preloaded_dir)
+    │    │           └ 'datasets/beat_smplx_en_emage/train/smplxflame_30_cache'
+    │    └ <function CustomDataset.build_cache at 0x154f24dc0ee0>
+    └ <dataloaders.beat_sem.CustomDataset object at 0x154f4d3f34f0>
+
+  File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/dataloaders/beat_sem.py", line 330, in build_cache
+    if os.path.exists(preloaded_dir):
+       │  │    │      └ 'datasets/beat_smplx_en_emage/train/smplxflame_30_cache'
+       │  │    └ <function exists at 0x15513c13f670>
+       │  └ <module 'posixpath' from '/data/scratch/anaconda3/envs/hosem/lib/python3.9/posixpath.py'>
+       └ <module 'os' from '/data/scratch/anaconda3/envs/hosem/lib/python3.9/os.py'>
+
+  File "/data/scratch/Hosemrvae/Hosem_audioalign/GestureLSM/dataloaders/beat_sem.py", line 511, in cache_generation
+    amplitude_envelope = np.max(np.abs(rolling_view), axis=1)
+                         │  │   │  │   └ array([[-5.36614316e-05, -9.25970380e-05, -1.21610159e-04, ...,
+                         │  │   │  │              2.85328042e-07,  3.00748379e-05, -2.99095955e-05],
+                         │  │   │  │      ...
+                         │  │   │  └ <ufunc 'absolute'>
+                         │  │   └ <module 'numpy' from '/data/scratch/anaconda3/envs/hosem/lib/python3.9/site-packages/numpy/__init__.py'>
+                         │  └ <function max at 0x154ff31a1630>
+                         └ <module 'numpy' from '/data/scratch/anaconda3/envs/hosem/lib/python3.9/site-packages/numpy/__init__.py'>
+
+  File "/data/scratch/anaconda3/envs/hosem/lib/python3.9/site-packages/numpy/core/fromnumeric.py", line 2687, in _max_dispatcher
+    def _max_dispatcher(a, axis=None, out=None, keepdims=None, initial=None,
+        │               └ array([[5.36614316e-05, 9.25970380e-05, 1.21610159e-04, ...,
+        │                         2.85328042e-07, 3.00748379e-05, 2.99095955e-05],
+        │                        ...
+        └ <function _max_dispatcher at 0x154ff31a0430>
+  File "/data/scratch/anaconda3/envs/hosem/lib/python3.9/bdb.py", line 90, in trace_dispatch
+    return self.dispatch_call(frame, arg)
+           │    │             │      └ None
+           │    │             └ <frame at 0x563452f95870, file '/data/scratch/anaconda3/envs/hosem/lib/python3.9/site-packages/numpy/core/fromnumeric.py', li...
+           │    └ <function Bdb.dispatch_call at 0x154ff1c6e280>
+           └ <pdb.Pdb object at 0x154f4d39db50>
+  File "/data/scratch/anaconda3/envs/hosem/lib/python3.9/bdb.py", line 135, in dispatch_call
+    if self.quitting: raise BdbQuit
+       │    │               └ <class 'bdb.BdbQuit'>
+       │    └ True
+       └ <pdb.Pdb object at 0x154f4d39db50>
+
+bdb.BdbQuit

@@ -1,0 +1,14 @@
+01_beat_align	0	4.306	4.306	0.1			
+01_beat_align	5.181	7.452	2.271	0.1			
+01_beat_align	7.994	8.181	0.187	0.1			
+01_beat_align	8.905	15.744	6.839	0.1			
+01_beat_align	16.452	17.702	1.25	0.1			
+01_beat_align	19.345	20.369	1.024	0.1			
+01_beat_align	22.001	28.16	6.159	0.1			
+01_beat_align	29.16	32.202	3.042	0.1			
+07_iconic_h	32.202	33.497	1.295	0.7	spend	The right hand, held in a loose pinching shape with the palm facing downwards, starts near the right shoulder and moves forward and slightly down in a short, quick motion, as if handing something over. The left hand remains relatively still by the side.	The gesture mimes the physical act of handing over money or a credit card to pay for something, directly representing the concept of spending.
+01_beat_align	33.497	41.619	8.122	0.1			
+01_beat_align	43.285	53.806	10.521	0.1			
+01_beat_align	54.952	63.452	8.5	0.1			
+01_beat_align	64.494	66.369	1.875	0.1			
+01_beat_align	67.535	69.035	1.5	0.1			

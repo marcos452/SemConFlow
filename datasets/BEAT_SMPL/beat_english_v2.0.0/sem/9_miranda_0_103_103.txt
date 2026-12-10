@@ -1,0 +1,11 @@
+01_beat_align	0	7.415	7.415	0.1			
+01_beat_align	8.415	51.478	43.063	0.1			
+01_beat_align	52.478	55.301	2.823	0.1			
+01_beat_align	56.301	60.27	3.969	0.1			
+01_beat_align	61.27	61.82	0.55	0.1			
+01_beat_align	62.82	64.964	2.144	0.1			
+01_beat_align	65.723	66.287	0.564	0.1			
+09_metaphoric_m	66.287	66.952	0.665	0.9	full	Both hands, with open palms facing forward, start near the shoulders and sweep outwards and downwards in a wide, symmetrical arc.	To indicate everything or the entirety of a group or concept, encompassing a wide area.
+01_beat_align	66.952	70.732	3.78	0.1			
+01_beat_align	71.732	79.253	7.521	0.1			
+01_beat_align	80.253	88	7.747	0.1			

@@ -1,0 +1,14 @@
+01_beat_align	0	21.024	21.024	0.1			
+01_beat_align	22.682	22.995	0.313	0.1			
+01_beat_align	23.995	24.204	0.209	0.1			
+06_iconic_m	24.204	24.889	0.685	0.6	showing	A unimanual gesture is performed with the left hand. The hand is held open with the palm facing forward and slightly upward, positioned at shoulder height. The arm moves slightly forward and outward to the left in a gentle presenting motion.	This gesture visually represents the act of presenting, displaying, or revealing something to an audience.
+01_beat_align	24.889	47.014	22.125	0.1			
+04_deictic_h	47.014	48.223	1.209	0.4	I	The left hand, with the palm facing inward towards the body, moves from the side to tap the center of the chest.	This is a deictic gesture used for self-reference, clearly indicating the speaker as the subject of the statement.
+01_beat_align	48.223	48.435	0.212	0.1			
+03_deictic_m	48.435	49.435	1.0	0.3	mouth	The left hand, with a relaxed and slightly cupped shape, moves upward from a resting position to touch the area where the mouth would be, with the palm facing inward towards the head. The right hand remains down by the side.	This gesture directly points to or indicates the mouth, reinforcing the spoken word.
+01_beat_align	49.435	62.549	13.114	0.1			
+03_deictic_m	62.549	63.549	1.0	0.3	back	With both hands held in a neutral shape in front of the lower abdomen, the speaker performs a symmetrical gesture, moving both hands simultaneously in a short, straight path backwards.	The gesture illustrates the direction 'back' or 'behind', reinforcing the verbal message.
+01_beat_align	63.549	64.538	0.989	0.1			
+01_beat_align	65.452	65.931	0.479	0.1			
+06_iconic_m	65.931	66.593	0.662	0.6	terrified	The figure quickly brings both open hands up to the sides of its head in a symmetrical motion, with palms facing inwards, as if clutching its head in shock or fear. The head simultaneously recoils slightly.	This gesture conveys a strong sense of fear, shock, or horror, representing an overwhelming emotional reaction.
+01_beat_align	66.593	74	7.407	0.1			

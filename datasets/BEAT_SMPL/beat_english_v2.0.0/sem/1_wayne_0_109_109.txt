@@ -1,0 +1,13 @@
+01_beat_align	0	5.594	5.594	0.1			
+05_iconic_l	5.594	6.952	1.358	0.5	yourself	Both hands are brought together in front of the lower chest, with palms facing each other and fingers slightly curled. The hands then perform a rapid, alternating up-and-down shaking or vibrating motion.	The gesture conveys a feeling of excitement, nervousness, or the physical sensation of trembling, often associated with being on a rollercoaster.
+01_beat_align	6.952	12.728	5.776	0.1			
+06_iconic_m	12.728	13.728	1.0	0.6	something	The right hand, held in a relaxed, slightly cupped shape with the palm facing upwards, performs a small, quick flicking or pushing motion forward in the space in front of the chest. The left hand is held in a similar position but remains relatively static.	This gesture is used to represent or introduce an unspecified object, concept, or entity, metaphorically 'holding' the 'thing' being referred to.
+01_beat_align	13.728	17.161	3.433	0.1			
+07_iconic_h	17.161	18.182	1.021	0.7	this	With both hands raised above shoulder level and fingers spread, the speaker brings them down sharply and slightly outwards in a symmetric motion.	This gesture visually represents the action of something falling or crashing downwards, emphasizing the sudden and impactful nature of the event.
+01_beat_align	18.182	32.556	14.374	0.1			
+04_deictic_h	32.556	33.899	1.343	0.4	worried	Both hands are raised symmetrically and quickly to chest height in front of the body. The hands are open with fingers spread and slightly curled, and the palms face forward, away from the body.	This gesture is a physical manifestation of being startled or frightened, often used as a defensive or surprised reaction.
+01_beat_align	33.899	34.209	0.31	0.1			
+01_beat_align	36.223	37.991	1.768	0.1			
+01_beat_align	38.991	45.011	6.02	0.1			
+10_metaphoric_h	45.011	46.011	1.0	1.0	drop	With both hands held up symmetrically at chest height, palms facing forward and fingers spread, the hands are quickly and simultaneously lowered to waist level in a sharp, downward motion.	This gesture visually represents the action of letting something fall or releasing it, directly illustrating the concept of 'dropping'.
+01_beat_align	46.011	48.0	1.989	0.1			

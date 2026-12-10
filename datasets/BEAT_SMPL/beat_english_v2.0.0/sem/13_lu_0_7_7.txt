@@ -1,0 +1,9 @@
+01_beat_align	0	4.994	4.994	0.1			
+07_iconic_h	4.994	6.327	1.333	0.7	cooking	A two-handed gesture is performed in front of the lower torso. Both hands, as if holding the handle of a pan, move in small, alternating circular motions, mimicking the action of sautéing or stirring food in a pan.	The gesture mimes the physical act of cooking, specifically shaking a pan or stirring a pot.
+01_beat_align	6.327	33.285	26.958	0.1			
+06_iconic_m	33.285	34.994	1.709	0.6	half	The right hand, shaped like a blade with the palm facing down, performs a single chopping motion downwards onto the open, upward-facing palm of the stationary left hand. The gesture occurs in front of the chest.	The gesture mimes the action of cutting something in two, visually representing the concept of 'half'.
+01_beat_align	34.994	54.119	19.125	0.1			
+01_beat_align	56.66	57.466	0.806	0.1			
+04_deictic_h	57.466	58.466	1.0	0.4	Secondly	The speaker raises their right hand to shoulder level, forming the number two with the index and middle fingers extended and the palm facing forward. The hand performs a small, sharp upward flick to emphasize the point. The left hand holds a similar, but more static, pose slightly lower.	The gesture visually represents the number two, reinforcing the enumeration of the second point in a list.
+04_deictic_h	58.493	59.223	0.73	0.4	I	The right hand, with a somewhat open shape and palm facing inward, moves towards and points to the center of the chest to indicate the self.	To refer to oneself, the speaker.
+01_beat_align	58.466	78.0	19.534	0.1			

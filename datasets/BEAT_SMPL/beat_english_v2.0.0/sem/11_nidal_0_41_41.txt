@@ -1,0 +1,5 @@
+01_beat_align	0	10.514	10.514	0.1			
+03_deictic_m	8.202	9.035	0.833	0.3	longer	A two-handed symmetric gesture where both hands, with palms facing each other, start close together in front of the chest and then move horizontally apart to the sides, as if indicating an increasing length.	The gesture visually represents the concept of something increasing in length or duration.
+01_beat_align	11.66	43.452	31.792	0.1			
+09_metaphoric_m	43.452	44.035	0.583	0.9	exciting	In a symmetrical two-handed gesture, both hands are raised to chest level. The hands are open with palms facing inward towards the body, and they perform a quick, trembling or shaking motion.	This gesture conveys a strong feeling of excitement, anticipation, or enthusiasm, as if physically containing or expressing a burst of energy.
+01_beat_align	44.035	65.0	20.965	0.1			

@@ -1,0 +1,11 @@
+01_beat_align	0	7.111	7.111	0.1			
+09_metaphoric_m	7.111	8.111	1.0	0.9	love	This is a bimanual, symmetrical gesture where both hands, with palms facing the body, move from the sides upwards and inwards to cross over the center of the chest.	This gesture of placing hands over the heart area signifies deep emotion, affection, and sincerity, directly representing the feeling of love.
+01_beat_align	8.111	8.222	0.111	0.1			
+01_beat_align	9.41	9.652	0.242	0.1			
+01_beat_align	10.452	21.473	11.021	0.1			
+04_deictic_h	21.473	22.473	1.0	0.4	I	A symmetric two-handed gesture where both open hands, with palms facing the body, tap the upper chest simultaneously.	This gesture is a form of self-reference, pointing to the speaker to mean 'me' or 'I'.
+01_beat_align	22.473	32.682	10.209	0.1			
+04_deictic_h	32.682	33.39	0.708	0.4	I	The right hand, with the index finger extended, moves up to point at the center of the chest. The left hand remains relaxed at the side.	This is a self-referential gesture, used to indicate 'me' or 'I'.
+01_beat_align	33.39	42.195	8.805	0.1			
+10_metaphoric_h	42.195	43.195	1.0	1.0	not	The right hand, with the index finger extended and the other fingers curled, palm facing left, performs a quick side-to-side shaking or wagging motion in front of the chest. The left hand is held up with an open palm facing forward.	This is a conventional gesture of negation or prohibition, meaning 'no' or 'not'.
+01_beat_align	43.195	44	0.805	0.1			

@@ -1,0 +1,11 @@
+01_beat_align	0	1.98	1.98	0.1			
+10_metaphoric_h	1.98	2.98	1.0	1.0	last	The speaker raises their right hand to shoulder height with the index finger extended upwards and the other fingers curled. The hand then performs a short, quick beat-like movement to the right, emphasizing the word.	The gesture serves to add emphasis or highlight the word being spoken.
+01_beat_align	2.98	5.66	2.68	0.1			
+01_beat_align	7.181	27.717	20.536	0.1			
+07_iconic_h	27.717	28.717	1.0	0.7	hot	The right hand, with fingers loosely curled and palm facing inwards, starts near the mouth and then quickly flicks away from the body in a sharp, recoiling motion. The left hand remains stationary, held against the stomach.	This gesture mimes the action of recoiling from something that is physically hot to the touch or taste.
+01_beat_align	28.717	45.806	17.089	0.1			
+01_beat_align	47.221	56.889	9.668	0.1			
+habit	56.889	58.281	1.392	0.0	11	A symmetric gesture is performed with both hands. Starting in front of the chest with palms facing each other and fingers slightly curled, both hands move slightly upwards and outwards in a small, expansive motion.	This gesture acts as a rhythmic beat to emphasize the start of the clause and introduce the subsequent information.
+01_beat_align	58.281	59.556	1.275	0.1			
+07_iconic_h	59.556	61.056	1.5	0.7	move	The right hand, with a relatively open palm facing upwards, sweeps from the right side of the body towards the center in a smooth arc. The left hand remains mostly stationary in front of the torso.	The gesture emphasizes the concept of movement, ironically illustrating the action that is being negated in the speech ('not able to move').
+01_beat_align	61.056	63.0	1.944	0.1			

@@ -1,0 +1,4 @@
+01_beat_align	0	5.806	5.806	0.1			
+06_iconic_m	5.806	6.994	1.188	0.6	drinking	The left hand forms a C-shape, as if holding a cup, and is brought up to the mouth. The hand then tilts backward, mimicking the action of drinking. The right hand is also raised but remains more static with fingers spread.	To represent the act of drinking something from a container like a cup or bottle.
+01_beat_align	6.994	9.035	2.041	0.1			
+01_beat_align	10.264	56.0	45.736	0.1			

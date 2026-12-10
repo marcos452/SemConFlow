@@ -1,0 +1,21 @@
+01_beat_align	0	4.806	4.806	0.1			
+03_deictic_m	4.806	5.556	0.75	0.3	I	The right hand, held in a relatively flat shape with the palm facing the body, moves slightly inward towards the center of the upper chest.	This is a self-referential pointing gesture, used to indicate the speaker.
+01_beat_align	5.556	8.431	2.875	0.1			
+05_iconic_l	8.431	10.264	1.833	0.5	have	Both hands, with slightly cupped palms facing upwards, are held in front of the lower chest. They make a small, simultaneous upward and inward motion, as if to receive or hold something.	The gesture visually represents the act of possessing or receiving an object, reinforcing the desire to 'have' the bag.
+01_beat_align	10.264	11.827	1.563	0.1			
+05_iconic_l	11.827	12.681	0.854	0.5	went	The right hand, with the index finger extended in a pointing shape and the palm facing down, moves forward and slightly downward from a starting position at shoulder height. The left hand remains raised and relatively still.	The gesture indicates the direction of movement, pointing towards the destination mentioned ('the store').
+01_beat_align	12.681	14.244	1.563	0.1			
+05_iconic_l	14.244	16.761	2.517	0.5	hesitant	Both hands are raised symmetrically to about chest height, positioned out to the sides. The hands are open with palms facing forward. They perform a slight, repetitive pushing or wavering motion away from the body.	This gesture metaphorically represents pushing something away or holding it at a distance, physically illustrating the concept of reluctance, uncertainty, or holding back from a decision.
+01_beat_align	16.761	20.056	3.295	0.1			
+05_iconic_l	20.056	21.819	1.763	0.5	needed	Both hands are held together in front of the chest, palms facing up. They then move slightly apart and outwards in a small, symmetric motion.	The gesture metaphorically represents holding or weighing the concept of 'needing' something, expressing uncertainty or contemplation about the requirement.
+01_beat_align	21.819	21.931	0.112	0.1			
+01_beat_align	23.494	24.452	0.958	0.1			
+08_metaphoric_l	24.452	26.202	1.75	0.8	super	Both hands, formed into fists with palms facing inwards, are brought up symmetrically in front of the chest and tensed in a short, sharp motion.	The gesture emphasizes the word 'super', conveying a strong sense of excitement, enthusiasm, or triumph.
+01_beat_align	26.202	26.931	0.729	0.1			
+06_iconic_m	26.931	27.827	0.896	0.6	thinking	The left hand is raised to the side of the head, with the palm facing inward and fingers lightly touching the temple area. The right arm remains relaxed at the side. The pose is held statically.	This gesture is a conventional representation of the act of thinking, contemplation, or trying to recall information.
+01_beat_align	27.827	31.244	3.417	0.1			
+06_iconic_m	31.244	32.999	1.755	0.6	carry	Both hands, with palms facing up and fingers slightly curled as if holding an object, are held in front of the body at waist level. They make a short, symmetrical upward and slightly forward lifting motion.	The gesture illustrates the physical act of holding and lifting an object, representing the concept of carrying.
+01_beat_align	32.999	37.806	4.807	0.1			
+01_beat_align	39.389	42.452	3.063	0.1			
+08_metaphoric_l	42.452	44.797	2.345	0.8	happy	The right hand, with a relaxed and slightly open shape, moves in a smooth upward arc from the right hip to the center of the chest, with the palm facing the body. The left hand remains relatively still at the side.	This gesture of placing a hand over the chest or heart area is commonly used to express sincere, heartfelt emotions. In this context, it emphasizes the genuineness of the speaker's happiness.
+01_beat_align	44.797	46.0	1.203	0.1			

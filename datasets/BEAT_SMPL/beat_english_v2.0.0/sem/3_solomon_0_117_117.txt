@@ -1,0 +1,6 @@
+01_beat_align	0	4.29	4.29	0.1			
+09_metaphoric_m	4.29	5.29	1.0	0.9	so	A one-handed gesture is performed with the left hand. The hand is open with the palm facing upwards and slightly to the right. It moves in a small arc outwards and slightly upwards, away from the left side of the torso.	This gesture is used to present or offer an idea, a result, or the next piece of information to the audience, functioning as a discourse marker.
+01_beat_align	5.29	10	4.71	0.1			
+05_iconic_l	10	12.702	2.702	0.5	chewing	The right hand, formed into a loose fist with the thumb on top, is brought up to the right side of the mouth. It then performs small, repetitive circular or up-and-down motions, mimicking the action of a jaw chewing food.	This gesture visually represents the physical act of chewing, often used to signify eating or the process of mastication.
+01_beat_align	12.702	31.117	18.415	0.1			
+01_beat_align	32.285	41.0	8.715	0.1			

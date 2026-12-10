@@ -1,0 +1,5 @@
+01_beat_align	0	5.995	5.995	0.1			
+07_iconic_h	5.995	7.827	1.832	0.7	chewing	The right hand, formed into a loose, cupped shape with the palm facing left, is held near the right side of the mouth. It performs a small, repetitive circular motion, simulating the action of putting food into the mouth and chewing. The left hand remains relatively still by the side.	The gesture mimes the action of putting food in one's mouth and chewing it.
+01_beat_align	7.827	9.409	1.582	0.1			
+07_iconic_h	9.409	10.409	1.0	0.7	thinking	Both hands are raised symmetrically to the sides of the head, with palms facing inwards and fingers slightly curled. The hands are held near the temples and exhibit a slight oscillating or rotating motion.	This gesture typically signifies deep thought, contemplation, confusion, or the act of trying to recall information. It visually externalizes the internal mental process occurring within the head.
+01_beat_align	10.409	36.0	25.591	0.1			

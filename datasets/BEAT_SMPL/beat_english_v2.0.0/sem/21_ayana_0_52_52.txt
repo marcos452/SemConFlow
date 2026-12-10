@@ -1,0 +1,9 @@
+01_beat_align	0	0.93	0.93	0.1			
+07_iconic_h	0.93	1.93	1.0	0.7	Listen	The right hand is raised, with the index finger extended and pointing upwards while the other fingers are curled. The hand moves towards the right ear, with the palm facing forward and slightly inward. The left hand remains stationary in a loose fist near the waist.	This gesture iconically represents the act of hearing or listening, drawing attention to the ear to emphasize the spoken word.
+01_beat_align	1.93	5.78	3.85	0.1			
+01_beat_align	6.78	27.77	20.99	0.1			
+09_metaphoric_m	27.77	29.014	1.244	0.9	cute	Both hands come together and clasp in front of the chest, with the fingers interlocked. The hands are held centrally at chest level.	This gesture conveys a feeling of endearment, affection, or being touched by something adorable, which directly corresponds to the word 'cute'.
+01_beat_align	29.014	33.617	4.603	0.1			
+01_beat_align	34.617	37.375	2.758	0.1			
+10_metaphoric_h	37.375	38.702	1.327	1.0	happy	A symmetrical two-handed gesture where both hands are raised to shoulder height. The index fingers and thumbs are extended, pointing upwards and slightly outwards, with palms facing forward. The hands perform a short, sharp upward and outward flicking motion.	This gesture expresses a feeling of joy, excitement, or elation, metaphorically representing an uplifting and positive emotion.
+01_beat_align	38.702	44.0	5.298	0.1			

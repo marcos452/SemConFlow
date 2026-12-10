@@ -1,0 +1,15 @@
+01_beat_align	0	0.812	0.812	0.1			
+01_beat_align	11.223	12.039	0.816	0.1			
+01_beat_align	13.039	17.262	4.223	0.1			
+05_iconic_l	17.262	17.952	0.69	0.5	high	Both hands are raised symmetrically to shoulder level in front of the body. The hands are held with fingers curled and palms facing inwards.	The gesture visually represents the concept of something being at a high level or position, directly illustrating the spoken word.
+01_beat_align	17.952	24.571	6.619	0.1			
+01_beat_align	25.571	25.985	0.414	0.1			
+01_beat_align	26.985	27.891	0.906	0.1			
+01_beat_align	28.891	31.223	2.332	0.1			
+01_beat_align	32.588	32.925	0.337	0.1			
+01_beat_align	33.925	35.935	2.01	0.1			
+09_metaphoric_m	35.935	37.452	1.517	0.9	nobody	A symmetric two-handed gesture. Both hands, with a relaxed pointing or loose fist shape, start near the chest with palms facing each other. They then sweep outwards and slightly upwards in a sharp, dismissive motion.	This gesture emphasizes negation and dismissal, visually representing the concept of 'not a single person' or 'absolutely no one' by metaphorically pushing or sweeping away all possibilities.	
+01_beat_align	37.452	41.696	4.244	0.1			
+01_beat_align	42.696	54.179	11.483	0.1			
+01_beat_align	55.179	57.01	1.831	0.1			
+06_iconic_m	57.01	58.01	1.0	0.6	angry	Both hands are raised symmetrically to chest level and clenched into tight fists with the palms facing inward. The arms are bent, and the entire gesture is performed with a quick, tense motion, followed by a slight shake, indicating intense emotion.	This gesture is a conventional representation of anger, rage, or intense frustration. The clenched fists and tense posture signify a readiness for conflict or a struggle to contain strong negative feelings.

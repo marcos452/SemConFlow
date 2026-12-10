@@ -1,0 +1,7 @@
+01_beat_align	0	19.757	19.757	0.1			
+01_beat_align	21.202	33.608	12.406	0.1			
+07_iconic_h	33.608	34.608	1.0	0.7	not	The right hand is raised to shoulder height with the palm facing forward in a flat hand shape. It then performs a quick side-to-side shaking motion. The left hand remains down by the side.	This gesture is a conventional emblem for negation, meaning 'no' or 'not'.
+01_beat_align	34.608	34.887	0.279	0.1			
+04_deictic_h	34.887	35.994	1.107	0.4	I	The right hand, with the index finger extended, moves from a raised position to point directly at the center of the chest. The left hand remains in a neutral, slightly bent position.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	35.994	37.443	1.449	0.1			
+01_beat_align	38.785	58.0	19.215	0.1			

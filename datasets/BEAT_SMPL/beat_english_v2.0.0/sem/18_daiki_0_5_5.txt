@@ -1,0 +1,5 @@
+01_beat_align	0	75.681	75.681	0.1			
+03_deictic_m	75.681	76.123	0.442	0.3	this	A two-handed gesture where both hands are held up at shoulder height, palms facing forward with fingers spread. As the word is spoken, the right hand makes a small, quick pushing motion forward and slightly to its right, while the left hand remains relatively stationary.	This gesture is used to indicate or present the specific item or concept being referred to by the word 'this'.
+01_beat_align	76.123	76.835	0.712	0.1			
+06_iconic_m	76.835	77.835	1.0	0.6	proves	With both hands in a fist-like shape and palms facing inwards, the hands start in front of the chest and then move downwards and slightly outwards in a firm, definitive motion.	The gesture emphasizes the establishment of a fact or a conclusion, suggesting something is being firmly demonstrated or proven.
+01_beat_align	77.835	91.0	13.165	0.1			

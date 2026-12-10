@@ -1,0 +1,14 @@
+01_beat_align	0	13.87	13.87	0.1			
+01_beat_align	15.098	19.766	4.668	0.1			
+01_beat_align	22.494	23.378	0.884	0.1			
+01_beat_align	24.378	30.882	6.504	0.1			
+01_beat_align	31.882	37.999	6.117	0.1			
+01_beat_align	38.999	53.387	14.388	0.1			
+01_beat_align	54.387	60.739	6.352	0.1			
+07_iconic_h	60.739	61.739	1.0	0.7	moving	This is a full-body gesture. The legs move in an alternating, forward-and-backward pattern, simulating the action of walking or running. The arms swing in opposition to the legs.	The gesture directly represents the action of locomotion, such as walking or running from one place to another.
+01_beat_align	61.739	63.25	1.511	0.1			
+01_beat_align	64.25	64.867	0.617	0.1			
+01_beat_align	65.867	70.44	4.573	0.1			
+01_beat_align	71.44	73.815	2.375	0.1			
+01_beat_align	74.815	80.837	6.022	0.1			
+01_beat_align	81.837	85.242	3.405	0.1			

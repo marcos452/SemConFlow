@@ -1,0 +1,22 @@
+01_beat_align	0	3.785	3.785	0.1			
+08_metaphoric_l	3.785	6.975	3.19	0.8	after	A two-handed gesture where both open hands, with palms facing generally forward, sweep backward from a position in front of the body. The right hand's movement is larger, starting near the shoulder, while the left hand makes a smaller, similar motion from near the waist.	The backward sweeping motion spatially represents the temporal concept of 'following' or coming later in a sequence, placing an event on a conceptual timeline.
+05_iconic_l	6.91	8.306	1.396	0.5	period	Both hands, with open palms facing each other, start close together in front of the chest and move horizontally outwards, as if delineating the start and end of a timeframe.	The gesture visually represents a span or duration of time, metaphorically framing the 'period' being discussed.
+01_beat_align	6.975	7.639	0.664	0.1			
+01_beat_align	9.202	12.41	3.208	0.1			
+06_iconic_m	12.41	16.014	3.604	0.6	sit	Both hands, with palms facing downwards, move simultaneously in a short, downward motion from waist height to hip height.	The gesture iconically represents the action of sitting down, mimicking the downward movement of the body onto a seat.
+01_beat_align	16.014	26.827	10.813	0.1			
+06_iconic_m	26.827	29.833	3.006	0.6	brings	The right hand, with a slightly open palm facing upwards, moves from the right side inwards towards the center of the body in a gentle arc. The left hand remains relatively still near the waist.	The gesture metaphorically represents the act of introducing or causing something to happen, physically 'bringing' the abstract concept into the conversational space.
+01_beat_align	29.833	36.244	6.411	0.1			
+01_beat_align	37.577	38.139	0.562	0.1			
+01_beat_align	39.827	41.056	1.229	0.1			
+06_iconic_m	41.056	42.898	1.842	0.6	fancies	Both hands are raised high above the head with open palms facing forward. They then move outward and slightly downward in a broad, symmetrical, and expansive gesture.	This gesture conveys a sense of celebration, excitement, and expansiveness, reflecting the joyful and free feeling often associated with the summer season.
+01_beat_align	42.898	49.889	6.991	0.1			
+03_deictic_m	49.889	51.139	1.25	0.3	families	Both hands, with relaxed, open palms facing each other, start close together in front of the chest and then move horizontally outwards to the sides in a symmetrical motion.	The gesture delineates a space in front of the speaker, representing the concept of a family as a collective group or unit.
+01_beat_align	51.139	59.577	8.438	0.1			
+06_iconic_m	59.577	62.392	2.815	0.6	eating	The right hand, with fingers gathered together as if holding a utensil, repeatedly moves from the chest area up towards the mouth. The left hand is held stationary near the chest.	This gesture mimes the physical act of bringing food to the mouth with a utensil, directly representing the concept of eating.
+01_beat_align	62.392	63.556	1.164	0.1			
+05_iconic_l	63.556	64.785	1.229	0.5	eat	The right hand, with all fingers and the thumb brought together to a point, moves from the chest area up towards the mouth in a single, short motion. The left arm remains crossed over the body.	This gesture represents the action of eating or putting food into one's mouth.
+09_metaphoric_m	64.869	65.806	0.937	0.9	more	The right hand is formed into a bunched shape with the fingertips touching the thumb, palm facing upwards, held at chest level. The left hand is held open with the palm up near the waist. The right hand performs a small, deliberate upward movement.	This is an emblematic gesture, often used to add emphasis or to question something. In this context, it emphasizes the word "more," possibly in a questioning manner like "more of what?" or to stress the concept of addition.
+01_beat_align	64.785	70.514	5.729	0.1			
+01_beat_align	72.389	76.785	4.396	0.1			
+06_iconic_m	76.785	78.931	2.146	0.6	cars	Both hands are raised to chest level in front of the body, with hands shaped as if gripping a steering wheel. The hands then perform small, alternating circular motions, mimicking the action of driving.	This gesture mimes the action of driving a car, directly illustrating the object being discussed.

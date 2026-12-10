@@ -1,0 +1,11 @@
+01_beat_align	0	27.428	27.428	0.1			
+06_iconic_m	27.428	28.389	0.961	0.6	middle	Both hands, with palms facing each other, move symmetrically inward from the sides to meet in the center of the chest space.	This gesture visually represents the concept of a central point or the action of bringing two separate entities together in the middle.
+01_beat_align	28.389	28.952	0.563	0.1			
+06_iconic_m	28.952	29.869	0.917	0.6	big	A two-handed symmetrical gesture where both hands, with a relaxed and slightly cupped shape, start close together in front of the upper chest, palms facing each other. They then move outwards and slightly downwards in a broad, arcing motion, ending at the sides of the body.	The gesture illustrates the concept of largeness or significant size by outlining a large shape or space.
+01_beat_align	29.869	34.869	5.0	0.1			
+01_beat_align	35.702	47.446	11.744	0.1			
+01_beat_align	48.446	49.535	1.089	0.1			
+09_metaphoric_m	49.535	50.285	0.75	0.9	floor	The speaker uses their right hand to point directly downwards towards the ground. The handshape is an index finger point, with the other fingers curled into the palm, which is oriented towards the left. The gesture starts around waist height and makes a short, definitive downward motion.	The gesture indicates the specific location of the floor.
+01_beat_align	50.285	59.535	9.25	0.1			
+09_metaphoric_m	59.535	59.994	0.459	0.9	not	The right hand, with an open palm and spread fingers, sweeps horizontally from right to left across the front of the body at chest level. The left hand remains stationary at the side.	This gesture signifies negation, denial, or refusal, reinforcing the verbal message 'not'.
+01_beat_align	59.994	62.0	2.006	0.1			

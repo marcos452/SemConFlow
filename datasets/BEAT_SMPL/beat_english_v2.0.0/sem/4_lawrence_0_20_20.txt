@@ -1,0 +1,11 @@
+01_beat_align	0	3.869	3.869	0.1			
+01_beat_align	5.119	9.987	4.868	0.1			
+03_deictic_m	9.987	10.764	0.777	0.3	behind	The speaker uses their right hand, held up near their head with a slightly cupped shape, to make a backward motion over their right shoulder. The palm, initially facing forward, turns to face backward as the hand moves behind the shoulder line. The left hand makes a smaller, similar motion near the left shoulder.	The gesture indicates a location or direction in the rear, physically demonstrating the concept of being 'behind' something or someone.
+01_beat_align	10.764	23.114	12.35	0.1			
+03_deictic_m	23.114	23.827	0.713	0.3	three	The right hand is raised to head height with the palm facing forward. The index, middle, and ring fingers are extended upwards, while the thumb holds the pinky finger down. The left hand remains resting at the side.	The gesture represents the number three, used for counting or enumeration.
+01_beat_align	23.827	39.056	15.229	0.1			
+01_beat_align	41.702	43.723	2.021	0.1			
+01_beat_align	45.952	61.482	15.53	0.1			
+01_beat_align	62.327	65.848	3.521	0.1			
+03_deictic_m	65.848	66.848	1.0	0.3	9pm	This is a two-handed gesture. The left hand is held stationary in front of the chest, palm facing right. The right hand forms the ASL sign for the number '9', with the index finger and thumb touching to form a circle and the other three fingers extended upwards. The right hand then moves to tap the back of the left wrist.	This gesture signifies the time 'nine o'clock' in American Sign Language. The tap on the wrist is iconic for time (referencing a watch), and the right handshape represents the number nine.
+01_beat_align	66.848	77	10.152	0.1			

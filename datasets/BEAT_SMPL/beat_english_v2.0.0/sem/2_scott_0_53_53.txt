@@ -1,0 +1,10 @@
+01_beat_align	0	1.452	1.452	0.1			
+05_iconic_l	1.452	2.966	1.514	0.5	drawing	Both hands, with fingers slightly curled and palms facing each other, move inwards from the sides to meet in front of the lower torso.	This gesture metaphorically represents the act of 'drawing in' or gathering something towards the self.
+01_beat_align	2.966	6.077	3.111	0.1			
+05_iconic_l	6.077	7.881	1.804	0.5	improve	The right hand, with the index finger extended upwards and the thumb touching the middle finger, makes a short, quick upward movement from chest level. The left hand is held stationary in a similar handshape near the left side of the chest.	The upward motion metaphorically represents an increase, enhancement, or elevation, reinforcing the concept of making something better or raising its quality.
+01_beat_align	7.881	19.077	11.196	0.1			
+06_iconic_m	19.077	20.889	1.812	0.6	feelings	The right hand, with a relaxed and slightly open shape and the palm facing inward, moves to the center of the chest and taps it gently. The left hand remains at the side.	This gesture indicates something internal, personal, and heartfelt. By touching the chest/heart area, the speaker is signifying the source of emotions and sincerity.
+01_beat_align	20.889	28.244	7.355	0.1			
+03_deictic_m	28.244	29.584	1.34	0.3	own	Both hands, with palms facing inwards, move symmetrically from a position slightly in front of the body towards the center of the chest, as if pulling something towards the self.	This gesture metaphorically represents possession or something belonging to the speaker by bringing it into their personal space.
+01_beat_align	29.584	29.744	0.16	0.1			
+05_iconic_l	29.744	31.514	1.77	0.5	drawing	Both hands are held symmetrically in front of the body at waist height. The palms are oriented upwards, and the hands move slightly up and outwards in a small, presenting motion.	This gesture is used to present or introduce the concept of 'drawing' into the conversation, emphasizing the word.

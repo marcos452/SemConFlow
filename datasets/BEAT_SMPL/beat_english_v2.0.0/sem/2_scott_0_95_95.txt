@@ -1,0 +1,19 @@
+01_beat_align	0	5.952	5.952	0.1			
+01_beat_align	7.389	7.921	0.532	0.1			
+01_beat_align	8.921	13.831	4.91	0.1			
+06_iconic_m	13.831	14.831	1.0	0.6	surprised	A bimanual, symmetrical gesture where both hands, open with fingers spread, are raised quickly upwards and outwards to shoulder level. The palms face forward, away from the body.	This is a conventional gesture used to express surprise, shock, or being startled. Raising the hands in this manner can signify being taken aback or exclaiming at something unexpected.
+01_beat_align	14.831	15.491	0.66	0.1			
+01_beat_align	16.491	17.008	0.517	0.1			
+01_beat_align	18.008	18.874	0.866	0.1			
+01_beat_align	19.874	25.015	5.141	0.1			
+08_metaphoric_l	25.015	26.015	1.0	0.8	not	Both hands, with palms facing forward and fingers spread, start near the upper chest and push outwards and slightly downwards in a symmetrical, dismissive motion.	This gesture emphasizes negation, rejection, or pushing something away. It reinforces the negative word 'not'.
+01_beat_align	26.015	26.389	0.374	0.1			
+01_beat_align	26.799	26.981	0.182	0.1			
+01_beat_align	27.41	28.153	0.743	0.1			
+07_iconic_h	28.153	29.153	1.0	0.7	hug	This is a two-handed, symmetrical gesture. Both arms, with hands slightly open and palms facing inward, move from the sides towards the center of the body, crossing over the chest in an embracing motion.	The gesture represents the physical act of an embrace, conveying affection, comfort, or self-soothing.
+01_beat_align	29.153	29.499	0.346	0.1			
+01_beat_align	30.499	31.212	0.713	0.1			
+01_beat_align	31.639	32.826	1.187	0.1			
+01_beat_align	33.826	44.325	10.499	0.1			
+01_beat_align	45.325	46.927	1.602	0.1			
+01_beat_align	47.806	49.0	1.194	0.1			

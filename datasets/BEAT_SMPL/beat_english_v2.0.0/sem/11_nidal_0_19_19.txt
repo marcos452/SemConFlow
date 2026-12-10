@@ -1,0 +1,7 @@
+01_beat_align	0	43.221	43.221	0.1			
+09_metaphoric_m	43.221	44.221	1.0	0.9	nothing	The right hand, held with a relaxed, slightly cupped shape and palm facing upwards, moves slightly up and out to the right from the hip area.	The gesture signifies absence, lack, or emptiness, as if presenting an empty hand to show there is nothing there.
+01_beat_align	44.221	71.897	27.676	0.1			
+01_beat_align	72.785	78.982	6.197	0.1			
+06_iconic_m	78.982	79.827	0.845	0.6	next	Both hands, with palms facing upwards, start near the lower abdomen and move upwards and slightly outwards in a symmetrical, presenting motion.	To introduce or bring forward the next topic or point in a sequence.
+01_beat_align	79.827	93.098	13.271	0.1			
+01_beat_align	94.202	96.0	1.798	0.1			

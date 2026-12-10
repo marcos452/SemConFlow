@@ -1,0 +1,7 @@
+01_beat_align	0	1.556	1.556	0.1			
+07_iconic_h	1.556	2.755	1.199	0.7	no	Both hands are raised symmetrically to approximately head height, held wide apart with the palms facing forward in a static, open-handed posture.	This gesture, often associated with surrender or showing one's hands are empty, is used here to emphasize a complete lack or absence of something. It visually reinforces the concept of having nothing.
+01_beat_align	2.755	44.452	41.697	0.1			
+07_iconic_h	44.452	45.202	0.75	0.7	rides	Both hands, with open palms facing upwards, start at shoulder level and move upwards in a symmetric motion.	To indicate an upward movement or the concept of rising.
+01_beat_align	45.202	49.431	4.229	0.1			
+04_deictic_h	49.431	50.473	1.042	0.4	park	Both hands, with open palms facing downwards, start in front of the chest and move outwards and slightly downwards in a symmetrical, arcing motion, as if indicating a large, flat area.	The gesture delineates a large, open, flat space, representing the concept of a park.
+01_beat_align	50.473	52.0	1.527	0.1			

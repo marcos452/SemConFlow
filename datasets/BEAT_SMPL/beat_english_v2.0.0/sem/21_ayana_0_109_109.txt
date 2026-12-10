@@ -1,0 +1,7 @@
+01_beat_align	0	0.203	0.203	0.1			
+04_deictic_h	0.203	1.177	0.974	0.4	I	The right hand, with what appears to be a pointing shape, moves from a neutral position at the side towards the center of the chest and taps it.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	1.177	8.784	7.607	0.1			
+01_beat_align	9.784	11.435	1.651	0.1			
+07_iconic_h	11.435	13.098	1.663	0.7	terrified	Both hands are brought together and clasped tightly in front of the upper chest, with fingers interlocked. They are held stationary in this tense posture.	This gesture physically represents and emphasizes the feeling of intense fear or anxiety, acting as a self-protective or self-soothing motion.
+01_beat_align	13.098	30.453	17.355	0.1			
+01_beat_align	32.827	51.0	18.173	0.1			

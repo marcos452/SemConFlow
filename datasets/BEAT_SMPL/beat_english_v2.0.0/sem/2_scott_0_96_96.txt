@@ -1,0 +1,15 @@
+01_beat_align	0	2.133	2.133	0.1			
+05_iconic_l	2.133	3.133	1.0	0.5	asked	The right hand, with fingers together and slightly cupped, moves upward from the chest area to touch the chin. The palm is oriented towards the body. The left hand remains relaxed at the side.	This gesture visually represents the act of speaking or posing a question, by indicating the source of the speech (the mouth/chin area).
+01_beat_align	3.133	9.654	6.521	0.1			
+09_metaphoric_m	9.654	10.654	1.0	0.9	currently	The left hand, with a flat palm facing the body, is placed on the upper chest and performs a slight tapping motion. The right hand remains relaxed at the side.	This gesture points to the self, grounding the statement in the speaker's personal and present situation. It emphasizes 'me, right now'.
+01_beat_align	10.654	18.497	7.843	0.1			
+07_iconic_h	18.497	19.497	1.0	0.7	open	Both hands, with palms facing forward and slightly upward, move symmetrically outward and upward from a position near the shoulders, as if presenting something or indicating a wide space.	This gesture visually represents the action of opening something, like a door or a box, or making a space wider and more accessible.
+01_beat_align	19.497	24.329	4.832	0.1			
+01_beat_align	25.329	26.759	1.43	0.1			
+08_metaphoric_l	26.759	27.759	1.0	0.8	how	The right hand, held in a relaxed, open shape with the palm facing upwards, starts near the right shoulder and makes a small, upward and forward flicking motion. The left hand remains down by the side.	This is an interrogative gesture used to ask a question or express inquiry, seeking information or explanation.
+01_beat_align	27.759	28.503	0.744	0.1			
+08_metaphoric_l	28.503	29.202	0.699	0.8	how	A symmetrical two-handed gesture where both hands, with palms facing upwards, are held out in front of the body and move slightly outwards and upwards.	This is a classic interrogative gesture used to ask a question, express confusion, or appeal for an explanation. It reinforces the spoken question 'how?'.
+01_beat_align	29.202	35.436	6.234	0.1			
+05_iconic_l	35.436	36.436	1.0	0.5	surprise	A bimanual, symmetrical gesture where both hands are quickly raised from a lower position to chest/shoulder height. The hands are open with fingers spread, and the palms face forward, away from the body.	This is a conventional gesture used to express the emotion of surprise, shock, or being startled. It can also be used to signal someone to stop or to indicate a lack of knowledge or involvement, as in "hands up."
+08_metaphoric_l	36.535	37.385	0.85	0.8	never	A two-handed, symmetrical gesture where both hands, with palms facing forward and fingers slightly curled, start in front of the shoulders. The hands then move outwards and slightly downwards in a simultaneous, dismissive or pushing-away motion, accompanied by a side-to-side headshake.	This gesture strongly conveys negation, refusal, or dismissal. It emphatically reinforces the concept of 'never' by physically 'pushing away' or rejecting a proposition.
+01_beat_align	36.436	41.0	4.564	0.1			

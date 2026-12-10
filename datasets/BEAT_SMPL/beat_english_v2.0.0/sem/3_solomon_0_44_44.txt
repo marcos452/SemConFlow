@@ -1,0 +1,9 @@
+01_beat_align	0	1.91	1.91	0.1			
+04_deictic_h	1.91	2.556	0.646	0.4	me	A one-handed gesture is performed with the right hand. The hand, with fingers together and pointing upwards, moves towards the body and taps the upper chest. The palm is oriented towards the chest.	This gesture is used to indicate oneself, the speaker.
+01_beat_align	2.556	2.66	0.104	0.1			
+01_beat_align	3.806	4.16	0.354	0.1			
+07_iconic_h	4.16	5.306	1.146	0.7	first	The right hand is raised to head level, with the index finger extended upwards and the other fingers curled towards the palm. The palm faces forward. The left hand remains resting at the side.	This gesture visually represents the number one, corresponding directly to the word "first" and indicating the beginning of a list or sequence of points.
+01_beat_align	5.306	5.619	0.313	0.1			
+01_beat_align	8.452	12.202	3.75	0.1			
+04_deictic_h	12.202	13.119	0.917	0.4	court	Both hands, with palms facing up, start near the waist and move outwards and slightly upwards in a symmetrical motion, as if outlining a large, flat area in front of the body.	The gesture outlines a large, defined space, representing the physical area of a court.
+01_beat_align	13.119	65.0	51.881	0.1			

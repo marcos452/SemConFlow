@@ -1,0 +1,21 @@
+01_beat_align	0	1.984	1.984	0.1			
+04_deictic_h	1.984	2.984	1.0	0.4	very	A two-handed symmetrical gesture where both hands, held in a relaxed open shape with slightly curled fingers, start close together in front of the chest with palms facing each other. They then move horizontally outwards and apart to the sides of the body.	This gesture metaphorically represents the concept of 'extent' or 'magnitude' by creating a larger space with the hands, which aligns with the intensifying function of the word 'very'.
+01_beat_align	2.984	17.347	14.363	0.1			
+09_metaphoric_m	17.347	18.702	1.355	0.9	my	Both hands, with fingers slightly curled and palms facing upwards, move symmetrically in a short upward and inward arc from the sides of the body at waist level.	This gesture serves as rhythmic emphasis for the accompanying words, underscoring the idea of constancy or a perpetual state.
+01_beat_align	18.702	20.949	2.247	0.1			
+04_deictic_h	20.949	22.077	1.128	0.4	always	Both hands, with fingers slightly curled and palms facing each other, are held in front of the lower chest. They perform a short, quick, and symmetric outward movement.	This gesture emphasizes the phrase, indicating a specific example, manner, or conclusion, as if presenting a finished concept.
+01_beat_align	22.077	31.827	9.75	0.1			
+09_metaphoric_m	31.827	33.434	1.607	0.9	that	A symmetrical gesture is performed with both hands. The hands are in a pinch shape, with the thumb and index finger nearly touching and other fingers curled. They are held palms up near the chest and move slightly and quickly upwards and outwards.	The gesture is used to add emphasis to the word 'very', highlighting the degree of importance being discussed.
+01_beat_align	33.434	34.103	0.669	0.1			
+07_iconic_h	34.103	35.103	1.0	0.7	very	Both hands, with open palms facing each other, move symmetrically inward from the sides to meet in front of the chest.	The gesture of bringing the hands together emphasizes or intensifies the word, suggesting a gathering or concentration of the quality being described.
+01_beat_align	35.103	38.815	3.712	0.1			
+04_deictic_h	38.815	39.815	1.0	0.4	interviews	Both hands are raised to chest level, positioned symmetrically on either side of the body. The hands, possibly in a relaxed pinch or 'O' shape, move in small, rhythmic, and symmetrical bouncing or circular motions towards and away from the center.	This gesture serves to add emphasis to the word and maintain the rhythm of the speech, marking it as a significant point in the conversation.
+01_beat_align	39.815	43.214	3.399	0.1			
+07_iconic_h	43.214	44.514	1.3	0.7	myself	The right hand, with the index finger extended and pointing upwards, moves from the right side of the chest to tap the center of the chest. The palm faces inward.	To indicate the speaker, referring to oneself.
+01_beat_align	44.514	54.806	10.292	0.1			
+04_deictic_h	54.806	56.239	1.433	0.4	photography	A symmetrical two-handed gesture where both hands are raised to head height. The hands are shaped to form a frame, with the thumbs and index fingers extended at right angles and the other fingers curled. The palms face forward, and the hands rotate slightly outwards at the wrists.	This gesture iconically represents looking through a camera viewfinder or framing a shot, directly relating to the concept of photography and visual perspectives.
+01_beat_align	56.239	61.535	5.296	0.1			
+01_beat_align	63.202	71.843	8.641	0.1			
+07_iconic_h	71.843	73.514	1.671	0.7	left	The right hand is raised to the right side of the face, shaped as if holding a camera (C-shape). The index finger then makes a quick downward pressing motion, mimicking the action of pressing a shutter button. The left hand remains relatively still at the side.	This gesture mimes the action of using a camera to take a photograph.
+01_beat_align	73.514	78.112	4.598	0.1			
+01_beat_align	79.112	81.0	1.888	0.1			

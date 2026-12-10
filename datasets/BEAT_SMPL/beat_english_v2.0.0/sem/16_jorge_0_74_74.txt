@@ -1,0 +1,4 @@
+01_beat_align	0	1.771	1.771	0.1			
+06_iconic_m	1.771	2.771	1.0	0.6	angry	Both hands are raised symmetrically to about shoulder height, positioned to the sides of the head. The hands are open with fingers spread apart in a tense, claw-like shape, and the palms are oriented forward, away from the body.	This gesture expresses strong frustration, exasperation, or anger, often conveying a sense of 'What is happening?' or 'I can't believe this!'
+01_beat_align	2.771	4.956	2.185	0.1			
+01_beat_align	5.956	41.0	35.044	0.1			

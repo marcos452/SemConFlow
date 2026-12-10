@@ -1,0 +1,12 @@
+01_beat_align	0	26.743	26.743	0.1			
+04_deictic_h	26.743	27.743	1.0	0.4	me	The right hand, with the palm facing inward towards the body, moves from a position slightly out from the torso to tap the center of the chest.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	27.743	29.889	2.146	0.1			
+09_metaphoric_m	29.889	32.244	2.355	0.9	agree	A two-handed, symmetrical gesture where both hands, held in front of the upper chest with palms facing inwards, simultaneously clench into tight fists and tense up.	This gesture is a physical manifestation of the feeling of anger, frustration, or being ready for a confrontation. It embodies the internal tension associated with the emotion.
+01_beat_align	32.244	44.657	12.413	0.1			
+08_metaphoric_l	44.657	45.657	1.0	0.8	around	Both hands are raised symmetrically to shoulder level, positioned on either side of the head. The palms face forward, and the hands are in a shape resembling an 'OK' gesture (thumb and index finger touching). Both hands perform a small, simultaneous wiggling or trembling motion in place.	This gesture appears to be used for emphasis or to add a sense of flair, excitement, or perhaps a magical quality to the speech, similar to 'jazz hands' or a 'ta-da' motion.
+01_beat_align	45.657	47.973	2.316	0.1			
+01_beat_align	49.306	57.609	8.303	0.1			
+09_metaphoric_m	57.609	58.609	1.0	0.9	think	Both hands are raised symmetrically to the sides of the head. The index fingers are extended and pointing upwards, with the other fingers curled into a fist and palms facing forward.	The gesture indicates the act of thinking or having an idea by pointing to the head, the location of the mind.
+01_beat_align	58.609	78.02	19.411	0.1			
+06_iconic_m	78.02	79.02	1.0	0.6	cigarette	The right hand, with the index and middle fingers extended together as if pinching a small, thin object, moves from a resting position at the side up to the mouth. The left hand remains inactive at the side.	The gesture pantomimes the act of smoking, representing a cigarette by demonstrating its use.
+01_beat_align	79.02	94.0	14.98	0.1			

@@ -1,0 +1,5 @@
+01_beat_align	0	20.277	20.277	0.1			
+01_beat_align	21.494	88.869	67.375	0.1			
+01_beat_align	89.702	90.39	0.688	0.1			
+09_metaphoric_m	91.24	92.24	1.0	0.9	forever	The right hand, with the index finger extended, starts near the right temple and moves forward and slightly upward in a small, continuous circular motion.	The gesture uses a continuous, looping motion to represent the abstract concept of endless time or eternity.
+01_beat_align	91.202	94.0	2.798	0.1			

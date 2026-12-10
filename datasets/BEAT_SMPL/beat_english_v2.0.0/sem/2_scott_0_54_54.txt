@@ -1,0 +1,12 @@
+01_beat_align	0	5.327	5.327	0.1			
+05_iconic_l	5.327	7.425	2.098	0.5	use	Both hands are held in front of the lower torso, palms up and slightly cupped. They move slightly towards each other in a small, symmetrical presenting or offering motion.	The gesture metaphorically represents the concept of making something available or presenting it for utilization.
+01_beat_align	7.425	20.91	13.485	0.1			
+07_iconic_h	20.91	22.577	1.667	0.7	CPR	A two-handed gesture where the left hand is placed on top of the right hand in front of the center of the chest, with palms facing down. The hands then perform a repeated downward pressing motion.	The gesture mimes the action of performing chest compressions, directly representing the act of CPR.
+01_beat_align	22.577	22.889	0.312	0.1			
+07_iconic_h	22.889	24.889	2.0	0.7	AED	Both hands, with open palms facing downwards and slightly forwards, move symmetrically from a slightly raised and wider position inwards and downwards to rest over the upper chest area.	This gesture iconically represents the action of placing the two pads of an Automated External Defibrillator (AED) onto a person's chest.
+01_beat_align	24.889	27.431	2.542	0.1			
+06_iconic_m	27.431	28.514	1.083	0.6	first	The right hand is raised to the right shoulder level, with what appears to be the index finger pointing upwards, while the left hand remains down at the side.	This gesture visually represents the number 'one' or the concept of 'first', reinforcing the spoken word.
+01_beat_align	28.514	30.16	1.646	0.1			
+01_beat_align	32.529	38.827	6.298	0.1			
+06_iconic_m	38.827	40.285	1.458	0.6	first aid	An asymmetric gesture where the right hand moves across the body to the left upper arm and performs a wrapping or patting motion, as if applying a bandage. The left arm remains relatively still, acting as the recipient of the action.	The gesture mimes the action of applying a bandage or providing medical assistance to an injured arm, directly representing the concept of 'first aid'.
+01_beat_align	40.285	48.0	7.715	0.1			

@@ -1,0 +1,4 @@
+01_beat_align	0	4.785	4.785	0.1			
+01_beat_align	6.285	53.993	47.708	0.1			
+04_deictic_h	53.993	54.702	0.709	0.4	five	The right hand is raised to shoulder level on the right side of the body, with the palm facing forward and all five fingers extended and spread apart. The left hand remains relatively still near the chest.	The gesture represents the number five, used for counting or indicating quantity.
+01_beat_align	54.702	66.0	11.298	0.1			

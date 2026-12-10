@@ -1,0 +1,52 @@
+01_beat_align	0	2.314	2.314	0.1			
+10_metaphoric_h	2.314	3.314	1.0	1.0	many	Both hands, with fingers spread and palms facing up, start near the chest and move outwards and slightly downwards in a symmetric, expansive motion.	The gesture visually represents a large quantity or a multitude of things, signifying 'a lot' or 'numerous'.
+01_beat_align	3.314	8.188	4.874	0.1			
+10_metaphoric_h	8.188	9.188	1.0	1.0	few	Both hands are held symmetrically in front of the chest, palms facing upwards. Starting with the fingers loosely curled towards the palms, they quickly extend and flick outwards and slightly upwards.	This gesture visually represents a small, countable quantity, as if holding and presenting a few small items.
+01_beat_align	9.188	11.539	2.351	0.1			
+10_metaphoric_h	11.539	12.619	1.08	1.0	basically	The speaker brings both hands together in front of the chest. The hands are in a relaxed, slightly cupped shape with palms facing each other. They perform a small, symmetrical movement, slightly separating and then coming back together.	This gesture is often used to frame or contain an idea, signifying 'in essence' or 'to sum up.' It metaphorically holds the core concept being explained.
+01_beat_align	12.619	12.771	0.152	0.1			
+10_metaphoric_h	12.771	13.771	1.0	1.0	few	Both hands are held up in front of the chest with palms facing each other. The fingers on both hands, initially slightly open, close together to meet the thumbs, forming a pinched or bunched shape.	To indicate a small quantity or amount.
+01_beat_align	13.771	16.143	2.372	0.1			
+10_metaphoric_h	16.143	17.143	1.0	1.0	no	Both hands are raised in front of the chest with open palms facing forward. They then move symmetrically outwards and slightly downwards in a definitive, pushing-away motion.	This gesture strongly conveys negation, rejection, or dismissal, as if physically pushing something or someone away.
+01_beat_align	17.143	21.564	4.421	0.1			
+01_beat_align	22.564	22.684	0.12	0.1			
+01_beat_align	24.202	24.87	0.668	0.1			
+10_metaphoric_h	24.87	25.87	1.0	1.0	always	A right-handed gesture where the hand is held up in front of the right shoulder with the palm facing forward and fingers spread. The hand then makes a small, continuous circular motion.	The continuous, looping motion metaphorically represents the concept of perpetuity, something that happens repeatedly or forever.
+01_beat_align	25.87	27.418	1.548	0.1			
+07_iconic_h	27.418	28.418	1.0	0.7	take	The right hand is raised to head height to the right of the body, with the palm facing forward. The hand forms a precision grip, with the tips of the index finger and thumb touching to form a circle and the other fingers extended upwards. The left hand is relaxed by the side.	The gesture emphasizes the word, possibly highlighting a specific or precise action or object being referred to.
+01_beat_align	28.418	29.723	1.305	0.1			
+04_deictic_h	29.723	30.971	1.248	0.4	my	The right hand, with a flat palm facing inward, moves from the right side of the body to make contact with the center of the chest. The left hand remains at the side.	Indicates self-reference or possession, referring to the speaker.
+01_beat_align	30.971	32.994	2.023	0.1			
+01_beat_align	35.263	37.807	2.544	0.1			
+10_metaphoric_h	37.807	38.807	1.0	1.0	water	Both hands, with fingers curved as if holding a cup and palms facing each other, are brought together in front of the chest and then move slightly upward towards the mouth in a drinking motion.	The gesture mimes the action of drinking water from a cup, representing the concept of 'water' or 'to drink'.
+01_beat_align	38.807	39.117	0.31	0.1			
+10_metaphoric_h	39.117	40.117	1.0	1.0	place	A one-handed gesture performed with the right hand. Starting near the right side of the chest with a relaxed, slightly open handshape and palm facing downwards, the hand moves forward and slightly down in a short arc, as if setting an object down in front of the body. The left hand remains stationary by the side.	The gesture visually represents the action of putting something in a specific location.
+01_beat_align	40.117	42.485	2.368	0.1			
+07_iconic_h	42.485	43.485	1.0	0.7	beautiful	The right hand, with an open palm and fingers held together, starts at the right side of the face near the chin. It then sweeps in a smooth arc across the front of the face, ending on the left side. The left hand remains stationary near the waist.	This gesture signifies beauty or attractiveness, often by outlining the features of the face. It is the sign for "beautiful" in American Sign Language (ASL).
+10_metaphoric_h	40.223	41.223	1.0	1.0	mountain	The right hand, with a relaxed, open palm facing upwards, moves slightly upwards and outwards from the right side of the torso in a gentle presenting or offering motion. The left hand remains relatively still at the side.	The gesture emphasizes the word 'beautiful' by presenting or offering something for admiration, conveying a sense of appreciation and positive feeling.
+01_beat_align	43.485	45.614	2.129	0.1			
+07_iconic_h	45.614	46.614	1.0	0.7	enjoy	Both hands, with palms facing inward, are placed on the upper chest and make small, simultaneous circular motions.	This gesture conveys a feeling of pleasure, satisfaction, or savoring an experience, directly illustrating the concept of enjoyment.
+01_beat_align	46.614	49.453	2.839	0.1			
+10_metaphoric_h	49.453	50.453	1.0	1.0	full	Both hands are raised to shoulder height with palms facing forward and fingers spread. They then move symmetrically upwards and slightly outwards.	This gesture visually represents the concept of being full to the brim or overflowing, indicating abundance or reaching maximum capacity.
+01_beat_align	50.453	51.489	1.036	0.1			
+07_iconic_h	51.489	54.619	3.13	0.7	drive	Both hands are raised to chest level in front of the body, shaped as if gripping a steering wheel with palms facing down. They then perform small, alternating circular motions, mimicking the action of turning the wheel.	The gesture mimes the action of steering a car, directly representing the act of driving.
+04_deictic_h	54.495	55.495	1.0	0.4	I	The right hand, with what appears to be a pointing handshape, moves from a neutral position at the side inwards and slightly upwards to tap or point at the center of the chest.	This is a deictic gesture used to refer to oneself, reinforcing the first-person pronoun.
+01_beat_align	54.619	57.502	2.883	0.1			
+07_iconic_h	57.502	58.502	1.0	0.7	feel	Both hands, with open palms facing inward, are brought up to the upper chest and make a small, simultaneous circular rubbing motion over the heart area.	This gesture physically represents an internal emotional or physical sensation, locating the abstract concept of 'feeling' within the body.
+01_beat_align	58.502	59.194	0.692	0.1			
+10_metaphoric_h	59.194	60.556	1.362	1.0	opportunity	With both hands moving symmetrically, the speaker starts with open, upward-facing palms near the lower torso. The hands then move upwards and outwards in an expansive, offering motion.	The gesture visually represents the concept of an opening or a chance being presented, as if offering or making something available.
+01_beat_align	60.556	65.056	4.5	0.1			
+10_metaphoric_h	65.056	66.056	1.0	1.0	next	A right-handed gesture where the hand, in a flat or slightly cupped shape with the palm facing inwards, sweeps horizontally from the right side of the chest towards the center. The left hand remains relatively still near the left side of the chest.	To indicate the following item or topic in a sequence, as if clearing the current one away or bringing the next one forward.
+10_metaphoric_h	60.995	61.995	1.0	1.0	amazing	Both hands are raised symmetrically to a position slightly above and wider than the shoulders. The hands are open with fingers spread, and the palms face forward in a quick upward and outward motion.	This gesture amplifies the word 'amazing,' conveying a sense of awe, excitement, or being impressed. It can signify something is mind-blowing or incredible.
+01_beat_align	66.056	66.29	0.234	0.1			
+10_metaphoric_h	66.29	68.035	1.745	1.0	full of magic	Both hands are raised to shoulder height, positioned on either side of the head with palms facing forward. The fingers are spread and wiggle or flutter as the hands move slightly outwards.	This gesture visually represents the concept of magic, often associated with sparkling, shimmering, or radiating energy.
+01_beat_align	68.035	68.389	0.354	0.1			
+01_beat_align	70.223	71.927	1.704	0.1			
+10_metaphoric_h	71.927	73.16	1.233	1.0	barbecue	A symmetrical two-handed gesture is performed in front of the chest. With palms facing each other and hands shaped as if gripping handles, the hands move in a reciprocal, circular motion, one moving forward as the other moves back, and vice versa.	The gesture illustrates the action of turning a spit or rotisserie, a common method of cooking at a barbecue.
+01_beat_align	73.16	73.57	0.41	0.1			
+10_metaphoric_h	73.57	74.327	0.757	1.0	front	The right hand, with a flat palm facing inward toward the body, starts near the right side of the face and moves straight down in front of the face and upper torso. The left hand remains relatively still near the left side of the chest.	This is the American Sign Language (ASL) sign for 'FRONT', indicating the forward-facing side or surface of something.
+01_beat_align	74.327	74.466	0.139	0.1			
+07_iconic_h	74.466	75.285	0.819	0.7	mountain	Both hands, with open palms facing downwards, start near the center of the body at waist level and move symmetrically outwards and upwards, as if tracing the slopes of a large object.	The gesture visually represents the shape of a mountain, outlining its triangular form with sloping sides.
+01_beat_align	75.285	76.669	1.384	0.1			
+04_deictic_h	76.669	77.669	1.0	0.4	this	The right hand is raised to chest level with the index finger extended in a pointing shape, while the other fingers are curled. The palm is oriented towards the left. The hand moves slightly forward and to the left, as if indicating something in that direction.	This is a pointing gesture used to indicate or single out a specific object, person, or location being referred to by the word "this".
+01_beat_align	77.669	84.158	6.489	0.1			

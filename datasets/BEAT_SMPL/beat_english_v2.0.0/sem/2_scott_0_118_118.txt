@@ -1,0 +1,9 @@
+01_beat_align	0	2.408	2.408	0.1			
+10_metaphoric_h	2.408	3.408	1.0	1.0	never	Both hands are raised to shoulder height with palms facing forward and fingers spread. They perform a short, sharp, simultaneous outward and upward pushing motion.	This gesture emphasizes negation, rejection, or warding something off. It conveys a strong sense of 'no' or 'stop'.
+01_beat_align	3.408	4.618	1.21	0.1			
+07_iconic_h	4.618	5.473	0.855	0.7	listen	The right hand is raised to the side of the head, cupped around the ear with the palm facing forward, as if to better catch a sound.	This gesture directly illustrates the act of listening or paying close attention to what is being said or heard.
+01_beat_align	5.473	8.335	2.862	0.1			
+07_iconic_h	8.335	9.335	1.0	0.7	smells	The right hand is raised to the level of the nose with the palm facing inwards and fingers pointing up. The hand then makes a small, repeated side-to-side waving motion in front of the face, as if fanning an odor. The left hand remains down by the side.	This gesture iconically represents the act of smelling something, often by wafting the air towards the nose to get a better sense of an odor, or to indicate that something has a bad smell.
+01_beat_align	9.335	27.37	18.035	0.1			
+04_deictic_h	27.37	28.37	1.0	0.4	I	The right hand, with a relatively open shape and palm facing inward, moves from a position in front of the body to point towards or touch the center of the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	28.37	41.0	12.63	0.1			

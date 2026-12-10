@@ -1,0 +1,15 @@
+01_beat_align	0	12.12	12.12	0.1			
+01_beat_align	13.66	19.99	6.33	0.1			
+01_beat_align	20.99	21.16	0.17	0.1			
+01_beat_align	22.473	27.44	4.967	0.1			
+10_metaphoric_h	27.44	28.44	1.0	1.0	another	The right hand, with the index finger extended and palm facing inwards, makes a small, quick flicking or arcing motion outwards to the right at chest level. The left hand remains relatively still in a raised position.	Signifying the addition of one more item or instance, as in 'another one'.
+01_beat_align	28.44	32.545	4.105	0.1			
+01_beat_align	33.889	36.625	2.736	0.1			
+07_iconic_h	36.625	37.625	1.0	0.7	one	The right hand is raised in front of the right side of the chest, forming a 'number one' handshape with the index finger extended upwards and the other fingers curled. The palm faces towards the left. The hand makes a short, deliberate upward and slightly forward movement.	This gesture represents the number one, indicating a single quantity or the first item in a series.
+01_beat_align	37.625	40.673	3.048	0.1			
+01_beat_align	42.327	45.827	3.5	0.1			
+07_iconic_h	45.827	47.115	1.288	0.7	forgotten	Both hands are raised symmetrically to about chest height in a shrugging motion. The palms are oriented upwards and slightly inwards, with the fingers in a relaxed, slightly curled shape. The movement is a smooth upward and outward arc starting from near the waist.	This gesture, often accompanying a shrug, signifies uncertainty, lack of knowledge, or helplessness. In this context, it visually represents the act of forgetting or not being able to recall information, as if showing one's hands are empty of the answer.
+01_beat_align	47.115	50.191	3.076	0.1			
+10_metaphoric_h	50.191	51.191	1.0	1.0	Now	Both hands are brought together and clasped in front of the lower chest, with the fingers interlocked. The hands remain stationary in this position.	This gesture often serves as a preparatory or contemplative pose, indicating a transition or the beginning of a new point or explanation.
+01_beat_align	51.191	51.653	0.462	0.1			
+01_beat_align	52.653	64	11.347	0.1			

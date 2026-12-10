@@ -1,0 +1,12 @@
+01_beat_align	0	6.348	6.348	0.1			
+06_iconic_m	6.348	9.098	2.75	0.6	walking	The entire body is engaged in a motion that simulates walking. The arms swing back and forth from the shoulders in an alternating pattern, while the legs also move in opposition, mimicking taking steps.	The gesture is a literal, full-body enactment of the act of walking, directly illustrating the spoken word.
+01_beat_align	9.098	9.454	0.356	0.1			
+09_metaphoric_m	9.454	10.454	1.0	0.9	Suddenly	A bimanual, symmetric gesture where both open hands, with palms facing upwards, start near the upper abdomen and quickly flick outwards and slightly upwards to the sides of the body.	The gesture emphasizes the abrupt and unexpected nature of an event, visually representing something appearing or happening without warning.
+01_beat_align	10.454	13.205	2.751	0.1			
+06_iconic_m	13.205	14.431	1.226	0.6	Pockets	With a bimanual and symmetrical gesture, both hands, seemingly open with palms facing forward, move slightly up and out from the sides of the thighs to the hip area.	The gesture indicates the location of the pockets on the body, reinforcing the spoken word.
+01_beat_align	14.431	25.306	10.875	0.1			
+01_beat_align	26.69	31.806	5.116	0.1			
+04_deictic_h	31.806	32.806	1.0	0.4	me	The right hand, with fingers extended and together in a flat shape, moves from the right side of the body to tap the center of the chest. The palm is oriented towards the body.	To refer to oneself, indicating 'I' or 'me'.
+01_beat_align	32.806	33.176	0.37	0.1			
+07_iconic_h	33.176	34.176	1.0	0.7	face	The right hand, with an open and slightly cupped shape and palm facing inward, moves up from the chest to outline the shape of a face, starting from the chin and moving up and around. The left hand remains stationary, crossed over the abdomen.	To indicate or refer to the concept of a 'face' by tracing its outline.
+01_beat_align	34.176	57.0	22.824	0.1			

@@ -1,0 +1,14 @@
+01_beat_align	0	4.058	4.058	0.1			
+04_deictic_h	4.058	4.806	0.748	0.4	me	The right hand, with the index finger extended and pointing upwards, moves from the right side of the body to tap the center of the chest. The left hand remains relatively still to the left side.	The gesture indicates the speaker themselves, reinforcing the pronoun 'me'.
+01_beat_align	4.806	30.096	25.29	0.1			
+04_deictic_h	30.096	30.889	0.793	0.4	I	The right hand, with the index finger extended and pointing upwards while other fingers are curled, moves towards the center of the chest.	This gesture indicates the speaker, referring to oneself.
+01_beat_align	30.889	34.342	3.453	0.1			
+04_deictic_h	34.342	35.342	1.0	0.4	You	The right hand, with the index finger extended and other fingers curled in, moves forward from the chest area in a pointing motion. The palm is oriented downwards.	This gesture is used to indicate or single out the person being addressed.
+01_beat_align	35.342	35.758	0.416	0.1			
+06_iconic_m	35.758	36.619	0.861	0.6	discussion	Both hands are held up in front of the chest, with palms facing each other. They perform a small, alternating back-and-forth or circular motion, moving towards and away from each other.	The gesture visually represents the back-and-forth exchange of ideas inherent in a discussion, suggesting a process of interaction and consideration.
+01_beat_align	36.619	37.077	0.458	0.1			
+04_deictic_h	37.077	38.181	1.104	0.4	you		
+01_beat_align	38.181	39.244	1.063	0.1			
+01_beat_align	40.835	42.098	1.263	0.1			
+10_metaphoric_h	42.098	43.035	0.937	1.0	boundary	The right hand, held open near the right shoulder with the palm facing forward, makes a short, sharp downward and forward movement.	The gesture adds emphasis to the word 'This', highlighting the introduction of a new topic or point.
+01_beat_align	43.035	56.0	12.965	0.1			

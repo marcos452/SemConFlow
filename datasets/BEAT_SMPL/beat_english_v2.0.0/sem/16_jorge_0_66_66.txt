@@ -1,0 +1,23 @@
+01_beat_align	0	1.169	1.169	0.1			
+04_deictic_h	1.169	2.169	1.0	0.4	me	The right hand, with a flat palm facing inward towards the body, moves from a position slightly away from the torso to tap the center of the chest.	This gesture is used to refer to oneself, the speaker.
+01_beat_align	2.169	3.085	0.916	0.1			
+04_deictic_h	3.085	4.085	1.0	0.4	year	A one-handed gesture where the right hand, in a fist shape, makes a complete forward circular motion around the stationary left hand, which is also held in a fist in front of the chest.	The circular motion represents the cyclical nature of a year, often symbolizing the Earth's orbit around the sun.
+01_beat_align	4.085	4.883	0.798	0.1			
+01_beat_align	5.883	14.8	8.917	0.1			
+10_metaphoric_h	14.8	15.8	1.0	1.0	free	Starting with both hands in loose fists held close together in front of the chest, palms facing each other, the speaker moves both hands symmetrically outwards and slightly downwards, away from the body, while simultaneously opening the hands with palms facing up and outwards.	This gesture metaphorically represents the act of breaking chains or being released from a confined space, visually reinforcing the concept of freedom and liberation.
+01_beat_align	15.8	17.372	1.572	0.1			
+01_beat_align	18.372	24.372	6.0	0.1			
+09_metaphoric_m	24.372	25.372	1.0	0.9	whole	A bimanual, symmetrical gesture where both hands, with palms facing up, start together in front of the chest and sweep outwards and slightly downwards in a broad, encompassing arc, ending at the sides of the body.	This gesture represents the concept of totality, inclusivity, or 'everything' by physically outlining a large, all-encompassing space.
+01_beat_align	25.372	27.148	1.776	0.1			
+10_metaphoric_h	27.148	28.148	1.0	1.0	fancies	Both hands, with fingers slightly curled and palms facing inward, move symmetrically upward and outward from the chest in a fluid, flourishing motion.	This gesture metaphorically represents the abstract concept of 'fancies' or imagination, as if presenting or bringing these ideas forth from the mind or heart.
+01_beat_align	28.148	28.248	0.1	0.1			
+01_beat_align	29.248	31.321	2.073	0.1			
+09_metaphoric_m	31.321	32.321	1.0	0.9	more	Both hands, with fingers slightly curled and palms facing each other, move horizontally inward from the sides to meet in front of the chest, bringing the fingertips together.	The gesture visually represents gathering or accumulating, thereby emphasizing the concept of an increased quantity or addition.
+01_beat_align	32.321	33.369	1.048	0.1			
+07_iconic_h	33.369	34.044	0.675	0.7	enjoy	A bimanual, symmetrical gesture where both open hands, with palms facing the body, start at the lower chest and move in a smooth, upward arc towards the upper chest.	This gesture metaphorically represents taking in or savoring a positive feeling or experience, aligning with the concept of enjoyment.
+01_beat_align	34.044	34.374	0.33	0.1			
+04_deictic_h	34.374	35.374	1.0	0.4	families	Both hands, with fingers slightly spread and palms facing each other, start in front of the chest. They then move outwards and downwards in a symmetrical, circular motion, as if outlining a large, round shape in front of the body.	The gesture outlines a circle, visually representing the concept of a group or a unit, which in this context refers to a family.
+01_beat_align	35.374	44.594	9.22	0.1			
+01_beat_align	45.594	52.983	7.389	0.1			
+04_deictic_h	52.983	53.535	0.552	0.4	boys	Both hands, in what appears to be a C-shape or flat handshape, start near the forehead with palms facing inwards. They then move downwards and slightly forwards simultaneously, as if tracing the brim of a cap.	This is the American Sign Language (ASL) sign for 'boy', which mimes grabbing the brim of a baseball cap.
+01_beat_align	53.535	54.598	1.063	0.1			

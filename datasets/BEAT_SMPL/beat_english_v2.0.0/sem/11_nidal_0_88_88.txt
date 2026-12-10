@@ -1,0 +1,15 @@
+01_beat_align	0	1.994	1.994	0.1			
+04_deictic_h	1.994	2.931	0.937	0.4	down	With both hands starting at the hips, the figure makes a short, symmetrical downward motion along the sides of the body.	The gesture visually represents the direction 'down', reinforcing the verbal command or description.
+01_beat_align	2.931	24.231	21.3	0.1			
+09_metaphoric_m	24.231	25.231	1.0	0.9	someone	The right hand, with the index finger extended and pointing upwards, draws a small, quick, vertical circle in the space in front of the right side of the chest. The palm is oriented towards the left. The left hand remains stationary at the side.	This gesture is used to refer to an unspecified person, delineating the form of an individual in the gesture space. It is a conventional sign for "person" or "someone."
+01_beat_align	25.231	26.347	1.116	0.1			
+09_metaphoric_m	26.347	27.347	1.0	0.9	so	Both hands, with open palms facing upwards and outwards, move symmetrically away from the body in an outward and slightly upward arc, starting from around the waist level.	The gesture presents or offers up the following information, indicating a consequence, result, or the beginning of an explanation.
+01_beat_align	27.347	36.285	8.938	0.1			
+08_metaphoric_l	36.285	37.244	0.959	0.8	smartest	The right hand, with the index finger extended and pointing upwards, moves to the side of the head and taps the temple. The palm faces inwards towards the head.	This gesture indicates thinking, intelligence, or having a good idea by pointing to the head, the source of thought.
+01_beat_align	37.244	48.526	11.282	0.1			
+06_iconic_m	48.526	49.526	1.0	0.6	down	The right hand, held open with the palm facing forward, makes a single, downward chopping motion, starting from around chest height and ending near the waist. The left hand remains stationary at the side.	To indicate a downward direction or movement to a lower position.
+01_beat_align	49.526	69.917	20.391	0.1			
+09_metaphoric_m	69.917	70.917	1.0	0.9	all	Both hands, with palms facing upwards, start near the center of the body at waist level and sweep outwards and slightly upwards in a broad, inclusive arc.	To indicate inclusivity, totality, or everything within a certain scope.
+01_beat_align	70.917	73.324	2.407	0.1			
+09_metaphoric_m	73.324	74.324	1.0	0.9	Other	The right hand, held in a relaxed, slightly open shape with the palm facing inwards at waist level, performs a small, quick outward flick to the right, away from the body.	The gesture indicates something different or separate, pushing the current topic aside to introduce another.
+01_beat_align	74.324	91.0	16.676	0.1			

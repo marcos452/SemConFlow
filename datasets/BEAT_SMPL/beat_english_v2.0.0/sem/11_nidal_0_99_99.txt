@@ -1,0 +1,16 @@
+01_beat_align	0	18.598	18.598	0.1			
+08_metaphoric_l	18.598	20.434	1.836	0.8	back	The right hand, with fingers slightly curled, moves from a position in front of the right side of the torso backward in a short, quick motion, as if gesturing over the shoulder.	The gesture metaphorically represents the concept of "the past" or a time that has already occurred, aligning with the word "back".
+01_beat_align	20.434	23.056	2.622	0.1			
+01_beat_align	24.869	33.285	8.416	0.1			
+08_metaphoric_l	33.285	34.889	1.604	0.8	different	Both hands, with fingers slightly curled and palms facing each other, start close together in front of the chest and then move sharply apart horizontally to the sides.	The gesture of moving the hands apart visually represents separation or distinction, reinforcing the concept of things not being the same or being 'different'.
+01_beat_align	34.889	47.598	12.709	0.1			
+08_metaphoric_l	47.598	49.035	1.437	0.8	seems	The right hand, held in a relaxed, open shape with the palm facing left, makes a small, fluid, arcing motion away from the body in the space in front of the right chest. The left hand remains relatively stationary near the center of the chest.	The gesture suggests presenting an idea or observation as an appearance rather than a certainty, conveying a sense of subjectivity or speculation.
+01_beat_align	49.035	52.556	3.521	0.1			
+06_iconic_m	52.556	53.889	1.333	0.6	shuffling	Both hands are held in front of the body at waist level, with palms facing each other in a cupped shape. They move in a small, alternating circular motion, mimicking the action of shuffling a deck of cards.	To mix a set of things, such as a deck of cards, so that they are in a random order.
+01_beat_align	53.889	57.119	3.23	0.1			
+06_iconic_m	57.119	58.369	1.25	0.6	all	Both hands, with palms facing upwards, start close together in front of the lower chest and sweep outwards and slightly upwards in a symmetrical arc.	To indicate inclusiveness, totality, or encompassing everyone or everything being discussed.
+01_beat_align	58.369	58.619	0.25	0.1			
+08_metaphoric_l	58.619	60.56	1.941	0.8	extremely	Both hands, with fingers slightly curled and palms facing inwards, start at the sides of the chest and quickly move inwards and slightly down in a symmetrical grasping or clenching motion.	The gesture serves to add emphasis and intensity to the word 'extremely', highlighting the high degree of the quality being described.
+01_beat_align	60.56	66.431	5.871	0.1			
+01_beat_align	68.202	75.764	7.562	0.1			
+01_beat_align	77.556	78.0	0.444	0.1			

@@ -1,0 +1,10 @@
+01_beat_align	0	3.702	3.702	0.1			
+01_beat_align	5.913	6.923	1.01	0.1			
+01_beat_align	7.923	10.577	2.654	0.1			
+09_metaphoric_m	10.577	12.431	1.854	0.9	okay	A two-handed gesture is performed. The right hand forms the classic "okay" sign, with the tip of the index finger touching the tip of the thumb to create a circle, while the other three fingers are extended upwards. The palm faces forward. The left hand is held open with the palm facing upwards and slightly forward. Both hands are at chest height.	This is a conventional emblem for the word "okay," signifying agreement, approval, or that something is satisfactory.
+01_beat_align	12.431	14.805	2.374	0.1			
+10_metaphoric_h	14.805	16.785	1.98	1.0	great	The right hand, open with fingers spread and palm facing forward, moves in a small arc outward and upward from the shoulder to the side of the head. The left hand remains relaxed at the side.	This gesture is used to add emphasis to the positive statement, conveying enthusiasm and approval.
+01_beat_align	16.785	18.495	1.71	0.1			
+07_iconic_h	18.495	19.495	1.0	0.7	low	The right hand, with an open palm facing downwards, moves slightly down from waist level. The left hand remains resting near the hip.	To indicate a low level or position, physically representing the concept of 'low'.
+01_beat_align	19.495	28.85	9.355	0.1			
+01_beat_align	29.85	32.0	2.15	0.1			

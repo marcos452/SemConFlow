@@ -1,0 +1,12 @@
+01_beat_align	0	9.994	9.994	0.1			
+01_beat_align	10.826	20.494	9.668	0.1			
+01_beat_align	21.577	32.389	10.812	0.1			
+01_beat_align	33.556	33.702	0.146	0.1			
+01_beat_align	35.16	36.494	1.334	0.1			
+01_beat_align	37.119	38.994	1.875	0.1			
+01_beat_align	39.931	43.244	3.313	0.1			
+01_beat_align	44.494	48.033	3.539	0.1			
+01_beat_align	49.033	60.264	11.231	0.1			
+01_beat_align	61.827	70.952	9.125	0.1			
+08_metaphoric_l	70.952	72.139	1.187	0.8	work	A two-handed gesture where both hands are in a fist shape. The hands are held in front of the lower torso, with the left wrist crossed over the right. The left fist then taps down on the right wrist/fist area.	This is the American Sign Language (ASL) sign for 'work', directly representing the concept of a job, labor, or employment.
+01_beat_align	72.139	78.0	5.861	0.1			

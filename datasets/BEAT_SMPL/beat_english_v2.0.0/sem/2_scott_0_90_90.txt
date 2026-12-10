@@ -1,0 +1,26 @@
+01_beat_align	0	12.306	12.306	0.1			
+01_beat_align	13.913	14.431	0.518	0.1			
+03_deictic_m	14.431	15.744	1.313	0.3	me	The right hand, with a flat or slightly cupped shape and palm facing inward, moves to tap the upper chest. The left hand remains resting at the side.	This gesture is a form of self-reference, indicating the speaker.
+01_beat_align	15.744	16.744	1.0	0.1			
+07_iconic_h	16.744	17.806	1.062	0.7	two	The right hand is raised to head height with the palm facing forward. The index and middle fingers are extended upwards, while the thumb holds down the other two fingers to form the number two.	The gesture represents the number two, corresponding directly to the spoken word.
+01_beat_align	17.806	17.987	0.181	0.1			
+05_iconic_l	17.987	18.987	1.0	0.5	come	A two-handed, symmetric gesture. Both hands are raised to chest level with the palms facing inwards and fingers slightly curled. The hands then move simultaneously towards the chest in a beckoning motion.	This gesture is a direct invitation, beckoning someone to approach or move closer to the speaker.
+01_beat_align	18.987	20.952	1.965	0.1			
+08_metaphoric_l	20.952	22.73	1.778	0.8	but	The right hand, held in a loose, slightly curled shape in the lower right space in front of the body, makes a short, quick forward and outward flick, with the palm rotating from an inward-facing to a downward-and-forward-facing orientation. The left hand remains still at the side.	The gesture serves to emphasize the contrast or counterpoint introduced by the word 'but', as if brushing aside a previous idea to introduce a new one.
+01_beat_align	22.73	23.056	0.326	0.1			
+07_iconic_h	23.056	23.931	0.875	0.7	one	The right hand is raised to shoulder height, with the index finger extended upwards and the other fingers curled into the palm. The palm faces inwards towards the body. The hand performs a small, repetitive circular motion.	The gesture emphasizes the concept of 'one' or singularity, visually representing the number one with the extended index finger.
+01_beat_align	23.931	25.285	1.354	0.1			
+06_iconic_m	25.285	26.875	1.59	0.6	hate	The speaker performs a symmetrical two-handed gesture, pushing both hands forward and slightly outward from the chest. The hands are open with fingers spread, and the palms face forward, as if physically pushing something undesirable away.	This gesture metaphorically represents pushing away or rejecting something, physically embodying the strong negative emotion of hate or disgust.
+01_beat_align	26.875	32.785	5.91	0.1			
+06_iconic_m	32.785	34.369	1.584	0.6	paying	The right hand is raised to shoulder level, with the palm facing left and fingers pointing upwards. The thumb rubs back and forth against the tips of the index and middle fingers.	This is a conventional gesture representing money or the act of paying, mimicking the rubbing of coins or bills between the fingers.
+01_beat_align	34.369	34.785	0.416	0.1			
+08_metaphoric_l	34.785	35.744	0.959	0.8	never	The right hand is raised to chest level with the palm facing forward and fingers extended and together. The hand then performs a quick, repetitive side-to-side shaking motion. The left hand remains stationary at the side.	This is a conventional gesture of negation or refusal, reinforcing the absolute negative meaning of the word 'never'.
+01_beat_align	35.744	40.056	4.312	0.1			
+02_deictic_l	40.056	42.59	2.534	0.2	outside	The speaker begins with both hands held close together in front of the chest, palms facing upwards. They then move both hands symmetrically outwards and slightly downwards, away from the center of the body.	The gesture spatially represents the concept of being "outside" of a central, defined space (in this context, "working time"), indicating something external or separate.
+01_beat_align	42.59	50.744	8.154	0.1			
+09_metaphoric_m	50.744	52.181	1.437	0.9	But		
+01_beat_align	52.181	54.035	1.854	0.1			
+09_metaphoric_m	54.035	55.369	1.334	0.9	Nope	The head performs a quick side-to-side shake, turning from a central position to the right, then to the left.	This is a conventional gesture used to signify negation, disagreement, or refusal, directly reinforcing the spoken word.
+01_beat_align	55.369	58.389	3.02	0.1			
+06_iconic_m	58.389	60.09	1.701	0.6	change	A quick, right-handed gesture where the hand, starting near the right shoulder with the palm facing inwards, sweeps down and slightly out in an arc, ending around waist level. The left hand remains at the side.	The gesture adds emphasis to the word 'change', possibly suggesting a sweeping away of the old or simply marking the importance of the concept.
+01_beat_align	60.09	64.0	3.91	0.1			

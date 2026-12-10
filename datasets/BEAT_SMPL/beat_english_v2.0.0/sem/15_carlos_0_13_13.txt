@@ -1,0 +1,19 @@
+01_beat_align	0	10.014	10.014	0.1			
+06_iconic_m	10.014	11.035	1.021	0.6	Many	A bimanual, symmetrical gesture where both hands, with fingers spread and palms facing upwards, move from near the waist in an outward and upward arc to about shoulder width.	The gesture visually represents a large or encompassing quantity, signifying 'a lot' or 'many'.
+01_beat_align	11.035	16.035	5.0	0.1			
+09_metaphoric_m	16.035	17.181	1.146	0.9	few	The right hand is held up at chest level to the right of the body, with the palm facing left. The fingers, starting with the pinky, sequentially curl inwards towards the palm, as if counting off a small number.	The gesture visually represents a small quantity, reinforcing the meaning of the word 'few' by mimicking the action of counting a small number of items on one's fingers.
+01_beat_align	17.181	22.056	4.875	0.1			
+06_iconic_m	22.056	22.918	0.862	0.6	few	Both hands are held together in front of the chest, with palms facing each other and fingers slightly curled. The hands then make a small, quick movement, separating slightly before returning to their initial position.	This gesture visually represents a small, contained quantity or a small group of items, reinforcing the meaning of the word 'few'.
+01_beat_align	22.918	29.862	6.944	0.1			
+06_iconic_m	29.862	30.862	1.0	0.6	bamboo	Both hands, shaped as if gripping a vertical pole with palms facing each other, start at chest level and move straight up to head level in a symmetrical motion.	The gesture illustrates the tall, straight stalk of a bamboo plant and its vertical growth.
+01_beat_align	30.862	31.806	0.944	0.1			
+06_iconic_m	31.806	33.785	1.979	0.6	birds	A two-handed symmetric gesture where both hands, with fingers spread and palms facing down, start near the shoulders and move outwards and slightly downwards in a flapping motion, mimicking the wings of a bird.	The gesture visually represents birds by imitating the action of their wings flapping in flight.
+01_beat_align	33.785	38.639	4.854	0.1			
+09_metaphoric_m	38.639	40.244	1.605	0.9	beautiful	A symmetric, two-handed gesture where both open hands, with palms facing forward, move outwards and slightly downwards from the shoulder/chest area in a gentle, presentational arc.	This gesture is used to present or showcase something, emphasizing its grand, expansive, or wonderful quality. It metaphorically 'unveils' the beauty being described.
+01_beat_align	40.244	50.91	10.666	0.1			
+09_metaphoric_m	50.91	52.056	1.146	0.9	beautiful	The right hand, with an open palm facing the face, sweeps in a circular motion across the front of the face from right to left. The fingers come together near the chin and then spread out again as the hand moves away from the left side of the face.	This is the American Sign Language (ASL) sign for 'beautiful' or 'pretty', outlining the features of the face.
+01_beat_align	52.056	69.743	17.687	0.1			
+06_iconic_m	69.743	71.327	1.584	0.6	happy	This is a two-handed, symmetrical gesture. Both hands are in a thumbs-up shape, with the palms facing each other, held up in front of the chest. As the word is spoken, the hands move slightly outwards and then back inwards in a small, repetitive motion.	The gesture is a conventional 'thumbs-up,' signifying approval, positivity, and agreement. It visually reinforces the expressed feeling of happiness and well-being.
+01_beat_align	71.327	81.681	10.354	0.1			
+06_iconic_m	81.681	83.077	1.396	0.6	magic	With both hands raised to chest level and palms facing forward, the fingers perform a quick, subtle wiggling motion.	The gesture visually represents casting a spell or the shimmering, ethereal quality of magic, often associated with wonder and creation.
+01_beat_align	83.077	100	16.923	0.1			

@@ -1,0 +1,8 @@
+01_beat_align	0	11.134	11.134	0.1			
+02_deictic_l	11.134	12.134	1.0	0.2	our	Both hands, with palms facing inwards, start near the shoulders and sweep inwards towards the center of the chest in a symmetric motion.	Indicates possession or belonging to a group that includes the speaker, signifying 'us' or 'our'.
+01_beat_align	12.134	42.514	30.38	0.1			
+02_deictic_l	42.514	43.274	0.76	0.2	next	A one-handed gesture is performed with the right hand. Starting with both hands held together in front of the chest, the right hand, in a relaxed, open shape with the palm facing down, moves forward and slightly to the right. The left hand remains relatively stationary near the chest.	This gesture indicates progression, moving on to the subsequent item, point, or topic in a sequence.
+01_beat_align	43.274	75.014	31.74	0.1			
+05_iconic_l	75.014	75.886	0.872	0.5	keep	Both hands, with fingers slightly curled and palms facing up, start in front of the chest and then pull back slightly towards the body in a small, containing motion.	The gesture represents the act of holding, possessing, or retaining something, whether physical or abstract.
+01_beat_align	75.886	77.056	1.17	0.1			
+01_beat_align	78.481	82.0	3.519	0.1			

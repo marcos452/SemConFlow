@@ -1,0 +1,6 @@
+01_beat_align	0	17.486	17.486	0.1			
+01_beat_align	18.931	20.886	1.955	0.1			
+07_iconic_h	20.886	21.886	1.0	0.7	first	A symmetric two-handed gesture where both hands, with fingers spread and slightly cupped (a claw-like shape), are placed on the upper chest. The palms face the body. The hands then make small, alternating circular motions on the chest.	This gesture metaphorically represents internal states or emotions, locating them within the chest or heart area. It signifies something being felt personally and internally.
+01_beat_align	21.886	38.003	16.117	0.1			
+07_iconic_h	38.003	39.306	1.303	0.7	no	This is a two-handed, symmetric gesture. Both hands are raised to shoulder height with open palms facing forward. They move repeatedly from side to side in a waving motion, in sync with the head shaking from side to side.	This gesture is a clear and emphatic sign of negation, refusal, or disagreement, meaning 'no', 'stop', or 'don't'.
+01_beat_align	39.306	41.0	1.694	0.1			

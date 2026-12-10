@@ -1,0 +1,13 @@
+01_beat_align	0	14.098	14.098	0.1			
+08_metaphoric_l	14.098	15.577	1.479	0.8	heart	Both hands move symmetrically towards the center of the chest. With palms facing inwards and fingers pointing down and towards each other, they meet to form the shape of a heart over the chest area.	The gesture visually represents the shape of a heart, referring to the organ or the symbolic concept of the heart.
+01_beat_align	15.577	24.485	8.908	0.1			
+01_beat_align	25.485	33.702	8.217	0.1			
+01_beat_align	35.474	39.773	4.299	0.1			
+05_iconic_l	39.773	40.773	1.0	0.5	book	A two-handed symmetric gesture is performed. The hands start together in front of the chest, with palms facing each other, and then move apart horizontally, mimicking the action of opening a book.	This gesture visually represents the object 'book' by imitating the common action associated with it.
+01_beat_align	40.773	41.473	0.7	0.1			
+04_deictic_h	41.473	41.786	0.313	0.4	me	The right hand, with the index finger extended, moves from the side to point towards the center of the chest.	To indicate oneself, the speaker.
+01_beat_align	41.786	52.741	10.955	0.1			
+04_deictic_h	52.741	53.244	0.503	0.4	our	The right hand, with the palm facing inward towards the body, sweeps in a smooth arc across the chest, moving from the right shoulder area to the left shoulder area. The left hand remains stationary at the side.	This gesture indicates collective ownership or inclusion, signifying something belonging to or related to a group that includes the speaker. It represents the concept of 'us'.
+01_beat_align	53.244	73.69	20.446	0.1			
+08_metaphoric_l	73.69	74.69	1.0	0.8	between	This is a bimanual, symmetric gesture. Both hands, held with a relatively flat shape and palms facing each other, move from a wider position inwards towards the center of the body, as if to delineate the space between them.	The gesture visually represents the concept of something being situated in the space separating two other things or points.
+01_beat_align	74.69	94.494	19.804	0.1			

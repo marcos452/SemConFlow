@@ -1,0 +1,14 @@
+01_beat_align	0	4.66	4.66	0.1			
+08_metaphoric_l	4.66	5.785	1.125	0.8	happier	Both hands, with palms facing upwards and slightly inwards, start near the lower chest and move upwards and outwards in a smooth, lifting motion.	The gesture visually represents an uplifting or elevated positive emotional state, reinforcing the concept of being happier.
+01_beat_align	5.785	6.056	0.271	0.1			
+02_deictic_l	6.056	6.931	0.875	0.2	job	The right hand, formed into a fist with the palm facing the body, is held in front of the right side of the chest. It performs a short, quick movement forward and back.	This is a conventional gesture, likely derived from the American Sign Language sign for 'WORK' or 'JOB', used to represent the concept directly.
+02_deictic_l	6.952	7.702	0.75	0.2	I	With both hands crossed over the chest, the right hand, which is on top, performs a small tapping motion on the center of the chest.	This gesture indicates the speaker, referring to oneself.
+01_beat_align	6.931	7.806	0.875	0.1			
+06_iconic_m	7.806	9.608	1.802	0.6	okay	The left hand is raised to head height, forming the classic 'okay' sign with the thumb and index finger touching to create a circle and the other three fingers extended upwards. The palm faces forward. The right hand is also raised in a more relaxed, open posture.	The gesture is a conventional sign for 'okay,' signifying agreement, acceptance, or that something is satisfactory.
+01_beat_align	9.608	12.139	2.531	0.1			
+07_iconic_h	12.139	13.389	1.25	0.7	great	The right hand forms a thumbs-up shape, with the palm facing inward toward the body. The hand performs a short, sharp upward movement in front of the right shoulder. The left hand remains relaxed at the side.	This is a conventional thumbs-up gesture, used here to emphasize the positive sentiment of the word 'great', signifying approval or agreement.
+01_beat_align	13.389	15.556	2.167	0.1			
+07_iconic_h	15.556	16.702	1.146	0.7	low	Both hands, held with palms facing upwards, move downwards simultaneously from waist level to thigh level.	The gesture uses a downward motion to metaphorically represent a small quantity or a low level, in this case, a low salary.
+01_beat_align	16.702	18.744	2.042	0.1			
+09_metaphoric_m	18.744	20.306	1.562	0.9	anyone	The right hand, with the palm facing up, makes a small, sweeping arc from the right side of the body towards the center at lower chest level. The left hand simultaneously moves slightly inward towards the chest.	The gesture indicates inclusiveness, referring to a general group of people or any person, reinforcing the word 'anyone'.
+01_beat_align	20.306	31.0	10.694	0.1			

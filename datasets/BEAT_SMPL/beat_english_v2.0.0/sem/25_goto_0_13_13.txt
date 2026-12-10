@@ -1,0 +1,3 @@
+01_beat_align	0	9.018	9.018	0.1			
+04_deictic_h	9.018	10.018	1.0	0.4	mind	The right hand, with fingers slightly curled and palm facing inward, moves up to the right side of the head and taps the temple area. The left hand remains resting at the side.	The gesture indicates the concept of the mind, thinking, or the brain by pointing to the head, its physical location.
+01_beat_align	10.018	105.211	95.193	0.1			

@@ -1,0 +1,29 @@
+01_beat_align	0	11.35	11.35	0.1			
+06_iconic_m	11.35	12.638	1.288	0.6	abroad	A one-handed gesture is performed with the right hand. Starting with an open hand near the right side of the body, the speaker extends their arm and sweeps the hand outwards and to the right, away from the body. The left hand remains relatively still by the side.	The gesture indicates a location that is far away or distant from the speaker's current position, reinforcing the meaning of being in another country.
+01_beat_align	12.638	12.788	0.15	0.1			
+06_iconic_m	12.788	13.788	1.0	0.6	child	A right-handed gesture where the hand is held flat with the palm facing downwards at waist height, indicating a specific level from the ground.	This gesture is used to indicate the height of a small person, in this case, a child, visually representing their size.
+01_beat_align	13.788	15.889	2.101	0.1			
+01_beat_align	17.633	18.752	1.119	0.1			
+01_beat_align	19.752	24.568	4.816	0.1			
+09_metaphoric_m	24.568	25.568	1.0	0.9	8	A right-handed gesture where the hand is held up near the right side of the head. The hand shape is the 'rock on' or 'I love you' sign, with the index and pinky fingers extended upwards and the thumb out, while the palm faces forward. The hand makes a slight, rhythmic bouncing or twisting motion as the word is spoken. The left hand rests on the hip.	This gesture is used for emphasis and to add a casual, cool, or expressive tone to the statement. It doesn't literally represent the word 'sometimes' but rather enhances the speaker's delivery and personality.
+01_beat_align	25.568	28.026	2.458	0.1			
+07_iconic_h	28.026	29.026	1.0	0.7	sometimes	A one-handed gesture is performed with the right hand. The hand is raised to about shoulder height to the right of the body. The index finger and thumb are brought together to form a circle, while the remaining three fingers are extended upwards. The palm is oriented towards the left (inward). The hand is held in this static position.	This gesture, often known as the 'A-OK' sign in Western cultures, is typically used to signify perfection, precision, or to emphasize a specific, well-defined point. It suggests that the detail being discussed is exact or just right.
+01_beat_align	29.026	29.743	0.717	0.1			
+01_beat_align	30.994	37.925	6.931	0.1			
+01_beat_align	39.098	44.535	5.437	0.1			
+01_beat_align	47.202	47.783	0.581	0.1			
+01_beat_align	48.783	56.995	8.212	0.1			
+06_iconic_m	56.995	58.681	1.686	0.6	neighborhood	Both hands, with fingers slightly curled and palms facing inwards, move symmetrically from the sides of the chest towards the center, as if gathering or enclosing something.	The gesture of bringing hands together signifies inclusion, togetherness, or a collective group, visually representing the concept of 'with' or 'together'.
+01_beat_align	58.681	59.499	0.818	0.1			
+01_beat_align	60.499	71.701	11.202	0.1			
+04_deictic_h	71.701	72.701	1.0	0.4	smile	The right hand is raised with the index finger extended and the other fingers curled. The fingertip touches the right cheek near the corner of the mouth and traces an upward curve, outlining the shape of a smile. The left hand rests near the waist.	The gesture visually represents a smile, indicating the action of smiling or the concept of happiness.
+01_beat_align	72.701	73.16	0.459	0.1			
+06_iconic_m	73.16	74.497	1.337	0.6	this	Both hands are clasped together with fingers interlocked, held stationary in front of the upper chest.	The gesture of holding something close to the chest metaphorically represents cherishing or valuing the object or concept being referred to, emphasizing its personal importance.
+01_beat_align	74.497	76.29	1.793	0.1			
+04_deictic_h	76.29	77.29	1.0	0.4	cherish	Both hands, with slightly cupped palms facing upwards, start near the chest and move together in a gentle upward and outward arc, as if lifting or presenting something precious.	To hold something dear, value it highly, or treat it with great care and affection, often associated with deep emotional connection.
+01_beat_align	77.29	78.499	1.209	0.1			
+09_metaphoric_m	78.499	79.499	1.0	0.9	now	Both hands, held open with palms facing up, start in front of the chest and move simultaneously downwards and slightly outwards in a short, sharp motion.	This gesture emphasizes the word 'now', grounding the concept in the immediate present, as if placing something down firmly in the current moment.
+01_beat_align	79.499	79.766	0.267	0.1			
+09_metaphoric_m	79.766	80.766	1.0	0.9	heart	A two-handed, symmetrical gesture where both hands come together in front of the chest to form the shape of a heart. The thumbs are extended downwards to form the point, while the curved index fingers meet at the top to create the upper lobes. The palms face the body.	This gesture represents the concept of a heart, which is a common symbol for love, affection, and deep emotion.
+06_iconic_m	13.971	14.681	0.71	0.6	not	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing inwards. The hand then performs a quick side-to-side shaking motion. The left hand is held up with a relatively open palm and remains mostly stationary.	This is a conventional gesture for negation, prohibition, or disagreement, reinforcing the negative word "not" (in "didn't").
+01_beat_align	80.766	82.0	1.234	0.1			

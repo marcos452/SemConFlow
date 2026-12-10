@@ -1,0 +1,5 @@
+01_beat_align	0	5.351	5.351	0.1			
+03_deictic_m	5.351	6.351	1.0	0.3	away	This is a bimanual, symmetrical gesture. Both hands, with palms facing forward and fingers slightly spread, start in front of the chest and push outwards and slightly downwards, moving away from the body's centerline.	The gesture visually represents the action of pushing something away or indicating movement away from the self, directly reinforcing the word's meaning.
+01_beat_align	6.351	71.268	64.917	0.1			
+07_iconic_h	71.268	72.268	1.0	0.7	handle	A two-handed symmetrical gesture where both hands, shaped as if gripping something, start close together in front of the chest with palms facing each other. The hands then move horizontally apart to about shoulder-width, mimicking the action of grasping two handles.	This gesture illustrates the action of holding onto handles, defining their shape and the distance between them.
+01_beat_align	72.268	93.0	20.732	0.1			

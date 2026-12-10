@@ -1,0 +1,7 @@
+01_beat_align	0	1.886	1.886	0.1			
+04_deictic_h	1.886	2.886	1.0	0.4	I	The right hand moves from a resting position at the side inward to point at the center of the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	2.886	15.691	12.805	0.1			
+04_deictic_h	15.691	16.691	1.0	0.4	my	The right hand, with an open palm facing inward, moves from the side to make contact with the center of the chest. The left hand is already positioned near the chest and remains relatively still.	This gesture indicates self-reference or possession, pointing to the speaker as the subject or owner.
+01_beat_align	16.691	44.108	27.417	0.1			
+04_deictic_h	44.108	45.108	1.0	0.4	us	A two-handed symmetric gesture where both hands, with palms facing the body, start near the center of the chest and move outwards in an arc towards their respective shoulders.	This gesture indicates a collective group that includes the speaker, corresponding to the pronoun 'us' or 'we'.
+01_beat_align	45.108	103.0	57.892	0.1			

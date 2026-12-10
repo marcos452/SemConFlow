@@ -1,0 +1,9 @@
+01_beat_align	0	22.806	22.806	0.1			
+09_metaphoric_m	22.806	23.577	0.771	0.9	freedom	This is a two-handed, symmetrical gesture. Both open hands, with palms facing upwards and slightly forwards, move slowly outwards and slightly upwards from the sides of the body at waist level.	The open and expansive nature of the gesture metaphorically represents the concept of freedom, suggesting release, openness, and a lack of constraints.
+01_beat_align	23.577	33.389	9.812	0.1			
+02_deictic_l	33.389	34.744	1.355	0.2	around	The right hand, held in a relaxed, open shape with the palm facing downwards, makes a small, horizontal, semi-circular sweeping motion from left to right in front of the chest. The left hand remains stationary, holding the right arm near the elbow.	The gesture illustrates the concept of a general area or vicinity, reinforcing the idea of being in a particular environment or space.
+01_beat_align	34.744	37.014	2.27	0.1			
+04_deictic_h	37.014	38.119	1.105	0.4	I	Both hands, with palms facing inward towards the body, move symmetrically to touch the upper chest.	This is a deictic gesture used to refer to oneself, reinforcing the first-person pronoun.
+01_beat_align	38.119	54.41	16.291	0.1			
+02_deictic_l	54.41	55.869	1.459	0.2	purify	Both hands, held open with palms facing each other at chest level, sweep outwards and slightly downwards in a symmetrical motion, ending with the palms facing down and away from the body.	The gesture visually represents the act of cleansing or clearing away impurities, symbolizing the process of purification by pushing something undesirable away from the self.
+01_beat_align	55.869	57.0	1.131	0.1			

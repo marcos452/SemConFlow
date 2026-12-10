@@ -1,0 +1,24 @@
+01_beat_align	0	2.836	2.836	0.1			
+06_iconic_m	2.836	4.181	1.345	0.6	my	A right-handed gesture where the hand, with a flat or slightly cupped shape and palm facing inward, moves from the side to touch the center of the chest. The left hand remains stationary at the side.	This is a self-referential gesture, indicating the speaker themselves as the subject of the utterance. It means 'me' or 'I'.
+01_beat_align	4.181	6.096	1.915	0.1			
+04_deictic_h	6.096	7.096	1.0	0.4	cooking	With both hands held open and palms down in front of the lower torso, a continuous, symmetric, circular stirring motion is made, as if mixing ingredients in a large bowl.	The gesture mimes the action of stirring ingredients in a pot or bowl, representing the act of cooking.
+01_beat_align	7.096	9.9	2.804	0.1			
+07_iconic_h	9.9	10.9	1.0	0.7	choose	The right hand is raised to head height on the right side of the body, with the index finger extended and pointing upwards while the other fingers are curled. The palm faces towards the left. The hand is held stationary.	The gesture signifies the number one or the first point in a list, reinforcing the word 'Firstly'.
+01_beat_align	10.9	19.157	8.257	0.1			
+06_iconic_m	19.157	20.157	1.0	0.6	me	The right hand, with a flat or slightly open palm facing the body, moves from a resting position at the side to tap the center of the chest. The left hand remains stationary.	The gesture indicates self-reference, pointing to the speaker to mean 'me' or 'my'.
+01_beat_align	20.157	23.135	2.978	0.1			
+06_iconic_m	23.135	24.135	1.0	0.6	Firstly	The right hand is raised to shoulder height with the index finger extended upwards, representing the number one. The other fingers are curled into the palm, which faces inwards towards the body. The hand holds this position to mark the first point in a list.	To signify the first item in a list or the beginning of an enumeration.
+01_beat_align	24.135	31.937	7.802	0.1			
+07_iconic_h	31.937	32.937	1.0	0.7	money	The right hand is raised to shoulder height, with the palm facing inward. The tips of the thumb, index, and middle fingers are brought together, and the thumb rubs back and forth against the other two fingertips. The left hand remains relaxed at the side.	This is a conventional gesture representing 'money', mimicking the action of rubbing coins or bills between the fingers.
+01_beat_align	32.937	34.93	1.993	0.1			
+04_deictic_h	34.93	35.93	1.0	0.4	come	Both hands are raised to chest level, with palms facing inwards and fingers curled. They then move simultaneously and repeatedly towards the body in a beckoning motion.	To beckon or summon someone to come closer.
+01_beat_align	35.93	39.127	3.197	0.1			
+06_iconic_m	39.127	40.127	1.0	0.6	Secondly	The left hand is raised to shoulder height with the palm facing forward. The index and middle fingers are extended upwards to form the number two, while the other fingers are curled.	This gesture is used for enumeration, specifically to mark the second point in a list or argument.
+01_beat_align	40.127	43.222	3.095	0.1			
+07_iconic_h	43.222	44.639	1.417	0.7	my	The right hand, with a flat shape and palm facing the body, moves inward to tap the right side of the chest. The left hand remains relatively still and slightly raised.	This gesture indicates self-reference or possession, corresponding directly to the pronoun "my."
+01_beat_align	44.639	48.377	3.738	0.1			
+01_beat_align	49.377	53.911	4.534	0.1			
+01_beat_align	54.911	59.163	4.252	0.1			
+06_iconic_m	59.163	60.163	1.0	0.6	money	The right hand is held up in front of the chest, palm facing up and slightly to the left. The thumb repeatedly rubs back and forth against the tips of the index and middle fingers, while the other fingers are curled. The left hand remains stationary near the chest.	This is a conventional gesture representing money, cash, or payment, mimicking the act of rubbing coins or bills together.
+01_beat_align	60.163	71.154	10.991	0.1			
+01_beat_align	72.154	83.648	11.494	0.1			

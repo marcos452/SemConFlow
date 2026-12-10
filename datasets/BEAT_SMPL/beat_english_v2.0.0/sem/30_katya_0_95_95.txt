@@ -1,0 +1,9 @@
+01_beat_align	0	5.257	5.257	0.1			
+01_beat_align	6.257	8.948	2.691	0.1			
+01_beat_align	9.948	14.327	4.379	0.1			
+09_metaphoric_m	14.327	15.994	1.667	0.9	very	Both hands are raised symmetrically to shoulder height, held open with fingers spread and slightly curled in a tense, claw-like shape. The palms face forward as the hands make a short, sharp upward and outward movement.	This gesture emphasizes the intensity of the feeling being described, in this case, a high degree of surprise. It adds a layer of shock or astonishment to the word 'really'.
+01_beat_align	15.994	16.625	0.631	0.1			
+01_beat_align	17.625	33.181	15.556	0.1			
+07_iconic_h	33.181	35.08	1.899	0.7	hug	Both arms move symmetrically from an open position at the sides of the body, bringing the open hands with palms facing inward towards the center of the chest in an embracing or self-hugging motion.	This gesture mimes the physical act of hugging, representing an embrace, affection, or warmth.
+01_beat_align	35.08	37.611	2.531	0.1			
+01_beat_align	38.611	59.0	20.389	0.1			

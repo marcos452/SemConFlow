@@ -1,0 +1,26 @@
+01_beat_align	0	2.547	2.547	0.1			
+04_deictic_h	2.547	3.547	1.0	0.4	l	The speaker points to their own chest with their right index finger. The left hand remains relatively still near the waist.	This gesture is used to refer to oneself, reinforcing the first-person pronoun 'I'.
+01_beat_align	3.547	4.339	0.792	0.1			
+09_metaphoric_m	4.339	5.339	1.0	0.9	crowded	Both hands, with fingers spread and slightly curled in a claw-like shape, start apart at chest level with palms facing inwards. They then move symmetrically towards each other, as if to encompass or define a dense space.	The gesture visually represents a large number of items or people being packed together into a confined area, illustrating the concept of being crowded.
+01_beat_align	5.339	6.467	1.128	0.1			
+09_metaphoric_m	6.467	7.467	1.0	0.9	crazy	The right hand is raised to the side of the head, near the temple, with the index finger extended and pointing upwards. The hand then makes small, repeated circular motions. The left hand is held lower and remains relatively still.	This is a conventional gesture indicating that someone or something is 'crazy,' 'insane,' or 'not thinking straight.' The circular motion by the head metaphorically represents a scrambled or malfunctioning mind.
+01_beat_align	7.467	8.409	0.942	0.1			
+01_beat_align	10.889	12.375	1.486	0.1			
+09_metaphoric_m	12.375	13.375	1.0	0.9	insane	Both hands are raised to the sides of the head, near the temples. The hands are open with fingers spread, and they perform small, simultaneous circular or wiggling motions.	This is a conventional gesture used to signify that someone or something is 'crazy,' 'mad,' or 'insane.' The circular motion by the head metaphorically represents a mind that is not functioning correctly or is 'scrambled.'
+01_beat_align	13.375	15.183	1.808	0.1			
+06_iconic_m	15.183	16.183	1.0	0.6	feel	A right-handed gesture where the open hand, with fingers together and palm facing the body, moves from a resting position at the side up to the center of the chest.	This gesture locates an internal sensation or emotion within the self, often associated with the heart or core feelings.
+09_metaphoric_m	16.229	17.229	1.0	0.9	comfortable	A two-handed gesture where the speaker crosses their arms over their lower chest/upper abdomen. The right arm is crossed over the left, and the hands rest against the body with the palms facing inward.	This self-hugging or self-holding posture metaphorically represents a state of ease, contentment, and feeling at ease or secure.
+01_beat_align	16.183	18.695	2.512	0.1			
+09_metaphoric_m	18.695	19.695	1.0	0.9	noisy	Both hands are raised to the sides of the head, near the ears, with palms facing forward and fingers spread. The hands then shake or vibrate slightly back and forth in a symmetric motion.	This gesture represents something being too loud or overwhelming, as if trying to block out excessive noise.
+01_beat_align	19.695	23.998	4.303	0.1			
+01_beat_align	26.264	27.289	1.025	0.1			
+06_iconic_m	27.289	28.289	1.0	0.6	pressed	Both hands, shaped as if gripping something with palms facing each other, are held in front of the chest. They move symmetrically towards each other in a short, sharp motion, as if pressing an object between them.	The gesture visually represents the action of applying pressure or squeezing something from two sides.
+01_beat_align	28.289	31.973	3.684	0.1			
+09_metaphoric_m	31.973	33.971	1.998	0.9	noises	Both hands, with open palms and spread fingers, are held near the ears. They then move outwards and slightly upwards in a quick, symmetric motion, as if indicating something radiating from the head.	The gesture visually represents being surrounded by or overwhelmed by loud sounds coming from multiple directions.
+01_beat_align	33.971	38.609	4.638	0.1			
+09_metaphoric_m	38.609	39.609	1.0	0.9	loud	Both hands, with fingers spread and palms facing forward, start near the upper chest and thrust outwards and slightly upwards in a symmetric, expansive motion.	The gesture visually represents the concept of sound radiating outwards with force, emphasizing the quality of being 'loud'.
+01_beat_align	39.609	52.962	13.353	0.1			
+06_iconic_m	52.962	54.806	1.844	0.6	sunshine	Both hands are raised to head level with fingers spread wide and palms facing forward. They then move outwards and slightly downwards, away from the head, in a symmetrical motion, mimicking rays of light.	The gesture visually represents the rays of the sun shining outwards, directly illustrating the concept of 'sunshine'.
+01_beat_align	54.806	56.641	1.835	0.1			
+06_iconic_m	56.641	58.119	1.478	0.6	cold	The figure performs a two-handed gesture, crossing its arms over its chest with the left arm over the right, and placing its hands on the opposite upper arms. The upper body then performs a slight, rapid shivering motion.	This gesture pantomimes the physical sensation of being cold and the body's natural reaction to it, such as shivering and hugging oneself to conserve warmth.
+01_beat_align	58.119	63.0	4.881	0.1			

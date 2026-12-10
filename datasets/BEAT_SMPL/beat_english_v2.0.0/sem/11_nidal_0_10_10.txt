@@ -1,0 +1,8 @@
+01_beat_align	0	12.952	12.952	0.1			
+01_beat_align	14.214	23.388	9.174	0.1			
+06_iconic_m	23.388	24.388	1.0	0.6	prepared	This is a two-handed, symmetrical gesture. Both hands, in a relatively open shape with palms facing upwards, start together in front of the chest and then move outwards and slightly downwards in a smooth, arcing motion to the sides of the body.	The gesture signifies readiness, setting things in place, or presenting something that is now ready, aligning with the concept of being prepared.
+01_beat_align	24.388	35.993	11.605	0.1			
+09_metaphoric_m	35.993	36.993	1.0	0.9	major	Both hands are brought up together in front of the lower chest, with palms facing upwards and slightly towards each other. They then move slightly apart and upwards in a small, presenting or offering motion.	This gesture is used to present or emphasize a fact, idea, or the existence of something being discussed.
+01_beat_align	36.993	48.96	11.967	0.1			
+01_beat_align	49.96	79.931	29.971	0.1			
+01_beat_align	80.452	84.0	3.548	0.1			

@@ -1,0 +1,19 @@
+01_beat_align	0	5.943	5.943	0.1			
+10_metaphoric_h	5.943	6.943	1.0	1.0	never	A bimanual, symmetric gesture. Both hands start raised to shoulder height with palms facing forward. They then sweep outwards and downwards in an arc, crossing in front of the lower torso. This is accompanied by a side-to-side headshake.	This is an emphatic gesture of negation or refusal, reinforcing the verbal denial. The crossing motion combined with the headshake signifies a definitive 'no' or prohibition.
+01_beat_align	6.943	10.625	3.682	0.1			
+07_iconic_h	10.625	11.625	1.0	0.7	shown	Both hands, with palms facing upwards, start near the upper abdomen and move forward and slightly outward in a symmetric, presenting motion.	This gesture visually represents the act of presenting or revealing something for others to see.
+01_beat_align	11.625	12.791	1.166	0.1			
+01_beat_align	16.056	16.987	0.931	0.1			
+01_beat_align	17.987	26.056	8.069	0.1			
+09_metaphoric_m	26.056	27.389	1.333	0.9	country	Both hands, with open palms facing downwards, start near the center of the torso and sweep outwards and slightly downwards in a symmetrical arc, as if outlining a large, flat area in front of the speaker.	The gesture delineates a large, expansive area, representing the physical landmass or territory of the country.
+01_beat_align	27.389	36.816	9.427	0.1			
+10_metaphoric_h	36.816	37.816	1.0	1.0	far	With both hands open, fingers spread, and palms facing forward, the hands push forward and slightly outward away from the body in a symmetric motion.	The gesture visually represents the concept of distance, pushing something away or indicating that something is located at a distance.
+01_beat_align	37.816	41.66	3.844	0.1			
+07_iconic_h	41.66	42.862	1.202	0.7	understand	A symmetrical two-handed gesture where both hands, with fingers slightly curled and palms facing the chest, are held in front of the upper chest. They then move slightly downwards and outwards in a small grasping motion.	The gesture metaphorically represents grasping or holding onto an idea, reinforcing the concept of comprehension or understanding.
+01_beat_align	42.862	54.326	11.464	0.1			
+01_beat_align	55.326	69.787	14.461	0.1			
+10_metaphoric_h	69.787	71.702	1.915	1.0	every	The left hand, positioned at chest level with the palm facing inwards, quickly closes from a slightly open shape into a fist in a grasping motion.	The gesture emphasizes the word, possibly signifying the act of encompassing or including all items in a set.
+01_beat_align	71.702	72.184	0.482	0.1			
+01_beat_align	73.184	74.153	0.969	0.1			
+06_iconic_m	74.153	75.153	1.0	0.6	keep	Both hands are raised to shoulder height, positioned out to the sides with palms facing inwards. The fingers on both hands close simultaneously from a slightly open position into a grasping shape, as if taking hold of and keeping something.	The gesture visually represents the act of holding onto or retaining something, directly illustrating the concept of 'keeping'.
+01_beat_align	75.153	82	6.847	0.1			

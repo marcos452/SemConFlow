@@ -1,0 +1,5 @@
+01_beat_align	0	3.494	3.494	0.1			
+07_iconic_h	3.494	4.556	1.062	0.7	going	The right hand, which is resting on the hip, moves forward and slightly to the right in a short, definitive motion. The hand appears to be in a relaxed or slightly pointing shape. The left hand remains stationary on the left hip.	This gesture indicates forward movement or progression, pointing towards a future action or destination.
+01_beat_align	4.556	11.869	7.313	0.1			
+07_iconic_h	11.869	14.077	2.208	0.7	relax	With both hands open and palms facing up, the speaker moves them symmetrically outwards and slightly downwards from the center of the body, as if releasing something.	The gesture visually represents the act of letting go of tension or stress, embodying the feeling of relaxation.
+01_beat_align	14.077	44.0	29.923	0.1			

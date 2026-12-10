@@ -1,0 +1,20 @@
+01_beat_align	0	2.452	2.452	0.1			
+01_beat_align	3.716	7.556	3.84	0.1			
+01_beat_align	9.493	12.169	2.676	0.1			
+01_beat_align	13.169	14.343	1.174	0.1			
+01_beat_align	15.343	17.688	2.345	0.1			
+01_beat_align	18.688	21.369	2.681	0.1			
+01_beat_align	22.369	23.66	1.291	0.1			
+09_metaphoric_m	23.66	24.994	1.334	0.9	whole	Both hands, with fingers spread and palms facing forward, move symmetrically outwards and slightly upwards from shoulder level, as if to encompass a large area.	The gesture visually represents the concept of entirety, completeness, or a large quantity, reinforcing the meaning of the word 'whole'.
+01_beat_align	24.994	33.974	8.98	0.1			
+04_deictic_h	33.974	34.974	1.0	0.4	me	The right hand, with a slightly open shape and palm facing the body, moves inward to touch the center of the chest.	This gesture is used to refer to oneself, the speaker.
+01_beat_align	34.974	35.656	0.682	0.1			
+01_beat_align	36.764	44.304	7.54	0.1			
+04_deictic_h	44.304	45.304	1.0	0.4	our	The right hand, with a flat or slightly cupped palm facing inward towards the body, starts at the right side of the chest/shoulder area and sweeps in an arc across the chest to the left side. The left hand remains relatively still near the left shoulder.	This gesture signifies possession or inclusion, indicating something that belongs to or is associated with the speaker and their group. It defines a collective 'us'.
+01_beat_align	45.304	46.905	1.601	0.1			
+01_beat_align	47.905	62.008	14.103	0.1			
+01_beat_align	63.008	68.035	5.027	0.1			
+05_iconic_l	68.035	69.313	1.278	0.5	reminds	The speaker raises their right hand, with the index finger extended upwards and the other fingers curled into the palm. The hand moves to the right side of the head, near the temple, with the palm facing inwards. The left hand remains relaxed at the side.	This gesture points to the head, the metaphorical location of thoughts and memories, to emphasize the act of remembering or something coming to mind.
+01_beat_align	69.313	79.471	10.158	0.1			
+06_iconic_m	79.471	80.471	1.0	0.6	thinking	Both hands are raised symmetrically to about head level, positioned to the sides of the head. The palms face forward with the fingers spread apart, and the hands are held in this position.	This gesture metaphorically represents the abstract process of thinking, brainstorming, or presenting an idea, as if holding or grappling with concepts in the space around the head.
+01_beat_align	80.471	83.0	2.529	0.1			

@@ -1,0 +1,7 @@
+01_beat_align	0	35.702	35.702	0.1			
+02_deictic_l	35.702	36.119	0.417	0.2	me	The right hand, with a relatively flat or pointing shape, moves from a resting position at the side up and inward to touch the center of the chest. The palm is oriented towards the body.	This is a deictic gesture used for self-reference, indicating the speaker themselves.
+01_beat_align	36.119	44.223	8.104	0.1			
+01_beat_align	46.098	53.847	7.749	0.1			
+01_beat_align	54.743	60.369	5.626	0.1			
+01_beat_align	61.66	78.327	16.667	0.1			
+01_beat_align	79.035	85.858	6.823	0.1			

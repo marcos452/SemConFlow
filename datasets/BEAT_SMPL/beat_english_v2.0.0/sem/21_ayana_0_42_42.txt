@@ -1,0 +1,11 @@
+01_beat_align	0	3.577	3.577	0.1			
+01_beat_align	5.119	9.181	4.062	0.1			
+01_beat_align	10.583	13.477	2.894	0.1			
+01_beat_align	14.477	18.748	4.271	0.1			
+01_beat_align	20.285	23.641	3.356	0.1			
+01_beat_align	24.641	27.66	3.019	0.1			
+01_beat_align	29.068	34.589	5.521	0.1			
+01_beat_align	35.589	38.475	2.886	0.1			
+01_beat_align	39.744	41.39	1.646	0.1			
+10_metaphoric_h	41.39	42.39	1.0	1.0	just	The speaker brings both hands up in front of their chest in a symmetrical motion. The right hand forms a pinch shape with the index finger and thumb, while the left hand is more loosely curled. Both hands, with palms facing inwards, perform a short, sharp downward flick.	This gesture is often used to emphasize precision, a small amount, or a specific point. It can mean 'exactly,' 'only,' or 'a little bit.'
+01_beat_align	42.39	46.0	3.61	0.1			

@@ -1,0 +1,12 @@
+01_beat_align	0	5.486	5.486	0.1			
+01_beat_align	6.486	17.39	10.904	0.1			
+01_beat_align	18.39	18.557	0.167	0.1			
+01_beat_align	19.557	25.661	6.104	0.1			
+01_beat_align	27.056	34.127	7.071	0.1			
+01_beat_align	35.127	40.805	5.678	0.1			
+01_beat_align	42.202	43.529	1.327	0.1			
+01_beat_align	44.529	46.577	2.048	0.1			
+10_metaphoric_h	46.577	47.577	1.0	1.0	very	Both hands, with fingers slightly curled and palms facing each other, start at waist level out to the sides and move quickly and symmetrically towards each other as if defining a space.	This gesture is used to add emphasis or intensity to the word it accompanies, in this case, 'very'.
+01_beat_align	47.577	69.458	21.881	0.1			
+01_beat_align	70.458	70.727	0.269	0.1			
+01_beat_align	71.727	73.0	1.273	0.1			

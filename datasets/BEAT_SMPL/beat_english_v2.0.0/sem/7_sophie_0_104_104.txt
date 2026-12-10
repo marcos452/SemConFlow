@@ -1,0 +1,5 @@
+01_beat_align	0	19.058	19.058	0.1			
+07_iconic_h	19.058	20.058	1.0	0.7	face	Both hands, with fingers spread and palms facing inwards, move upwards from the chest area to frame the location where the face would be, outlining its general shape.	This gesture outlines the shape and location of a face, directly representing the object being named.
+01_beat_align	20.058	42.93	22.872	0.1			
+07_iconic_h	42.93	44.472	1.542	0.7	go	The right hand, with the index finger extended and other fingers curled into a fist, starts near the right side of the chest with the palm facing down. It then moves forward and slightly to the right in a quick, definitive pointing motion.	This is a deictic (pointing) gesture used to indicate a direction, in this case, 'away' or 'to that place'. It emphasizes the command or instruction to leave.
+01_beat_align	44.472	63	18.528	0.1			

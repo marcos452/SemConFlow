@@ -1,0 +1,16 @@
+03_deictic_m	0.077	1.119	1.042	0.3	I	The right hand, with the index finger extended, points towards and taps the center of the speaker's chest. The left hand is held stationary near the chest.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	0	14.372	14.372	0.1			
+01_beat_align	16.077	32.264	16.187	0.1			
+02_deictic_l	32.264	33.715	1.451	0.2	I	Both hands move inwards symmetrically to point towards the center of the chest.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	33.715	39.431	5.716	0.1			
+05_iconic_l	39.431	40.764	1.333	0.5	feeling	Both hands are brought together and clasped in front of the upper chest, with fingers interlaced. The hands remain stationary in this position.	This gesture often represents an internal state, contemplation, or sincerity. By holding the hands close to the chest, it metaphorically contains or presents the abstract concept of a 'feeling' as something personal and held within.
+01_beat_align	40.764	48.124	7.36	0.1			
+05_iconic_l	48.124	49.124	1.0	0.5	Street	Both hands are held flat with palms facing each other and fingers pointing forward. Starting in front of the torso, they move forward and slightly apart simultaneously, as if tracing the parallel sides of a road extending into the distance.	This gesture visually represents a road or street by outlining its parallel edges.
+01_beat_align	49.124	49.285	0.161	0.1			
+02_deictic_l	49.285	50.598	1.313	0.2	neighborhood	A two-handed symmetrical gesture. Both hands are in a flat, open shape with palms facing inwards towards the body. Starting in front of the chest, the hands move outwards and then circle back inwards in a horizontal plane, as if outlining a large, round area in front of the speaker.	The gesture visually represents a defined local area or community.
+01_beat_align	50.598	74.619	24.021	0.1			
+06_iconic_m	74.619	75.202	0.583	0.6	keeps	Both hands are brought together symmetrically in front of the lower chest. The hands are cupped with the palms facing each other, as if holding or containing an object close to the body. The hands remain relatively still, emphasizing the act of holding.	The gesture visually represents the act of holding, possessing, or retaining something, reinforcing the concept of keeping it.
+06_iconic_m	75.28	76.28	1.0	0.6	going	The right hand, with the index finger extended in a pointing shape, moves forward and slightly to the right, away from the body. The left hand remains stationary near the waist.	This gesture indicates forward movement, progression, or departure towards a specific direction.
+01_beat_align	75.202	82.659	7.457	0.1			
+05_iconic_l	82.659	83.659	1.0	0.5	keep	Both hands, positioned in front of the chest with palms facing each other, start with a slightly open, curved shape and then close into a grasping or claw-like shape as they move slightly inward towards the body.	The gesture physically represents the act of holding, grasping, or retaining an object, symbolizing the concept of 'keeping' something.
+01_beat_align	83.659	87.0	3.341	0.1			

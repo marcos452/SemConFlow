@@ -1,0 +1,4 @@
+01_beat_align	0	35.889	35.889	0.1			
+01_beat_align	36.869	53.139	16.27	0.1			
+09_metaphoric_m	53.139	54.494	1.355	0.9	However	The right hand, held in a relaxed, open shape with the palm facing upwards and medially, starts near the right hip and moves slightly upwards and forwards in a small arc. The left hand remains down by the side.	The gesture introduces a contrasting point or a new piece of information, metaphorically 'presenting' an alternative idea to the listener.
+01_beat_align	54.494	93.0	38.506	0.1			

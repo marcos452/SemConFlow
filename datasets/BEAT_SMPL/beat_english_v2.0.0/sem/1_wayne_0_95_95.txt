@@ -1,0 +1,7 @@
+01_beat_align	0	1.764	1.764	0.1			
+04_deictic_h	1.764	2.681	0.917	0.4	Wow	The speaker makes a quick, sharp gesture primarily with their right hand. Starting near the right hip with a loosely closed hand, palm facing inward, they flick their wrist and forearm downward in a short, emphatic motion, while the left hand makes a smaller, less distinct movement.	The gesture adds emphasis to the word 'Wow', conveying a sense of surprise, excitement, or being impressed. It acts as a physical exclamation mark.
+01_beat_align	2.681	8.764	6.083	0.1			
+01_beat_align	9.889	16.077	6.188	0.1			
+01_beat_align	17.764	40.139	22.375	0.1			
+04_deictic_h	40.139	41.16	1.021	0.4	oh	Both hands are raised symmetrically upwards and outwards, with open palms facing forward. The movement starts from around shoulder height and ends with the hands beside the head, elbows bent.	This gesture expresses surprise, realization, or a sense of 'oh well' or exasperation, adding emphasis to the exclamation.
+01_beat_align	41.16	52.0	10.84	0.1			

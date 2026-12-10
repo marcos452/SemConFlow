@@ -1,0 +1,23 @@
+01_beat_align	0	1.244	1.244	0.1			
+01_beat_align	2.702	4.431	1.729	0.1			
+07_iconic_h	4.431	5.285	0.854	0.7	think	The right hand, with fingers slightly curled and the index finger and thumb nearly touching, is brought up to the chin, with the palm facing inward. The left hand remains resting by the side.	The gesture of touching the chin is conventionally used to represent contemplation, consideration, or expressing a thought or opinion.
+01_beat_align	5.285	5.785	0.5	0.1			
+04_deictic_h	5.785	6.306	0.521	0.4	my	The right hand, with a flat palm facing inwards, moves from a clasped position in front of the lower torso up to touch the center of the chest. The left hand remains in the initial clasped position.	The gesture indicates self-reference or possession, emphasizing that the subject of the utterance is the speaker.
+01_beat_align	6.306	11.244	4.938	0.1			
+08_metaphoric_l	11.244	12.202	0.958	0.8	amazing	Both hands, with palms facing upwards and outwards, move symmetrically away from the body at waist level in an expansive, presentational gesture.	This gesture emphasizes the incredible or wonderful nature of something by metaphorically presenting or revealing it.
+01_beat_align	12.202	17.827	5.625	0.1			
+10_metaphoric_h	17.827	19.056	1.229	1.0	most	A right-handed gesture is performed. The right hand, with an open palm facing upwards and fingers spread, moves slightly up and out to the right from a starting position near the waist. The left hand remains relatively still at the side.	The gesture serves to emphasize the word 'most', highlighting the superlative nature and importance of the concept being discussed.
+01_beat_align	19.056	19.181	0.125	0.1			
+01_beat_align	20.264	20.577	0.313	0.1			
+07_iconic_h	21.806	23.306	1.5	0.7	span	Both hands, with index and pinky fingers extended and palms facing forward, start near the shoulders and move symmetrically outwards and slightly upwards, away from each other.	The gesture visually represents the concept of extending, covering, or spreading out over a wide area or range.
+01_beat_align	21.785	29.806	8.021	0.1			
+07_iconic_h	29.806	30.244	0.438	0.7	think	The right hand is raised to the side of the head, with the index finger slightly extended and pointing towards the temple, while the other fingers are loosely curled. The left hand remains in a neutral position by the side.	This gesture indicates the act of thinking, cognition, or having an idea by pointing to the head, the location of the brain.
+01_beat_align	30.244	37.681	7.437	0.1			
+04_deictic_h	37.681	38.327	0.646	0.4	seas	Both hands, starting near the hips, move outwards and slightly upwards in a symmetrical, wavy motion.	The gesture mimes the undulating movement of waves on the sea, representing the concept of 'seas' or a large body of water.
+01_beat_align	38.327	41.056	2.729	0.1			
+07_iconic_h	41.056	42.035	0.979	0.7	protection	This is a two-handed, symmetrical gesture. Both hands move from the sides of the body inward and forward to cross in front of the lower chest, with the palms oriented towards the body, forming a self-protective barrier.	The gesture physically creates a barrier in front of the body, directly illustrating the concept of shielding oneself or blocking something out, thus representing protection.
+01_beat_align	42.035	44.244	2.209	0.1			
+04_deictic_h	44.244	44.869	0.625	0.4	inside	The right hand, with the index finger extended upwards and other fingers curled into the palm, makes a short, sharp downward flick near the right side of the head. The left hand remains relaxed at the side.	This gesture serves as emphasis for the word being spoken, marking the beat of the speech.
+01_beat_align	44.869	52.931	8.062	0.1			
+06_iconic_m	52.931	54.056	1.125	0.6	understand	A right-handed gesture where the hand, with the index finger extended upwards from a fist, moves up to the right temple. The palm faces inward, and the tip of the index finger points towards the side of the head. The left hand remains still near the waist.	This gesture signifies a mental process, such as thinking, having an idea, or grasping a concept. By pointing to the head, it metaphorically refers to the location of the mind and the act of understanding.
+01_beat_align	54.056	56.0	1.944	0.1			

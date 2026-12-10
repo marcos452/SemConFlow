@@ -1,0 +1,4 @@
+01_beat_align	0	37.908	37.908	0.1			
+01_beat_align	39.097	40.207	1.11	0.1			
+06_iconic_m	40.207	41.207	1.0	0.6	gave	A two-handed gesture where the right hand, with the index and middle fingers extended in a 'V' shape like scissors, moves down and towards the stationary left hand, which is held with a slightly cupped shape. The gesture takes place in front of the upper chest.	The gesture iconically represents the action of cutting with scissors.
+01_beat_align	41.207	46.0	4.793	0.1			

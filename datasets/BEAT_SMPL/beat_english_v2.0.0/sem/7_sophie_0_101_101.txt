@@ -1,0 +1,15 @@
+01_beat_align	0	12.957	12.957	0.1			
+10_metaphoric_h	12.957	13.957	1.0	1.0	into	The right hand, with the index finger extended upwards and other fingers curled, moves horizontally from the right side towards the center of the body at shoulder height. The left hand remains relatively still by the side.	The gesture serves as a rhythmic beat to emphasize the word, possibly to mark a point in the narrative.
+01_beat_align	13.957	25.448	11.491	0.1			
+06_iconic_m	25.448	27.098	1.65	0.6	TV	A two-handed gesture where both hands, with fingers spread and palms facing forward, start near the chest and move horizontally outwards away from each other, as if outlining the rectangular shape of a screen.	The gesture visually represents the shape of a television, referring to the object itself.
+06_iconic_m	27.174	28.174	1.0	0.6	house	A two-handed symmetrical gesture. Both hands, held flat with fingers together, start above the head and move downwards and outwards to trace the shape of a roof. They then move straight down, parallel to each other, to outline the walls of the house.	The gesture visually represents the shape of a house, outlining its roof and walls.
+01_beat_align	27.098	31.546	4.448	0.1			
+habit	31.546	32.546	1.0	0.0	11	The right hand, with the index finger extended in a pointing gesture, moves forward from near the right shoulder, pointing away from the body towards the listener. The left hand remains stationary near the left shoulder.	This gesture is used to indicate the person being addressed.
+01_beat_align	32.546	46.119	13.573	0.1			
+01_beat_align	47.509	48.223	0.714	0.1			
+07_iconic_h	48.223	49.223	1.0	0.7	flicker	The right hand is raised to shoulder height with the palm facing forward. The fingers rapidly and repeatedly open and close in a wiggling or fluttering motion, while the left hand is held stationary near the chest.	To represent the action of something flickering, such as a light or a flame.
+01_beat_align	49.223	49.48	0.257	0.1			
+07_iconic_h	49.48	50.48	1.0	0.7	change	This is a two-handed symmetrical gesture. Both hands are raised to head level, positioned out to the sides with palms facing forward and fingers slightly curled. They then simultaneously rotate inward at the wrists, bringing the hands slightly closer together and ending with the palms facing each other or slightly downward.	The gesture of turning or flipping the hands represents a transformation or a shift from one state to another, metaphorically illustrating the concept of change.
+01_beat_align	50.48	51.057	0.577	0.1			
+10_metaphoric_h	51.057	52.057	1.0	1.0	communicate	Both hands are raised to shoulder height with palms facing forward. They then move forward and slightly inward in a symmetrical pushing or offering motion.	This gesture metaphorically represents the act of sending out or sharing information, ideas, or a message with others, emphasizing the transmission aspect of communication.
+01_beat_align	52.057	62	9.943	0.1			

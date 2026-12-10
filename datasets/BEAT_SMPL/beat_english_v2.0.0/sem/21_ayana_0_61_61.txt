@@ -1,0 +1,13 @@
+01_beat_align	0	18.429	18.429	0.1			
+07_iconic_h	18.429	19.931	1.502	0.7	huge	Both hands, with fingers spread and palms facing each other, start near the center of the chest and move symmetrically outwards to delineate a large space.	The gesture illustrates a large size or volume, emphasizing the concept of 'huge'.
+01_beat_align	19.931	28.78	8.849	0.1			
+07_iconic_h	28.78	29.78	1.0	0.7	hot	The right hand, held open with fingers spread and palm facing left, starts near the right side of the face and performs a quick flicking or pushing motion away from the face. The left hand remains relaxed at the side.	This gesture mimics the action of recoiling from a hot object or fanning away hot air/steam, visually representing the concept of high temperature.
+01_beat_align	29.78	38.038	8.258	0.1			
+06_iconic_m	38.038	39.038	1.0	0.6	cheap	The right hand, with the index finger extended downwards and the other fingers curled in, performs a short, downward flicking or stroking motion in front of the right side of the body. The palm is oriented towards the body. The left hand remains relatively still by the side.	This gesture is an emblem often used to signify that something is inexpensive, of low value, or 'cheap'.
+01_beat_align	39.038	46.774	7.736	0.1			
+07_iconic_h	46.774	47.774	1.0	0.7	bicycles	A two-handed symmetrical gesture where both hands, in a gripping or fist shape, are held in front of the chest. They move in alternating vertical circles, mimicking the action of pedaling.	The gesture represents the action of pedaling, and by extension, the object being pedaled, a bicycle.
+01_beat_align	47.774	52.481	4.707	0.1			
+01_beat_align	53.481	55.202	1.721	0.1			
+01_beat_align	56.755	58.475	1.72	0.1			
+06_iconic_m	58.475	59.475	1.0	0.6	not	The right hand, held in a flat shape with the palm facing left and fingers pointing up, performs a quick side-to-side shaking motion in front of the chest.	This is a conventional gesture for negation, reinforcing the verbal 'not' by visually representing 'no' or dismissal.
+01_beat_align	59.475	62.0	2.525	0.1			

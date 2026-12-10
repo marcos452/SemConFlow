@@ -1,0 +1,11 @@
+01_beat_align	0	7.13	7.13	0.1			
+09_metaphoric_m	7.13	8.13	1.0	0.9	Today	Both hands, with open palms facing upwards, start near the shoulders and move downwards in a short, definitive arc, ending around waist level.	The gesture indicates the present moment, this specific day, or 'now'.
+09_metaphoric_m	1.442	2.442	1.0	0.9	went	A bimanual, symmetrical gesture where both arms, with hands in a neutral shape and palms facing each other, swing forward and slightly upward from the sides of the body. The movement is a smooth arc, ending in front of the torso.	The gesture visually represents the action of moving forward or traveling away from a starting point, illustrating the path of movement.
+07_iconic_h	2.955	3.955	1.0	0.7	usually	The right hand, with the index finger extended, moves from a resting position at the side towards the center of the chest, pointing at the speaker's own body.	This is a self-referential gesture, indicating the speaker themselves, corresponding directly to the pronoun 'I'.
+01_beat_align	8.13	18.57	10.44	0.1			
+06_iconic_m	18.57	19.57	1.0	0.6	two	The right hand is raised to the right side of the chest with the palm facing forward. The index and middle fingers are extended upwards while the thumb holds down the other two fingers, forming the number two sign.	The gesture represents the number two, used for counting or enumeration.
+01_beat_align	19.57	25.413	5.843	0.1			
+06_iconic_m	25.413	26.413	1.0	0.6	going	This is a one-handed gesture. The right hand, in a relaxed open shape with the palm facing down, moves forward and slightly downward from a starting position at waist level. The left hand remains relatively still by the side.	The gesture visually represents the action of moving forward or departing, reinforcing the concept of progression or leaving a location.
+01_beat_align	26.413	27.618	1.205	0.1			
+09_metaphoric_m	27.618	28.618	1.0	0.9	why	The right hand is held up in front of the right side of the chest, with the palm facing inward and fingers slightly curled. The hand remains relatively still during the utterance.	This gesture points to the self, emphasizing that the reason being given is personal, sincere, or deeply felt.
+01_beat_align	28.618	85	56.382	0.1			

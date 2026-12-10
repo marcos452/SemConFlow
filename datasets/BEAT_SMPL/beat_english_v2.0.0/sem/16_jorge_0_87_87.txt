@@ -1,0 +1,22 @@
+01_beat_align	0	0.619	0.619	0.1			
+01_beat_align	2.431	3.285	0.854	0.1			
+01_beat_align	4.474	6.198	1.724	0.1			
+10_metaphoric_h	6.198	7.198	1.0	1.0	free	Both hands, with open palms facing upwards and fingers spread, move simultaneously and symmetrically outwards and slightly upwards from the center of the body in a smooth, expansive motion.	This gesture metaphorically represents the concept of openness, availability, or lack of restriction, reinforcing the idea of being 'free' to do something.
+01_beat_align	7.198	8.572	1.374	0.1			
+07_iconic_h	9.592	10.592	1.0	0.7	say	A two-handed symmetrical gesture where both hands are raised to shoulder height, with palms facing forward and fingers spread. The hands then make a short, simultaneous pushing motion forward and slightly outward.	This gesture emphasizes the act of speaking or presenting an idea, as if physically putting the words or concept out into the space for the listener to receive.
+01_beat_align	9.572	16.499	6.927	0.1			
+10_metaphoric_h	16.499	17.499	1.0	1.0	bad	A symmetric, two-handed gesture. Both hands, with palms facing upwards and fingers slightly curled, move simultaneously from near the waist upwards and outwards to about chest height, as if offering or presenting something.	This gesture iconically represents the act of giving or offering, directly illustrating the accompanying speech.
+01_beat_align	17.499	20.827	3.328	0.1			
+01_beat_align	22.035	23.786	1.751	0.1			
+10_metaphoric_h	23.786	24.786	1.0	1.0	famous	Both hands, with fingers spread, start near the shoulders with palms facing forward. They then move outwards and slightly upwards in a symmetrical, arcing motion, as if radiating away from the body.	The gesture visually represents the idea of something or someone's reputation spreading out widely, signifying being well-known or renowned.
+01_beat_align	24.786	24.954	0.168	0.1			
+01_beat_align	25.954	40.802	14.848	0.1			
+01_beat_align	41.802	42.882	1.08	0.1			
+01_beat_align	43.882	44.227	0.345	0.1			
+10_metaphoric_h	44.227	45.227	1.0	1.0	you	The right hand, held at chest level with the index finger extended in a pointing shape and the palm facing down, makes a small, subtle pointing motion forward.	To indicate the person being addressed.
+01_beat_align	45.227	51.243	6.016	0.1			
+04_deictic_h	51.243	52.243	1.0	0.4	you	The right hand, with the index finger extended in a pointing shape and the palm facing downwards, moves forward from the chest area towards the listener.	This gesture is used to single out or refer to the person being addressed.
+01_beat_align	52.243	53.808	1.565	0.1			
+04_deictic_h	53.808	54.808	1.0	0.4	people	A one-handed gesture is performed with the left hand. The hand, shaped with the index finger extended in a pointing gesture, moves from a resting position at the side forward and slightly up to chest level. The palm is oriented downwards and slightly inwards.	This gesture is used to point towards or indicate the group of 'people' being referred to, directing the listener's attention to them.
+10_metaphoric_h	29.794	31.389	1.595	1.0	almost	Both hands, with palms facing upwards, are held in front of the lower torso. They move symmetrically from a slightly wider position towards the centerline of the body, as if presenting or holding an object.	This gesture metaphorically presents or holds the concept being discussed, framing it as something tangible to be considered by the audience.
+01_beat_align	54.808	60.0	5.192	0.1			

@@ -1,0 +1,15 @@
+01_beat_align	0	5.719	5.719	0.1			
+06_iconic_m	5.719	6.993	1.274	0.6	asked	A symmetric two-handed gesture where both hands, with palms facing upwards and slightly inwards, are brought up and towards the body at chest level.	This gesture visually represents the act of asking for or requesting something, reinforcing the spoken word.
+01_beat_align	6.993	8.892	1.899	0.1			
+06_iconic_m	8.892	10.264	1.372	0.6	wanted	Both hands, with palms facing the body, move symmetrically inwards towards the center of the chest in a pulling or gathering motion.	The gesture of pulling something towards the self metaphorically represents desire or wanting something.
+01_beat_align	10.264	16.98	6.716	0.1			
+01_beat_align	17.98	38.596	20.616	0.1			
+04_deictic_h	38.596	39.596	1.0	0.4	me	Both hands, with palms facing inward towards the body, move simultaneously to tap the upper chest.	This gesture is a self-referential point, indicating the speaker.
+01_beat_align	39.596	40.094	0.498	0.1			
+01_beat_align	41.094	54.589	13.495	0.1			
+04_deictic_h	54.589	55.589	1.0	0.4	me	Both hands, with open palms facing inward and fingers pointing upward, move simultaneously toward the center of the chest and make contact with it.	The gesture indicates the speaker, referring to oneself.
+01_beat_align	55.589	56.221	0.632	0.1			
+09_metaphoric_m	56.221	57.221	1.0	0.9	never	The right hand, with the index finger extended and palm facing down, performs a single, quick, horizontal shake from right to left in front of the upper torso. The left arm remains relaxed at the side.	This is a conventional gesture of negation or prohibition, reinforcing the verbal statement 'never'. It means 'no' or 'absolutely not'.
+01_beat_align	57.221	58.547	1.326	0.1			
+04_deictic_h	58.547	59.547	1.0	0.4	I	A one-handed gesture where the right hand, with a relatively flat or B-hand shape and palm facing the body, moves inward to tap or point at the center of the chest.	This is a deictic gesture used for self-reference, clearly indicating the speaker.
+01_beat_align	59.547	62	2.453	0.1			

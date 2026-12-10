@@ -1,0 +1,20 @@
+01_beat_align	0	8.142	8.142	0.1			
+08_metaphoric_l	8.142	9.142	1.0	0.8	real	The right hand, with the palm flat against the upper chest and fingers pointing up, taps the chest once. The left hand remains resting at the side.	This gesture points to the self, specifically the heart/chest area, to emphasize sincerity, authenticity, or personal truth. It signifies that what is being said is genuine or heartfelt.
+01_beat_align	9.142	23.067	13.925	0.1			
+01_beat_align	24.067	24.556	0.489	0.1			
+05_iconic_l	24.556	25.964	1.408	0.5	feeling	The right hand, with an open palm facing inward and fingers pointing up, moves to touch the upper right side of the chest.	The gesture points to the chest, the metaphorical location of emotions, to emphasize the internal and personal nature of the 'feeling' being discussed.
+01_beat_align	25.964	40.738	14.774	0.1			
+05_iconic_l	40.738	41.738	1.0	0.5	feel	The right hand, with the middle finger extended and other fingers loosely curled, moves inward to tap the upper center of the chest once. The palm is oriented towards the body. The left hand remains still at the side.	This gesture points to the chest, the metaphorical location of emotions and feelings, indicating a personal, internal state. It is often used to mean "I feel" or to emphasize the personal nature of an emotion.
+01_beat_align	41.738	46.79	5.052	0.1			
+05_iconic_l	46.79	47.79	1.0	0.5	draw	With the left hand held stationary against the stomach, the right hand, shaped as if holding a pen with the index finger extended, moves from the right side to the center of the body, making a small circular motion in the air in front of the torso.	The gesture mimes the physical act of drawing or sketching on an imaginary surface.
+01_beat_align	47.79	48.75	0.96	0.1			
+05_iconic_l	48.75	49.75	1.0	0.5	know	The right hand, with fingers extended and held together, moves up to tap the side of the forehead with the fingertips. The palm is oriented towards the head. The left hand remains stationary near the chest.	This is a conventional gesture indicating thinking, knowledge, or having an idea. Tapping the head points to the mind as the source of knowledge.
+01_beat_align	49.75	53.144	3.394	0.1			
+02_deictic_l	53.144	54.144	1.0	0.2	I	The right hand moves from a neutral position at the side to the center of the chest, with the fingers pointing towards the body to indicate the self.	This gesture indicates self-reference, identifying the speaker.
+01_beat_align	54.144	55.279	1.135	0.1			
+01_beat_align	56.279	58.044	1.765	0.1			
+05_iconic_l	58.044	59.044	1.0	0.5	draining	The right hand, formed into a C-shape as if holding a container, starts at chest level with the palm facing downwards. It then moves straight down towards the waist, mimicking the action of pouring or emptying something. The left hand remains resting at the side.	The gesture visually represents the action of something being emptied or flowing downwards, directly illustrating the concept of draining.
+01_beat_align	59.044	61.994	2.95	0.1			
+03_deictic_m	61.994	63.357	1.363	0.3	me	The right hand, with the palm facing inward and fingers pointing up, moves from the right side of the body to tap the center of the chest.	This gesture is a form of self-reference, indicating the speaker themselves.
+08_metaphoric_l	63.306	64.685	1.379	0.8	uncomfortable	The right hand, in a loose, slightly cupped shape, makes small, repetitive rubbing motions against the right thigh. The left hand remains relatively still at the side.	This self-touching gesture (an adapter) often signifies nervousness, unease, or discomfort, physically manifesting the feeling being described.
+01_beat_align	63.357	66.0	2.643	0.1			

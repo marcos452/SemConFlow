@@ -1,0 +1,21 @@
+01_beat_align	0	2.93	2.93	0.1			
+01_beat_align	3.93	4.285	0.355	0.1			
+07_iconic_h	4.285	5.491	1.206	0.7	biggest	Both hands, with open palms and spread fingers facing forward, start near the center of the torso and move outwards and slightly upwards in a large, expansive arc, as if outlining a large object.	To emphasize or illustrate the concept of a large size or scale.
+01_beat_align	5.491	6.505	1.014	0.1			
+01_beat_align	7.505	11.001	3.496	0.1			
+01_beat_align	12.001	12.365	0.364	0.1			
+09_metaphoric_m	12.365	13.365	1.0	0.9	awesome	The right hand is raised to shoulder height with the palm facing forward and fingers spread. It performs a small, quick, downward flicking motion. The left hand is held lower, near the waist, and performs a similar but less pronounced movement.	This gesture adds emphasis and enthusiasm to the word "awesome," conveying excitement or strong positive feeling.
+01_beat_align	13.365	15.827	2.462	0.1			
+07_iconic_h	15.827	18.181	2.354	0.7	hanging	Both hands are raised above the head. The hands, with fingers spread and palms facing down, perform a slight downward wiggling or fluttering motion, as if representing objects dangling from above.	The gesture visually depicts the action of something hanging or dangling, mimicking the way objects might sway when suspended.
+01_beat_align	18.181	21.074	2.893	0.1			
+01_beat_align	22.535	22.889	0.354	0.1			
+07_iconic_h	22.889	24.543	1.654	0.7	hanging	With both hands open and palms facing down, held at shoulder height to the sides of the body, the speaker makes a slight downward and outward wiggling motion, as if showing objects hanging from their hands.	The gesture visually depicts objects dangling or being suspended, illustrating the word 'hanging'.
+01_beat_align	24.543	25.533	0.99	0.1			
+01_beat_align	27.994	28.875	0.881	0.1			
+07_iconic_h	28.875	29.875	1.0	0.7	big	Both hands, with fingers spread and palms facing each other, start close together in front of the torso and move horizontally outwards and away from each other.	To indicate a large size, width, or expanse.
+01_beat_align	29.875	34.869	4.994	0.1			
+07_iconic_h	34.869	36.574	1.705	0.7	hanging	The right hand, with fingers slightly spread and palm facing down, moves in a short downward arc from shoulder height to chest level. The left hand remains stationary near the chest.	The gesture illustrates the downward orientation or state of an object that is hanging, such as a scarf.
+01_beat_align	36.574	37.737	1.163	0.1			
+01_beat_align	39.014	44.702	5.688	0.1			
+07_iconic_h	44.702	45.79	1.088	0.7	three	The right hand is raised to shoulder height on the right side of the body. The index, middle, and ring fingers are extended upwards with the palm facing forward, while the thumb holds down the pinky finger. The hand is held steady during the utterance.	The gesture represents the quantity 'three', used for counting or enumeration.
+01_beat_align	45.79	51.0	5.21	0.1			

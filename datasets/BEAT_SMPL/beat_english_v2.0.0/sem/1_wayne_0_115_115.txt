@@ -1,0 +1,16 @@
+01_beat_align	0	0.84	0.84	0.1			
+06_iconic_m	1.368	1.889	0.521	0.6	one	The right hand is raised to head level with the index finger extended upwards and the other fingers curled into a fist. The palm faces forward. The left hand rests on the chest.	The gesture represents the number one or the concept of a single item.
+01_beat_align	1.286	34.931	33.645	0.1			
+07_iconic_h	34.931	36.785	1.854	0.7	place	This is a symmetric gesture where both shoulders are raised upwards. The arms are held out to the sides with elbows slightly bent, and the hands, with palms facing up, also lift and move slightly outwards in concert with the shoulder movement.	The gesture directly illustrates the action of shrugging, which typically conveys uncertainty, ignorance, or indifference.
+01_beat_align	36.785	41.098	4.313	0.1			
+08_metaphoric_l	41.098	42.264	1.166	0.8	shrug	A one-handed shrug is performed with the left hand. The left shoulder is raised slightly as the open left hand, with the palm facing upwards and outwards, moves slightly up and away from the body at chest level. The right hand remains on the hip throughout the gesture.	This gesture visually represents the abstract concept of absence, dismissal, or indifference, reinforcing the spoken phrase by conveying a sense of 'I don't know' or 'it's not my problem'.
+01_beat_align	42.264	44.16	1.896	0.1			
+04_deictic_h	44.16	45.431	1.271	0.4	lack	The right hand, with an open palm facing upwards, moves slightly forward and up from the right hip area. The left hand remains relatively still by the side.	The gesture of showing an open, empty palm visually represents the concept of absence or something being missing, reinforcing the idea of a 'lack'.
+01_beat_align	45.431	50.785	5.354	0.1			
+09_metaphoric_m	50.785	51.702	0.917	0.9			
+01_beat_align	51.702	52.264	0.562	0.1			
+10_metaphoric_h	52.264	53.119	0.855	1.0	everyone	Both hands, with open palms facing forward and fingers spread, start in front of the shoulders and sweep outwards and slightly downwards in a symmetrical arc.	To indicate or refer to a large group of people, encompassing all individuals in the group being discussed.
+01_beat_align	53.119	55.952	2.833	0.1			
+01_beat_align	56.723	58.869	2.146	0.1			
+07_iconic_h	58.869	60.223	1.354	0.7	against	No gesture is performed. The figure remains in a static, neutral standing pose with the right arm relaxed at the side and the left arm bent, with the hand resting near the waist.	The absence of a gesture indicates a neutral or resting state, with no specific meaning conveyed physically.
+01_beat_align	60.223	63.0	2.777	0.1			

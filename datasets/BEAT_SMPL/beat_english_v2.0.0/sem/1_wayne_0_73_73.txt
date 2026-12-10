@@ -1,0 +1,14 @@
+01_beat_align	0	10.202	10.202	0.1			
+07_iconic_h	10.202	11.556	1.354	0.7	crosses	Both hands, with fingers extended, start separated in front of the torso. They then move horizontally towards each other, with the right hand crossing over the left in the center of the body.	To illustrate the action of one object moving across or over another.
+01_beat_align	11.556	12.789	1.233	0.1			
+07_iconic_h	12.789	13.285	0.496	0.7	high	The right hand, held flat with the palm facing downwards, moves straight up from chest level to head level. The left hand remains relatively stationary near the chest.	The gesture indicates a high level or position, corresponding directly to the word 'high'.
+01_beat_align	13.285	24.014	10.729	0.1			
+10_metaphoric_h	24.014	25.014	1.0	1.0	terrible	Both hands are raised to chest level with palms facing forward and fingers spread. They then move sharply outwards and slightly downwards in a symmetrical, dismissive motion.	This gesture conveys a strong sense of negativity, rejection, or dismissal, as if pushing something unpleasant away.
+01_beat_align	25.014	27.357	2.343	0.1			
+09_metaphoric_m	27.357	28.357	1.0	0.9	Noboby	A symmetrical two-handed gesture where both open hands, with palms facing forward, push outwards and slightly downwards from the chest/shoulder area.	This gesture emphasizes negation, indicating 'no one' or 'nothing is there'. It's a dismissive or negating motion.
+01_beat_align	28.357	28.854	0.497	0.1			
+09_metaphoric_m	28.854	29.764	0.91	0.9	nobody	A two-handed gesture is performed. The dominant right hand, with a relaxed open palm facing forward, sweeps from right to left across the upper torso. Simultaneously, the non-dominant left hand performs a smaller, similar sweeping motion from left to right across the lower torso.	This gesture signifies negation, dismissal, or emptiness, visually reinforcing the concept of 'no one'.
+01_beat_align	29.764	37.993	8.229	0.1			
+01_beat_align	38.514	41.663	3.149	0.1			
+10_metaphoric_h	41.663	42.931	1.268	1.0	backstabbing	The speaker's right hand, with the index finger extended in a pointing shape, makes a short, sharp, downward jabbing motion from the right shoulder area towards the center of the chest. The left hand remains raised and relatively still at shoulder height with a slightly open palm.	The gesture physically enacts the metaphor of 'backstabbing,' visually representing the act of betrayal and harm being discussed.
+01_beat_align	42.931	46.0	3.069	0.1			

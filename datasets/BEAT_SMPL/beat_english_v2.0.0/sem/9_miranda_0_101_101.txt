@@ -1,0 +1,11 @@
+01_beat_align	0	6.46	6.46	0.1			
+04_deictic_h	6.46	7.285	0.825	0.4	I	The right hand, with the index finger extended and palm facing inward, moves from the side to point at the center of the chest.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	7.285	11.696	4.411	0.1			
+05_iconic_l	11.696	12.431	0.735	0.5	toasted	The speaker performs a symmetric gesture with both hands. Starting with the hands low and near the body, they sweep outwards and slightly upwards in a broad arc, ending with the arms extended to the sides.	The expansive, outward gesture emphasizes the completeness or finality of the state of being "toasted," suggesting something is completely finished, ruined, or gone.
+01_beat_align	12.431	25.947	13.516	0.1			
+01_beat_align	26.947	30.505	3.558	0.1			
+07_iconic_h	30.505	31.505	1.0	0.7	flipped	The left hand, held in a relaxed, open shape in front of the body, quickly rotates at the wrist, turning the palm from facing upwards to facing downwards. The right hand remains still at the side.	The gesture literally depicts the action of flipping an object over, such as a card or a pancake.
+01_beat_align	31.505	34.785	3.28	0.1			
+01_beat_align	35.785	51.938	16.153	0.1			
+07_iconic_h	51.938	52.938	1.0	0.7	recall	The right hand is raised to shoulder level, positioned to the right of the head. The hand is open with fingers slightly spread, and the palm faces forward. The hand is held stationary in this position. The left hand remains down by the side.	This gesture signifies a request to pause or wait, as in 'hold on for a moment'.
+01_beat_align	52.938	56	3.062	0.1			

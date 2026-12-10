@@ -1,0 +1,17 @@
+01_beat_align	0	4.975	4.975	0.1			
+07_iconic_h	4.975	5.975	1.0	0.7	me	With both hands held open and palms up in front of the lower torso, the speaker makes a symmetrical, alternating back-and-forth motion, as if stirring or flipping food in a pan.	The gesture mimes the action of cooking, illustrating the verb.
+01_beat_align	5.975	8.355	2.38	0.1			
+07_iconic_h	8.355	9.355	1.0	0.7	cooking	The right hand, shaped as if holding a utensil with the palm facing downwards, performs a repeated circular motion in a horizontal plane in front of the torso at waist level. The left hand remains stationary at the side.	The gesture mimes the action of stirring ingredients in a pot or bowl, representing the general act of cooking.
+01_beat_align	9.355	22.067	12.712	0.1			
+06_iconic_m	22.067	23.067	1.0	0.6	first	The right hand, with fingers and thumb brought together as if holding a piece of food, repeatedly moves towards the mouth area. The left hand remains relatively still near the chest.	This gesture mimes the action of putting food into one's mouth, directly representing the concept of eating.
+01_beat_align	23.067	24.245	1.178	0.1			
+01_beat_align	25.535	32.025	6.49	0.1			
+07_iconic_h	32.025	33.025	1.0	0.7	cooking	This is a two-handed gesture. The right hand, held up at chest level as if holding a utensil, performs a small, repetitive circular stirring motion. The left hand is held lower, near the waist, in a static gripping position, as if holding the handle of a pot.	The gesture mimes the action of stirring food in a pot, directly representing the act of cooking.
+01_beat_align	33.025	52.432	19.407	0.1			
+06_iconic_m	52.432	53.432	1.0	0.6	cook	The right hand is held out in front of the body at waist level with the palm facing up, as if holding a pan. It then moves back and forth in a short, horizontal arc, mimicking the action of sautéing. The left hand remains still at the side.	To represent the action of cooking, specifically using a pan on a stove.
+01_beat_align	53.432	62.879	9.447	0.1			
+07_iconic_h	62.879	63.879	1.0	0.7			
+01_beat_align	63.879	73.035	9.156	0.1			
+01_beat_align	74.173	75.86	1.687	0.1			
+07_iconic_h	75.86	76.86	1.0	0.7	Secondly	A one-handed gesture is performed with the left hand. The hand is raised to chest height, with the index and middle fingers extended upwards to form a 'two' or 'V' sign. The palm is oriented forward, away from the speaker.	This is a conventional gesture used for enumeration, specifically to mark the second point in a list or sequence of arguments.
+01_beat_align	76.86	83.0	6.14	0.1			

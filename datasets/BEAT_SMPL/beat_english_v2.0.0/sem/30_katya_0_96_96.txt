@@ -1,0 +1,10 @@
+01_beat_align	0	2.723	2.723	0.1			
+04_deictic_h	2.723	3.723	1.0	0.4	my	The speaker brings their right hand, with a flat palm facing inward, to the center of their chest.	This is a deictic gesture indicating self-reference or possession, pointing to the speaker as the owner of the following noun ('mother').
+01_beat_align	3.723	11.051	7.328	0.1			
+04_deictic_h	11.051	12.051	1.0	0.4	my	A one-handed gesture is performed with the right hand. The hand, in a flat, open shape with the palm facing the body, moves from a slightly raised position to the right of the torso to touch the center of the chest.	This gesture indicates self-reference, pointing to the speaker to signify possession or personal involvement.
+01_beat_align	12.051	35.862	23.811	0.1			
+09_metaphoric_m	35.862	36.862	1.0	0.9	how	This is a bimanual, symmetrical gesture. Both hands, with fingers slightly curled and knuckles touching, start in front of the chest with palms facing down. The hands then roll outwards and apart, ending with the palms facing up.	This gesture is the sign for the question word 'how' in American Sign Language (ASL), used to inquire about the manner or way something is done.
+06_iconic_m	36.941	37.941	1.0	0.6	find	The right hand, starting near the right shoulder with the index finger extended and palm facing down and inward, moves forward and slightly to the right in a pointing motion. The left hand remains relatively still near the left shoulder.	The gesture indicates locating or identifying a specific person, object, or location by pointing towards it.
+01_beat_align	36.862	42.392	5.53	0.1			
+03_deictic_m	42.392	43.702	1.31	0.3	this	The right hand, with a relaxed, slightly open shape, moves slightly upwards and forwards in the space to the right of the torso, with the palm oriented upwards.	The gesture is used to introduce or present the topic being discussed, pointing to it in an abstract sense.
+01_beat_align	43.702	54.0	10.298	0.1			

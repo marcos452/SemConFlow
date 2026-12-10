@@ -1,0 +1,4 @@
+01_beat_align	0	41.431	41.431	0.1			
+01_beat_align	42.744	63.556	20.812	0.1			
+04_deictic_h	63.556	63.931	0.375	0.4	I	The right hand, with the index finger extended in a pointing shape, moves to tap or point at the center of the chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	63.931	83.41	19.479	0.1			

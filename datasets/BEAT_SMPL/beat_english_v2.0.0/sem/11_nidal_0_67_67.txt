@@ -1,0 +1,7 @@
+01_beat_align	0	13.765	13.765	0.1			
+06_iconic_m	14.681	16.702	2.021	0.6	went	The right hand, with fingers loosely curled and palm facing down, makes a short, forward arcing motion away from the body, starting from the right side of the torso.	The gesture illustrates the action of moving or traveling from one place to another, representing the act of going to the store.
+01_beat_align	14.764	24.931	10.167	0.1			
+09_metaphoric_m	24.931	26.494	1.563	0.9	However	Both hands, with palms facing forward and fingers spread, start close together in front of the chest and then move outwards and slightly downwards in a symmetrical motion.	The gesture visually represents setting aside a previous point to introduce a contrasting one, reinforcing the meaning of 'however'. It creates a metaphorical space for the new idea.
+01_beat_align	26.494	54.389	27.895	0.1			
+01_beat_align	56.493	57.056	0.563	0.1			
+08_metaphoric_l	57.056	58.913	1.857	0.8	surprise	Both hands, with slightly curled fingers and palms facing up, move symmetrically from the sides of the body upwards and inwards to the lower abdomen, as if presenting or holding something.	The gesture visually represents the act of presenting or giving a surprise gift.

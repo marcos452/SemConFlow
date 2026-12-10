@@ -1,0 +1,4 @@
+01_beat_align	0	34.723	34.723	0.1			
+01_beat_align	35.702	44.619	8.917	0.1			
+06_iconic_m	44.619	45.202	0.583	0.6	full	A symmetric, two-handed gesture where both arms extend outwards and slightly upwards from the body to about shoulder height. The hands are open with palms facing upwards and forwards, creating an expansive, encompassing motion.	The gesture visually represents the concept of 'fullness' or 'completeness,' as if encompassing a large quantity or a wide range of items.
+01_beat_align	45.202	58.0	12.798	0.1			

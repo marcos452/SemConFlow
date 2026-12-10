@@ -1,0 +1,21 @@
+01_beat_align	0	1.869	1.869	0.1			
+01_beat_align	3.157	8.942	5.785	0.1			
+06_iconic_m	8.942	9.942	1.0	0.6	heard	The right hand is raised to the side of the head, near the ear. The index finger is extended upwards, while the other fingers are curled towards the palm. The hand moves slightly forward and up in a small, deliberate motion.	This gesture of pointing to the ear directly represents the act of hearing or listening, reinforcing the spoken word "heard".
+01_beat_align	9.942	15.32	5.378	0.1			
+01_beat_align	16.32	26.645	10.325	0.1			
+09_metaphoric_m	26.645	27.645	1.0	0.9	major	Both hands, with open palms facing upwards and slightly inwards, move symmetrically outwards and slightly upwards from the chest area, as if presenting something large or encompassing a wide area.	The gesture emphasizes the size, scale, or significance of something, visually representing the concept of 'major' as being large or important.
+01_beat_align	27.645	29.786	2.141	0.1			
+07_iconic_h	29.786	30.786	1.0	0.7	small	A two-handed symmetric gesture where both hands, with palms facing each other, are brought together in front of the chest to delineate a small, vertical space between them.	To indicate something of a small size or quantity.
+01_beat_align	30.786	37.66	6.874	0.1			
+06_iconic_m	37.66	39.169	1.509	0.6	same	A two-handed symmetric gesture. Both hands, in a 'Y' shape (thumb and pinky extended), are held up at chest level with palms facing each other. They move horizontally towards the center, meet, and then slightly separate.	The gesture visually represents two things being alike or identical, reinforcing the concept of 'sameness'.
+01_beat_align	39.169	39.368	0.199	0.1			
+01_beat_align	40.368	40.75	0.382	0.1			
+03_deictic_m	40.75	41.75	1.0	0.3	from	The right hand, with fingers curled into a claw-like shape and palm facing left, starts in front of the right shoulder and performs a short, quick pulling motion back towards the body. The left hand remains relaxed at the side.	The gesture mimes the action of taking something from a location, signifying origin or a starting point.
+01_beat_align	41.75	44.72	2.97	0.1			
+09_metaphoric_m	44.72	45.72	1.0	0.9	major	A bimanual, symmetrical gesture where both open hands, with fingers spread, move upwards and outwards from the lower torso to about shoulder height. The palms face forward throughout the expansive movement.	This gesture emphasizes the largeness, significance, or importance of the concept being discussed, visually representing 'major' as something big.
+01_beat_align	45.72	55.619	9.899	0.1			
+06_iconic_m	55.619	56.495	0.876	0.6	small	The left hand, held in front of the left torso with the palm facing inwards, forms a C-shape with the thumb and index finger nearly touching. The hand makes a small, quick closing motion to emphasize the shape.	To indicate something of a little size, dimension, or quantity.
+01_beat_align	56.495	58.125	1.63	0.1			
+01_beat_align	59.125	60.369	1.244	0.1			
+06_iconic_m	60.369	61.619	1.25	0.6	Brings	This is a two-handed symmetrical gesture. Both hands are open with palms facing upwards and slightly forwards. Starting from shoulder height and width, they move in a short, smooth upward and inward arc, as if presenting or offering something.	The gesture visually represents the act of presenting, offering, or introducing something to an audience.
+01_beat_align	61.619	76	14.381	0.1			

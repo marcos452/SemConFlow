@@ -1,0 +1,13 @@
+01_beat_align	0	1.764	1.764	0.1			
+habit	1.764	3.181	1.417	0.0	11	Both hands are raised to chest level in a symmetrical pose. The hands are shaped into loose fists, as if grasping an object like handlebars or reins, with the palms oriented towards the body.	This gesture iconically represents the action of holding or grasping an object with both hands.
+01_beat_align	3.181	17.869	14.688	0.1			
+01_beat_align	19.264	24.514	5.25	0.1			
+06_iconic_m	24.514	25.16	0.646	0.6	size	This is a two-handed symmetrical gesture. The hands start close together in front of the chest with palms facing each other. They then move horizontally apart to about shoulder-width, as if outlining the horizontal dimension of an object.	To indicate a medium to large horizontal dimension or size.
+01_beat_align	25.16	33.744	8.584	0.1			
+05_iconic_l	33.744	34.244	0.5	0.5	get	This is a bimanual, symmetrical gesture. Both hands, with palms facing forward and fingers together, start in front of the chest and push outwards and slightly downwards in a sharp, dismissive motion.	The gesture signifies rejection or dismissal, as if pushing something or someone away. It conveys the meaning of 'get away' or 'get out'.
+01_beat_align	34.244	42.452	8.208	0.1			
+09_metaphoric_m	42.452	43.931	1.479	0.9	expanded	Both hands, with fingers spread and palms facing forward, move symmetrically outwards and slightly upwards from a position near the shoulders.	To illustrate the concept of something growing larger, increasing in size, or becoming more widespread.
+01_beat_align	43.931	47.66	3.729	0.1			
+06_iconic_m	47.66	48.764	1.104	0.6	win	Both hands are raised symmetrically to approximately head height, positioned slightly out to the sides. The index fingers point upwards with the palms facing forward, while the other fingers are curled.	This gesture, often signifying 'number one,' is used here to metaphorically represent victory, success, or being the best.
+01_beat_align	48.764	53.181	4.417	0.1			
+01_beat_align	55.014	68.0	12.986	0.1			

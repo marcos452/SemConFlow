@@ -1,0 +1,10 @@
+01_beat_align	0	28.077	28.077	0.1			
+01_beat_align	29.16	44.952	15.792	0.1			
+09_metaphoric_m	44.952	45.764	0.812	0.9	start	Both hands, with open palms and spread fingers facing forward, start together in front of the chest. They then move horizontally apart to the sides, as if outlining the shape of a screen.	The gesture outlines the rectangular shape of a television screen, representing the object itself.
+01_beat_align	45.764	46.869	1.105	0.1			
+06_iconic_m	46.869	49.014	2.145	0.6	flicker	A two-handed symmetrical gesture where both hands are raised to the sides of the head, palms facing forward. The fingers on both hands rapidly and repeatedly open and close.	The gesture visually mimics the action of a light turning on and off rapidly, directly representing the concept of flickering.
+01_beat_align	49.014	49.259	0.245	0.1			
+10_metaphoric_h	49.259	50.259	1.0	1.0	stop	The left hand is raised to shoulder height with an open palm facing forward, fingers extended and together. It is pushed slightly forward in a definitive halting motion. The right hand is held up in a loose fist and remains relatively stationary.	A command or signal to halt, wait, or cease an action.
+01_beat_align	50.259	52.299	2.04	0.1			
+07_iconic_h	52.299	53.299	1.0	0.7	creek	Both hands, with fingers spread and palms facing forward, move symmetrically downwards from shoulder height in a wavy, meandering path, as if tracing the banks of a winding stream.	The gesture visually represents the winding path of a creek or small river.
+01_beat_align	53.299	60.0	6.701	0.1			

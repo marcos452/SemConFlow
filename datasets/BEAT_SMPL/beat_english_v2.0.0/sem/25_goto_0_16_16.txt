@@ -1,0 +1,11 @@
+01_beat_align	0	13.941	13.941	0.1			
+04_deictic_h	13.941	14.941	1.0	0.4	my	The right hand, with a flat palm and fingers held together, moves inward to make contact with the center of the chest.	This is a self-referential gesture, indicating possession or association with the speaker ('me' or 'mine').
+01_beat_align	14.941	19.628	4.687	0.1			
+05_iconic_l	19.628	20.628	1.0	0.5	no	The right hand is raised to about shoulder height with the palm facing forward and fingers extended. The hand then wags from side to side. The left hand remains inactive by the side.	This is a conventional gesture used to express negation, refusal, or disagreement.
+01_beat_align	20.628	23.57	2.942	0.1			
+04_deictic_h	23.57	24.57	1.0	0.4	I	The right hand, with the palm facing the body and fingers together, moves to tap the center of the chest.	This gesture is a self-referential point, indicating the speaker.
+01_beat_align	24.57	25.802	1.232	0.1			
+04_deictic_h	25.802	26.802	1.0	0.4	left	The left hand, with a relaxed and slightly open shape, palm facing forward, moves slightly up and to the left from a position near the left shoulder. The right hand remains relatively still by the side.	This gesture indicates the direction 'left', reinforcing the spoken word.
+01_beat_align	26.802	37.722	10.92	0.1			
+04_deictic_h	37.722	38.494	0.772	0.4	I	The right hand, with a slightly open or pointing shape, moves from the side of the body towards the center of the chest and taps it.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	38.494	107.108	68.614	0.1			

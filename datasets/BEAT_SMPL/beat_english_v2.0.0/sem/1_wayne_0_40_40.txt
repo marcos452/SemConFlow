@@ -1,0 +1,6 @@
+01_beat_align	0	4.389	4.389	0.1			
+09_metaphoric_m	4.389	5.66	1.271	0.9	control	Both hands, with palms facing down and fingers curled in a grasping or claw-like shape, are held out in front of the body at chest level. They make a short, sharp downward and slightly inward movement simultaneously, as if grabbing or holding something down.	The gesture visually represents the act of taking hold of, restraining, or managing something, directly illustrating the concept of control.
+01_beat_align	5.66	26.785	21.125	0.1			
+07_iconic_h	26.785	27.639	0.854	0.7	toss	The right hand, with the palm likely facing upwards, makes a short, upward and forward arcing motion starting from near the waist, as if tossing something underhand. The left hand remains relatively still near the chest.	The gesture illustrates the physical act of tossing or throwing something lightly.
+01_beat_align	27.639	47.431	19.792	0.1			
+01_beat_align	48.202	67.0	18.798	0.1			

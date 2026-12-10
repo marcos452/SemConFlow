@@ -1,0 +1,16 @@
+01_beat_align	0	6.298	6.298	0.1			
+09_metaphoric_m	6.298	7.014	0.716	0.9	example	Both hands, with palms facing upwards and slightly towards each other, start close together in front of the upper abdomen. They then move symmetrically outwards and slightly forwards, as if presenting an idea or an object.	To present or offer an idea or an instance for consideration.
+01_beat_align	7.014	8.985	1.971	0.1			
+01_beat_align	9.514	15.257	5.743	0.1			
+09_metaphoric_m	15.257	16.257	1.0	0.9	awful	The right hand is raised to shoulder height with the palm facing forward in a relaxed, open shape. The hand then shakes back and forth horizontally. The left hand remains inactive by the side.	This gesture expresses negation or disapproval, reinforcing the negative sentiment of the word 'awful'. It's a conventional gesture often meaning 'no' or 'bad'.
+01_beat_align	16.257	20.327	4.07	0.1			
+09_metaphoric_m	20.327	21.206	0.879	0.9	So	Both hands, with palms facing upwards, start together in front of the chest and then move outwards and slightly downwards in a symmetrical, opening motion.	The gesture serves as a discourse marker, presenting or introducing the topic or statement that follows. It metaphorically 'lays out' the information for the audience to consider.
+01_beat_align	21.206	22.389	1.183	0.1			
+04_deictic_h	22.389	23.204	0.815	0.4	my	Both hands, held flat with fingers together and palms facing inward, move symmetrically from a position slightly in front of the chest to make contact with the chest.	The gesture indicates self-reference, signifying possession or 'mine'.
+01_beat_align	23.204	31.848	8.644	0.1			
+09_metaphoric_m	31.848	32.452	0.604	0.9	all	A two-handed symmetrical gesture. Both hands, with palms facing upwards, start near the center of the chest and sweep outwards and slightly downwards in a broad, encompassing arc.	This gesture visually represents the concept of totality or inclusiveness, as if gathering or indicating everything within the space defined by the arm's movement.
+01_beat_align	32.452	43.765	11.313	0.1			
+01_beat_align	45.473	47.066	1.593	0.1			
+01_beat_align	48.348	50.769	2.421	0.1			
+01_beat_align	51.41	65.035	13.625	0.1			
+01_beat_align	65.764	72.0	6.236	0.1			

@@ -1,0 +1,8 @@
+01_beat_align	0	32.272	32.272	0.1			
+09_metaphoric_m	32.272	33.272	1.0	0.9	everything	Both hands, with open palms facing upwards, start close together in front of the torso and sweep outwards and slightly upwards in a broad, symmetrical arc.	The gesture visually represents a large, all-encompassing quantity or concept, signifying totality or 'all things'.
+01_beat_align	33.272	41.919	8.647	0.1			
+09_metaphoric_m	41.919	43.181	1.262	0.9	ETC	Both hands are raised symmetrically to chest level, with palms facing up. The fingers and thumb on each hand are brought together to a point, creating a 'pinched' or 'cupped' shape, with the fingertips pointing upwards.	This is a conventional gesture, often associated with Italian culture, used here to iconically represent or emphasize the concept of 'food,' suggesting something delicious or of high quality.
+01_beat_align	43.181	57.462	14.281	0.1			
+03_deictic_m	57.462	58.462	1.0	0.3	This	The right hand is held at chest height with the index finger extended upwards and the palm facing left. It performs a small, quick upward flick, synchronized with the word.	The gesture serves to emphasize the word 'This', highlighting or introducing a specific point or idea.
+01_beat_align	58.462	63.981	5.519	0.1			
+01_beat_align	64.981	65.683	0.702	0.1			

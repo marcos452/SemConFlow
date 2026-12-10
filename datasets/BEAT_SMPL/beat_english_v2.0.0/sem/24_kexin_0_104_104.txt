@@ -1,0 +1,10 @@
+01_beat_align	0	5.441	5.441	0.1			
+06_iconic_m	5.441	6.441	1.0	0.6	trying	Both hands are held symmetrically in front of the upper chest, with palms facing each other and fingers slightly curled. The hands then make a short, tense, simultaneous movement forward and slightly outward, as if grasping or pushing against something.	This gesture metaphorically represents the concept of effort, struggle, or attempting a difficult task. The tense, grasping motion externalizes the internal feeling of exertion.
+01_beat_align	6.441	21.994	15.553	0.1			
+01_beat_align	23.484	55.417	31.933	0.1			
+05_iconic_l	55.417	56.417	1.0	0.5	told	Both hands are held together in front of the chest, with palms facing each other and fingers pointing upwards. As the word is spoken, the hands move slightly forward and apart, as if presenting or offering something.	This gesture metaphorically represents the act of presenting or offering information, emphasizing the communication of a story or fact.
+01_beat_align	56.417	58.758	2.341	0.1			
+06_iconic_m	58.758	59.514	0.756	0.6	go	With both hands starting near the chest, palms facing forward, the figure performs a quick, symmetric pushing motion forward and slightly outward.	To proceed, move forward, or to initiate an action.
+01_beat_align	59.514	59.946	0.432	0.1			
+06_iconic_m	59.946	60.722	0.776	0.6	get	Both hands, held in front of the chest with palms facing each other, start in a relaxed, open shape and then simultaneously close into a grasping or claw-like shape as they move slightly towards the body.	This gesture iconically represents the action of acquiring, receiving, or taking possession of something, as if grabbing it and bringing it closer.
+01_beat_align	60.722	85.0	24.278	0.1			

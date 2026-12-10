@@ -1,0 +1,8 @@
+01_beat_align	0	6.702	6.702	0.1			
+01_beat_align	9.014	18.125	9.111	0.1			
+07_iconic_h	18.125	19.125	1.0	0.7	listening	The right hand is raised to the side of the head, near the ear. The hand is shaped into a cup, with the palm facing the head, as if to catch sound. The left hand remains relatively still at the side.	This gesture iconically represents the act of listening or trying to hear something more clearly, mimicking the physical action of amplifying sound directed towards the ear.
+01_beat_align	19.125	23.368	4.243	0.1			
+05_iconic_l	23.368	24.785	1.417	0.5	many	This is a bimanual, symmetrical gesture. Both hands, with fingers spread and palms facing upwards, move simultaneously outwards and slightly upwards from a central position in front of the torso in an expansive motion.	The gesture uses the expansion into a wide space to represent the concept of a large quantity or a wide variety, reinforcing the word 'many'.
+01_beat_align	24.785	36.16	11.375	0.1			
+10_metaphoric_h	36.16	37.148	0.988	1.0	very	Both hands, held in loose fists with palms facing each other at shoulder height, perform a short, sharp, downward flick.	The gesture adds emphasis and intensity to the word 'very', highlighting the degree or extent of what is being described.
+01_beat_align	37.148	41.0	3.852	0.1			

@@ -1,0 +1,40 @@
+01_beat_align	0	1.369	1.369	0.1			
+04_deictic_h	1.369	2.285	0.916	0.4	me	The right hand, with a flat and open shape and the palm facing the body, is brought up to tap or rest on the center of the chest. The left hand remains relaxed near the waist.	This is a self-referential gesture, used to indicate 'I' or 'me'. It points to the speaker as the subject or object of the utterance.
+01_beat_align	2.285	7.619	5.334	0.1			
+01_beat_align	8.327	8.431	0.104	0.1			
+05_iconic_l	8.431	9.306	0.875	0.5	means	The right hand is raised to shoulder level, with the index finger and thumb touching to form a circle and the other fingers curled. The palm faces towards the left. The hand moves slightly forward and to the left in a small, deliberate motion. The left hand remains relaxed at the side.	This gesture is used to emphasize or specify a particular point or definition, suggesting precision and clarity in the explanation that is about to follow.
+01_beat_align	9.306	9.556	0.25	0.1			
+01_beat_align	11.014	13.994	2.98	0.1			
+06_iconic_m	13.994	15.035	1.041	0.6	learned	The right hand, with fingers slightly curled and spread, is brought up to the right temple. The hand then moves slightly forward and away from the head, as if pulling an idea out of the mind. The left hand remains resting at the side.	This gesture metaphorically represents the act of acquiring knowledge or recalling information, as if physically taking an idea from one's brain.
+01_beat_align	15.035	15.764	0.729	0.1			
+06_iconic_m	15.764	16.785	1.021	0.6	spreading	A one-handed gesture is performed with the right hand. Starting with an open hand, palm facing forward near the right shoulder, the hand sweeps horizontally outwards to the right, away from the body.	The gesture visually represents the act of something expanding, disseminating, or covering a wider area.
+01_beat_align	16.785	18.014	1.229	0.1			
+07_iconic_h	18.014	18.66	0.646	0.7	first	The left hand, with an open palm and extended fingers, is raised from the side up to chest level in a quick, definitive motion, with the palm facing forward. The right hand remains on the hip.	The gesture emphasizes the word 'first', signaling the introduction of the initial point in a sequence or list.
+01_beat_align	18.66	19.535	0.875	0.1			
+01_beat_align	20.202	22.077	1.875	0.1			
+07_iconic_h	22.077	22.681	0.604	0.7	one	The right hand is raised to shoulder height with the index finger extended upwards and the palm facing forward, while the other fingers are curled into the palm. The hand is held stationary.	The gesture represents the number one, used for enumeration or to emphasize a single point.
+01_beat_align	22.681	23.181	0.5	0.1			
+04_deictic_h	23.181	24.107	0.926	0.4	me	The right hand, with the index finger extended and other fingers curled, moves towards the chest and points at the right side of the upper chest. The palm faces inward.	The gesture indicates the speaker, referring to 'me' or 'I'.
+01_beat_align	24.107	26.139	2.032	0.1			
+03_deictic_m	26.139	26.66	0.521	0.3	from	The speaker performs a gesture with their left hand. The hand is held open with the palm facing upwards and slightly to the right, at about waist level. It starts to the left of the body and makes a small, inward arc towards the center. The right hand remains resting at the side.	This gesture is used to introduce or present an idea, concept, or source, metaphorically bringing it 'from' an abstract space into the current conversation.
+01_beat_align	26.66	28.327	1.667	0.1			
+04_deictic_h	28.327	28.91	0.583	0.4	that	The right hand is raised to chest level on the right side of the body. The hand is in a relaxed, open shape, with the palm facing inwards. It makes a small, quick pointing motion forward and slightly to the left.	This gesture is used to point to or indicate a specific object, person, or concept being referred to by the word 'that'.
+01_beat_align	28.91	30.181	1.271	0.1			
+04_deictic_h	30.181	30.785	0.604	0.4	this	The right hand is raised to shoulder height with the index finger extended and pointing upwards and slightly to the right. The other fingers are curled into the palm, which faces towards the left. The left hand remains resting at the side.	The gesture is used to point to or single out the subject of the question, indicating 'this specific thing' that is being referred to.
+01_beat_align	30.785	32.202	1.417	0.1			
+04_deictic_h	32.202	33.285	1.083	0.4	that	The right hand is raised to shoulder height, with the index finger extended in a pointing shape. The hand makes a small, sharp pointing motion forward and slightly to the right. The left hand remains down at the side.	This is a pointing gesture used to single out or identify a specific person, object, or concept being referred to by the word "that".
+01_beat_align	33.285	34.91	1.625	0.1			
+07_iconic_h	34.91	35.619	0.709	0.7	jumping	This is a full-body gesture. The figure begins by bending its knees and hips into a crouch. It then explosively extends both legs to push off the ground, propelling the entire body vertically into the air. The arms swing slightly forward and upward for momentum and balance. The figure then descends, landing on both feet and bending its knees to absorb the impact.	The gesture directly illustrates the physical action of jumping.
+01_beat_align	35.619	36.994	1.375	0.1			
+07_iconic_h	36.994	38.285	1.291	0.7	focusing	A right-handed deictic gesture. The right hand, with what appears to be an extended index finger, moves from the right side of the torso forward and slightly to the left in a distinct pointing motion. The palm is oriented downwards. The left hand remains still at the side.	The gesture serves to point towards or indicate the specific subject or object of concentration, emphasizing the direction of attention.
+01_beat_align	38.285	38.785	0.5	0.1			
+07_iconic_h	38.785	39.994	1.209	0.7	feel	The right hand, with a flat shape and palm facing inward, moves horizontally to touch the center of the chest. The left arm remains relatively still, crossed over the body.	This gesture grounds the abstract concept of 'feeling' within the body, specifically the chest, which is culturally associated with emotions and internal states. It signifies a personal, internal experience.
+01_beat_align	39.994	40.869	0.875	0.1			
+06_iconic_m	40.869	42.744	1.875	0.6	bring	The right hand, with a relaxed and slightly cupped shape and palm facing upwards, moves from the right side of the body forward and slightly upward in a small arc. The left hand remains relatively still at the side.	This gesture illustrates the action of introducing or presenting something, physically moving an object or concept into the current space or context.
+01_beat_align	42.744	44.514	1.77	0.1			
+07_iconic_h	44.514	45.327	0.813	0.7	heard	The left hand, with a cupped shape and palm facing upwards, moves slightly up and forward from the waist area.	This gesture visually represents the act of holding or possessing something, directly illustrating the meaning of the word 'have'.
+01_beat_align	45.327	45.889	0.562	0.1			
+04_deictic_h	45.889	46.952	1.063	0.4	that	The speaker raises their right hand to shoulder level, positioned to the right of their body. The hand is in a relaxed, slightly open shape with the palm facing forward. As the word is spoken, the hand makes a small, quick pushing or flicking motion forward and slightly to the left.	This gesture is used to point to or indicate the specific person being referred to in the conversation, singling them out from others.
+01_beat_align	46.952	49.41	2.458	0.1			
+06_iconic_m	49.41	49.952	0.542	0.6	ax	The person brings both hands together near their right shoulder, as if gripping an axe handle, and then swings them down and forward in a chopping motion, ending around waist level.	The gesture mimes the action of chopping with an axe, representing the object itself or the action of using it.
+01_beat_align	49.952	54.0	4.048	0.1			

@@ -1,0 +1,16 @@
+01_beat_align	0	6.285	6.285	0.1			
+04_deictic_h	6.285	7.702	1.417	0.4	my	The right hand, with a flat shape and palm facing inward, is placed on the upper chest.	The gesture indicates the self, signifying possession or personal identification, as in 'mine' or 'belonging to me'.
+01_beat_align	7.702	13.556	5.854	0.1			
+04_deictic_h	13.556	18.477	4.921	0.4	you	The right arm extends forward from the elbow, with the index finger extended to point directly at the listener while the other fingers are curled. The palm is oriented downwards.	This is a pointing gesture used to single out and directly address the person the speaker is talking to.
+01_beat_align	18.477	21.681	3.204	0.1			
+01_beat_align	23.522	28.035	4.513	0.1			
+07_iconic_h	28.035	30.119	2.084	0.7	feelings	Both hands, with fingers slightly spread and curled, are brought to the lower chest area with palms facing inwards. They perform a small, simultaneous inward clutching or grasping motion towards the center of the body.	The gesture metaphorically locates the abstract concept of 'feelings' within the body, specifically in the chest or heart area, emphasizing their internal and personal nature.
+01_beat_align	30.119	51.619	21.5	0.1			
+07_iconic_h	51.619	52.494	0.875	0.7	okay	The right hand, in a relaxed, slightly open shape with the palm facing the body, is brought up to the upper right chest and performs a gentle patting motion. The left arm remains relaxed at the side.	This gesture signifies reassurance and self-affirmation, reinforcing the verbal message that everything is fine or under control.
+01_beat_align	52.494	54.285	1.791	0.1			
+02_deictic_l	54.285	56.817	2.532	0.2	you	The right hand, with the index finger extended and palm facing down, moves forward from the chest area in a pointing motion towards the listener.	The gesture directly indicates the person being addressed, the listener or 'you'.
+01_beat_align	56.817	69.285	12.468	0.1			
+08_metaphoric_l	69.285	70.605	1.32	0.8	fat	Using both hands symmetrically, the speaker makes an outward arcing motion starting from the upper abdomen. The hands, with palms facing inwards, move away from the body as if outlining the shape of a large belly.	The gesture visually represents the concept of being large or wide, specifically around the midsection, to illustrate the word 'fat'.
+01_beat_align	70.605	71.431	0.826	0.1			
+06_iconic_m	71.431	73.264	1.833	0.6	tell	A two-handed gesture where both hands, with open palms and fingers spread, move from near the chest forward and outward. The palms are oriented away from the body, as if presenting or pushing something towards the listener.	This gesture metaphorically represents the act of presenting or putting forth information, emphasizing the act of 'telling' something to the audience.
+01_beat_align	73.264	73.806	0.542	0.1			

@@ -1,0 +1,37 @@
+01_beat_align	0	3.132	3.132	0.1			
+01_beat_align	4.577	4.914	0.337	0.1			
+06_iconic_m	4.914	5.577	0.663	0.6	cry	The right hand, formed into a loose fist with the palm facing inward, is brought up to the right eye. It then makes a small, repetitive rubbing or wiping motion against the face in the vicinity of the eye. The left hand remains relaxed at the side.	This gesture mimes the action of wiping away tears, directly representing the act of crying or the emotion of sadness.
+01_beat_align	5.577	7.218	1.641	0.1			
+02_deictic_l	7.218	8.056	0.838	0.2	someone	The right hand is raised to shoulder level with the index finger extended and pointing upwards. The hand then makes a small, circular motion in the air.	To refer to an unspecified or generic person.
+01_beat_align	8.056	19.998	11.942	0.1			
+02_deictic_l	19.998	20.535	0.537	0.2	peaple	The right hand, with the index finger extended and palm facing left, makes a small, arcing motion forward and to the left from in front of the right chest. The left hand remains relatively still.	The gesture indicates or refers to a group of individuals, the 'people' being discussed.
+03_deictic_m	20.41	21.264	0.854	0.3	around you	Both hands, with palms facing inwards, start in front of the waist and move outwards and then back inwards in a symmetrical, horizontal arc, as if outlining a space in front of the body.	The gesture visually represents the concept of 'around' or 'surrounding,' delineating the space immediately in front of and to the sides of the body.
+01_beat_align	20.535	27.382	6.847	0.1			
+08_metaphoric_l	27.382	28.382	1.0	0.8	same	This is a two-handed, symmetric gesture. Both hands, held flat with palms facing down, start in front of the hips and move horizontally outwards away from the body.	The gesture delineates a space or a category, indicating that everything within it is uniform or equivalent, reinforcing the concept of 'sameness'.
+01_beat_align	28.382	28.747	0.365	0.1			
+08_metaphoric_l	28.747	29.681	0.934	0.8	someone	The right hand, held in a relaxed, slightly open shape with the palm facing upwards, moves slightly forward and to the left from a starting position near the right hip, as if indicating a person.	The gesture points to or indicates an unspecified person, reinforcing the referential nature of the word 'someone'.
+01_beat_align	29.681	39.916	10.235	0.1			
+01_beat_align	41.077	41.306	0.229	0.1			
+03_deictic_m	41.306	41.931	0.625	0.3	I	The right hand, with fingers together in a flat or pointing shape, moves from the side of the body to tap the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	41.931	45.074	3.143	0.1			
+06_iconic_m	45.074	46.074	1.0	0.6	turning	This is a full-body gesture. The entire body pivots on the spot, rotating approximately 180 degrees to change from facing away from the viewer to facing towards the viewer. The arms remain relaxed at the sides, moving naturally along with the torso's rotation.	The gesture literally demonstrates the action of turning or rotating the body to face a new direction.
+01_beat_align	46.074	46.428	0.354	0.1			
+05_iconic_l	46.428	47.428	1.0	0.5	around	The right hand, with a relaxed and slightly open shape, makes a sweeping semi-circular motion from right to left in the space in front of the torso. The palm is oriented towards the body. The left hand remains relatively still at the side.	To indicate a surrounding area or the concept of being in the vicinity of something.
+01_beat_align	47.428	49.388	1.96	0.1			
+09_metaphoric_m	49.388	49.889	0.501	0.9	also	The right hand, with a relaxed, open palm-up shape, starts near the right waist and makes a small, quick upward and outward arc to the right. The left hand remains by the side.	To introduce or add another point or piece of information to the discourse.
+01_beat_align	49.889	50.283	0.394	0.1			
+01_beat_align	51.283	54.063	2.78	0.1			
+05_iconic_l	54.063	55.063	1.0	0.5	others	A one-handed gesture is performed with the right hand. The hand, in a relaxed, open shape with the palm facing up, makes a short, sweeping motion outwards to the right, away from the body.	This gesture is used to indicate or refer to a group of people or entities that are separate from the speaker.
+01_beat_align	55.063	55.692	0.629	0.1			
+01_beat_align	56.692	58.667	1.975	0.1			
+06_iconic_m	58.667	59.667	1.0	0.6	order	The speaker performs a unimanual gesture with their right hand. Starting with a relaxed, open hand shape around waist level, they execute a short, upward flicking motion.	To indicate or emphasize an upward direction, literally representing the concept of 'up'.
+01_beat_align	59.667	60.103	0.436	0.1			
+01_beat_align	60.806	70.882	10.076	0.1			
+01_beat_align	71.882	72.189	0.307	0.1			
+01_beat_align	73.619	75.577	1.958	0.1			
+07_iconic_h	75.577	76.785	1.208	0.7	spend	The right hand, initially with fingers slightly curled and palm facing up, moves forward and slightly upward from the waist area. As it moves, the fingers open and spread out, as if releasing or giving something away. The left hand remains relatively still at the side.	This gesture metaphorically represents the act of releasing or letting go of something, in this context, money or resources.
+01_beat_align	76.785	80.649	3.864	0.1			
+07_iconic_h	80.649	81.306	0.657	0.7	paying	The left hand, with fingers slightly curled and palm facing up, moves from near the left hip forward and slightly upward in a short, offering motion. The right hand remains still at the side.	This gesture iconically represents the act of handing over money or a card to make a payment, as if taking it from a pocket or wallet and giving it to someone.
+01_beat_align	81.306	84.578	3.272	0.1			
+07_iconic_h	84.578	85.578	1.0	0.7	aside	The right hand, in what appears to be a relatively open or flat shape, moves from the center of the torso outwards to the right in a sweeping or pushing motion. The left hand remains relatively still near the body.	This gesture literally enacts the meaning of the word 'aside' by physically demonstrating the action of moving or setting something to the side, indicating dismissal or postponement.
+01_beat_align	85.578	92	6.422	0.1			

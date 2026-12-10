@@ -1,0 +1,16 @@
+01_beat_align	0	17.299	17.299	0.1			
+09_metaphoric_m	17.299	18.202	0.903	0.9	someone	The right hand is held up at chest level with the index finger extended and pointing upwards, while the other fingers are curled into the palm. The palm faces towards the left. The hand then makes a small, quick, circular motion in the air.	This is a conventional gesture, often used in American Sign Language, to refer to an unspecified person or individual. It literally means 'someone' or 'somebody'.
+01_beat_align	18.202	22.889	4.687	0.1			
+09_metaphoric_m	22.889	23.54	0.651	0.9	fun	Both hands, with open palms facing upwards, start at chest level and move symmetrically outwards and slightly downwards in a quick, expansive arc.	The expansive, open gesture emphasizes the widespread and enjoyable nature of the 'fun' being described, conveying a sense of openness and positive emotion.
+01_beat_align	23.54	42.601	19.061	0.1			
+03_deictic_m	42.601	43.601	1.0	0.3	yourself	A two-handed symmetric gesture. Both hands, with what appears to be a flat or slightly open shape and palms facing inwards, move horizontally from the sides of the chest towards the center.	This is a deictic gesture used to point to or indicate the person being addressed, meaning 'you' or 'yourself'.
+01_beat_align	43.601	47.671	4.07	0.1			
+01_beat_align	49.264	58.863	9.599	0.1			
+04_deictic_h	58.863	59.494	0.631	0.4	me	With both hands slightly open and palms facing inward, the person taps their chest simultaneously.	Referring to oneself, the speaker.
+01_beat_align	59.494	59.949	0.455	0.1			
+04_deictic_h	59.949	60.702	0.753	0.4	me	Both hands, with palms facing inward and fingers together, tap the center of the chest simultaneously.	This gesture is a form of self-reference, indicating the speaker.
+01_beat_align	60.702	61.271	0.569	0.1			
+04_deictic_h	61.271	62.271	1.0	0.4	me	Both hands, with open palms facing inward, move from the sides of the body to tap the chest simultaneously.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	62.271	66.458	4.187	0.1			
+09_metaphoric_m	66.458	67.458	1.0	0.9	angry	Both hands, clenched into fists with palms facing inward, are held up in front of the chest. They then move sharply and forcefully downwards and slightly outwards to waist level.	This gesture expresses strong frustration, anger, or exasperation. The forceful downward motion signifies a release of tension or a feeling of being overwhelmed by negative emotion.
+01_beat_align	67.458	69	1.542	0.1			

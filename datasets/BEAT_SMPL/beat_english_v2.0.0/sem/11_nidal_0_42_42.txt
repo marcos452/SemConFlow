@@ -1,0 +1,5 @@
+01_beat_align	0	12.181	12.181	0.1			
+03_deictic_m	12.181	12.494	0.313	0.3	I	The right hand, with the index finger extended and other fingers curled into the palm, moves upward and inward to point at the center of the chest. The left hand remains relatively still at the side.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	12.494	16.556	4.062	0.1			
+01_beat_align	17.535	33.452	15.917	0.1			
+01_beat_align	34.306	58.0	23.694	0.1			

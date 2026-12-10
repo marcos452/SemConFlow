@@ -1,0 +1,5 @@
+01_beat_align	0	28.861	28.861	0.1			
+01_beat_align	29.861	34.995	5.134	0.1			
+07_iconic_h	34.995	35.995	1.0	0.7	gave	A right-handed gesture where the hand, with an open palm facing upwards, starts near the right side of the chest and moves forward and slightly to the left, away from the body in a presenting motion. The left hand remains still at the side.	This gesture visually represents the act of giving or offering something to another person.
+01_beat_align	35.995	50.347	14.352	0.1			
+01_beat_align	51.347	68.0	16.653	0.1			

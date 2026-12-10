@@ -1,0 +1,13 @@
+01_beat_align	0	1.844	1.844	0.1			
+01_beat_align	2.702	7.098	4.396	0.1			
+01_beat_align	7.934	11.181	3.247	0.1			
+01_beat_align	11.744	18.084	6.34	0.1			
+01_beat_align	19.084	22.415	3.331	0.1			
+08_metaphoric_l	22.415	23.16	0.745	0.8	why	A two-handed, symmetrical gesture where both hands are raised to shoulder height with palms facing up. The arms move slightly outwards from the body.	This gesture is a conventional way to express a question, confusion, or a sense of not knowing, reinforcing the interrogative word.
+01_beat_align	23.16	35.108	11.948	0.1			
+01_beat_align	36.108	37.65	1.542	0.1			
+01_beat_align	38.65	52.514	13.864	0.1			
+01_beat_align	53.188	54.618	1.43	0.1			
+01_beat_align	55.139	58.565	3.426	0.1			
+01_beat_align	59.565	66.132	6.567	0.1			
+01_beat_align	66.681	67.483	0.802	0.1			

@@ -1,0 +1,16 @@
+01_beat_align	0	10.37	10.37	0.1			
+04_deictic_h	10.37	11.37	1.0	0.4	l	The right hand, with fingers curled and thumb pointing towards the body, moves from the right side to tap the center of the chest. The left hand remains relaxed at the side.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	11.37	12.353	0.983	0.1			
+06_iconic_m	12.353	13.353	1.0	0.6	not	The right hand, held open with the palm facing forward and fingers pointing up, performs a quick, sharp horizontal swipe from right to left at shoulder level.	This gesture is a conventional emblem for negation, denial, or refusal, directly reinforcing the spoken word 'not'.
+01_beat_align	13.353	14.55	1.197	0.1			
+06_iconic_m	14.55	16.035	1.485	0.6	core	Both hands, with palms facing inwards and slightly upwards, start in front of the lower torso and move towards each other in a small, circular, gathering motion.	The gesture visually represents the idea of bringing things together, inclusion, or encompassing multiple elements, which aligns with the concept of being 'involved'.
+01_beat_align	16.035	18.135	2.1	0.1			
+03_deictic_m	18.135	19.64	1.505	0.3	anyone	A symmetric, two-handed gesture where both hands, open with palms facing up, start wide apart at shoulder height and then move downwards and slightly inwards towards the body.	The gesture emphasizes inclusiveness and a broad, undefined scope, reinforcing the idea of 'anyone at all' without exception.
+01_beat_align	19.64	30.264	10.624	0.1			
+04_deictic_h	30.264	31.702	1.438	0.4	my	The speaker performs a right-handed gesture, bringing their open, flat hand with the palm facing inwards to touch the center of their chest.	This is a deictic gesture pointing to the self, used to indicate possession or to emphasize that the following statement is a personal opinion or feeling.
+01_beat_align	31.702	34.032	2.33	0.1			
+06_iconic_m	34.032	35.119	1.087	0.6	big	With both hands open and palms facing each other, the hands start close together in front of the chest and then move outwards and slightly upwards, away from each other.	To illustrate or emphasize something of a large size or scale.
+01_beat_align	35.119	44.598	9.479	0.1			
+01_beat_align	45.598	52.285	6.687	0.1			
+06_iconic_m	52.285	53.956	1.671	0.6	around	Both hands, with fingers slightly curled and palms facing inwards, move simultaneously from a central position near the chest outwards and upwards in a symmetrical, arcing motion, ending at about shoulder width and height.	The gesture visually represents the space surrounding the speaker, indicating the presence of things in their immediate vicinity or environment.
+01_beat_align	53.956	73	19.044	0.1			

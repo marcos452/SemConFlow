@@ -1,0 +1,32 @@
+01_beat_align	0	3.535	3.535	0.1			
+01_beat_align	4.785	5.41	0.625	0.1			
+04_deictic_h	5.41	6.056	0.646	0.4	me	The right hand, with the index finger extended and other fingers curled, moves from the right side to point towards the center of the chest. The palm is oriented towards the body.	The gesture indicates self-reference, pointing to the speaker to emphasize 'me'.
+07_iconic_h	5.806	7.264	1.458	0.7	express	Both hands, held in a relaxed, open shape with palms facing forward, start near the shoulders and move outwards and slightly downwards in a quick, expansive, symmetrical motion.	The gesture represents the vast, widespread, and all-encompassing nature of the internet, like a network spreading out.
+01_beat_align	6.056	11.702	5.646	0.1			
+01_beat_align	12.889	15.514	2.625	0.1			
+07_iconic_h	15.514	16.577	1.063	0.7	internet	Both hands are held up symmetrically in front of the body at chest level, with palms facing forward and fingers spread. The fingers on both hands wiggle rapidly and simultaneously.	This gesture metaphorically represents the act of typing on a keyboard and the rapid, interconnected flow of information across the vast network of the internet.
+08_metaphoric_l	14.354	15.181	0.827	0.8	close	Both hands, with open palms facing forward, start at shoulder height and width. They then move symmetrically inward towards the center of the chest, as if bringing two things together.	The gesture visually represents the act of bringing things nearer or closing a space, directly illustrating the concept of 'close'.
+01_beat_align	16.577	20.056	3.479	0.1			
+01_beat_align	25.285	26.244	0.959	0.1			
+01_beat_align	27.931	33.056	5.125	0.1			
+07_iconic_h	33.056	34.584	1.528	0.7	find	A two-handed symmetrical gesture where both hands, with palms facing each other and fingers pointing forward, start apart in front of the chest and then move together until the pinky sides touch, mimicking the opening and closing of a book.	The gesture represents the object 'book' by mimicking its form and action (opening/closing).
+06_iconic_m	29.91	31.16	1.25	0.6	relax	A symmetric two-handed gesture where both hands, with palms facing up and fingers slightly spread, move from a low, central position near the waist upwards and outwards in a smooth, expansive arc.	This gesture metaphorically represents the concept of inspiration as something uplifting, expansive, and being presented or offered. It visually enhances the word by suggesting a grand or significant idea.
+01_beat_align	34.584	37.202	2.618	0.1			
+10_metaphoric_h	37.202	37.869	0.667	1.0	such	The right hand is raised to about shoulder height, with the index finger extended and the thumb and middle finger touching in a pinch shape. The palm faces left. The hand performs a small, quick downward flick from the wrist. The left hand remains at the side.	The gesture emphasizes the word 'such', highlighting or specifying the concept or example that is about to be mentioned.
+01_beat_align	37.869	41.535	3.666	0.1			
+01_beat_align	43.556	43.702	0.146	0.1			
+01_beat_align	45.244	50.994	5.75	0.1			
+01_beat_align	52.764	55.66	2.896	0.1			
+01_beat_align	57.181	60.827	3.646	0.1			
+10_metaphoric_h	60.827	62.014	1.187	1.0	each	The right hand, with the index finger extended and the thumb resting on the side of the index finger, is held up at chest height. The hand then performs a small, quick downward flicking motion.	This gesture serves to emphasize the word, singling out the concept of individuality within a group, as if ticking an item off a list.
+07_iconic_h	61.91	63.66	1.75	0.7	based	Both hands, with palms facing up, start near the chest and move forward and slightly outward in a symmetrical presenting motion.	To offer or present something to someone.
+01_beat_align	62.014	64.202	2.188	0.1			
+09_metaphoric_m	64.202	66.264	2.062	0.9	environment	Both hands, with palms facing each other, start close together in front of the chest and move outwards and slightly downwards in a symmetrical arc, as if outlining a large, encompassing space.	The gesture visually represents a large, defined area, indicating the expanse or boundaries of the city.
+01_beat_align	66.264	67.931	1.667	0.1				
+01_beat_align	69.806	72.577	2.771	0.1			
+07_iconic_h	72.577	74.244	1.667	0.7	comes	Both hands are held up symmetrically at shoulder height, positioned to the sides of the body. The index fingers are extended and point upwards while the other fingers are curled, with palms facing forward. The pose is held statically.	This gesture is used for emphasis, as if to say "here is the point" or to draw attention to the idea being presented.
+01_beat_align	74.244	75.91	1.666	0.1			
+04_deictic_h	75.91	76.681	0.771	0.4	I	The right hand moves from a neutral position at the side inward to point at or touch the center of the chest, with the palm facing the body. The left hand remains stationary.	To refer to oneself, the speaker.
+01_beat_align	76.681	77.264	0.583	0.1			
+01_beat_align	79.181	79.619	0.438	0.1				
+01_beat_align	80.681	82	1.319	0.1			

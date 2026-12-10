@@ -1,0 +1,7 @@
+01_beat_align	0	19.558	19.558	0.1			
+09_metaphoric_m	19.558	20.285	0.727	0.9	not	A two-handed symmetrical gesture where both open hands, with palms facing each other, start in front of the chest and then move outwards and slightly downwards in a pushing-away or dismissive motion.	This gesture reinforces the negation expressed by the word 'not', visually representing rejection or dismissal of a concept.
+01_beat_align	20.285	24.852	4.567	0.1			
+01_beat_align	25.852	36.234	10.382	0.1			
+01_beat_align	37.119	58.514	21.395	0.1			
+01_beat_align	59.202	84.155	24.953	0.1			
+01_beat_align	84.994	94.0	9.006	0.1			

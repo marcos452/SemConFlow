@@ -1,0 +1,3 @@
+01_beat_align	0	23.077	23.077	0.1			
+07_iconic_h	23.077	25.931	2.854	0.7	low	The right hand, held flat with the palm facing downwards, moves from chest height down to waist level in a single, deliberate motion. The left hand remains relatively still near the waist.	The gesture visually represents a lower level or position, directly illustrating the concept of 'low'.
+01_beat_align	25.931	44.0	18.069	0.1			

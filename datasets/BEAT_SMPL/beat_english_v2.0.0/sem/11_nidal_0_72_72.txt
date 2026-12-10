@@ -1,0 +1,10 @@
+01_beat_align	0	32.431	32.431	0.1			
+09_metaphoric_m	32.431	33.119	0.688	0.9	okay	A bimanual, symmetric gesture where both hands, with open palms facing upwards and slightly inwards, move from the chest slightly forward, outward, and downward in a small, presentational motion.	This gesture reinforces the word 'okay', signifying agreement, acceptance, or understanding. It presents the situation as settled or acceptable.
+06_iconic_m	33.056	33.452	0.396	0.6	go	A symmetrical gesture where both hands, with palms facing upwards, start near the waist and push forward and slightly upward in a smooth, arcing motion away from the body.	To proceed, move forward, or begin an action. It's a gesture of initiation or encouragement.
+01_beat_align	33.119	63.442	30.323	0.1			
+01_beat_align	64.16	65.454	1.294	0.1			
+01_beat_align	66.454	66.994	0.54	0.1			
+09_metaphoric_m	66.994	67.619	0.625	0.9	everything	Both hands, with fingers spread and palms facing upwards, start close together in front of the chest and sweep outwards and slightly upwards in a broad, symmetrical arc.	The gesture visually represents the concept of totality or all-inclusiveness, as if gathering or presenting a wide range of items or ideas.
+01_beat_align	67.619	69.45	1.831	0.1			
+09_metaphoric_m	69.45	70.264	0.814	0.9	amazing	With both hands moving symmetrically, the speaker performs an expansive gesture. The hands start close together in front of the chest with palms facing inwards and fingers slightly curled. They then move outwards and slightly upwards to the sides of the body, as the palms turn to face forwards and the fingers spread apart, as if presenting something large or expressing an explosion of feeling.	This gesture metaphorically represents something large, grand, or impressive, visually amplifying the meaning of "amazing" to convey a sense of awe, wonder, or excitement.
+01_beat_align	70.264	71.0	0.736	0.1			

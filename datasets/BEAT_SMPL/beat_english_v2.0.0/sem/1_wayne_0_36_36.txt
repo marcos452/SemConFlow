@@ -1,0 +1,7 @@
+01_beat_align	0	4.389	4.389	0.1			
+01_beat_align	5.119	6.327	1.208	0.1			
+01_beat_align	7.181	15.41	8.229	0.1			
+01_beat_align	18.056	18.369	0.313	0.1			
+01_beat_align	19.514	25.452	5.938	0.1			
+01_beat_align	26.994	51.369	24.375	0.1			
+habit	51.369	53.452	2.083	0.0	11	The right hand, held at chest level with the index finger pointing up and thumb extended in a thumbs-up like shape, makes a small, quick upward flick. The palm faces towards the left.	This gesture is used for emphasis, marking the rhythm and importance of the word in the sentence.

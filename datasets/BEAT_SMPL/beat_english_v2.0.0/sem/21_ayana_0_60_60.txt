@@ -1,0 +1,8 @@
+01_beat_align	0	16.836	16.836	0.1			
+09_metaphoric_m	16.836	17.836	1.0	0.9	hate	Both hands, held with palms up and fingers slightly curled, start at chest height and move sharply downwards and slightly inwards towards the body in a symmetrical motion.	This gesture conveys a strong negative emotion, such as rejection, dismissal, or disgust, as if pushing something unpleasant away and down.
+01_beat_align	17.836	25.511	7.675	0.1			
+07_iconic_h	25.511	26.952	1.441	0.7	swim	A bimanual, symmetrical gesture is performed. Both hands, held flat with palms facing down, start together in front of the chest. They then move forward and sweep outwards in a circular motion, mimicking the breaststroke swimming style.	The gesture visually represents the act of swimming.
+01_beat_align	26.952	28.953	2.001	0.1			
+01_beat_align	31.077	43.991	12.914	0.1			
+06_iconic_m	43.991	44.991	1.0	0.6	cold	A bimanual, symmetric gesture where the arms are crossed over the chest, with the hands gripping the opposite upper arms or shoulders. The body may also hunch slightly and simulate shivering.	This gesture pantomimes the physical reaction to feeling cold, where a person hugs themselves to conserve body heat and shivers. It signifies a low temperature or the sensation of being cold.
+01_beat_align	44.991	47.0	2.009	0.1			

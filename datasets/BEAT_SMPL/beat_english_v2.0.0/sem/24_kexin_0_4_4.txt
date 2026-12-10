@@ -1,0 +1,21 @@
+01_beat_align	0	0.848	0.848	0.1			
+02_deictic_l	0.848	1.848	1.0	0.2	my	The right hand, with a flat palm facing the body, moves from a lower position at the side up to the center of the chest.	This is a deictic gesture used for self-reference, indicating possession or identifying oneself as the subject.
+01_beat_align	1.848	5.702	3.854	0.1			
+08_metaphoric_l	5.702	6.975	1.273	0.8	fantastic	With both hands open and palms facing forward, the figure makes a quick, symmetrical, and expansive gesture, moving the hands outward and slightly upward from the chest area.	This gesture visually amplifies the positive and exciting meaning of the word 'fantastic,' conveying a sense of wonder, enthusiasm, or a 'ta-da!' reveal.
+01_beat_align	6.975	9.369	2.394	0.1			
+08_metaphoric_l	9.369	10.986	1.617	0.8	many	Both hands, with fingers spread and palms facing forward, start near the chest and flick outwards and slightly upwards in a symmetrical, expansive motion.	The gesture visually represents a large quantity or a multitude, reinforcing the word 'many'.
+01_beat_align	10.986	15.531	4.545	0.1			
+06_iconic_m	15.531	16.531	1.0	0.6	think	The right hand, with the index finger extended and other fingers curled, moves up to the side of the head, and the index finger points towards or touches the temple. The left hand remains down by the side.	This gesture indicates the act of thinking, pondering, or having an idea by pointing to the head, which is culturally associated with the mind and thought processes.
+01_beat_align	16.531	18.577	2.046	0.1			
+08_metaphoric_l	18.577	20.244	1.667	0.8	mind	Both hands, with palms facing the body and fingers pointing upwards, are brought together in front of the upper chest in a small, inward motion.	The gesture points to the chest area, metaphorically representing the 'mind' as an internal space within the self where thoughts and ideas reside.
+01_beat_align	20.244	26.581	6.337	0.1			
+06_iconic_m	26.581	27.581	1.0	0.6	go	The right hand, with the index finger extended and palm facing down, starts near the right side of the body and moves forward in a pointing motion. The left hand remains by the side.	To indicate a direction of movement, as in 'go there'.
+01_beat_align	27.581	31.437	3.856	0.1			
+05_iconic_l	31.437	32.437	1.0	0.5	reading	A two-handed symmetrical gesture. Both hands are held in front of the chest, palms facing each other as if holding a book. The hands then move horizontally apart, mimicking the action of opening the book.	This gesture mimes the action of opening a book, directly representing the concept of reading.
+01_beat_align	32.437	68.843	36.406	0.1			
+06_iconic_m	68.843	70.619	1.776	0.6	reminds	The right hand, with the index finger extended, moves up and taps the right temple.	This gesture points to the head, the location of the brain, to signify the act of thinking, remembering, or having a thought.
+01_beat_align	70.619	74.202	3.583	0.1			
+06_iconic_m	74.202	75.244	1.042	0.6	crash	The right hand, held in a loose fist or claw shape with the palm facing down, starts near the right side of the head and executes a sharp, downward chopping motion across the body, ending at the center of the chest. The left hand remains stationary at the side.	The gesture visually represents a sudden, forceful impact or collision, mimicking the action of something crashing or breaking.
+01_beat_align	75.244	82.459	7.215	0.1			
+06_iconic_m	82.459	83.459	1.0	0.6	go	The right hand, with the index finger extended, starts near the right shoulder and moves forward and slightly down in a pointing motion. The left hand remains relatively still by the side.	To indicate a direction or destination, signifying movement towards a specific place.
+01_beat_align	83.459	85.0	1.541	0.1			

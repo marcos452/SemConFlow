@@ -1,0 +1,6 @@
+01_beat_align	0	16.406	16.406	0.1			
+10_metaphoric_h	16.406	17.406	1.0	1.0	nervous	Both hands are brought together and clasped in front of the lower chest. The fingers are interlaced and perform a small, repetitive wringing or rubbing motion, twisting back and forth.	This gesture of wringing the hands is a common non-verbal sign of anxiety, worry, or nervousness.
+01_beat_align	17.406	30.598	13.192	0.1			
+01_beat_align	32.035	35.369	3.334	0.1			
+10_metaphoric_h	35.369	36.889	1.52	1.0	never	Both hands, with palms facing down, make a short, sharp downward and slightly outward pushing motion from waist level.	This gesture reinforces the negation expressed by the word 'never', acting as a dismissal or rejection of a concept or possibility.
+01_beat_align	36.889	39	2.111	0.1			

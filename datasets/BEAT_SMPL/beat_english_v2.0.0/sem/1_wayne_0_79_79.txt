@@ -1,0 +1,4 @@
+01_beat_align	0	13.112	13.112	0.1			
+07_iconic_h	13.112	13.952	0.84	0.7	above	The right hand is raised to head level with the index finger extended and pointing straight up, while the left hand rests near the waist. The right hand then moves slightly higher, reinforcing the upward direction.	To indicate a location that is physically above the speaker, such as on a higher floor.
+01_beat_align	13.952	47.049	33.097	0.1			
+01_beat_align	47.994	52.0	4.006	0.1			

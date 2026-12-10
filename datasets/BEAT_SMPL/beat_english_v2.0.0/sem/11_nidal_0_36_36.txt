@@ -1,0 +1,3 @@
+01_beat_align	0	62.869	62.869	0.1			
+06_iconic_m	62.869	63.389	0.52	0.6	show	The right hand is held up at chest level to the right of the body, with the palm facing forward and fingers slightly curled. It then makes a small pushing or presenting motion forward and slightly down, while the left hand remains on the hip.	To present or display something for others to see.
+01_beat_align	63.389	67.0	3.611	0.1			

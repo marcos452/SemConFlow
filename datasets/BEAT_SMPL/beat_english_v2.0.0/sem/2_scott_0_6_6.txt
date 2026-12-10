@@ -1,0 +1,14 @@
+01_beat_align	0	10.306	10.306	0.1			
+07_iconic_h	10.306	11.514	1.208	0.7	leave	The right hand, which is initially holding the left upper arm, moves away from the body in an outward and slightly downward arc to the right. The hand is in a relaxed, slightly open shape with the palm facing generally downwards.	The outward movement away from the body physically represents the act of departure or moving out of a space, reinforcing the concept of leaving.
+01_beat_align	11.514	11.66	0.146	0.1			
+01_beat_align	12.994	14.869	1.875	0.1			
+02_deictic_l	14.869	16.723	1.854	0.2	abroad	A symmetric, two-handed gesture where the hands, starting from a crossed position in front of the lower chest, sweep outwards and slightly downwards away from the body. The palms are oriented downwards.	The gesture uses the space away from the body to represent a distant or foreign location, reinforcing the concept of being 'abroad' or away from one's home country.
+01_beat_align	16.723	21.22	4.497	0.1				
+01_beat_align	22.056	26.91	4.854	0.1			
+05_iconic_l	26.91	27.91	1.0	0.5	homes	Both hands, with fingers together and palms facing each other, start in front of the chest, touching at the fingertips to form a peak. They then move downwards and outwards, tracing the shape of a house roof.	The gesture visually represents the shape of a house, specifically its roof, to illustrate the concept of 'homes'.
+01_beat_align	27.91	28.264	0.354	0.1			
+08_metaphoric_l	28.264	29.514	1.25	0.8	happy	Both hands, held in a relaxed, slightly clawed shape with palms facing inwards, start near the hips and move upwards and slightly outwards in a quick, small motion.	This gesture conveys a sense of lightheartedness, excitement, or pleasant surprise, reinforcing the positive emotion of being happy.
+01_beat_align	29.514	43.535	14.021	0.1			
+01_beat_align	46.035	55.619	9.584	0.1			
+01_beat_align	57.369	80.639	23.27	0.1			
+01_beat_align	82.036	83.0	0.964	0.1			

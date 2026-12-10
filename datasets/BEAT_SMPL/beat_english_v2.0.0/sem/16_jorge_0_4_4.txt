@@ -1,0 +1,13 @@
+01_beat_align	0	3.515	3.515	0.1			
+08_metaphoric_l	3.515	4.723	1.208	0.8	romantic	A one-handed gesture is performed with the right hand. Starting from a position near the right hip with the palm facing inwards and fingers slightly curled, the hand moves in a small, gentle upward and forward flicking motion into the neutral space in front of the torso. The left hand remains inactive at the side.	This gesture serves to add emphasis to the word, highlighting it as an important part of the utterance.
+01_beat_align	4.723	19.119	14.396	0.1			
+05_iconic_l	19.119	20.369	1.25	0.5	watching	A right-handed gesture where the hand, in a relaxed, slightly cupped shape with the palm facing inward, is raised from the side of the body to the level of the eyes, as if to represent the act of looking.	The gesture visually represents the act of seeing or observing, drawing attention to the eyes to emphasize the concept of 'watching'.
+01_beat_align	20.369	22.471	2.102	0.1			
+05_iconic_l	22.471	23.471	1.0	0.5	teaches	Both hands, in a flattened 'O' or 'C' shape, start at the sides of the forehead with palms facing each other. They then move forward and slightly downward in a symmetric motion.	This is the American Sign Language (ASL) sign for 'teach,' which represents taking knowledge from one's head and giving it to others. It signifies the act of instructing or imparting information.
+01_beat_align	23.471	30.742	7.271	0.1			
+02_deictic_l	30.742	31.742	1.0	0.2	another	A right-handed gesture. Starting with both hands clasped in front of the waist, the right hand moves in a smooth arc out to the right side of the body. The hand is in a relaxed, slightly open shape with the palm oriented inwards.	The gesture spatially represents the concept of an additional or different item, separating it from what was previously mentioned.
+01_beat_align	31.742	41.223	9.481	0.1			
+08_metaphoric_l	41.223	42.839	1.616	0.8	simple	The right hand is raised to shoulder height with an open palm facing forward. The hand then moves from side to side in a waving motion.	The gesture is a conventional wave, used as a common and easily understood example to illustrate the concept of simplicity.
+01_beat_align	42.839	49.705	6.866	0.1			
+05_iconic_l	49.705	51.098	1.393	0.5	crush	Both hands, held in front of the chest with palms facing each other, move inwards and simultaneously close into fists, as if crushing an object between them.	To physically compress or squeeze something with force, causing it to break or be destroyed.
+01_beat_align	51.098	56.0	4.902	0.1			

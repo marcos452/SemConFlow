@@ -1,0 +1,28 @@
+01_beat_align	0	4.919	4.919	0.1			
+04_deictic_h	4.919	5.919	1.0	0.4	me	Both hands, with open palms facing inward, move symmetrically from the sides of the chest to tap the center of the chest.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	5.919	6.03	0.111	0.1			
+04_deictic_h	6.03	7.03	1.0	0.4	high	The left hand is raised above shoulder level, to the left of the head. The hand shape is open with fingers extended and the palm is oriented forward. The arm and hand are held in a static raised position.	This gesture is a conventional sign for greeting, synonymous with saying 'hi' or 'hello'.
+01_beat_align	7.03	8.398	1.368	0.1			
+07_iconic_h	8.398	9.398	1.0	0.7	first	The right hand is raised to head height, with the index finger extended upwards and the other fingers curled into a fist. The palm faces inwards towards the body.	To represent the number one or the first item in a sequence.
+01_beat_align	9.398	10.503	1.105	0.1			
+04_deictic_h	10.503	11.503	1.0	0.4	me	Both hands, with palms facing inwards towards the body, are held in front of the lower chest and make a short, symmetrical movement inwards, indicating the self.	The gesture indicates the speaker, referring to 'me' or 'myself'.
+01_beat_align	11.503	13.287	1.784	0.1			
+09_metaphoric_m	13.287	14.287	1.0	0.9	result	A symmetrical bimanual gesture. Both hands, with fingers slightly cupped and palms facing each other, start in front of the chest. They then move outwards and slightly downwards, away from the body, as if presenting or revealing something.	This gesture metaphorically presents an outcome or a final product, as if laying it out for inspection.
+01_beat_align	14.287	16.78	2.493	0.1			
+06_iconic_m	16.78	17.78	1.0	0.6	money	The right hand is raised to chest level with the palm facing inwards. The thumb repeatedly rubs against the tips of the index and middle fingers in a back-and-forth motion, while the left hand remains resting at the side.	This gesture is a conventional sign for money, mimicking the action of rubbing coins or bills between the fingers.
+01_beat_align	17.78	17.928	0.148	0.1			
+06_iconic_m	17.928	18.928	1.0	0.6	reputation	A right-handed gesture where the hand, with a relaxed and slightly cupped shape and palm facing up, moves in a smooth upward arc from the right hip to the right side of the chest, as if lifting or presenting something.	This gesture metaphorically represents the concept of 'reputation' as something that is built up, established, or held. The lifting motion suggests construction or elevation.
+01_beat_align	18.928	19.976	1.048	0.1			
+04_deictic_h	19.976	20.976	1.0	0.4	my	The right hand, with an open palm facing the body, moves inwards to touch the center of the chest.	This gesture indicates self-reference or possession, pointing to the speaker to mean 'me' or 'my'.
+01_beat_align	20.976	27.79	6.814	0.1			
+06_iconic_m	27.79	28.79	1.0	0.6	secondly	The speaker raises their right hand to shoulder height, forming a 'two' sign with the index and middle fingers extended and pointing upwards. The palm faces forward. The hand is held in this position with a slight forward movement. The left hand remains relaxed at the side.	The gesture visually represents the number two, reinforcing the verbal cue 'secondly' and indicating the second point in a list or sequence.
+01_beat_align	28.79	31.317	2.527	0.1			
+09_metaphoric_m	31.317	32.993	1.676	0.9	boost	Both hands, held with palms facing upwards and fingers slightly curled, start near the upper abdomen and move upwards and slightly outwards in a quick, symmetrical lifting motion.	The gesture visually represents the act of lifting or raising something, metaphorically signifying an increase or improvement, which aligns with the meaning of 'boost'.
+01_beat_align	32.993	34.285	1.292	0.1			
+01_beat_align	36.202	36.459	0.257	0.1			
+09_metaphoric_m	36.459	37.459	1.0	0.9	passion	Both hands, with fingers together and palms facing the body, are brought up in a symmetrical arc from the sides to rest over the center of the chest.	This gesture places the hands over the heart, metaphorically linking the abstract concept of passion to the physical seat of emotion, signifying a deep, personal, and heartfelt feeling.
+01_beat_align	37.459	41.227	3.768	0.1			
+06_iconic_m	41.227	42.227	1.0	0.6	money	The right hand is held in front of the body at waist level, with the palm facing up. The thumb repeatedly rubs back and forth against the tips of the index and middle fingers. The left hand remains stationary at the side.	This is a conventional gesture indicating the concept of 'money', mimicking the action of rubbing coins or bills together.
+01_beat_align	42.227	42.772	0.545	0.1			
+10_metaphoric_h	42.772	43.772	1.0	1.0	not	The right hand is raised to head height on the right side of the body, with the index finger extended upwards and the palm facing inwards. The hand then performs a quick side-to-side wagging motion. The left hand remains stationary at the side.	This is a conventional gesture of negation or disagreement, visually reinforcing the spoken word "not."
+01_beat_align	43.772	47.317	3.545	0.1			

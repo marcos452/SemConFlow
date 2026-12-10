@@ -1,0 +1,9 @@
+01_beat_align	0	2.327	2.327	0.1			
+09_metaphoric_m	2.327	3.223	0.896	0.9	angry	With both hands held at the sides near the hips, palms facing inwards, the hands quickly and tensely clench into fists.	This gesture of clenching fists is a common physical manifestation of anger, frustration, or readiness for a confrontation. It embodies the internal tension associated with the emotion.
+01_beat_align	3.223	3.994	0.771	0.1			
+01_beat_align	4.825	16.089	11.264	0.1			
+01_beat_align	17.264	26.512	9.248	0.1			
+09_metaphoric_m	26.512	27.512	1.0	0.9	However	Both hands, with palms facing forward, move symmetrically outwards and slightly upwards from a starting position near the hips.	This gesture is used to introduce a contrasting point or to set aside a previous idea, creating a metaphorical space for a new or opposing thought.
+01_beat_align	27.512	40.494	12.982	0.1			
+09_metaphoric_m	40.494	41.327	0.833	0.9	happened	Both hands, with open palms facing upwards, move symmetrically outwards and slightly downwards from the upper chest, as if presenting an event that has unfolded.	The gesture visually represents an event that has occurred or is unfolding, often used to introduce or describe a situation.
+01_beat_align	41.327	46	4.673	0.1			

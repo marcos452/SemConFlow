@@ -1,0 +1,5 @@
+01_beat_align	0	14.903	14.903	0.1			
+01_beat_align	15.903	22.239	6.336	0.1			
+07_iconic_h	22.239	23.239	1.0	0.7	mobile	The right hand is raised to the side of the head, near the ear. The hand is shaped as if holding a phone, with the thumb extended upwards towards the ear and the fingers curled towards the palm, mimicking the classic 'call me' or 'phone' gesture. The palm faces the head. The left hand remains down at the side.	The gesture represents a mobile phone or the act of making a phone call.
+01_beat_align	23.239	35.387	12.148	0.1			
+01_beat_align	36.494	60.0	23.506	0.1			

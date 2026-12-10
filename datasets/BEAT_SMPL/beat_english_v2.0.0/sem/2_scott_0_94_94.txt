@@ -1,0 +1,8 @@
+01_beat_align	0	9.223	9.223	0.1			
+01_beat_align	10.119	10.535	0.416	0.1			
+06_iconic_m	10.535	11.952	1.417	0.6	pulling	Both hands are raised above the head with the fingers spread and slightly curled. They then move downwards and slightly outwards in a symmetrical motion, as if grabbing and pulling one's own hair.	This gesture literally pantomimes the action of pulling one's hair out, which is a common expression of extreme frustration, stress, or exasperation.
+01_beat_align	11.952	13.426	1.474	0.1			
+01_beat_align	14.426	29.993	15.567	0.1			
+01_beat_align	30.931	31.122	0.191	0.1			
+07_iconic_h	31.122	32.744	1.622	0.7	explode	A two-handed symmetric gesture. Both hands start close together in front of the upper chest, with fingers loosely curled. They then thrust outwards and upwards simultaneously, opening up with fingers spread to depict a sudden expansion from a central point.	The gesture visually represents the action of an explosion, illustrating a sudden and forceful outward expansion from a central point.
+01_beat_align	32.744	39.0	6.256	0.1			

@@ -1,0 +1,36 @@
+01_beat_align	0	3.952	3.952	0.1			
+04_deictic_h	3.952	4.869	0.917	0.4	my house	A two-handed symmetrical gesture. Both hands, with fingers extended and together, start apart at shoulder level. They move upwards and inwards to meet at a peak above the head, tracing the shape of a roof. They then move straight down, parallel to each other with palms facing inwards, outlining the walls of a house.	The gesture visually depicts the shape of a house, with a gabled roof and walls, to represent the concept of 'house'.
+01_beat_align	4.869	5.994	1.125	0.1			
+07_iconic_h	5.994	7.954	1.96	0.7	my room	Using both hands symmetrically, the speaker outlines the shape of a house. The hands, with fingers spread and palms facing each other, start close together in front of the upper chest, then move outwards and downwards to trace a gabled roof, and finally move straight down to indicate the walls.	This gesture iconically represents a house by tracing its archetypal shape (roof and walls).
+04_deictic_h	3.056	3.889	0.833	0.4	biggest	The right hand, positioned at chest level, quickly opens from a loosely closed fist into a wide, claw-like shape with fingers spread apart. The palm faces inwards towards the body. The left hand remains relatively still at the side.	This gesture visually represents the concept of largeness or great size, illustrating the meaning of the word 'biggest'.
+01_beat_align	7.954	12.306	4.352	0.1			
+04_deictic_h	12.306	13.494	1.188	0.4	I	The right hand, with the index finger extended and other fingers curled, moves up and towards the center of the chest to point at the speaker's own body.	To refer to oneself, the speaker.
+01_beat_align	13.494	15.514	2.02	0.1			
+04_deictic_h	15.514	16.619	1.105	0.4	there	The right hand, with a relaxed and slightly open shape and palm facing upwards, moves forward and slightly to the right in a short, definite pointing motion. The left hand remains relatively still in front of the chest.	The gesture indicates a specific location or conceptual space being referred to, pointing away from the speaker.
+01_beat_align	16.619	22.035	5.416	0.1			
+07_iconic_h	22.035	23.619	1.584	0.7	big	A symmetric two-handed gesture where both hands, shaped like a 'C' or a claw with palms facing each other, start close together in front of the chest and then move horizontally outwards and apart.	This gesture visually represents the concept of largeness or great size, outlining the dimensions of a large object.
+01_beat_align	23.619	29.244	5.625	0.1			
+04_deictic_h	29.244	30.244	1.0	0.4	my	The right hand, with a flat or slightly cupped shape and the palm facing the body, moves inward to touch the center of the chest. The left hand remains relatively still at the side.	This gesture indicates self-reference or possession, pointing to the speaker as the owner or subject.
+07_iconic_h	30.264	31.619	1.355	0.7	put	The right hand, starting in a loose fist near the chest, moves forward and slightly downward in a short arc with the palm facing down, mimicking the action of placing an object on a surface. The left hand remains relatively still.	To place or set an object down on a surface.
+01_beat_align	30.244	32.577	2.333	0.1			
+04_deictic_h	32.577	33.91	1.333	0.4	there	The right hand, with the index finger extended and the other fingers curled, moves forward and slightly to the right in a pointing motion. The palm is oriented downwards. The left hand remains relatively still by the side.	This gesture is used to indicate a specific location or to draw attention to something in that direction.
+04_deictic_h	33.952	35.014	1.062	0.4	on	The right hand, with a flat palm facing downwards, moves forward and performs a single, sharp downward patting motion in front of the body. The left hand remains relatively still at the side.	This gesture iconically represents the action of placing an object onto a surface, directly illustrating the meaning of the word 'on'.
+01_beat_align	33.91	36.681	2.771	0.1			
+04_deictic_h	36.681	37.327	0.646	0.4	my	Both hands, with palms facing inwards towards the body, move simultaneously to touch the upper chest.	This gesture indicates self-reference or possession, pointing to the speaker to emphasize that they are the subject or owner.
+01_beat_align	37.327	37.681	0.354	0.1			
+07_iconic_h	37.681	39.32	1.639	0.7	big	Both hands, with fingers spread and palms facing each other, start in front of the chest and move outwards and slightly upwards in a symmetrical arc, as if to delineate a large, round object.	The gesture illustrates the large size of the object being described.
+01_beat_align	39.32	41.244	1.924	0.1			
+01_beat_align	42.744	43.827	1.083	0.1			
+07_iconic_h	43.827	46.449	2.622	0.7	cuddle	Both hands, with fingers slightly curled and palms facing inward, are brought together in front of the upper chest. They move symmetrically, crossing over each other at the wrists in a self-hugging motion.	The gesture visually represents the act of hugging or cuddling, either oneself or an imaginary object, to convey affection or comfort.
+01_beat_align	46.449	48.869	2.42	0.1			
+04_deictic_h	48.869	50.202	1.333	0.4	other	The right hand, with the index finger extended and palm facing down, sweeps horizontally from the center of the body out to the right side.	This gesture indicates something different, separate, or located elsewhere, physically displacing the concept of "other" to a different space.
+01_beat_align	50.202	58.452	8.25	0.1			
+01_beat_align	60.619	61.389	0.77	0.1			
+06_iconic_m	61.389	63.077	1.688	0.6	pictures	The speaker uses both hands, which are open with palms facing forward. They move their hands from near their chest forward and slightly upward, as if placing items onto a wall in front of them.	The gesture illustrates the action of putting up pictures on a surface, such as a wall.
+01_beat_align	63.077	65.056	1.979	0.1			
+06_iconic_m	65.056	66.369	1.313	0.6	keep	Both hands, in a claw-like or cupped shape with palms facing up, move symmetrically from a position in front of the body inwards towards the chest, as if gathering and holding something.	The gesture visually represents the act of holding, possessing, or retaining something close to oneself.
+01_beat_align	66.369	66.514	0.145	0.1			
+04_deictic_h	66.514	68.139	1.625	0.4	on the floor	Both hands, with palms facing down, move downwards and slightly outwards from in front of the torso, as if indicating a flat surface below.	The gesture indicates a low, flat surface, representing the location of 'the floor'.
+01_beat_align	68.139	72.494	4.355	0.1			
+01_beat_align	74.264	76.889	2.625	0.1			
+01_beat_align	78.389	80.0	1.611	0.1			

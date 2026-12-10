@@ -1,0 +1,30 @@
+01_beat_align	0	1.965	1.965	0.1			
+09_metaphoric_m	1.965	2.965	1.0	0.9	skill	A symmetrical two-handed gesture. With open hands and palms facing forward and slightly up, both hands move forward and slightly upward from a starting position near the waist.	The gesture emphasizes the feeling of desire or wanting something, as if reaching out to receive or take it.
+01_beat_align	2.965	4.723	1.758	0.1			
+07_iconic_h	4.723	6.162	1.439	0.7	cooking	A two-handed gesture performed in front of the torso. The hands, with fingers loosely curled as if one is holding a bowl and the other a utensil, move together in a coordinated circular motion to mimic the action of stirring.	The gesture pantomimes the act of stirring ingredients in a pot or bowl, representing the general concept of cooking.
+01_beat_align	6.162	7.387	1.225	0.1			
+01_beat_align	9.223	9.458	0.235	0.1			
+07_iconic_h	9.458	10.458	1.0	0.7	First	The right hand is raised to chest level with the index finger extended upwards and the palm facing forward, while the other fingers are curled. The left hand remains down by the side.	The gesture represents the number one or the concept of 'first', used for enumeration or to introduce the initial point in a list.
+01_beat_align	10.458	11.718	1.26	0.1			
+06_iconic_m	11.718	12.718	1.0	0.6	abroad	A two-handed symmetrical gesture where both hands, starting near the hips, sweep outwards and slightly upwards in a broad, expansive arc away from the body.	The gesture visually represents a large, distant area or the act of traveling far away, effectively illustrating the concept of being in another country or overseas.
+01_beat_align	12.718	13.584	0.866	0.1			
+09_metaphoric_m	13.584	14.584	1.0	0.9	necessary	Both hands, with fingers slightly curled and palms facing down, start at waist level and perform a short, sharp downward flick from the wrists.	The gesture emphasizes the word, indicating that something is essential or required.
+01_beat_align	14.584	17.094	2.51	0.1			
+04_deictic_h	17.094	18.094	1.0	0.4	you	The right hand, with the index finger extended in a pointing gesture, moves forward from the body to point towards the listener.	To indicate or single out the person being addressed.
+01_beat_align	18.094	19.971	1.877	0.1			
+09_metaphoric_m	19.971	20.971	1.0	0.9	costly	The right hand is raised to the right side of the chest with the palm facing up. The thumb repeatedly rubs back and forth against the tips of the index and middle fingers. The left hand remains relatively still at the side.	This gesture conventionally represents money, indicating that something is expensive or has a high cost.
+04_deictic_h	20.397	21.397	1.0	0.4	me	The right hand, with the index finger extended and other fingers curled, moves from a position slightly to the right of the torso to tap the center of the chest. The palm is oriented towards the body.	This is a self-referential gesture, indicating the speaker themselves.
+01_beat_align	20.971	21.776	0.805	0.1			
+06_iconic_m	21.776	22.776	1.0	0.6	out	A two-handed symmetrical gesture where both hands, with palms facing upwards, start close together in front of the chest and move outwards and slightly upwards, away from the center of the body.	The gesture visually represents the concept of something being presented, distributed, or moved from a central point to an external space, reinforcing the idea of 'out'.
+01_beat_align	22.776	23.437	0.661	0.1			
+07_iconic_h	23.437	24.577	1.14	0.7	cooking	A two-handed, symmetric gesture is performed in front of the lower torso. Both hands are open with palms facing upwards. They move in small, alternating circular motions, as if stirring something in a bowl or pot.	This gesture mimes the action of stirring ingredients, directly representing the act of cooking.
+01_beat_align	24.577	25.369	0.792	0.1			
+06_iconic_m	25.369	26.369	1.0	0.6	money	The right hand is raised to shoulder level, with the palm facing inwards. The thumb repeatedly rubs back and forth against the tips of the index and middle fingers.	This is a conventional gesture for 'money', mimicking the action of rubbing coins or bills between the fingers.
+01_beat_align	26.369	29.059	2.69	0.1			
+04_deictic_h	29.059	30.059	1.0	0.4	I	A right-handed gesture where the hand, likely with the index finger extended, moves from a resting position at the side up to the center of the chest, pointing towards the speaker's own body.	This is a self-referential gesture, used to indicate the speaker themselves, meaning 'I' or 'me'.
+01_beat_align	30.059	32.071	2.012	0.1			
+06_iconic_m	32.071	33.071	1.0	0.6	friends	Both hands, with fingers slightly spread and curled, are held in front of the chest with palms facing each other. They move towards each other and interlock or clasp together.	The gesture visually represents the concept of connection, unity, or a bond, which is central to the idea of friendship.
+01_beat_align	33.071	35.448	2.377	0.1			
+06_iconic_m	35.448	36.535	1.087	0.6	share	Both hands, with palms facing up, start together in front of the chest and then move symmetrically outwards and slightly downwards to the sides of the body.	The gesture visually represents the act of distributing or offering something to others, reinforcing the concept of sharing.
+01_beat_align	36.535	45.697	9.162	0.1			
+01_beat_align	46.697	50.375	3.678	0.1			

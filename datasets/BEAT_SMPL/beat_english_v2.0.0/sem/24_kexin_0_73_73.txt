@@ -1,0 +1,9 @@
+01_beat_align	0	11.308	11.308	0.1			
+03_deictic_m	11.308	12.308	1.0	0.3	me	The right hand, with the palm facing inward towards the body, moves from a position slightly to the right and in front of the torso to tap the center of the chest. The left hand remains relatively still at the side.	This gesture is used to refer to oneself, indicating the speaker.
+03_deictic_m	12.344	13.344	1.0	0.3	Road	Both hands, held with palms facing each other and fingers extended, start close together in front of the chest and then move horizontally apart, tracing two parallel lines.	To represent the parallel sides of a road or path.
+01_beat_align	12.308	27.75	15.442	0.1			
+08_metaphoric_l	27.75	28.889	1.139	0.8	terrible	The right hand, held in a loose, claw-like shape with the palm facing down, starts near the right shoulder and performs a quick, sharp downward flick away from the body. The left hand remains relatively still near the chest.	This gesture emphasizes the negative quality of the subject, conveying a strong sense of disapproval, disgust, or dismissal, as if physically casting something bad away.
+01_beat_align	28.889	44.123	15.234	0.1					
+01_beat_align	45.327	48.919	3.592	0.1					
+01_beat_align	49.919	50.806	0.887	0.1					
+01_beat_align	51.639	55.0	3.361	0.1			

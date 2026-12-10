@@ -1,0 +1,12 @@
+01_beat_align	0	27.994	27.994	0.1			
+09_metaphoric_m	27.994	28.785	0.791	0.9	simply	A bimanual, symmetrical gesture where both open hands, with palms facing up, move outwards and slightly downwards from the center of the torso.	To indicate that something is straightforward, easy, or obvious, as if presenting a simple fact or idea.
+01_beat_align	28.785	30.702	1.917	0.1			
+09_metaphoric_m	30.702	31.452	0.75	0.9	but	Both hands, with fingers spread and palms facing each other, start close together in front of the chest and then quickly move outwards and slightly downwards, away from each other in a symmetric motion.	The gesture signifies contrast, dismissal, or setting aside a previous point to introduce a new, opposing one. It visually 'pushes away' the prior idea.
+01_beat_align	31.452	48.418	16.966	0.1			
+03_deictic_m	48.418	49.418	1.0	0.3	left	A one-handed gesture performed with the left hand. The left hand, in what appears to be a pointing or relaxed open shape, moves from the side of the body outwards to the left, indicating a direction.	To indicate the direction or location 'left'.
+01_beat_align	49.418	51.056	1.638	0.1			
+03_deictic_m	51.056	51.931	0.875	0.3	right	The speaker makes a gesture with their right hand, forming a pointing shape with the index finger extended. The hand, with the palm facing inwards, starts near the right shoulder and moves slightly upwards and to the right.	To indicate a direction or location to the right.
+01_beat_align	51.931	55.803	3.872	0.1			
+03_deictic_m	55.803	56.827	1.024	0.3	left	The left hand, with a relaxed or slightly open shape, moves horizontally from a position near the left hip outwards to the left side.	To indicate the direction 'left'.
+01_beat_align	56.827	71.994	15.167	0.1			
+01_beat_align	72.723	80.0	7.277	0.1			

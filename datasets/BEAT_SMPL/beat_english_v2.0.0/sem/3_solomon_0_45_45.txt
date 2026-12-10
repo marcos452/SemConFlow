@@ -1,0 +1,28 @@
+01_beat_align	0	1.66	1.66	0.1			
+04_deictic_h	1.66	3.66	2.0	0.4	my	The right hand, with the palm facing inward, moves from a position near the right shoulder to tap the upper chest. The left hand remains resting on the hip.	This gesture points to the speaker, indicating self-reference or possession, emphasizing that the statement is about their personal experience or property.
+01_beat_align	3.66	4.056	0.396	0.1			
+05_iconic_l	4.056	5.202	1.146	0.5	enjoy	With both hands moving symmetrically, the figure starts with open, upward-facing palms near the center of the chest. The hands then move smoothly outwards and slightly upwards in an arc, ending wider than the shoulders.	The gesture visually represents the expansive and positive feeling of enjoyment, as if embracing or presenting the experience.
+01_beat_align	5.202	5.308	0.106	0.1			
+07_iconic_h	5.308	7.077	1.769	0.7	listening	A two-handed symmetrical gesture where both hands, in a cupped shape with palms facing inwards, are raised to the sides of the head near the ears.	The gesture iconically represents the act of listening or trying to hear something more clearly by cupping the hands around the ears.
+01_beat_align	7.077	7.806	0.729	0.1			
+04_deictic_h	7.806	8.744	0.938	0.4	museums	Both hands, with palms facing each other and fingers pointing upwards, start close together in front of the chest. They then move outwards and slightly downwards in a symmetric motion, as if outlining the shape of a large building.	The gesture outlines the shape of a building, representing the physical structure of a museum.
+01_beat_align	8.744	9.389	0.645	0.1			
+06_iconic_m	9.389	10.829	1.44	0.6	watching	A two-handed symmetrical gesture where both hands, in an 'L' shape with index finger and thumb extended, are held near the eyes with palms down. They then move forward in a short, sharp motion, pointing away from the body.	The gesture iconically represents the act of looking or watching, with the hands tracing the line of sight from the eyes to the object being viewed (in this case, the TV).
+01_beat_align	10.829	11.306	0.477	0.1			
+07_iconic_h	11.306	12.514	1.208	0.7	music	Both hands are raised symmetrically to the sides of the head, with palms facing inwards and fingers slightly spread. The hands perform a small, rhythmic up-and-down or waving motion.	This gesture mimics the act of conducting an orchestra or being immersed in and feeling the rhythm of music, thereby representing the concept of 'music'.
+01_beat_align	12.514	12.764	0.25	0.1			
+07_iconic_h	12.764	13.556	0.792	0.7	cooking	A two-handed gesture is performed in front of the chest. The non-dominant left hand is held stationary in a C-shape with the palm facing inwards, as if holding a bowl. The dominant right hand, shaped as if gripping a utensil, makes a repeated circular stirring motion within the space created by the left hand.	This gesture pantomimes the action of stirring something in a bowl or pot, directly representing the process of cooking.
+01_beat_align	13.556	13.66	0.104	0.1			
+01_beat_align	14.639	15.535	0.896	0.1			
+04_deictic_h	15.535	16.244	0.709	0.4	me	Both hands, with fingers together and pointing upwards, move symmetrically inwards to touch or point at the center of the chest. The palms are oriented towards the body.	The gesture indicates the speaker, referring to 'oneself'.
+07_iconic_h	16.028	17.028	1.0	0.7	relax	With both hands starting near the upper chest, palms facing inwards, the figure pushes downwards and outwards in a symmetric motion, ending with the hands at waist level away from the body.	This gesture visually represents the act of calming down or releasing tension, as if physically pushing stress away from the body.
+01_beat_align	16.244	20.16	3.916	0.1			
+07_iconic_h	20.16	21.058	0.898	0.7	listening	Both hands are raised simultaneously to the sides of the head, near the ears. The hands are cupped with the palms facing forward and slightly inward, as if to catch sound.	The gesture visually represents the act of listening intently or trying to hear something more clearly, reinforcing the spoken word.
+01_beat_align	21.058	22.327	1.269	0.1			
+03_deictic_m	22.327	23.202	0.875	0.3	museums	Both hands, with palms facing inwards, start together in front of the chest and move symmetrically outwards and downwards in an arc, as if outlining the shape of a large building.	To represent the physical structure or building of a museum.
+01_beat_align	23.202	24.785	1.583	0.1			
+09_metaphoric_m	24.785	25.764	0.979	0.9	unique	The right hand, held in front of the right side of the chest with the index finger extended upwards and the palm facing left, makes a short, sharp upward flick. The left hand remains relatively still in a neutral position.	This gesture uses a single raised finger to represent the concept of singularity or 'one of a kind', emphasizing the word's meaning.
+01_beat_align	25.764	26.202	0.438	0.1			
+04_deictic_h	26.202	27.16	0.958	0.4	Japan	Using both hands symmetrically, the speaker holds their hands in front of their lower torso with palms facing each other and fingers slightly curved. They then move their hands apart and slightly upwards, tracing a curved, arc-like shape in the air.	This gesture iconically represents the curved shape of the Japanese archipelago on a map.
+01_beat_align	27.16	27.389	0.229	0.1			
+01_beat_align	29.244	45.0	15.756	0.1			

@@ -1,0 +1,12 @@
+01_beat_align	0	3.285	3.285	0.1			
+01_beat_align	5.023	7.702	2.679	0.1			
+10_metaphoric_h	7.702	9.098	1.396	1.0	happy	Both hands are held up symmetrically at chest level, out to the sides with elbows bent. The hands form a 'finger gun' shape, with the index fingers and thumbs extended and other fingers curled. The index fingers point outwards and slightly upwards, away from the body.	This gesture, often used playfully, serves as an emphatic expression of positive emotion, confidence, or agreement. In this context, it visually reinforces the feeling of being happy or pleased.
+01_beat_align	9.098	26.764	17.666	0.1			
+10_metaphoric_h	26.764	29.056	2.292	1.0	super	Both hands, with fingers spread and palms facing upwards, move simultaneously and symmetrically upwards and outwards from the lower chest to shoulder height in an expansive, energetic motion.	The gesture serves as an intensifier, emphasizing the high degree of the feeling being described (in this case, happiness). The expansive, upward motion conveys a sense of abundance, excitement, and positivity.
+01_beat_align	29.056	30.16	1.104	0.1			
+06_iconic_m	30.16	31.16	1.0	0.6	home	Both hands, with fingers together and pointing upwards, start apart at chest level and move inwards to meet at the fingertips, forming a shape resembling the roof of a house.	The gesture visually represents a house, directly illustrating the concept of 'home'.
+01_beat_align	31.16	42.389	11.229	0.1			
+10_metaphoric_h	42.389	44.035	1.646	1.0	happy	The speaker raises both hands symmetrically to shoulder height, positioned to the sides of the body. The hands are in a pointing gesture, with the index fingers extended upwards and palms facing forward. The hands then perform a slight, rhythmic up-and-down shaking motion.	This gesture emphasizes a feeling of excitement, celebration, or strong positive emotion, reinforcing the spoken word 'happy'. The upward-pointing fingers and energetic movement convey high spirits and enthusiasm.
+01_beat_align	44.035	45.119	1.084	0.1			
+09_metaphoric_m	45.119	46.494	1.375	0.9	surprise	A two-handed, symmetrical gesture where both hands are raised to shoulder height and held statically. The index finger of each hand points upwards with the thumb extended, while the other fingers are curled. The palms face forward.	This gesture is used for emphasis, highlighting the word being spoken.
+01_beat_align	46.494	47.0	0.506	0.1			

@@ -1,0 +1,19 @@
+01_beat_align	0	2.41	2.41	0.1			
+03_deictic_m	2.41	3.431	1.021	0.3	I	The right hand, with the thumb pointing up and resting on the curled fingers, moves to tap the right side of the chest.	The gesture indicates the speaker themselves, reinforcing the pronoun 'I'.
+01_beat_align	3.431	4.119	0.688	0.1			
+09_metaphoric_m	4.119	5.556	1.437	0.9	But	Both hands, with open palms and spread fingers facing forward, push forward and slightly outward from the chest in a quick, sharp motion.	The gesture acts as a negation or a way to 'push away' the previous statement, emphasizing the contrast introduced by the word 'but'. It signals a shift in the argument or a counterpoint.
+01_beat_align	5.556	6.181	0.625	0.1			
+08_metaphoric_l	6.181	8.16	1.979	0.8	then	The right hand, with the index finger extended and the other fingers curled, is held in front of the chest, palm facing left. It performs a short, quick pointing motion forward and slightly to the left, then retracts. The left hand is held stationary near the chest.	This gesture acts as an abstract pointer, emphasizing a transition or the next point in a sequence or argument. It signals 'in that case' or 'the next step is...'
+01_beat_align	8.16	16.744	8.584	0.1			
+03_deictic_m	16.744	17.66	0.916	0.3	upper	The right hand, with the index finger extended and pointing upwards, moves from the chest level directly upwards to a position above the head. The left hand remains stationary at the side.	This gesture indicates a higher location or the direction 'up', directly illustrating the meaning of the word.
+01_beat_align	17.66	19.056	1.396	0.1			
+05_iconic_l	19.056	20.988	1.932	0.5	give	Both hands, with palms facing up, move forward and slightly outward from the lower chest area in a presenting or offering motion.	The gesture visually represents the act of offering or presenting something (in this case, examples) to the audience.
+01_beat_align	20.988	29.702	8.714	0.1			
+07_iconic_h	29.702	31.702	2.0	0.7	bigger	Both hands, with slightly curled fingers and palms facing each other, start near the chest and move outwards and slightly downwards, away from the body in a symmetric motion.	To illustrate the concept of largeness or size.
+01_beat_align	31.702	33.62	1.918	0.1			
+06_iconic_m	33.62	34.62	1.0	0.6	stop	The right hand is raised with the palm facing forward and pushed forward in a definitive motion, ending in front of the chest. The left hand remains stationary at the side.	This is a conventional gesture used to command someone or something to halt or cease their current action, creating a symbolic barrier.
+01_beat_align	34.62	37.077	2.457	0.1			
+01_beat_align	38.244	38.827	0.583	0.1			
+01_beat_align	40.389	42.652	2.263	0.1			
+08_metaphoric_l	42.652	43.327	0.675	0.8	bigger	Both hands, initially in a loose C-shape with palms facing each other, start close together in front of the chest. They then move symmetrically outwards and slightly upwards, away from each other, while the fingers spread open, outlining a larger space.	To indicate a large size or an increase in size or quantity.
+01_beat_align	43.327	45.0	1.673	0.1			

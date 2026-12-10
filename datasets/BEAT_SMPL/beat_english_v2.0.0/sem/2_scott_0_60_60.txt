@@ -1,0 +1,13 @@
+01_beat_align	0	1.556	1.556	0.1			
+09_metaphoric_m	1.556	2.806	1.25	0.9	everyone	A two-handed symmetrical gesture where both hands, with index fingers extended upwards and palms facing forward, start close together in front of the upper chest and sweep outwards in a horizontal arc to the sides.	The gesture visually outlines a group of people, indicating inclusivity and referring to all individuals in a collective.
+01_beat_align	2.806	3.264	0.458	0.1			
+07_iconic_h	3.264	7.202	3.938	0.7	favorite	The right hand, with the palm facing inwards, moves from the side to be placed flat against the center of the chest. The left hand remains down at the side.	This gesture, placing a hand over the heart, signifies sincere and deep-seated emotion, emphasizing the speaker's genuine affection or love for the sport.
+01_beat_align	7.202	15.994	8.792	0.1			
+06_iconic_m	15.994	17.775	1.781	0.6	swimming	A two-handed, symmetrical gesture where both open hands start together in front of the chest. They move forward and then sweep outwards and back in a circular motion, mimicking the arm movements of the breaststroke.	The gesture visually represents the act of swimming, specifically the breaststroke, to illustrate the primary activity associated with a pool.
+01_beat_align	17.775	28.452	10.677	0.1			
+09_metaphoric_m	28.452	30.402	1.95	0.9	go	Both hands are raised symmetrically to just below shoulder height, held wide apart with palms facing up. They then move slightly down and in towards the body.	This is a presentational gesture, often used to offer up an idea, a fact, or a rhetorical question for consideration. It can convey a sense of openness or a 'here it is' sentiment.
+01_beat_align	30.402	31.306	0.904	0.1			
+07_iconic_h	31.306	32.66	1.354	0.7	almost	The right hand, held in front of the right chest with the palm facing left, brings the tip of the index finger and thumb very close together into a pinch shape, as if indicating a very small amount, while the other fingers remain curled.	The gesture indicates a very small amount, quantity, or degree, signifying 'just a little bit' or 'almost'.
+01_beat_align	32.66	33.452	0.792	0.1			
+01_beat_align	35.285	40.494	5.209	0.1			
+01_beat_align	42.674	46.0	3.326	0.1			

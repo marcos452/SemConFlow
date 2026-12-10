@@ -1,0 +1,14 @@
+01_beat_align	0	4.064	4.064	0.1			
+01_beat_align	5.994	7.241	1.247	0.1			
+01_beat_align	9.494	10.685	1.191	0.1			
+08_metaphoric_l	10.685	11.685	1.0	0.8	very	The speaker raises their right hand to shoulder height with an open palm and slightly spread fingers facing forward. The hand then performs a small, quick side-to-side shaking or vibrating motion. The left hand remains relaxed at the side.	This gesture is used for emphasis, intensifying the word 'very' to signify a high degree or extent of the quality being described.
+01_beat_align	11.685	15.612	3.927	0.1			
+01_beat_align	16.285	24.047	7.762	0.1			
+01_beat_align	25.047	39.853	14.806	0.1			
+01_beat_align	40.556	64.938	24.382	0.1			
+06_iconic_m	64.938	65.938	1.0	0.6	drive	Both hands are brought forward to chest level, positioned symmetrically. The hands are shaped into loose fists as if gripping a steering wheel, with palms oriented downwards and slightly towards each other. The hands then perform small, alternating circular movements, mimicking the action of steering a car.	The gesture represents the physical act of operating a vehicle, specifically steering a car.
+01_beat_align	65.938	69.401	3.463	0.1			
+07_iconic_h	69.401	70.401	1.0	0.7	very long	A symmetric two-handed gesture where both hands are raised to head height with palms facing each other and fingers spread. The hands then move horizontally apart, away from the midline of the body, creating a wide space between them.	This gesture visually represents a great length, size, or duration, directly illustrating the concept of 'long'.
+01_beat_align	70.401	73.847	3.446	0.1			
+07_iconic_h	73.847	74.847	1.0	0.7	move	The right hand, with a relaxed shape and palm facing forward, starts near the right temple and pushes outwards and downwards to the right side in a sweeping motion. The left hand remains relatively still near the chest.	This gesture visually represents the act of pushing something or someone aside, directly illustrating the command to 'move'.
+01_beat_align	74.847	76	1.153	0.1			

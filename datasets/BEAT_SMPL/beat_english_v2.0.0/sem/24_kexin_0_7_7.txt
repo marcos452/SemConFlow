@@ -1,0 +1,37 @@
+01_beat_align	0	1.268	1.268	0.1			
+03_deictic_m	1.268	2.268	1.0	0.3	I	The right hand moves from a resting position upwards and inwards to point at the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	2.268	5.406	3.138	0.1			
+06_iconic_m	5.406	6.406	1.0	0.6	first	The right hand is raised to shoulder level with the index finger extended upwards and the other fingers curled into a fist, palm facing left. The hand is held steady in this position.	To indicate the number one or the first item in a list or sequence.
+01_beat_align	6.406	6.693	0.287	0.1			
+06_iconic_m	6.693	7.693	1.0	0.6	going	The right hand, with the index finger extended in a pointing gesture and the palm facing down, moves forward and away from the body from a starting position near the right shoulder. The left hand remains stationary at the side.	The gesture indicates a forward direction or movement towards a destination, reinforcing the act of 'going'.
+01_beat_align	7.693	8.931	1.238	0.1			
+03_deictic_m	8.931	10.59	1.659	0.3	me	The right hand, with the palm facing inward, moves up to tap the center of the chest.	To refer to oneself, emphasizing the speaker as the subject.
+01_beat_align	10.59	10.853	0.263	0.1			
+05_iconic_l	10.853	11.853	1.0	0.5	start	The right hand is raised to shoulder level with the index finger pointing up and the palm facing forward. It performs a short, quick upward flick.	This gesture acts as an emphatic beat to mark the beginning of the utterance or a key point.
+01_beat_align	11.853	17.952	6.099	0.1			
+08_metaphoric_l	18.834	19.764	0.93	0.8	all	A bimanual, symmetrical gesture where both hands, with palms facing up, start near the center of the chest and sweep outwards and slightly downwards in a broad arc, moving away from each other.	This gesture metaphorically represents the concept of totality or inclusiveness, encompassing everything within the space defined by the hands' sweep.
+01_beat_align	18.785	21.357	2.572	0.1			
+08_metaphoric_l	21.357	22.181	0.824	0.8	good	The right hand forms a thumbs-up gesture, with the thumb pointing upwards and the other fingers curled into a fist. The palm is oriented towards the left. The hand is positioned in front of the right shoulder and makes a short, affirmative upward and forward movement.	This is a conventional gesture indicating approval, agreement, or that something is positive or well done.
+05_iconic_l	22.229	23.229	1.0	0.5	save	Both hands, with palms facing up, start apart at waist level and move symmetrically inwards and slightly upwards to meet in front of the lower torso, as if gathering or holding something.	The gesture of gathering items and holding them close to the body represents the act of collecting or keeping something safe, which directly relates to the concept of 'saving'.
+01_beat_align	22.181	29.66	7.479	0.1			
+05_iconic_l	29.66	30.639	0.979	0.5	spend	A two-handed symmetrical gesture where both hands start together in front of the lower chest, palms facing upwards as if holding something. The hands then move outwards and slightly downwards in an arc, away from the body, as if distributing or releasing what was held.	This gesture metaphorically represents the act of distributing or giving away resources, which is a common visual representation for the concept of spending money.
+08_metaphoric_l	30.722	31.722	1.0	0.8	about	The right hand, with a relaxed shape and palm facing down, makes a small, horizontal circular motion above the stationary, cupped left hand. The gesture is performed in the neutral space in front of the chest.	The circular motion metaphorically represents the idea of circling or encompassing a topic, which aligns with the meaning of 'about' or 'concerning'.
+01_beat_align	30.639	45.194	14.555	0.1			
+05_iconic_l	45.194	46.056	0.862	0.5	I like	This is a bimanual, symmetric gesture where both open hands, with palms facing inward, move from a position away from the body to touch the upper chest.	This gesture emphasizes a personal feeling or connection. By placing the hands on the chest, the speaker indicates that the feeling of 'liking' is genuine and comes from within themselves, often associated with the heart.
+01_beat_align	46.056	47.922	1.866	0.1			
+02_deictic_l	47.922	48.922	1.0	0.2	I	The right hand, with a pointing or slightly cupped shape, moves to the center of the chest. The left hand remains down at the side.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	48.922	52.723	3.801	0.1			
+02_deictic_l	52.723	53.723	1.0	0.2	I	The right hand, with the fingers slightly curled and pointing towards the body, moves from a position slightly in front of the chest to tap or point directly at the center of the chest. The left hand remains relatively still in a similar starting position.	This gesture is a self-referential point, indicating the speaker.
+01_beat_align	53.723	55.471	1.748	0.1			
+05_iconic_l	55.471	56.471	1.0	0.5	using	Both hands are brought together in front of the chest, palms facing each other in a C-shape as if gripping a small, vertical object. The hands then perform a small, combined movement, suggesting the manipulation or operation of this object.	To operate or manipulate an object or tool.
+01_beat_align	56.471	63.571	7.1	0.1			
+03_deictic_m	63.571	64.571	1.0	0.3	I	The right hand moves from a neutral position at the side inward to the center of the chest, pointing towards the speaker's own body.	This is a deictic gesture used to refer to oneself, the speaker.
+01_beat_align	64.571	66.596	2.025	0.1			
+08_metaphoric_l	66.596	67.596	1.0	0.8	foreign	The right hand moves forward from the chest in a pointing or presenting motion, with the palm facing forward, while the left hand stays near the chest.	To indicate direction or the recipient of an action, essentially pointing towards 'who' or 'what' something is for.
+01_beat_align	67.596	69.428	1.832	0.1			
+06_iconic_m	69.428	70.428	1.0	0.6	share	This is a bimanual, symmetrical gesture. Both hands start in front of the chest, with palms facing each other and fingers slightly curled. They then move outwards and forwards away from the body, while the palms rotate to face upwards, as if offering something.	To offer, present, or make something available to others.
+01_beat_align	70.428	75.391	4.963	0.1			
+01_beat_align	76.391	77.03	0.639	0.1			
+01_beat_align	78.03	78.146	0.116	0.1			
+05_iconic_l	78.146	79.146	1.0	0.5	extra	A two-handed symmetric gesture. Both hands start close together in front of the chest and then move horizontally apart to the sides.	The gesture visually represents the concept of 'more' or 'additional' by expanding the space between the hands, signifying an increase or surplus.
+01_beat_align	79.146	81.0	1.854	0.1			

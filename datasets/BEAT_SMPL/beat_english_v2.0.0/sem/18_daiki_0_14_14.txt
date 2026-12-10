@@ -1,0 +1,3 @@
+01_beat_align	0	40.389	40.389	0.1			
+09_metaphoric_m	40.389	41.452	1.063	0.9	down	This is a bimanual, symmetric gesture. Both hands, with palms facing downwards, move in a short, sharp downward motion from waist level to hip level.	The gesture visually represents the concept of 'down,' indicating a downward direction or a reduction.
+01_beat_align	41.452	94.0	52.548	0.1			

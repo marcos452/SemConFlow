@@ -1,0 +1,20 @@
+01_beat_align	0	15.367	15.367	0.1			
+04_deictic_h	15.367	16.367	1.0	0.4	I	The right hand, with the index finger likely extended, moves from a neutral position to point directly at the center of the speaker's chest.	This is a self-referential gesture, indicating the speaker is talking about themself.
+01_beat_align	16.367	21	4.633	0.1			
+09_metaphoric_m	21	22	1	0.9	someone	The right hand, with the index finger extended and pointing upwards, draws a vertical line in the air in front of the torso, moving from the lower chest area up to the upper chest.	The gesture outlines the shape of a person, indicating an individual or 'someone'. This is the sign for 'person' in American Sign Language (ASL).
+01_beat_align	22	25.994	3.994	0.1			
+06_iconic_m	25.994	27.535	1.541	0.6	open	The right hand, held in front of the body at waist level with a grasping shape, moves forward and rotates clockwise, mimicking the action of turning a doorknob. The left hand remains relatively still at the side.	This gesture pantomimes the physical action of turning a doorknob to open a door.
+01_beat_align	27.535	27.714	0.179	0.1			
+06_iconic_m	27.714	28.714	1.0	0.6	opened	The right hand, with the palm facing upwards, is held in front of the body at waist level. The fingers, initially held together, spread apart as the hand moves slightly forward and upward.	The gesture visually represents the action of opening something, like a book or a box, or revealing something that was previously concealed.
+01_beat_align	28.714	30.047	1.333	0.1			
+09_metaphoric_m	30.047	31.047	1.0	0.9	shocked	Both hands are raised symmetrically and quickly to about chest height. The palms face forward with the fingers slightly curled. The arms are bent at the elbows, bringing the hands up and slightly away from the body.	This gesture is a conventional expression of surprise, shock, or astonishment, often indicating that the speaker is taken aback by some information or event.
+07_iconic_h	31.141	32.141	1.0	0.7	see	Both hands are raised symmetrically to shoulder level, held out to the sides. The palms face forward with fingers spread and pointing upwards.	This gesture signifies 'wait' or 'hold on', suggesting a pause to check or consider something.
+01_beat_align	31.047	35.318	4.271	0.1			
+04_deictic_h	35.318	36.806	1.488	0.4	me	Both hands, with palms facing inward and fingers together, are brought to the center of the upper chest in a symmetrical motion.	This is a deictic gesture used for self-reference, indicating the speaker themselves.
+01_beat_align	36.806	42.07	5.264	0.1			
+04_deictic_h	42.07	43.07	1.0	0.4	my	Both hands, with open palms facing inward towards the body, move simultaneously to touch the upper chest.	This gesture indicates possession or self-reference, signifying that the object being discussed (in this case, an apartment) belongs to the speaker.
+01_beat_align	43.07	43.957	0.887	0.1			
+06_iconic_m	43.957	45.431	1.474	0.6	know	The right hand, formed into a flat shape with fingers extended and together, taps the right temple once.	This gesture points to the head, the location of the mind, to represent the concept of knowing, thinking, or having knowledge.
+01_beat_align	45.431	46.09	0.659	0.1			
+09_metaphoric_m	46.09	47.09	1.0	0.9	today	A two-handed symmetrical gesture where both hands, with palms facing up, start near the waist and move downwards in a short, definitive motion, ending slightly in front of the body.	The gesture grounds the concept of 'today' in the immediate present, signifying 'here and now'.
+01_beat_align	47.09	60.0	12.91	0.1			

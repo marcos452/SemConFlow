@@ -1,0 +1,23 @@
+01_beat_align	0	2.262	2.262	0.1			
+04_deictic_h	2.262	2.867	0.605	0.4	I	The right hand moves from a resting position at the side, upwards and inwards to point towards the center of the chest.	This gesture indicates self-reference, identifying the speaker.
+01_beat_align	2.867	14.37	11.503	0.1			
+05_iconic_l	14.37	15.37	1.0	0.5	birthplace	This is a right-handed gesture. The right hand, held open with the palm facing upwards, moves forward and slightly to the right from a starting position in front of the lower chest. The left hand remains relatively stationary in a similar open shape near the body.	The gesture indicates or presents a location, corresponding to the 'place' part of the word 'birthplace'.
+01_beat_align	15.37	37.785	22.415	0.1			
+08_metaphoric_l	37.785	38.51	0.725	0.8	all	With both hands open and palms facing up, the figure makes a symmetrical, sweeping gesture outwards and slightly upwards, moving from the center of the body to the sides at about waist height.	The gesture visually represents the concept of totality, inclusiveness, or a large quantity, encompassing everything within the space defined by the hands.
+01_beat_align	38.51	42.054	3.544	0.1			
+06_iconic_m	42.054	43.054	1.0	0.6	wear	Both hands, with palms facing the body, move symmetrically upwards and outwards from a lower position to the upper chest, as if putting on a piece of clothing like a shirt or vest.	To put on or have an item of clothing on one's body.
+01_beat_align	43.054	54.869	11.815	0.1			
+04_deictic_h	54.869	55.524	0.655	0.4	me	Both hands, with palms facing inward, move symmetrically from a position slightly apart in front of the chest to touch or nearly touch at the center of the chest.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	55.524	55.931	0.407	0.1			
+01_beat_align	56.535	58.431	1.896	0.1			
+04_deictic_h	58.431	59.244	0.813	0.4	I	The right hand, with the index finger extended and other fingers curled into the palm, moves to point towards the center of the speaker's chest. The palm is oriented towards the left.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	59.244	61.417	2.173	0.1			
+01_beat_align	62.535	73.302	10.767	0.1			
+03_deictic_m	73.302	74.826	1.524	0.3	myself	Both hands, starting out to the sides at chest level, move symmetrically inwards towards the center of the chest.	The gesture points to the speaker, emphasizing the concept of 'self' or 'me'.
+01_beat_align	74.826	81.582	6.756	0.1			
+03_deictic_m	81.582	81.952	0.37	0.3	her	The right hand, with an open palm facing towards the left, moves from the right side of the body towards the center at chest level.	This is a deictic gesture used to indicate a third person (female) who is not the speaker or addressee, often implying they are located to the side.
+01_beat_align	81.952	88.2	6.248	0.1			
+04_deictic_h	88.2	88.709	0.509	0.4	me	The right hand moves from a neutral position at the side inwards to point at the center of the chest.	A self-referential gesture indicating the speaker.
+01_beat_align	88.709	90.624	1.915	0.1			
+08_metaphoric_l	90.624	91.624	1.0	0.8	process	Both hands, held with palms facing each other in a relaxed, open shape, start close together in front of the chest and then move apart horizontally in a small, outward motion.	This gesture outlines a conceptual space in front of the speaker, metaphorically representing the 'process' as a tangible entity or area being presented or defined.
+01_beat_align	91.624	92.0	0.376	0.1			

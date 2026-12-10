@@ -1,0 +1,11 @@
+01_beat_align	0	3.161	3.161	0.1			
+03_deictic_m	3.161	3.952	0.791	0.3	my	The right hand, with fingers extended and together and thumb extended, is brought up to the upper right chest. The palm faces the body, and the hand makes a brief tapping motion against the chest.	This is a deictic gesture used for self-reference, indicating possession or identifying oneself as the subject.
+01_beat_align	3.952	28.923	24.971	0.1			
+01_beat_align	29.923	33.119	3.196	0.1			
+06_iconic_m	33.119	33.889	0.77	0.6	more	Both hands, with fingers and thumbs brought together to form a tapered or flattened 'O' shape, are held with palms facing upwards at chest level. The hands move towards each other, and the fingertips tap together twice in front of the center of the body.	This is the American Sign Language (ASL) sign for 'more', indicating an increase in quantity or a desire for an additional amount.
+01_beat_align	33.889	40.764	6.875	0.1			
+06_iconic_m	40.764	42.035	1.271	0.6	down	A bimanual, symmetrical gesture where both open hands, with palms facing downwards, move in a short, sharp motion from chest height down to the waist level in front of the body.	The gesture iconically represents the direction 'down,' reinforcing the verbal command to calm down by illustrating a lowering or reduction of energy or intensity.
+01_beat_align	42.035	43.619	1.584	0.1			
+03_deictic_m	43.619	44.723	1.104	0.3	me	The right hand, with the palm facing inward and fingers pointing up, moves to tap the center of the chest.	The gesture indicates the speaker, referring to 'oneself'.
+01_beat_align	44.723	90.889	46.166	0.1			
+01_beat_align	92.17	100	7.83	0.1			

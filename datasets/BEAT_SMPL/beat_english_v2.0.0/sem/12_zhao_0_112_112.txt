@@ -1,0 +1,12 @@
+01_beat_align	0	16.556	16.556	0.1			
+01_beat_align	18.056	28.548	10.492	0.1			
+01_beat_align	30.056	32.372	2.316	0.1			
+09_metaphoric_m	32.372	33.372	1.0	0.9	Past	The right hand, with a relaxed and slightly open shape, starts near the right shoulder and moves backward over the shoulder in a single, arcing motion, as if tossing something behind. The left hand remains inactive by the side.	The gesture indicates something that has already happened or is in the past, using the common spatial metaphor where the past is located behind the speaker.
+01_beat_align	33.372	39.619	6.247	0.1			
+01_beat_align	41.049	41.948	0.899	0.1			
+07_iconic_h	41.948	42.948	1.0	0.7	remember	A two-handed, symmetric gesture. Both hands are raised with palms facing inwards, moving to touch the temples on either side of the head.	The gesture signifies the act of thinking, recalling, or trying to bring a memory to mind, pointing to the head as the source of thought.
+01_beat_align	42.948	54.775	11.827	0.1			
+07_iconic_h	54.775	55.91	1.135	0.7	drop	The right hand, held in a relaxed, upward-facing cupped shape at shoulder height, makes a quick downward motion as if releasing or dropping an object. The left hand remains relatively still by the side.	The gesture visually represents the action of dropping something, directly illustrating the spoken word.
+01_beat_align	55.91	63.3	7.39	0.1			
+09_metaphoric_m	63.3	64.3	1.0	0.9	hot	Both hands, with open palms and spread fingers facing forward, start near the shoulders and push forward and slightly up in a quick, sharp motion.	This gesture mimes the action of pushing away something that is physically hot, indicating a reflexive desire to create distance from the source of heat.
+01_beat_align	64.3	71.0	6.7	0.1			

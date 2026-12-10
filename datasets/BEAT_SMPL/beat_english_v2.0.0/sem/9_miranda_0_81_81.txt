@@ -1,0 +1,5 @@
+01_beat_align	0	6.101	6.101	0.1			
+09_metaphoric_m	6.101	7.101	1.0	0.9	Usually	Both hands, held in a relaxed, open shape with palms facing forward, move slightly upward and outward from the sides of the body in a small, symmetrical gesture.	This gesture frames the statement as a general or typical occurrence, signifying 'in general' or 'this is the common state of things'.
+01_beat_align	7.101	27.11	20.009	0.1			
+10_metaphoric_h	27.11	27.931	0.821	1.0	not	A symmetrical two-handed gesture where both open hands, with palms facing forward, are pushed slightly forward and outward from the chest in a quick, stopping motion.	This gesture is used to negate or dismiss something, in this case, the idea of worrying. It acts as a physical representation of pushing away or stopping a negative thought or concern.
+01_beat_align	27.931	52	24.069	0.1			

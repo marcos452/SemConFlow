@@ -1,0 +1,9 @@
+01_beat_align	0	10.223	10.223	0.1			
+02_deictic_l	10.223	13.139	2.916	0.2	eagles	Both hands are raised symmetrically from a low position to above the shoulders. The index fingers are extended and pointing upwards, while the other fingers are curled. The palms face forward.	This is a deictic gesture, pointing upwards to the sky where one would expect to see eagles. It can also carry a celebratory or emphatic meaning, like "number one" or "look at this!"
+01_beat_align	13.139	15.244	2.105	0.1			
+01_beat_align	17.764	17.931	0.167	0.1			
+08_metaphoric_l	17.931	19.719	1.788	0.8	not	Both hands, held with palms facing upwards near the upper chest, move simultaneously downwards and slightly outwards in a short, sharp, dismissive motion.	The gesture emphasizes negation, metaphorically pushing away or rejecting the preceding positive statement.
+01_beat_align	19.719	19.827	0.108	0.1			
+01_beat_align	22.764	33.244	10.48	0.1			
+03_deictic_m	33.244	34.836	1.592	0.3	Outdoors	The speaker makes a right-handed gesture, sweeping their open hand from near their right shoulder upwards and outwards in a broad, arcing motion into the space in front of them.	The gesture illustrates the concept of a large, open, and expansive area, corresponding to the meaning of 'outdoors'.
+01_beat_align	34.836	44.994	10.158	0.1			

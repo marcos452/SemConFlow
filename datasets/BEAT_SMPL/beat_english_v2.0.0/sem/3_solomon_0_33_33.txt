@@ -1,0 +1,34 @@
+01_beat_align	0	3.077	3.077	0.1			
+07_iconic_h	3.077	3.806	0.729	0.7	one	The right hand is raised to shoulder level with the index finger extended upwards and the other fingers curled into a fist. The palm faces forward, and the hand is held steady in this position.	To represent the number one or a single unit.
+01_beat_align	3.806	4.702	0.896	0.1			
+01_beat_align	5.619	8.181	2.562	0.1			
+03_deictic_m	8.181	9.076	0.895	0.3	this	The speaker's left hand, held in a relaxed, slightly cupped shape with the palm facing upwards, moves slightly forward and up from the side of the body. The right hand remains stationary.	The gesture serves to introduce or present the object being discussed, in this case, the 'app'.
+01_beat_align	9.076	10.535	1.459	0.1			
+06_iconic_m	10.535	11.987	1.452	0.6	expressing	The left hand, held in a relaxed, open shape with the palm facing upwards and slightly inwards, moves in a small, gentle arc forward and away from the left side of the chest. The right hand remains stationary at the side.	This gesture metaphorically represents the act of bringing something out from within oneself, such as thoughts or feelings, and presenting it or sharing it externally.
+01_beat_align	11.987	17.181	5.194	0.1			
+07_iconic_h	17.181	18.16	0.979	0.7	not	A right-handed gesture where the hand, with fingers slightly spread and palm facing forward, performs a quick, short, horizontal swipe from right to left in front of the right shoulder.	This gesture serves to negate or dismiss an idea, reinforcing the verbal 'not' by metaphorically pushing the concept away.
+06_iconic_m	18.077	19.139	1.062	0.6	costs	A bilateral gesture where both hands, with palms facing up and fingers slightly curled, are held out in front of the body at waist level and move slightly upwards and outwards in a questioning or shrugging motion.	This gesture signifies a question or inquiry, reinforcing the verbal request to know the price or value of something.
+01_beat_align	18.16	19.16	1.0	0.1			
+09_metaphoric_m	19.16	19.827	0.667	0.9	now	Both hands, held with palms facing up and fingers spread, start in front of the lower chest and make a short, quick movement downwards and slightly outwards.	The gesture emphasizes the present moment, indicating 'at this point in time' or presenting the current situation.
+10_metaphoric_h	19.848	20.327	0.479	1.0	however	A symmetric, two-handed gesture where both hands, with palms facing upwards, move from a central position in front of the lower torso outwards to the sides.	This gesture is used to introduce a contrasting point or a new perspective, metaphorically 'presenting' or 'laying out' an alternative idea for consideration.
+01_beat_align	19.827	20.587	0.76	0.1			
+07_iconic_h	20.587	21.587	1.0	0.7	got	The right hand, held at chest height to the right of the body with the palm facing up, closes its fingers and thumb together in a grasping motion, moving slightly down and in. The left hand remains relatively still to the side with a relaxed, slightly open shape.	The gesture mimes the action of taking or receiving something, visually representing the act of 'getting' or acquiring an object.
+01_beat_align	21.587	21.827	0.24	0.1			
+10_metaphoric_h	21.827	22.869	1.042	1.0	free	A bimanual, symmetrical gesture where both hands, starting near the hips with palms facing forward, move outwards and slightly upwards away from the body in an expansive motion. The hands appear to be open with fingers spread.	This gesture metaphorically represents the concept of freedom, release, or openness, as if breaking away from constraints or making something widely available.
+01_beat_align	22.869	28.056	5.187	0.1			
+01_beat_align	29.681	32.139	2.458	0.1			
+10_metaphoric_h	32.139	33.389	1.25	1.0	visually	Both hands, with the index and middle fingers extended in a V-shape and palms facing down, start near the eyes and move forward and slightly outward.	To emphasize the act of seeing or looking, representing the line of sight extending from the eyes.
+01_beat_align	33.389	33.494	0.105	0.1			
+04_deictic_h	33.494	34.869	1.375	0.4	yourself	The right hand, with the index finger extended, points forward from the chest area towards the listener's space.	The gesture indicates the person being addressed, emphasizing that the statement applies to them.
+01_beat_align	34.869	35.494	0.625	0.1			
+06_iconic_m	35.494	36.431	0.937	0.6	feel	Both hands, with palms facing inward, move to touch and rest on the upper chest in a symmetric motion.	This gesture points to the self as the location of an internal state or emotion, emphasizing a personal experience or sensation.
+01_beat_align	36.431	36.556	0.125	0.1			
+06_iconic_m	36.556	37.264	0.708	0.6	show	This is a bimanual, symmetrical gesture. Both open hands, with palms facing upwards and forwards, move from a position near the lower chest forward and slightly outward into the space in front of the body.	To present, reveal, or display something for others to see, as if offering an object held in the hands.
+01_beat_align	37.264	39.314	2.05	0.1			
+04_deictic_h	39.314	40.681	1.367	0.4	my	The right hand, with a flat palm and fingers together, is placed on the center of the chest with the palm facing inward. The left hand is held in a similar position nearby but does not make contact.	The gesture indicates self-reference, emphasizing possession or that the subject of the statement is the speaker.
+01_beat_align	40.681	45.764	5.083	0.1			
+07_iconic_h	45.764	46.369	0.605	0.7	not	The right hand, with the palm facing down, makes a quick, horizontal swiping motion from right to left across the chest. The left hand remains relatively still in front of the body.	This gesture is a common emblem for negation, denial, or refusal, signifying 'no' or 'not'.
+01_beat_align	46.369	48.077	1.708	0.1			
+07_iconic_h	48.077	49.181	1.104	0.7	go	The speaker raises both hands. The dominant right hand, held at shoulder height to the right, forms a 'V' shape with the index and middle fingers, with the palm facing forward. The non-dominant left hand is held lower, around chest height to the left, with an open palm facing upward. Both hands make a slight, quick upward and outward movement.	The gesture serves to add emphasis to the word 'go' at the beginning of the phrase, marking the start of the utterance.
+01_beat_align	49.181	50.264	1.083	0.1			
+06_iconic_m	50.264	51.694	1.43	0.6	filming	Both hands are raised to eye level in front of the body. The thumbs and index fingers of both hands are extended to form a rectangular frame, mimicking the shape of a camera viewfinder or screen, with the palms facing forward. The remaining fingers are curled.	The gesture represents the act of filming or framing a shot with a camera.

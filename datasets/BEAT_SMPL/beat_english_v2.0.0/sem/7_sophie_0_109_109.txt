@@ -1,0 +1,5 @@
+01_beat_align	0	2.953	2.953	0.1			
+01_beat_align	3.953	26.14	22.187	0.1			
+10_metaphoric_h	26.14	27.14	1.0	1.0	ever	Both hands, with palms facing upwards, are raised symmetrically from the waist to chest height in a smooth, outward arc.	The gesture emphasizes the all-encompassing and broad nature of the word 'ever,' as if presenting a wide expanse of time or possibility.
+01_beat_align	27.14	30.833	3.693	0.1			
+01_beat_align	32.285	51	18.715	0.1			

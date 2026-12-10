@@ -1,0 +1,11 @@
+01_beat_align	0	21.819	21.819	0.1			
+07_iconic_h	21.819	22.819	1.0	0.7	ears	The right hand is raised to the side of the head. The hand is cupped with the palm facing inward towards where the ear would be.	This gesture points to and indicates the location of the ear.
+01_beat_align	22.819	31.372	8.553	0.1			
+07_iconic_h	31.372	33.264	1.892	0.7	talking	The right hand is raised to the side of the head with the index finger extended upwards and the palm facing forward. The other fingers are curled towards the palm. The left hand remains resting at the side.	This gesture is used for emphasis, as if making a point, having an idea, or drawing attention to what is being said.
+01_beat_align	33.264	47.889	14.625	0.1			
+01_beat_align	49.311	50.285	0.974	0.1			
+07_iconic_h	50.285	52.339	2.054	0.7	one	The right hand is raised to head level, with the index finger extended upwards and the other fingers curled into the palm. The palm faces forward. The hand is held in this position.	This gesture visually represents the number 'one', used for enumeration or to emphasize the first point in a list.
+01_beat_align	52.339	59.036	6.697	0.1			
+01_beat_align	60.327	65.221	4.894	0.1			
+07_iconic_h	65.221	66.221	1.0	0.7	broke	A two-handed gesture is performed in front of the chest. Both hands, with palms facing each other, start slightly apart and then move together before pulling down and slightly outwards in a short, sharp motion, as if snapping an object in two. The hands appear to close into a fist-like shape during the downward movement.	This gesture iconically represents the physical act of breaking something in half, directly illustrating the meaning of the word.
+01_beat_align	66.221	85	18.779	0.1			

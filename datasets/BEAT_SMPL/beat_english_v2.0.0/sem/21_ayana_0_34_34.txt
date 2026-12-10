@@ -1,0 +1,10 @@
+01_beat_align	0	5.743	5.743	0.1			
+09_metaphoric_m	7.082	8.082	1.0	0.9	family	Both hands, with fingers spread and palms facing each other, move simultaneously in a large, horizontal, circular motion in front of the torso. They start wide apart and come together at the center, as if outlining a large, round object or encompassing a group.	This gesture visually represents the concept of a group or a collective unit, enclosing the members of the family into a single entity.
+01_beat_align	7.056	22.864	15.808	0.1			
+07_iconic_h	22.864	23.864	1.0	0.7	distracts	The speaker performs a two-handed gesture. The right hand, held at chest height with a relaxed, slightly open shape and palm up, makes a quick flicking or waving motion outwards to the right. The left hand is held in a similar position on the left side but remains relatively static.	The gesture of flicking something away with the hand metaphorically represents something that pulls attention away or is a minor annoyance to be dismissed.
+01_beat_align	23.864	34.301	10.437	0.1			
+01_beat_align	35.889	45.312	9.423	0.1			
+01_beat_align	46.312	46.752	0.44	0.1			
+07_iconic_h	46.752	47.752	1.0	0.7	raised	The speaker performs a one-handed gesture with their right hand. Starting from around chest level with a relaxed, slightly cupped hand and palm facing upwards, they raise their hand in a smooth arc to head level. The left hand remains stationary, bent at the elbow.	The gesture visually represents the action of lifting or elevating, metaphorically illustrating the concept of being brought up or nurtured.
+01_beat_align	47.752	54.159	6.407	0.1			
+01_beat_align	55.159	57.0	1.841	0.1			

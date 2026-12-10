@@ -1,0 +1,14 @@
+01_beat_align	0	4.443	4.443	0.1			
+04_deictic_h	4.443	5.244	0.801	0.4	my	A symmetric two-handed gesture where both hands, with palms facing upwards, start close together in front of the lower torso and move upwards and outwards, spreading apart to about shoulder width.	This gesture visually represents a large quantity or a wide, encompassing group, reinforcing the meaning of the word "many."
+01_beat_align	5.244	32.207	26.963	0.1			
+04_deictic_h	32.207	33.207	1.0	0.4	I	The right hand, with what appears to be a pointing handshape, moves from a resting position at the side inwards to the center of the chest.	This is a deictic gesture used for self-reference, indicating the speaker.
+01_beat_align	33.207	37.52	4.313	0.1			
+08_metaphoric_l	37.52	38.52	1.0	0.8	often	The right hand, with fingers together and palm facing down, performs a series of quick, repetitive tapping motions in the space to the right of the torso. The left hand remains relatively still by the side.	The repetitive tapping motion illustrates the concept of frequency or something happening multiple times, which corresponds to the meaning of 'often'.
+01_beat_align	38.52	38.786	0.266	0.1			
+07_iconic_h	38.786	40.399	1.613	0.7	mountain	Both hands, with open palms facing forward, start at shoulder height and move symmetrically upwards and outwards, as if outlining the shape of a large peak.	The gesture visually depicts the triangular shape of a mountain.
+07_iconic_h	40.49	41.782	1.292	0.7	along	A two-handed symmetric gesture. Both hands, with palms facing upwards and fingers slightly spread, move simultaneously outwards and slightly downwards from the center of the body.	The gesture illustrates the concept of moving forward or continuing on a path or course.
+01_beat_align	40.399	47.896	7.497	0.1			
+06_iconic_m	47.896	49.598	1.702	0.6	rivermagic	The right hand, with a relaxed, slightly clawed shape and palm facing down, moves in a smooth, wavy, horizontal line from the right side of the body to the left, in front of the torso. The left hand remains relatively still by the hip.	The gesture visually represents the long, flowing, and winding path of a river.
+01_beat_align	49.598	62.327	12.729	0.1			
+08_metaphoric_l	62.327	63.503	1.176	0.8	12	Both hands, with palms facing each other and slightly cupped, start close together in front of the chest and then move outwards horizontally, away from each other, to about shoulder-width apart.	The gesture visually represents a container being filled or being at capacity, emphasizing the idea of abundance or completeness.
+01_beat_align	63.503	79.639	16.136	0.1			

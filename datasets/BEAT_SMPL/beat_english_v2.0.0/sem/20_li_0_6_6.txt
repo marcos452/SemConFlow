@@ -1,0 +1,16 @@
+01_beat_align	0	17.466	17.466	0.1			
+01_beat_align	18.466	32.181	13.715	0.1			
+04_deictic_h	32.181	32.795	0.614	0.4	me	The right hand, with the index finger extended and other fingers curled, moves to point directly at the center of the speaker's chest. The left hand is held near the left side of the chest, palm facing inwards, in a relatively static position.	This gesture indicates the speaker themselves, reinforcing the self-referential pronoun 'me'.
+01_beat_align	32.795	41.462	8.667	0.1			
+01_beat_align	42.462	44.02	1.558	0.1			
+08_metaphoric_l	44.02	45.02	1.0	0.8	familiar	Both hands, with palms facing upwards, start near the lower chest and move outwards and slightly upwards in a symmetric, presenting motion.	The gesture suggests presenting or bringing forth an idea or concept, indicating that it is something known, open for consideration, or commonly understood.
+01_beat_align	45.02	52.463	7.443	0.1			
+04_deictic_h	52.463	53.719	1.256	0.4	I	The right hand, with the index finger extended upwards and the other fingers curled in, moves from the right side of the body towards the center of the chest, pointing at the speaker. The left hand remains relatively still at the side.	This is a self-referential gesture, pointing to oneself to emphasize the pronoun 'I'.
+01_beat_align	53.719	55.349	1.63	0.1			
+01_beat_align	57.514	79.596	22.082	0.1			
+04_deictic_h	79.596	79.888	0.292	0.4	me	Both hands, with open palms facing the body, move symmetrically upwards and inwards to touch the center of the chest.	The gesture indicates self-reference, pointing to the speaker.
+01_beat_align	79.888	80.329	0.441	0.1			
+06_iconic_m	80.329	81.202	0.873	0.6	forward	A bimanual, symmetrical gesture where both open hands, with palms facing each other, push forward and slightly apart from a starting position in front of the chest.	To indicate movement in a forward direction or the concept of progression.
+01_beat_align	81.202	89.862	8.66	0.1			
+04_deictic_h	89.862	90.862	1.0	0.4	my	The right hand, with a flat palm facing inward, moves up and toward the center of the body to touch the chest.	This gesture indicates self-reference or possession, pointing to the speaker themselves.
+01_beat_align	90.862	93.0	2.138	0.1			

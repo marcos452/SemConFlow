@@ -1,0 +1,14 @@
+01_beat_align	0	3.797	3.797	0.1			
+04_deictic_h	3.797	4.285	0.488	0.4	places	Both hands, with slightly cupped fingers and palms facing each other, are held in front of the upper chest. They then move slightly apart in a small, symmetric outward motion.	The gesture serves to emphasize the word 'places', marking it as a key term in the discourse.
+01_beat_align	4.285	6.261	1.976	0.1			
+06_iconic_m	6.261	7.261	1.0	0.6	crazy	The right hand is raised to the side of the head at temple height, with the index finger extended and pointing towards the head. The hand then performs a small, repetitive circular motion. The left hand is held up near the left shoulder with fingers spread, remaining relatively static.	This is a conventional gesture used to signify that someone or something is 'crazy,' 'insane,' or not thinking clearly. The circular motion next to the head implies a malfunctioning or 'scrambled' mind.
+01_beat_align	7.261	11.287	4.026	0.1			
+04_deictic_h	11.287	12.889	1.602	0.4	place	Both hands, with open palms facing downwards and fingers spread, move downwards and slightly outwards from chest height in a symmetric motion.	The gesture delineates a specific area or surface, reinforcing the concept of a location.
+01_beat_align	12.889	21.994	9.105	0.1			
+09_metaphoric_m	21.994	23.125	1.131	0.9	noisy	Both hands are raised simultaneously to the sides of the head, with palms facing inwards as if to cover the ears.	To indicate something is loud or to block out sound.
+01_beat_align	23.125	32.266	9.141	0.1			
+01_beat_align	33.452	35.291	1.839	0.1			
+06_iconic_m	35.291	35.952	0.661	0.6	remember	This is a bimanual, symmetrical gesture. Both hands, with fingers slightly curled, start crossed at the upper chest. They then move upwards and outwards simultaneously, with the palms facing inwards, until the fingertips or knuckles touch the temples on each side of the head.	The gesture points to the head, the location associated with the mind and memory, signifying the act of recalling or thinking about something.
+01_beat_align	35.952	53.626	17.674	0.1			
+04_deictic_h	53.626	54.626	1.0	0.4	sunshine	Using both hands symmetrically, the person starts with open hands and spread fingers near the sides of their head, palms facing forward. They then move their hands outwards and downwards in a large arc, as if tracing the shape of the sun.	The gesture visually depicts the sun and its radiating light, directly illustrating the concept of 'sunshine'.
+01_beat_align	54.626	61	6.374	0.1			

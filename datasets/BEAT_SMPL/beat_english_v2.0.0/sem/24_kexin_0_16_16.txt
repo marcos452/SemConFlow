@@ -1,0 +1,21 @@
+01_beat_align	0	0.753	0.753	0.1			
+04_deictic_h	0.753	1.753	1.0	0.4	my	A right-handed gesture where the hand, in a flat shape with fingers together, is placed on the center of the chest with the palm facing inwards towards the body.	This gesture indicates self-reference, signifying possession or identifying oneself as the subject.
+01_beat_align	1.753	5.204	3.451	0.1			
+09_metaphoric_m	5.204	6.204	1.0	0.9	from	The right hand, held in a relaxed, open shape with the palm facing left, makes a small, quick horizontal flick to the right and back in the space in front of the right chest.	This gesture serves to emphasize or qualify the word 'just', often minimizing or simplifying the concept being discussed.
+01_beat_align	6.204	7.294	1.09	0.1			
+01_beat_align	8.294	9.837	1.543	0.1			
+04_deictic_h	9.837	10.837	1.0	0.4	my	Both hands are loosely clasped together in front of the chest, with palms facing inwards. They make a small, deliberate movement towards the center of the chest.	The gesture points to the speaker's chest to indicate self-reference or possession, emphasizing 'me' or 'mine'.
+01_beat_align	10.837	12.978	2.141	0.1			
+07_iconic_h	12.978	13.978	1.0	0.7	first	The right hand, with the index and middle fingers extended and bent downwards in a 'V' shape, moves forward from the chest in a circular, wavy motion. The palm is oriented downwards. The left hand remains stationary at the side.	This is the American Sign Language (ASL) sign for 'traveling' or 'journey'. The two fingers represent a person's legs, and the forward, winding motion depicts the act of moving along a path.
+01_beat_align	13.978	37.44	23.462	0.1			
+06_iconic_m	37.44	38.44	1.0	0.6	checked	The right hand, with the thumb and pinky extended and the other fingers curled (a 'call me' shape), is brought up to the side of the head, with the thumb near the ear and the pinky near the mouth. The left hand remains relatively still near the chest.	The gesture mimes holding a telephone receiver, representing the object 'phone'.
+01_beat_align	38.44	51.069	12.629	0.1			
+03_deictic_m	51.069	52.069	1.0	0.3	aquarium	This is a two-handed symmetrical gesture. Both hands form a 'C' shape with palms facing each other. Starting in front of the chest, the hands move horizontally away from each other, as if outlining the sides of a rectangular container.	The gesture depicts the shape of a rectangular container, representing a fish tank or an aquarium.
+01_beat_align	52.069	60.154	8.085	0.1			
+01_beat_align	61.154	74.455	13.301	0.1			
+04_deictic_h	74.455	75.455	1.0	0.4	I	The right hand moves from a neutral position at the side upwards and inwards to touch the center of the chest.	This is a self-referential gesture, indicating the speaker.
+01_beat_align	75.455	82.404	6.949	0.1			
+04_deictic_h	82.404	83.404	1.0	0.4	I	The right hand, with what appears to be an extended index finger, moves from a neutral position in front of the body to point directly at the center of the chest.	This is a self-referential pointing gesture, used to indicate the speaker themselves.
+01_beat_align	83.404	83.779	0.375	0.1			
+06_iconic_m	83.779	84.779	1.0	0.6	goes	Both hands, with palms facing down and fingers pointing forward, start near the chest and move forward and slightly outward in a symmetrical pushing motion.	The gesture illustrates the action of moving forward or proceeding, visually representing the path of movement.
+01_beat_align	84.779	90.0	5.221	0.1			

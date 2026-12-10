@@ -1,0 +1,13 @@
+01_beat_align	0	2.407	2.407	0.1			
+07_iconic_h	2.407	3.407	1.0	0.7	one	The right hand is raised to head height with the index finger extended upwards and the palm facing forward, while the other fingers are curled into the palm. The left hand remains down by the side.	The gesture represents the number one, used for counting or enumerating a single point.
+01_beat_align	3.407	14.848	11.441	0.1			
+07_iconic_h	14.848	15.848	1.0	0.7	two	The right hand is raised to shoulder level with the palm facing forward. The index and middle fingers are extended upwards, while the thumb holds down the other two fingers. The left hand remains inactive by the side.	The gesture represents the number 2, used for counting or enumeration.
+01_beat_align	15.848	20.137	4.289	0.1			
+10_metaphoric_h	20.137	21.137	1.0	1.0	good	The right hand is raised to shoulder level, forming a thumbs-up gesture with the thumb pointing upwards and the palm facing left. The hand moves slightly upward and forward. The left hand is held stationary near the chest.	This is a conventional thumbs-up gesture, used to signify approval, agreement, or that something is positive, directly illustrating the spoken word "good".
+01_beat_align	21.137	41.173	20.036	0.1			
+01_beat_align	42.702	50.169	7.467	0.1			
+07_iconic_h	50.169	51.169	1.0	0.7	five	The right hand is raised to shoulder height with the palm facing forward and all five fingers spread and extended. The left hand is held lower, near the waist, in a relaxed, slightly closed position.	The gesture represents the number five, likely indicating a quantity.
+01_beat_align	51.169	55.248	4.079	0.1			
+06_iconic_m	55.248	56.248	1.0	0.6	30	The right hand is raised to shoulder height with an open palm facing forward and fingers slightly spread. It is held in this position with a subtle oscillating motion. The left hand remains down by the side.	This gesture serves to emphasize the number being spoken, adding a rhythmic beat to the utterance.
+01_beat_align	56.248	59.934	3.686	0.1			
+01_beat_align	61.202	64.0	2.798	0.1			
